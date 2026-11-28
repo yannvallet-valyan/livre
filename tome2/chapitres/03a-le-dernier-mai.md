@@ -74,35 +74,35 @@ Jean lui toucha le coude. Elle descendit les marches. Elle ne se retourna pas. E
 
 Il ne dit rien. Il marchait à côté d'elle, Anselme sur les épaules, les mains autour des chevilles de l'enfant. Il dit enfin :
 
-— Moi aussi, je vais signer.
+— Le contremaître dit qu'on renverra ceux qui n'ont pas signé. À la fin du mois.
 
 Elle s'arrêta au milieu du chemin.
 
-— Quand ?
+— Alors signe.
 
-— Demain. Ils embauchent au chantier ceux qui signent. Les autres, ils les renvoient à la fin du mois.
+— Non.
 
-— Alors tu signes pour garder ta place sur le barrage qui va noyer ta maison.
+— Tu as un fils à nourrir.
 
-— Je signe pour qu'Anselme mange, dit Jean.
+— J'ai une femme qui ne signe pas, dit Jean.
 
 Elle le regarda. Il ne baissa pas les yeux. Il avait cette patience des hommes de la forêt, qui savent qu'un arbre tombe quand il doit tomber et qu'on peut seulement choisir de quel côté.
 
-— Moi, je ne signerai pas, dit-elle.
+— Ce n'est pas une raison, dit-elle.
 
-— Je sais.
+— Si. Je ne signe pas sans toi.
 
-— Même si tu signes.
+— Et s'ils te renvoient ?
 
-— Je sais, dit Jean. C'est pour ça que je peux.
+— Je ferai du bois ailleurs. Il y aura toujours du bois.
 
-Elle ne comprit pas tout de suite. Elle comprit plus tard, à la maison, en remettant le missel sur l'étagère : il signait parce qu'elle refusait. Il prenait la honte pour qu'elle garde la fierté. Il avait fait le compte, comme pour le bois, et il avait trouvé que cela tenait.
+Elle ne répondit pas. Elle comprit plus tard, à la maison, en remettant le missel sur l'étagère, ce qu'il venait de faire : il avait pris sa part de la honte et sa part de la fierté, sans lui demander laquelle elle préférait. Il avait fait le compte, comme pour le bois, et il avait trouvé que cela tenait.
 
 ---
 
 L'après-midi, pendant que Jean dormait, elle ouvrit le coffret.
 
-Elle ne l'ouvrait presque jamais. C'était une petite boîte de fer-blanc, peinte de fleurs passées, qui avait contenu des biscuits de Noël et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, nouée d'un fil rouge. Un bonnet de laine, de la taille d'une pomme. Un papier de la mairie, plié en quatre, qu'elle ne dépliait pas.
+Elle ne l'ouvrait presque jamais. C'était un petit coffret de bois peint, aux fleurs passées, que sa mère lui avait donné le jour de ses noces et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, liée d'un fil rouge. Quelques lettres, qu'elle ne relisait pas. Un chapelet de verre, bleu, dont il manquait deux grains.
 
 Paul aurait eu cinq ans en juin.
 

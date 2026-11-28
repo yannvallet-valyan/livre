@@ -41,3 +41,5 @@ Format : **Nom** (naissance) — rôle · liens · hôte/voyageur · secret 🔒
 
 - **Tanguy** (9 août 2156 – juin 2229) — T3, seul ami de Kerr au refuge, roux, rit « avec tout son corps ». Épouse Lucie (14 mai 2177). Fille **Lison** (21 sept. 2178 ; ex-« Anne », renommée V3.69 pour éviter la confusion avec Anne Varenne). Non rouillé dans le texte (le plan disait rouillé).
 - **Mélanie** — mère de Théo (Genève, janv. 2029), part deux mois après la naissance (T3 `15-le-fils`).
+
+- **L'habitué du zinc** (T1 `24-quatre`, fin oct. 2026) — homme seul, sans nom, ivre tous les soirs au café de la place. « Bourré la nuit, on ne peut pas me voler mon corps. » 🔒 Il sait que des consciences entrent dans les corps ; on ne sait ni comment, ni laquelle, ni depuis quand. L'ivresse ne protège de rien : elle laisse seulement le corps inutilisable. Ne rien expliquer ; porte pour une saga future.
