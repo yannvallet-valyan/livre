@@ -20,7 +20,8 @@ site/               Le livre interactif (HTML/CSS/JS purs, aucune dépendance)
 scripts/
   build-book.js     Génère site/book.js (le livre linéaire) à partir de roman/chapitres/*.md
   build-epub.py     Génère site/la-rouille.epub (liseuses, Kindle) à partir de roman/chapitres/*.md
-  cover.html        Source de la couverture (rendue en site/cover.jpg)
+  cover.html        Ancienne source de la couverture (remplacée par couvertures/)
+couvertures/        Couvertures des trois tomes (PNG 1024×1536) ; JPEG dans site/cover*.jpg
   check-story.js    Vérifie le graphe de l'histoire (liens cassés, impasses, scènes orphelines)
 ```
 
