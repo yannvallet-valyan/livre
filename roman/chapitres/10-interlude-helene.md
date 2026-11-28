@@ -4,7 +4,7 @@
 
 Hélène Varenne avait épousé l'homme du jour.
 
-Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église : un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
+Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église, en robe à fleurs, avec ses cheveux noirs coupés au carré et ses yeux gris qu'on lui avait dit trop sérieux pour une fille de vingt-cinq ans : un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
 
 Ils s'étaient mariés l'année suivante. Il avait voulu une maison au bout du village, celle dont le plancher grinçait à gauche du radiateur.
 

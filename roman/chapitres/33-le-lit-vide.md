@@ -68,6 +68,8 @@ Elle se mit à trembler. Il ne fit pas un geste vers elle.
 
 — Je m'appelle Noé, dit-il. Je suis le père d'Iris.
 
+Elle chercha, derrière le visage d'Étienne, l'homme qu'elle avait aimé, et il était là, par morceaux : grand, trop maigre, voûté d'avoir copié des cartes pendant vingt ans, les cheveux bruns qui frisaient dès qu'on oubliait de les couper, des sourcils droits, très noirs, des mains longues dont il ne savait jamais que faire. Les sourcils, Iris les avait.
+
 ---
 
 Il lui raconta tout. Cette fois, il n'y avait pas de mensonges, et elle le sut à sa voix, qui ne cherchait plus rien.

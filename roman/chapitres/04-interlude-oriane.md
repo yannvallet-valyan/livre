@@ -4,7 +4,7 @@
 
 Quand la porte de la réserve se fut refermée sur le corps endormi d'Élise Varenne, Oriane Sell remonta seule jusqu'à la salle des Cartes et ferma à clé derrière elle.
 
-Elle avait quatre-vingts ans, et les yeux les plus clairs du refuge. On disait qu'il y avait si peu de cristal dans sa tête qu'elle était presque intacte. On le disait avec respect, et un peu de crainte. On disait aussi qu'elle ne dormait jamais. C'était presque vrai. Elle avait remarqué, il y a longtemps, que ceux qui dormaient beaucoup rouillaient plus vite.
+Elle avait quatre-vingts ans, et les yeux les plus clairs du refuge. Elle était minuscule, droite comme une règle, avec des cheveux blancs tirés en un chignon de fer et une peau si fine qu'on voyait battre la tempe quand elle réfléchissait. On disait qu'il y avait si peu de cristal dans sa tête qu'elle était presque intacte. On le disait avec respect, et un peu de crainte. On disait aussi qu'elle ne dormait jamais. C'était presque vrai. Elle avait remarqué, il y a longtemps, que ceux qui dormaient beaucoup rouillaient plus vite.
 
 Elle alluma une seule lampe. Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris.
 

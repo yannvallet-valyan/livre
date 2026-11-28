@@ -43,3 +43,20 @@ Format : **Nom** (naissance) — rôle · liens · hôte/voyageur · secret 🔒
 - **Mélanie** — mère de Théo (Genève, janv. 2029), part deux mois après la naissance (T3 `15-le-fils`).
 
 - **L'habitué du zinc** (T1 `24-quatre`, fin oct. 2026) — homme seul, sans nom, ivre tous les soirs au café de la place. « Bourré la nuit, on ne peut pas me voler mon corps. » 🔒 Il sait que des consciences entrent dans les corps ; on ne sait ni comment, ni laquelle, ni depuis quand. L'ivresse ne protège de rien : elle laisse seulement le corps inutilisable. Ne rien expliquer ; porte pour une saga future.
+
+## Portraits physiques (V3.87, canon à respecter)
+| Personnage | Portrait | Posé dans |
+|---|---|---|
+| Élise (2103) | 34 ans, petite (plus que sa mère Marthe), maigre, peau pâle un peu grise, cheveux bruns coupés ras, front large, yeux sombres | T1 `02` |
+| Noé (2101) | grand, trop maigre, voûté, cheveux bruns frisés, sourcils droits très noirs, mains longues. Iris a **le front d'Élise et les sourcils de Noé** (T1 `36a`) | T1 `33` |
+| Sophia (1988) | 1,72 m, épaules larges, longs cheveux châtain foncé en tresse avec trois fils blancs, nez fort, front large, sourcils droits, yeux brun clair (« couleur du thé »), mains longues ; gauchère, cicatrice en anneau au pouce gauche | T1 `05` |
+| Étienne (1980) | 1,85 m, épaules lourdes, cheveux châtains grisonnant aux tempes, yeux gris, lunettes de lecture, cicatrice au sourcil gauche, mains longues | T1 `08` |
+| Jean (1929) | 29 ans, grand, maigre, épaules rentrées, nez fort, menton un peu fuyant, mèche brune sur le front, mains grises de ciment | T2 `03a` |
+| Kerr (2156) | à 21 ans : grand, mince, cheveux noirs, front large, sourcils droits, yeux gris très clair, fossette à la joue gauche | T3 `35` |
+| Anselme (1956) | à 24 ans : grand, maigre, voûté, mains trop larges, cheveux châtains dans les yeux, yeux très pâles qui regardent à côté | T1 `00` |
+| Hélène (1960) | à 25 ans : cheveux noirs au carré, yeux gris « trop sérieux », robe à fleurs | T1 `10` |
+| Oriane Sell | 80 ans, minuscule, droite, chignon de cheveux blancs, peau très fine, yeux très clairs | T1 `04` |
+| Mathis (2017) | 9 ans : nez à taches de son, cheveux bruns en épis, lunettes au scotch, genoux de bagarreur | T1 `21` |
+| Iris du présent (2130) | à 7 ans : front d'Élise, sourcils de Noé, yeux sombres de sa mère, cheveux bruns coupés court | T1 `36a` |
+| Déjà établis | Rose (petite, brune, visage rond, mains rouges, yeux noirs) ; Walther (mâchoire carrée, yeux bruns très doux) ; Odette (brune, peau mate, pommettes hautes) ; Théo (maigre, brun, yeux gris de glaise) ; Tanguy (rond, roux, taches de rousseur) ; Hugo (grand, mince, brun) ; Ruben (peau grise, ride verticale, lunettes de fil de fer) ; Anselme (grand, maigre, voûté, yeux très pâles) | — |
+Les yeux gris de la famille (Étienne, Théo, Sacha, Kerr, Iris du passé) viennent d'Étienne ; ceux d'Iris du présent sont sombres (comme Élise).
