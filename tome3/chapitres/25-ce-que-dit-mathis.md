@@ -1,4 +1,4 @@
-# Chapitre 36 — Ce que dit Mathis
+# Chapitre 37 — Ce que dit Mathis
 
 *(premier jet)*
 

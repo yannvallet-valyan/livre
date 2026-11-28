@@ -1,4 +1,4 @@
-# Chapitre 27 — Ce qu'Étienne pense
+# Chapitre 28 — Ce qu'Étienne pense
 
 *(premier jet)*
 

@@ -68,7 +68,19 @@ Elle lui demanda s'il l'aimait, elle, ou s'il aimait ce qu'il restait de l'autre
 
 Elle se leva. Elle laissa un billet de dix euros sur la table, trop, beaucoup trop, et sortit sans son écharpe.
 
-Nadia, derrière le comptoir, ramassa l'écharpe et la plia. Elle la rendit le lendemain à Sophia sans un mot, avec un chocolat chaud qu'elle refusa de faire payer.
+Nadia, derrière le comptoir, ramassa l'écharpe et la plia. Elle la rendit le lendemain soir à Sophia sans un mot, avec un chocolat chaud qu'elle refusa de faire payer.
+
+Au bout du zinc, deux habitués s'en prenaient à un troisième, qui en était à son quatrième ballon de rouge.
+
+— Tous les soirs, dit l'un. Tu vas finir dans le lac.
+
+L'homme leva son verre vers eux, sans se fâcher.
+
+— Bourré la nuit, dit-il, on ne peut pas me voler mon corps.
+
+— Qui voudrait te le voler, ton corps ?
+
+Ils rirent tous les trois. Nadia remit la bouteille sous le comptoir. On parla du froid, qui était tombé d'un coup, et du maire, qui ne faisait toujours pas saler la route du tunnel.
 
 ---
 

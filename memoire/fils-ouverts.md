@@ -63,6 +63,7 @@ Reste intégré : voyage court d'Iris du présent dans **Odette** (1958) + 9 h 4
 Objectif indicatif ≈ 82 k mots par tome, sans nouvelle intrigue, sans nouveau personnage majeur ni nouveau voyage. Ordre : T2 Iris/Théo et Iris/Sacha → T3 Sacha (jalousie de Walther, « pas nécessaire ») → T1 Élise/Sophia → T3 Iris/Walther → refuge → années douces → conséquences de la fin.
 - Fait : T2 `16a-les-carnets-gris`, `22a-tu-pars-quand`, `22c-le-sel`, `22d-nager`, `03a-le-dernier-mai` ; T3 `11a-la-fete-des-lumieres` ; T1 `09a-les-petites-choses` ; T3 `09c-les-traces`.
 - À faire T2 : Sacha et ses camarades à 13-14 ans ; Jean en prison (vie intérieure).
-- À faire T1 : Élise/Noé avant le départ (2137) ; Élise imagine Iris ; Anselme seul.
-- À faire T3 : Iris/Walther (hésitations, intimité) ; refuge au quotidien ; Kerr et Bastien ; conséquences de la fin.
+- Fait T1 : `36a-interlude-noe` ; habitué du zinc (`24-quatre`). À faire T1 : Élise imagine Iris ; Anselme seul.
+- Fait T3 : `15e-lheure-de-bastien`. À faire T3 : Iris/Walther (intimité) ; conséquences de la fin.
+- **Porte ouverte (saga)** : l'habitué du zinc (T1 `24-quatre`). Qui cherche à entrer en lui ? Depuis quand le sait-il ? Ne jamais répondre dans la trilogie.
 - Attention : Walther est le père de **Kerr**, pas de Sacha (le père de Sacha est Kerr, dans Théo).

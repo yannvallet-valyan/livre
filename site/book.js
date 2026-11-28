@@ -5693,7 +5693,31 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Nadia, derrière le comptoir, ramassa l'écharpe et la plia. Elle la rendit le lendemain à Sophia sans un mot, avec un chocolat chaud qu'elle refusa de faire payer."
+     "s": "Nadia, derrière le comptoir, ramassa l'écharpe et la plia. Elle la rendit le lendemain soir à Sophia sans un mot, avec un chocolat chaud qu'elle refusa de faire payer."
+    },
+    {
+     "t": "p",
+     "s": "Au bout du zinc, deux habitués s'en prenaient à un troisième, qui en était à son quatrième ballon de rouge."
+    },
+    {
+     "t": "p",
+     "s": "— Tous les soirs, dit l'un. Tu vas finir dans le lac."
+    },
+    {
+     "t": "p",
+     "s": "L'homme leva son verre vers eux, sans se fâcher."
+    },
+    {
+     "t": "p",
+     "s": "— Bourré la nuit, dit-il, on ne peut pas me voler mon corps."
+    },
+    {
+     "t": "p",
+     "s": "— Qui voudrait te le voler, ton corps ?"
+    },
+    {
+     "t": "p",
+     "s": "Ils rirent tous les trois. Nadia remit la bouteille sous le comptoir. On parla du froid, qui était tombé d'un coup, et du maire, qui ne faisait toujours pas saler la route du tunnel."
     },
     {
      "t": "hr"
@@ -5794,7 +5818,7 @@ window.BOOK = {
      "s": "Ils ne la respectèrent jamais."
     }
    ],
-   "words": 1386
+   "words": 1484
   },
   {
    "id": "25-la-toussaint",
@@ -8992,6 +9016,306 @@ window.BOOK = {
     }
    ],
    "words": 2164
+  },
+  {
+   "id": "36a-interlude-noe",
+   "n": null,
+   "label": "Interlude",
+   "title": "Noé, septembre 2137",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "La dernière semaine, il fit les lentilles tous les soirs."
+    },
+    {
+     "t": "p",
+     "s": "Il n'en avait pas le droit. Les rations de légumineuses étaient comptées, au refuge, à la cuillère près, et inscrites dans un registre que tenait Ruben. Noé les prenait sur sa propre part. Il mangeait du pain sec le midi, de la soupe d'orge le soir, et il gardait ses lentilles dans une boîte en fer, sous son lit du dortoir D, jusqu'à en avoir assez pour un bol. Puis il les faisait cuire sur le réchaud de la salle des cartes, à l'heure où personne n'y venait, avec un oignon qu'il avait échangé contre deux heures de garde, un peu de cumin qu'il gardait dans une capsule, et du sel."
+    },
+    {
+     "t": "p",
+     "s": "Trop de sel. Il le savait. Il en mettait toujours trop. Elle le lui avait dit le premier soir, huit ans plus tôt, dans cette même salle, en grimaçant : *Tu sales comme quelqu'un qui a peur qu'on oublie le goût.* Il avait ri. Il n'avait jamais corrigé."
+    },
+    {
+     "t": "p",
+     "s": "Il posait le bol sur la table du réfectoire, à sa place, au bout du troisième banc, à six heures moins dix, avant qu'elle arrive. Il ne mettait pas de mot. Il n'en mettait plus depuis trois ans. Elle trouvait le bol, le regardait, regardait autour d'elle. Elle le mangeait. Elle grimaçait, à la première cuillerée. Elle finissait toujours."
+    },
+    {
+     "t": "p",
+     "s": "Il la regardait de l'autre bout de la salle, derrière un registre ouvert, sans le lire."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le mardi, le Conseil la choisit."
+    },
+    {
+     "t": "p",
+     "s": "Il l'apprit par Ruben, dans le couloir, à voix basse. Il ne dit rien. Il retourna à la salle des cartes. Il s'assit devant la grande carte de 2026, celle qu'il avait recopiée lui-même, à la main, d'après les archives : la vallée de Vallorce, le lac, le barrage, le village de Vallorce-le-Haut avec sa place et sa fontaine. Il posa le doigt sur une petite maison, rue des Fontaines, où avait vécu une femme du nom de Sophia Varenne."
+    },
+    {
+     "t": "p",
+     "s": "Il pensa : *ils l'envoient dans une ancêtre.* Il pensa : *elle ne reviendra pas.* Il pensa, et c'était la pensée la plus basse qu'il eût jamais eue, et il ne s'en débarrassa jamais tout à fait : *là-bas, au moins, elle ne saura pas qu'elle m'a oublié.*"
+    },
+    {
+     "t": "p",
+     "s": "Le Conseil le convoqua le mercredi. On lui proposa de partir aussi : il y avait un hôte, dans la même vallée, un médecin, de sa propre lignée, à quelques rues. Il écouta. Il regarda les mains d'Oriane, posées sur la table, très blanches, très calmes. Il dit non."
+    },
+    {
+     "t": "p",
+     "s": "— Pourquoi ? dit un homme du Conseil."
+    },
+    {
+     "t": "p",
+     "s": "— Parce qu'il y a une enfant, ici, qui va perdre sa mère. Elle n'a pas besoin de perdre aussi un homme qu'elle ne connaît pas."
+    },
+    {
+     "t": "p",
+     "s": "Personne ne discuta. Oriane nota quelque chose dans la marge d'un dossier. Il eut le sentiment, en sortant, qu'elle avait noté sa réponse comme on note une cote provisoire."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le jeudi, il alla au dortoir des enfants."
+    },
+    {
+     "t": "p",
+     "s": "Il y allait souvent, à l'heure du goûter, sous prétexte de rapporter des livres. Les éducatrices le laissaient faire. Iris était assise par terre, comme toujours, entre deux lits, avec son ardoise. Elle dessinait une maison, un soleil, une silhouette. Il s'accroupit à côté d'elle, à distance, sans la toucher."
+    },
+    {
+     "t": "p",
+     "s": "— C'est qui ? dit-il, en montrant la silhouette."
+    },
+    {
+     "t": "p",
+     "s": "Elle le regarda. Elle avait le front d'Élise et ses sourcils à lui. Elle avait, entre le pouce et le majeur, la craie, exactement comme il tenait son crayon depuis l'enfance, et qu'elle n'avait jamais pu lui voir faire."
+    },
+    {
+     "t": "p",
+     "s": "— C'est maman, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Elle est jolie."
+    },
+    {
+     "t": "p",
+     "s": "— Elle a les cheveux longs. Là, elle les a courts. Je ne sais pas faire les longs."
+    },
+    {
+     "t": "p",
+     "s": "— On peut essayer, dit Noé."
+    },
+    {
+     "t": "p",
+     "s": "Il prit une craie. Il traça, autour de la tête ronde de la silhouette, de longues lignes qui descendaient jusqu'aux épaules. Iris regarda faire, très sérieuse."
+    },
+    {
+     "t": "p",
+     "s": "— Tu sais faire, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Je l'ai beaucoup regardée."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne demanda pas qui. Elle ne demandait jamais. Elle effaça les lignes, du plat de la main, et les refit elle-même, mieux, plus droites. Puis elle leva les yeux vers lui et dit, de ce ton poli qu'elle avait pris avec tous les adultes :"
+    },
+    {
+     "t": "p",
+     "s": "— Merci, monsieur des lentilles."
+    },
+    {
+     "t": "p",
+     "s": "Il sortit très vite."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le vendredi soir, il ne posa pas le bol."
+    },
+    {
+     "t": "p",
+     "s": "Il resta dans le couloir, devant la porte du dortoir des enfants, à l'heure où les éducatrices éteignaient les lampes. Il savait qu'elle viendrait. C'était la veille du départ. Elle vint. Elle passa à un mètre de lui, dans la pénombre, sans le voir, ou en le voyant comme on voit un meuble. Elle entra. Il resta derrière la porte entrouverte."
+    },
+    {
+     "t": "p",
+     "s": "Il l'entendit chanter."
+    },
+    {
+     "t": "p",
+     "s": "Les deux couplets. *Dors, la rivière.* La chanson qu'elle avait chantée au-dessus du berceau, sept ans plus tôt, pendant qu'il tenait la lampe et qu'il essayait d'apprendre les paroles sans y parvenir, parce qu'elle ne les chantait jamais deux fois de la même façon. Elle s'arrêta au bord du troisième. Elle ne l'avait jamais chanté. Il ne savait pas s'il existait."
+    },
+    {
+     "t": "p",
+     "s": "Il posa la main à plat sur le mur du couloir. Il ne bougea plus."
+    },
+    {
+     "t": "p",
+     "s": "Quand elle ressortit, une demi-heure plus tard, elle avait les yeux rouges. Elle passa de nouveau à côté de lui. Elle s'arrêta, cette fois. Elle le regarda. Il vit, dans ses yeux, une seconde, quelque chose qui cherchait."
+    },
+    {
+     "t": "p",
+     "s": "— Bonsoir, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Bonsoir."
+    },
+    {
+     "t": "p",
+     "s": "— Vous êtes du dortoir D ?"
+    },
+    {
+     "t": "p",
+     "s": "— Oui."
+    },
+    {
+     "t": "p",
+     "s": "— On se connaît ?"
+    },
+    {
+     "t": "p",
+     "s": "Il aurait pu dire oui. Il avait préparé cent phrases, pendant trois ans, pour ce moment-là, au cas où il viendrait. Il n'en dit aucune."
+    },
+    {
+     "t": "p",
+     "s": "— Un peu, dit-il. Je fais les lentilles."
+    },
+    {
+     "t": "p",
+     "s": "Elle eut un sourire, bref, fatigué, qui le traversa comme une lame."
+    },
+    {
+     "t": "p",
+     "s": "— Elles sont trop salées, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais."
+    },
+    {
+     "t": "p",
+     "s": "— Je les mange quand même."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais, dit Noé."
+    },
+    {
+     "t": "p",
+     "s": "Elle hocha la tête. Elle s'éloigna dans le couloir. Elle ne se retourna pas. Il la regarda partir jusqu'à ce que la lampe du coude, au bout, la reprenne et la perde."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il alla trouver Ruben à quatre heures du matin."
+    },
+    {
+     "t": "p",
+     "s": "Ruben ne dormait pas. Il était dans la réserve, assis sur un tabouret, devant le lit de camp qu'il avait préparé pour elle. Il y avait sur une serviette blanche un petit éclat rouge, un seul."
+    },
+    {
+     "t": "p",
+     "s": "Noé resta debout, les bras le long du corps, à regarder le lit de camp vide."
+    },
+    {
+     "t": "p",
+     "s": "— Elle part à quelle heure ?"
+    },
+    {
+     "t": "p",
+     "s": "— Six heures."
+    },
+    {
+     "t": "p",
+     "s": "— Je peux rester ?"
+    },
+    {
+     "t": "p",
+     "s": "— Non, dit Ruben, doucement. Elle aurait peur. Un homme qui pleure dans un coin, la veille d'un départ, ça fait peur."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne pleure pas."
+    },
+    {
+     "t": "p",
+     "s": "— Pas encore."
+    },
+    {
+     "t": "p",
+     "s": "Noé baissa les yeux. Il sortit."
+    },
+    {
+     "t": "p",
+     "s": "Il revint à six heures moins le quart, quand elle était déjà allongée, quand elle comptait déjà. Il n'entra pas. Il resta dans l'encadrement de la porte, une main sur le chambranle, sans faire de bruit. Il ne savait pas qu'il pleurait. Il s'en aperçut quand Ruben se retourna, le vit, et vint fermer la porte, très doucement, comme on ferme celle d'un enfant qui dort."
+    },
+    {
+     "t": "p",
+     "s": "Il entendit, derrière le bois, sa voix à elle, très bas : *Qui est-ce ?*"
+    },
+    {
+     "t": "p",
+     "s": "Et celle de Ruben : *Personne.*"
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le soir même, il retourna à la réserve. Ruben rangeait la serviette blanche, pliée en quatre, à la place où l'éclat avait été."
+    },
+    {
+     "t": "p",
+     "s": "— J'ai une branche qui passe par Vallorce, dit Noé. Moi aussi. Tu le sais."
+    },
+    {
+     "t": "p",
+     "s": "Ruben ne répondit pas."
+    },
+    {
+     "t": "p",
+     "s": "— Je voudrais un éclat."
+    },
+    {
+     "t": "p",
+     "s": "— Tu as dit non au Conseil."
+    },
+    {
+     "t": "p",
+     "s": "— J'ai dit non pour Iris, dit Noé. Je viens de comprendre que ce n'était pas pour Iris. C'était pour ne pas la voir me regarder comme un inconnu, là-bas aussi."
+    },
+    {
+     "t": "p",
+     "s": "Ruben le regarda longtemps, derrière ses lunettes de fil de fer. Il avait les yeux rouges, lui aussi. Il dit seulement :"
+    },
+    {
+     "t": "p",
+     "s": "— Je vais demander."
+    },
+    {
+     "t": "p",
+     "s": "Il partit le surlendemain, à l'aube."
+    },
+    {
+     "t": "p",
+     "s": "Il passa au dortoir des enfants avant de descendre. Iris dormait, les mains croisées sur la couverture, avec de la craie dans les plis des doigts. Il ne la réveilla pas. Il posa sur son ardoise, à côté du lit, un bol de lentilles, sans mot. Puis il pensa qu'elle ne saurait pas de qui il venait, et il écrivit, à la craie, sur le bord de l'ardoise, un seul mot."
+    },
+    {
+     "t": "p",
+     "s": "Il le regarda. Il l'effaça du pouce, avant qu'elle ne se réveille, et descendit à la réserve en gardant, sur le bout du doigt, la poussière blanche de son propre nom."
+    }
+   ],
+   "words": 1440
   },
   {
    "id": "37-trois-portes",
@@ -13169,7 +13493,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Moi aussi, je vais signer."
+     "s": "— Le contremaître dit qu'on renverra ceux qui n'ont pas signé. À la fin du mois."
     },
     {
      "t": "p",
@@ -13177,19 +13501,19 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Quand ?"
+     "s": "— Alors signe."
     },
     {
      "t": "p",
-     "s": "— Demain. Ils embauchent au chantier ceux qui signent. Les autres, ils les renvoient à la fin du mois."
+     "s": "— Non."
     },
     {
      "t": "p",
-     "s": "— Alors tu signes pour garder ta place sur le barrage qui va noyer ta maison."
+     "s": "— Tu as un fils à nourrir."
     },
     {
      "t": "p",
-     "s": "— Je signe pour qu'Anselme mange, dit Jean."
+     "s": "— J'ai une femme qui ne signe pas, dit Jean."
     },
     {
      "t": "p",
@@ -13197,23 +13521,23 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Moi, je ne signerai pas, dit-elle."
+     "s": "— Ce n'est pas une raison, dit-elle."
     },
     {
      "t": "p",
-     "s": "— Je sais."
+     "s": "— Si. Je ne signe pas sans toi."
     },
     {
      "t": "p",
-     "s": "— Même si tu signes."
+     "s": "— Et s'ils te renvoient ?"
     },
     {
      "t": "p",
-     "s": "— Je sais, dit Jean. C'est pour ça que je peux."
+     "s": "— Je ferai du bois ailleurs. Il y aura toujours du bois."
     },
     {
      "t": "p",
-     "s": "Elle ne comprit pas tout de suite. Elle comprit plus tard, à la maison, en remettant le missel sur l'étagère : il signait parce qu'elle refusait. Il prenait la honte pour qu'elle garde la fierté. Il avait fait le compte, comme pour le bois, et il avait trouvé que cela tenait."
+     "s": "Elle ne répondit pas. Elle comprit plus tard, à la maison, en remettant le missel sur l'étagère, ce qu'il venait de faire : il avait pris sa part de la honte et sa part de la fierté, sans lui demander laquelle elle préférait. Il avait fait le compte, comme pour le bois, et il avait trouvé que cela tenait."
     },
     {
      "t": "hr"
@@ -13224,7 +13548,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne l'ouvrait presque jamais. C'était une petite boîte de fer-blanc, peinte de fleurs passées, qui avait contenu des biscuits de Noël et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, nouée d'un fil rouge. Un bonnet de laine, de la taille d'une pomme. Un papier de la mairie, plié en quatre, qu'elle ne dépliait pas."
+     "s": "Elle ne l'ouvrait presque jamais. C'était un petit coffret de bois peint, aux fleurs passées, que sa mère lui avait donné le jour de ses noces et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, liée d'un fil rouge. Quelques lettres, qu'elle ne relisait pas. Un chapelet de verre, bleu, dont il manquait deux grains."
     },
     {
      "t": "p",
@@ -32700,9 +33024,365 @@ window.BOOK = {
    "tome": 3
   },
   {
-   "id": "t3-16-theo",
+   "id": "t3-15e-lheure-de-bastien",
    "n": 25,
    "label": "Chapitre 25",
+   "title": "L'heure de Bastien",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "*Annecy, 14 août 2032. Premier tour.*"
+    },
+    {
+     "t": "p",
+     "s": "Une fois par an, le 14 août, il rendait à Bastien une heure."
+    },
+    {
+     "t": "p",
+     "s": "Il ne l'avait jamais écrit. Ce n'était dans aucun carnet, aucun manuel, aucune règle. Il l'avait décidé seul, le premier été, en 2027, sur la plage d'Annecy où il était venu par une sorte de superstition, parce que c'était la date et que le corps, ce jour-là, tirait vers le lac comme un chien vers sa niche. Il s'était assis sur le sable, au bout de la plage publique, à l'endroit exact où, cinq ans plus tôt, un homme avait couru le long de l'eau en criant un nom. Il avait senti, au fond, la poussée. Pas un cri, ce jour-là. Une supplication."
+    },
+    {
+     "t": "p",
+     "s": "Il avait ouvert les mains."
+    },
+    {
+     "t": "p",
+     "s": "Il les rendait, depuis, chaque année. Une heure, pas plus. Il comptait."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "En 2032, il emmena l'enfant."
+    },
+    {
+     "t": "p",
+     "s": "Théo avait trois ans et demi. Il ne savait pas où il allait. Il savait qu'on prenait la voiture, qu'on aurait des glaces, qu'il y aurait de l'eau. Il chantait à l'arrière, attaché dans son siège, une chanson sans paroles qu'il inventait en regardant passer les vaches. Kerr le regardait dans le rétroviseur. Il avait hésité un mois entier. Il s'était dit : *c'est une cruauté.* Il s'était dit : *c'est la seule chose que je puisse lui donner.* Il n'avait pas su choisir entre les deux, et il avait mis l'enfant dans la voiture."
+    },
+    {
+     "t": "p",
+     "s": "Ils arrivèrent à onze heures. La plage était pleine : des familles, des parasols, des radios, des cris. Il étendit une serviette à l'écart, sous un platane. Il acheta une glace à la fraise. Il la donna à l'enfant, qui s'en barbouilla jusqu'aux oreilles."
+    },
+    {
+     "t": "p",
+     "s": "Puis il s'assit. Il posa les mains sur ses genoux, paumes ouvertes. Il dit, à voix basse, pour personne :"
+    },
+    {
+     "t": "p",
+     "s": "— Une heure."
+    },
+    {
+     "t": "p",
+     "s": "Il se retira."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Bastien remonta comme un noyé."
+    },
+    {
+     "t": "p",
+     "s": "Il le fit avec violence, d'abord, comme chaque année, avec un hoquet, une aspiration d'air qui lui brûla la gorge. Il ouvrit les yeux sur une lumière qu'il n'avait pas vue depuis douze mois. Il vit ses mains. Il les ferma, les ouvrit, les ferma encore. Il sentit le sable sous ses cuisses, la chaleur, la sueur qui lui collait la chemise au dos. Il entendit, tout près, un bruit mouillé, régulier : quelqu'un qui léchait une glace."
+    },
+    {
+     "t": "p",
+     "s": "Il tourna la tête."
+    },
+    {
+     "t": "p",
+     "s": "Un petit garçon, à côté de lui, assis sur la serviette. Un petit garçon brun, aux yeux gris, avec de la fraise sur le menton et un maillot rayé. Il regardait le lac. Il se retourna, sentant qu'on le regardait, et dit, de la voix la plus ordinaire du monde :"
+    },
+    {
+     "t": "p",
+     "s": "— Papa, tu viens dans l'eau ?"
+    },
+    {
+     "t": "p",
+     "s": "Bastien ne put pas répondre."
+    },
+    {
+     "t": "p",
+     "s": "Il le connaissait. Il le connaissait par les murs : par la voix qui riait dans une autre pièce, par un poids sur ses genoux qu'il sentait de très loin, par des nuits où on le faisait asseoir au bord d'un lit et compter des souffles. Il savait son nom. Il ne l'avait jamais vu de ses propres yeux."
+    },
+    {
+     "t": "p",
+     "s": "C'était un autre Théo. Ce n'était pas le sien. Il avait le même maillot."
+    },
+    {
+     "t": "p",
+     "s": "— Papa ?"
+    },
+    {
+     "t": "p",
+     "s": "— Oui, dit Bastien."
+    },
+    {
+     "t": "p",
+     "s": "Sa voix lui fit peur. Elle était rouillée, éraillée, celle d'un homme qui n'a pas parlé depuis un an. L'enfant ne s'en aperçut pas. Il se leva, lui prit la main, une petite main poisseuse, chaude, et le tira vers l'eau."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Ils se baignèrent jusqu'aux genoux."
+    },
+    {
+     "t": "p",
+     "s": "Bastien ne voulait pas aller plus loin. Il tenait l'enfant par les deux mains, très fort, trop fort, et l'enfant protestait en riant : *tu me fais mal, papa, lâche.* Il ne lâchait pas. Il le regardait sauter dans les vaguelettes, éclabousser, crier. Il regardait l'eau autour des petites jambes, verte, claire, transparente jusqu'au fond, où l'on voyait les galets, les algues, les reflets. Il regardait, surtout, la surface. Il ne la quittait pas des yeux."
+    },
+    {
+     "t": "p",
+     "s": "*Trois mètres,* pensait-il. *Il était à trois mètres.*"
+    },
+    {
+     "t": "p",
+     "s": "L'enfant lui échappa une seconde, pour attraper un bout de bois. Bastien plongea la main dans l'eau, le rattrapa par le bras, le ramena contre lui avec une brutalité qui fit pleurer le petit."
+    },
+    {
+     "t": "p",
+     "s": "— Pardon, dit Bastien. Pardon. Pardon."
+    },
+    {
+     "t": "p",
+     "s": "Il le serra contre sa poitrine, dans l'eau jusqu'aux genoux, au milieu des familles, et il pleura, debout, la bouche ouverte, sans bruit, en tenant contre lui un enfant mouillé qui n'était pas le sien et qui était le seul qu'il eût."
+    },
+    {
+     "t": "p",
+     "s": "Les gens regardaient. Une femme, sur une serviette voisine, se leva à demi. Puis elle se rassit. On voit beaucoup de pères pleurer, au bord des lacs, l'été."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il revint sur la serviette. Il sécha l'enfant, longuement, avec un soin maniaque, les oreilles, les doigts de pied, l'un après l'autre. Théo s'était calmé. Il mangeait des biscuits. Il dit, la bouche pleine :"
+    },
+    {
+     "t": "p",
+     "s": "— T'es bizarre, aujourd'hui."
+    },
+    {
+     "t": "p",
+     "s": "— Oui."
+    },
+    {
+     "t": "p",
+     "s": "— T'es pas comme d'habitude."
+    },
+    {
+     "t": "p",
+     "s": "— Comment je suis, d'habitude ?"
+    },
+    {
+     "t": "p",
+     "s": "L'enfant réfléchit, en mâchant."
+    },
+    {
+     "t": "p",
+     "s": "— Tu dis merci, dit-il. Tout le temps. Et tu ris pas."
+    },
+    {
+     "t": "p",
+     "s": "— Je ris, aujourd'hui ?"
+    },
+    {
+     "t": "p",
+     "s": "— Non. Tu pleures."
+    },
+    {
+     "t": "p",
+     "s": "Bastien eut un rire, malgré lui, mouillé, qui ressemblait à un sanglot. Il caressa les cheveux de l'enfant. Il regarda sa montre. Il restait vingt et une minutes. Il le savait sans regarder. Il le sentait : quelqu'un, au fond, qui attendait, poli, immobile, sans le presser, comme un huissier dans un couloir."
+    },
+    {
+     "t": "p",
+     "s": "Il ferma les yeux. Il parla, à voix basse, à l'intérieur."
+    },
+    {
+     "t": "p",
+     "s": "*Laisse-moi.*"
+    },
+    {
+     "t": "p",
+     "s": "Rien ne répondit."
+    },
+    {
+     "t": "p",
+     "s": "*Laisse-moi encore. Un jour. Une semaine. Je ne te demande pas tout. Je te demande de voir ce petit grandir, une semaine, de mes yeux.*"
+    },
+    {
+     "t": "p",
+     "s": "Il sentit, tout au fond, un mouvement. Une hésitation. Puis une voix qui n'était pas une voix, polie, lasse, désolée, qu'il connaissait par cœur parce que c'était la sienne :"
+    },
+    {
+     "t": "p",
+     "s": "*Je ne peux pas.*"
+    },
+    {
+     "t": "p",
+     "s": "*Pourquoi ?*"
+    },
+    {
+     "t": "p",
+     "s": "*Parce que si je te laisse une semaine, je ne pourrai plus revenir. Et il faut que je revienne.*"
+    },
+    {
+     "t": "p",
+     "s": "*Pour quoi faire ?*"
+    },
+    {
+     "t": "p",
+     "s": "Il n'y eut pas de réponse. Bastien rouvrit les yeux. L'enfant le regardait, un biscuit à la main."
+    },
+    {
+     "t": "p",
+     "s": "— Tu parles tout seul, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Oui."
+    },
+    {
+     "t": "p",
+     "s": "— À qui ?"
+    },
+    {
+     "t": "p",
+     "s": "Bastien le regarda longtemps. Il vit le front, les sourcils, la petite bouche obstinée. Il vit, dans ce visage, quelqu'un qu'il ne connaissait pas, qui n'était ni lui ni l'autre Théo, et qui lui appartenait pourtant, à sa manière, comme on appartient à un endroit qu'on n'a jamais habité."
+    },
+    {
+     "t": "p",
+     "s": "— À quelqu'un qui s'occupe de toi, dit-il. Quand je ne suis pas là."
+    },
+    {
+     "t": "p",
+     "s": "— Mais tu es toujours là."
+    },
+    {
+     "t": "p",
+     "s": "— Oui, dit Bastien. C'est ça le problème."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il passa les dernières minutes à le regarder."
+    },
+    {
+     "t": "p",
+     "s": "Il ne dit plus rien. Il apprit le visage, comme on apprend un texte, par morceaux. Le grain de sable au coin de l'œil. La fraise séchée sur le menton. La petite cicatrice au genou, qu'il ne connaissait pas et dont il ne saurait jamais l'histoire. Il prit la main de l'enfant dans la sienne. Il la tint. Il compta les doigts, un à un, à voix basse, comme le faisait sa propre mère, autrefois, en Savoie, pour vérifier qu'il n'en manquait pas."
+    },
+    {
+     "t": "p",
+     "s": "— Cinq, dit l'enfant, très fier."
+    },
+    {
+     "t": "p",
+     "s": "— Cinq, dit Bastien."
+    },
+    {
+     "t": "p",
+     "s": "Il sentit la poussée revenir. Douce. Inexorable. La marée qui remonte sur une plage, à l'heure dite, sans colère."
+    },
+    {
+     "t": "p",
+     "s": "Il dit, très vite, à l'enfant :"
+    },
+    {
+     "t": "p",
+     "s": "— Sois sage avec lui."
+    },
+    {
+     "t": "p",
+     "s": "— Avec qui ?"
+    },
+    {
+     "t": "p",
+     "s": "Il n'eut pas le temps de répondre."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Kerr reprit les mains à une heure moins deux."
+    },
+    {
+     "t": "p",
+     "s": "Il les reprit doucement. Il ne força pas. Il attendit que Bastien lâche, et Bastien lâcha, comme chaque année, avec une lenteur de vieil homme qui rend une clé. Il le sentit redescendre. Il le sentit se rouler, tout au fond, contre une paroi qui n'existait pas, et se taire."
+    },
+    {
+     "t": "p",
+     "s": "Il resta assis sur la serviette, les mains sur les genoux, le visage mouillé de larmes qui n'étaient pas les siennes et qu'il ne sécha pas."
+    },
+    {
+     "t": "p",
+     "s": "— Papa, dit Théo. On rentre ?"
+    },
+    {
+     "t": "p",
+     "s": "— Oui, dit Kerr. On rentre."
+    },
+    {
+     "t": "p",
+     "s": "Il plia la serviette. Il ramassa les papiers de biscuits. Il prit l'enfant par la main et l'emmena vers la voiture, à travers la plage brûlante, entre les parasols. L'enfant lui tirait le bras, en sautillant."
+    },
+    {
+     "t": "p",
+     "s": "— Tu dis plus pardon ? dit Théo."
+    },
+    {
+     "t": "p",
+     "s": "— Pardon de quoi ?"
+    },
+    {
+     "t": "p",
+     "s": "— Tout à l'heure, tu disais pardon. Tout le temps."
+    },
+    {
+     "t": "p",
+     "s": "Kerr ne répondit pas. Il ouvrit la portière, attacha l'enfant dans son siège, vérifia la sangle deux fois. Il s'assit au volant. Il ne démarra pas tout de suite."
+    },
+    {
+     "t": "p",
+     "s": "Il pensa qu'il avait volé à cet homme vingt ans, et qu'il lui rendait une heure, et qu'il appelait cela une bonté."
+    },
+    {
+     "t": "p",
+     "s": "Il pensa qu'il recommencerait l'année suivante."
+    },
+    {
+     "t": "p",
+     "s": "Il démarra."
+    },
+    {
+     "t": "p",
+     "s": "Le soir, dans le cahier, sous la ligne de K. qui disait seulement *Annecy. Il dort mieux*, il écrivit, de son écriture fine, sans une rature :"
+    },
+    {
+     "t": "p",
+     "s": "*14 août. Une heure. Il a demandé une semaine. J'ai dit non.*"
+    },
+    {
+     "t": "p",
+     "s": "Il ajouta, plus bas, et la mine se cassa sur le dernier mot :"
+    },
+    {
+     "t": "p",
+     "s": "*Je ne suis pas meilleur que la Rouille. Je suis seulement plus poli.*"
+    }
+   ],
+   "words": 1540,
+   "tome": 3
+  },
+  {
+   "id": "t3-16-theo",
+   "n": 26,
+   "label": "Chapitre 26",
    "title": "Théo",
    "blocks": [
     {
@@ -32917,8 +33597,8 @@ window.BOOK = {
   },
   {
    "id": "t3-17-le-caillou-blanc",
-   "n": 26,
-   "label": "Chapitre 26",
+   "n": 27,
+   "label": "Chapitre 27",
    "title": "Le caillou blanc",
    "blocks": [
     {
@@ -33161,8 +33841,8 @@ window.BOOK = {
   },
   {
    "id": "t3-18-etienne-pense",
-   "n": 27,
-   "label": "Chapitre 27",
+   "n": 28,
+   "label": "Chapitre 28",
    "title": "Ce qu'Étienne pense",
    "blocks": [
     {
@@ -33385,8 +34065,8 @@ window.BOOK = {
   },
   {
    "id": "t3-19-noel-2046",
-   "n": 28,
-   "label": "Chapitre 28",
+   "n": 29,
+   "label": "Chapitre 29",
    "title": "Noël, 2046",
    "blocks": [
     {
@@ -33661,8 +34341,8 @@ window.BOOK = {
   },
   {
    "id": "t3-20-dix-huit-ans",
-   "n": 29,
-   "label": "Chapitre 29",
+   "n": 30,
+   "label": "Chapitre 30",
    "title": "Dix-huit ans",
    "blocks": [
     {
@@ -33929,8 +34609,8 @@ window.BOOK = {
   },
   {
    "id": "t3-20b-le-premier-baiser",
-   "n": 30,
-   "label": "Chapitre 30",
+   "n": 31,
+   "label": "Chapitre 31",
    "title": "Le premier baiser",
    "blocks": [
     {
@@ -34117,8 +34797,8 @@ window.BOOK = {
   },
   {
    "id": "t3-21-quatre-ans",
-   "n": 31,
-   "label": "Chapitre 31",
+   "n": 32,
+   "label": "Chapitre 32",
    "title": "Quatre ans",
    "blocks": [
     {
@@ -34332,8 +35012,8 @@ window.BOOK = {
   },
   {
    "id": "t3-22-la-maison-denhaut",
-   "n": 32,
-   "label": "Chapitre 32",
+   "n": 33,
+   "label": "Chapitre 33",
    "title": "La maison d'en haut",
    "blocks": [
     {
@@ -34547,8 +35227,8 @@ window.BOOK = {
   },
   {
    "id": "t3-23-le-monsieur-au-crayon",
-   "n": 33,
-   "label": "Chapitre 33",
+   "n": 34,
+   "label": "Chapitre 34",
    "title": "Le monsieur au crayon",
    "blocks": [
     {
@@ -34855,8 +35535,8 @@ window.BOOK = {
   },
   {
    "id": "t3-24-trois-heures-du-matin",
-   "n": 34,
-   "label": "Chapitre 34",
+   "n": 35,
+   "label": "Chapitre 35",
    "title": "Trois heures du matin",
    "blocks": [
     {
@@ -35070,8 +35750,8 @@ window.BOOK = {
   },
   {
    "id": "t3-24b-sacha-sept-ans",
-   "n": 35,
-   "label": "Chapitre 35",
+   "n": 36,
+   "label": "Chapitre 36",
    "title": "Sacha, sept ans",
    "blocks": [
     {
@@ -35262,8 +35942,8 @@ window.BOOK = {
   },
   {
    "id": "t3-25-ce-que-dit-mathis",
-   "n": 36,
-   "label": "Chapitre 36",
+   "n": 37,
+   "label": "Chapitre 37",
    "title": "Ce que dit Mathis",
    "blocks": [
     {
@@ -35554,8 +36234,8 @@ window.BOOK = {
   },
   {
    "id": "t3-26-la-boite-blanche",
-   "n": 37,
-   "label": "Chapitre 37",
+   "n": 38,
+   "label": "Chapitre 38",
    "title": "La boîte blanche",
    "blocks": [
     {
@@ -35802,8 +36482,8 @@ window.BOOK = {
   },
   {
    "id": "t3-26b-sacha-quatorze-ans",
-   "n": 38,
-   "label": "Chapitre 38",
+   "n": 39,
+   "label": "Chapitre 39",
    "title": "Sacha, quatorze ans",
    "blocks": [
     {
@@ -36023,8 +36703,8 @@ window.BOOK = {
   },
   {
    "id": "t3-27-le-dernier-soir",
-   "n": 39,
-   "label": "Chapitre 39",
+   "n": 40,
+   "label": "Chapitre 40",
    "title": "Le dernier soir",
    "blocks": [
     {
@@ -36383,8 +37063,8 @@ window.BOOK = {
   },
   {
    "id": "t3-28-la-nuit-de-decembre",
-   "n": 40,
-   "label": "Chapitre 40",
+   "n": 41,
+   "label": "Chapitre 41",
    "title": "La nuit de décembre",
    "blocks": [
     {
@@ -36562,8 +37242,8 @@ window.BOOK = {
   },
   {
    "id": "t3-29-le-lac",
-   "n": 41,
-   "label": "Chapitre 41",
+   "n": 42,
+   "label": "Chapitre 42",
    "title": "Le lac",
    "blocks": [
     {
@@ -36750,8 +37430,8 @@ window.BOOK = {
   },
   {
    "id": "t3-30-celui-du-jour",
-   "n": 42,
-   "label": "Chapitre 42",
+   "n": 43,
+   "label": "Chapitre 43",
    "title": "Celui du jour",
    "blocks": [
     {
@@ -36975,8 +37655,8 @@ window.BOOK = {
   },
   {
    "id": "t3-31-le-registre-dagathe",
-   "n": 43,
-   "label": "Chapitre 43",
+   "n": 44,
+   "label": "Chapitre 44",
    "title": "Le registre d'Agathe",
    "blocks": [
     {
@@ -37276,8 +37956,8 @@ window.BOOK = {
   },
   {
    "id": "t3-32-tanguy",
-   "n": 44,
-   "label": "Chapitre 44",
+   "n": 45,
+   "label": "Chapitre 45",
    "title": "Tanguy",
    "blocks": [
     {
@@ -37559,8 +38239,8 @@ window.BOOK = {
   },
   {
    "id": "t3-33-les-carnets",
-   "n": 45,
-   "label": "Chapitre 45",
+   "n": 46,
+   "label": "Chapitre 46",
    "title": "Les carnets",
    "blocks": [
     {
@@ -37854,8 +38534,8 @@ window.BOOK = {
   },
   {
    "id": "t3-34-ce-que-tanguy-ne-sait-pas",
-   "n": 46,
-   "label": "Chapitre 46",
+   "n": 47,
+   "label": "Chapitre 47",
    "title": "Ce que Tanguy ne sait pas",
    "blocks": [
     {
@@ -38154,8 +38834,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35-le-mariage",
-   "n": 47,
-   "label": "Chapitre 47",
+   "n": 48,
+   "label": "Chapitre 48",
    "title": "Le mariage",
    "blocks": [
     {
@@ -38382,8 +39062,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35b-agathe",
-   "n": 48,
-   "label": "Chapitre 48",
+   "n": 49,
+   "label": "Chapitre 49",
    "title": "Agathe",
    "blocks": [
     {
@@ -38662,8 +39342,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35c-la-salle-des-pompes",
-   "n": 49,
-   "label": "Chapitre 49",
+   "n": 50,
+   "label": "Chapitre 50",
    "title": "La salle des pompes",
    "blocks": [
     {
@@ -38982,8 +39662,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36-la-derniere-nuit-avec-tanguy",
-   "n": 50,
-   "label": "Chapitre 50",
+   "n": 51,
+   "label": "Chapitre 51",
    "title": "La dernière nuit avec Tanguy",
    "blocks": [
     {
@@ -39266,8 +39946,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36a-le-depart",
-   "n": 51,
-   "label": "Chapitre 51",
+   "n": 52,
+   "label": "Chapitre 52",
    "title": "Le départ",
    "blocks": [
     {
@@ -39542,8 +40222,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36b-les-lettres-diris",
-   "n": 52,
-   "label": "Chapitre 52",
+   "n": 53,
+   "label": "Chapitre 53",
    "title": "Les lettres d'Iris",
    "blocks": [
     {
@@ -39764,8 +40444,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36c-walther-reste",
-   "n": 53,
-   "label": "Chapitre 53",
+   "n": 54,
+   "label": "Chapitre 54",
    "title": "Walther reste",
    "blocks": [
     {
@@ -39991,8 +40671,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36d-le-caillou-de-lison",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 55,
+   "label": "Chapitre 55",
    "title": "Le caillou de Lison",
    "blocks": [
     {
@@ -40283,8 +40963,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36f-tanguy-vieux",
-   "n": 55,
-   "label": "Chapitre 55",
+   "n": 56,
+   "label": "Chapitre 56",
    "title": "Tanguy, vieux",
    "blocks": [
     {
@@ -40556,8 +41236,8 @@ window.BOOK = {
   },
   {
    "id": "t3-37c-le-cafe",
-   "n": 56,
-   "label": "Chapitre 56",
+   "n": 57,
+   "label": "Chapitre 57",
    "title": "Le café",
    "blocks": [
     {
@@ -40735,8 +41415,8 @@ window.BOOK = {
   },
   {
    "id": "t3-37d-hugo",
-   "n": 57,
-   "label": "Chapitre 57",
+   "n": 58,
+   "label": "Chapitre 58",
    "title": "Hugo",
    "blocks": [
     {
@@ -40915,8 +41595,8 @@ window.BOOK = {
   },
   {
    "id": "t3-38-je-nintervens-pas",
-   "n": 58,
-   "label": "Chapitre 58",
+   "n": 59,
+   "label": "Chapitre 59",
    "title": "Je n'interviens pas",
    "blocks": [
     {
@@ -41071,8 +41751,8 @@ window.BOOK = {
   },
   {
    "id": "t3-39-le-douzieme-bac",
-   "n": 59,
-   "label": "Chapitre 59",
+   "n": 60,
+   "label": "Chapitre 60",
    "title": "Le douzième bac",
    "blocks": [
     {
@@ -41203,8 +41883,8 @@ window.BOOK = {
   },
   {
    "id": "t3-40-neuf-heures-quarante",
-   "n": 60,
-   "label": "Chapitre 60",
+   "n": 61,
+   "label": "Chapitre 61",
    "title": "Neuf heures quarante",
    "blocks": [
     {
@@ -41486,8 +42166,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41-pas-encore",
-   "n": 61,
-   "label": "Chapitre 61",
+   "n": 62,
+   "label": "Chapitre 62",
    "title": "Pas encore",
    "blocks": [
     {
@@ -41715,8 +42395,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41a-et-lui",
-   "n": 62,
-   "label": "Chapitre 62",
+   "n": 63,
+   "label": "Chapitre 63",
    "title": "Et lui",
    "blocks": [
     {
@@ -41886,8 +42566,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41b-la-fenetre",
-   "n": 63,
-   "label": "Chapitre 63",
+   "n": 64,
+   "label": "Chapitre 64",
    "title": "La fenêtre",
    "blocks": [
     {
@@ -42002,8 +42682,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41c-je-sais-qui-vous-etes",
-   "n": 64,
-   "label": "Chapitre 64",
+   "n": 65,
+   "label": "Chapitre 65",
    "title": "Je sais qui vous êtes",
    "blocks": [
     {
@@ -42278,8 +42958,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41d-grand-pere",
-   "n": 65,
-   "label": "Chapitre 65",
+   "n": 66,
+   "label": "Chapitre 66",
    "title": "Grand-père",
    "blocks": [
     {
@@ -42519,8 +43199,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41e-tout-dire",
-   "n": 66,
-   "label": "Chapitre 66",
+   "n": 67,
+   "label": "Chapitre 67",
    "title": "Tout dire",
    "blocks": [
     {
@@ -42788,8 +43468,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41f-je-ne-vous-demande-rien",
-   "n": 67,
-   "label": "Chapitre 67",
+   "n": 68,
+   "label": "Chapitre 68",
    "title": "Je ne vous demande rien",
    "blocks": [
     {
@@ -43037,8 +43717,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41g-cinquante-neuf",
-   "n": 68,
-   "label": "Chapitre 68",
+   "n": 69,
+   "label": "Chapitre 69",
    "title": "Cinquante-neuf",
    "blocks": [
     {
@@ -43289,8 +43969,8 @@ window.BOOK = {
   },
   {
    "id": "t3-42-tour-48",
-   "n": 69,
-   "label": "Chapitre 69",
+   "n": 70,
+   "label": "Chapitre 70",
    "title": "Tour 48",
    "blocks": [
     {
