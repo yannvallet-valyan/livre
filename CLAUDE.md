@@ -10,7 +10,7 @@ Roman en français, trilogie en cours. **Le tome 1 est écrit** (`roman/chapitre
 ## Sources de vérité
 - Faits, dates, personnages, objets, indices : `memoire/`.
 - Détails de la mécanique du tome 1 : `roman/bible/chronologie.md` (§0 fait foi ; sections suivantes partiellement datées).
-- `site/story.js` et le jeu interactif ne sont **pas** à jour : ne pas s'en servir comme source.
+- Le jeu interactif (`interactif/`, retiré du site en V3.85) n'est **pas** à jour : ne pas s'en servir comme source. Le site public ne montre que les livres.
 - Citer les chapitres par **nom de fichier** (`20-le-nom-du-chien.md`), jamais par le numéro affiché.
 
 ## Après chaque modification

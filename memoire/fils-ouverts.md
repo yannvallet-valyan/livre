@@ -35,7 +35,7 @@ Tour 48 ; autres lacs (Annecy) ; Genève ; Oriane ; Iris B ; 1958 avant 1958. �
 ## Finitions d'édition
 - Nom de l'auteur dans l'EPUB (actuellement « L'auteur »).
 - Retirer `*(premier jet)*` à la version finale.
-- Le dossier `site/` (jeu interactif, `story.js`) n'est **pas** à jour avec le roman.
+- Le jeu interactif (`interactif/story.js`, retiré du site en V3.85) n'est **pas** à jour avec le roman.
 
 ## Avancement des tomes 2 et 3 (V3.12)
 | Tome | Plan | Chapitres écrits |
