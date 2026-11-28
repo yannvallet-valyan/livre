@@ -18,7 +18,7 @@ Son fils se tenait à côté d'elle, en bottes, la pelle encore à la main. Il n
 
 ---
 
-Anselme Roch avait vingt-quatre ans et il ne pleurait jamais.
+Anselme Roch avait vingt-quatre ans et il ne pleurait jamais. Il était grand et maigre, un peu voûté déjà, avec des mains de manœuvre trop larges pour ses poignets, des cheveux châtains qui lui tombaient dans les yeux, et ces yeux très pâles, presque gris, qui regardaient toujours un peu à côté, comme s'il y avait quelqu'un debout près de la personne à qui il parlait.
 
 On l'avait embauché pour la vidange avec une quinzaine d'autres gars de la vallée : des bras, des bottes, des pelles. Il fallait dégager la vase autour de la vanne de fond, au pied du mur, pour que les ingénieurs de Grenoble puissent inspecter le béton. Il travaillait dans la boue jusqu'à la taille, dix heures par jour, sous un ciel d'octobre bas et blanc, et le soir il dormait dans un baraquement de tôle posé sur la rive, avec les autres, parce qu'on ne remontait pas au village en bottes pleines de vase.
 

@@ -40,7 +40,7 @@ Il y allait souvent, à l'heure du goûter, sous prétexte de rapporter des livr
 
 — C'est qui ? dit-il, en montrant la silhouette.
 
-Elle le regarda. Elle avait le front d'Élise et ses sourcils à lui. Elle avait, entre le pouce et le majeur, la craie, exactement comme il tenait son crayon depuis l'enfance, et qu'elle n'avait jamais pu lui voir faire.
+Elle le regarda. Elle avait le front d'Élise et ses sourcils à lui, les yeux sombres de sa mère, les cheveux bruns coupés court par quelqu'un qui n'était pas coiffeur. Elle avait, entre le pouce et le majeur, la craie, exactement comme il tenait son crayon depuis l'enfance, et qu'elle n'avait jamais pu lui voir faire.
 
 — C'est maman, dit-elle.
 

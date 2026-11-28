@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-Mathis Delorme avait neuf ans, des lunettes rafistolées au scotch, et la conviction tranquille que les adultes ne voyaient pas la moitié de ce qu'il y avait à voir.
+Mathis Delorme avait neuf ans, des lunettes rafistolées au scotch sur un nez couvert de taches de son, des cheveux bruns en épis que sa mère renonçait à coiffer, des genoux de bagarreur, et la conviction tranquille que les adultes ne voyaient pas la moitié de ce qu'il y avait à voir.
 
 Il ne dormait pas beaucoup. Il n'avait plus jamais bien dormi depuis ses trois ans, depuis l'après-midi d'été où il avait échappé à sa mère sur la grève et où on l'avait repêché, bleu et souriant, au pied du barrage, dans une eau qui ne lui arrivait pas aux genoux. Sa mère avait consulté trois médecins quand il était petit, puis elle avait renoncé : Mathis se couchait à neuf heures, se réveillait vers minuit, et passait deux ou trois heures assis devant la fenêtre de sa chambre, sous la couette, à regarder le village dormir. Il ne faisait pas de bruit. Il ne se plaignait pas. Puis, vers une heure, il se rendormait, et le matin sa mère le retrouvait parfois roulé en boule au pied du lit, contre le mur mitoyen, les jointures des doigts rouges et écorchées, sans qu'il sache dire pourquoi.
 

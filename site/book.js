@@ -50,7 +50,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Anselme Roch avait vingt-quatre ans et il ne pleurait jamais."
+     "s": "Anselme Roch avait vingt-quatre ans et il ne pleurait jamais. Il était grand et maigre, un peu voûté déjà, avec des mains de manœuvre trop larges pour ses poignets, des cheveux châtains qui lui tombaient dans les yeux, et ces yeux très pâles, presque gris, qui regardaient toujours un peu à côté, comme s'il y avait quelqu'un debout près de la personne à qui il parlait."
     },
     {
      "t": "p",
@@ -190,7 +190,7 @@ window.BOOK = {
      "s": "Il la garda quarante-six ans."
     }
    ],
-   "words": 1279
+   "words": 1335
   },
   {
    "id": "01-le-lac",
@@ -890,7 +890,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait quatre-vingts ans, et les yeux les plus clairs du refuge. On disait qu'il y avait si peu de cristal dans sa tête qu'elle était presque intacte. On le disait avec respect, et un peu de crainte. On disait aussi qu'elle ne dormait jamais. C'était presque vrai. Elle avait remarqué, il y a longtemps, que ceux qui dormaient beaucoup rouillaient plus vite."
+     "s": "Elle avait quatre-vingts ans, et les yeux les plus clairs du refuge. Elle était minuscule, droite comme une règle, avec des cheveux blancs tirés en un chignon de fer et une peau si fine qu'on voyait battre la tempe quand elle réfléchissait. On disait qu'il y avait si peu de cristal dans sa tête qu'elle était presque intacte. On le disait avec respect, et un peu de crainte. On disait aussi qu'elle ne dormait jamais. C'était presque vrai. Elle avait remarqué, il y a longtemps, que ceux qui dormaient beaucoup rouillaient plus vite."
     },
     {
      "t": "p",
@@ -1009,7 +1009,7 @@ window.BOOK = {
      "s": "Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir pourquoi elle avait pris cette habitude, ni de qui elle la tenait."
     }
    ],
-   "words": 861
+   "words": 891
   },
   {
    "id": "05-le-corps-des-autres",
@@ -2370,7 +2370,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église : un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau."
+     "s": "Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église, en robe à fleurs, avec ses cheveux noirs coupés au carré et ses yeux gris qu'on lui avait dit trop sérieux pour une fille de vingt-cinq ans : un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau."
     },
     {
      "t": "p",
@@ -2517,7 +2517,7 @@ window.BOOK = {
      "s": "Elle ne comprit que bien plus tard, trop tard, ce qu'elle aurait dû comprendre cette nuit-là : on ne fait jamais promettre à quelqu'un de ne pas aller quelque part sans lui avoir d'abord appris que ce lieu existe."
     }
    ],
-   "words": 933
+   "words": 960
   },
   {
    "id": "11-anselme-le-jour",
@@ -4819,7 +4819,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "Mathis Delorme avait neuf ans, des lunettes rafistolées au scotch, et la conviction tranquille que les adultes ne voyaient pas la moitié de ce qu'il y avait à voir."
+     "s": "Mathis Delorme avait neuf ans, des lunettes rafistolées au scotch sur un nez couvert de taches de son, des cheveux bruns en épis que sa mère renonçait à coiffer, des genoux de bagarreur, et la conviction tranquille que les adultes ne voyaient pas la moitié de ce qu'il y avait à voir."
     },
     {
      "t": "p",
@@ -5107,7 +5107,7 @@ window.BOOK = {
      "s": "En rentrant, elle imprima la photo au format d'une page de carnet, sur la vieille imprimante du séjour. Elle la posa sur la table, à côté du carnet fermé, et n'osa pas la coller."
     }
    ],
-   "words": 1795
+   "words": 1818
   },
   {
    "id": "22-le-registre-de-l-ouvrage",
@@ -9107,7 +9107,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le regarda. Elle avait le front d'Élise et ses sourcils à lui. Elle avait, entre le pouce et le majeur, la craie, exactement comme il tenait son crayon depuis l'enfance, et qu'elle n'avait jamais pu lui voir faire."
+     "s": "Elle le regarda. Elle avait le front d'Élise et ses sourcils à lui, les yeux sombres de sa mère, les cheveux bruns coupés court par quelqu'un qui n'était pas coiffeur. Elle avait, entre le pouce et le majeur, la craie, exactement comme il tenait son crayon depuis l'enfance, et qu'elle n'avait jamais pu lui voir faire."
     },
     {
      "t": "p",
@@ -9331,7 +9331,7 @@ window.BOOK = {
      "s": "Il le regarda. Il l'effaça du pouce, avant qu'elle ne se réveille, et descendit à la réserve en gardant, sur le bout du doigt, la poussière blanche de son propre nom."
     }
    ],
-   "words": 1491
+   "words": 1508
   },
   {
    "id": "37-trois-portes",
