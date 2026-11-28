@@ -16,7 +16,7 @@ Il la leva d'une main, très lentement. Elle gémit. Il retint son souffle. Rien
 
 Il referma la fenêtre. Il ne bougea plus dans le noir.
 
-Il avait vingt-quatre ans d'âge, quarante-six tours de métier, et les mains qui tremblaient comme celles d'un enfant surpris à voler.
+Il avait vingt-quatre ans d'âge, des carnets entiers appris par cœur, et les mains qui tremblaient comme celles d'un enfant surpris à voler.
 
 ---
 
@@ -28,7 +28,7 @@ Il trouva une casserole dans le placard. Il la remplit. Il lava les lentilles da
 
 Il avait lu dans un carnet que la soupe de lentilles était, pour Noé, le goût de son enfance. Pas de la sienne : de celle d'Étienne, l'hôte, dont les souvenirs lui revenaient par bribes, sans qu'il les ait demandés. *Des lentilles au cumin, trop salées.* C'était une des phrases qui l'avaient fait pleurer à dix ans. Il ne savait pas pourquoi.
 
-Il ne savait pas non plus que c'était la phrase de Sophia, plus tard, devant Étienne : *Il mettait trop de sel.* Il ne le saurait qu'en 2180, dans un autre corps, à la lecture d'une vieille lettre.
+Il ne savait pas non plus que c'était la phrase de Sophia, plus tard, devant Étienne : *Il mettait trop de sel.* Il ne le saurait que plus tard, dans un autre corps, à la lecture d'une vieille lettre.
 
 Le feu prit. L'eau frémit. Une odeur monta, d'ail, de thym, de cumin. Il se tenait debout, devant la casserole, la cuillère à la main, les yeux fermés. Il goûta. Il rajouta du sel. Il goûta. Il en rajouta encore.
 
@@ -50,8 +50,8 @@ Il referma le cahier. Il le glissa dans sa poche. Il s'assit à la table, face �
 
 Il attendit.
 
-Il y avait, dans la maison, un silence de maison qui dort. Quelque part, une pendule. Un craquement de plancher, très haut. Une toux étouffée, de l'autre côté de la cloison. Un vieux chat, peut-être. Il pensait à ceux qui dormaient là-haut. Un homme et une femme qui s'aimaient sans se l'être dit, et qui ne savaient pas que deux autres, enfouis dans leurs corps, regardaient par leurs yeux. Il pensait : *ce sont eux qui vont me juger.* Il pensait : *les vrais.*
+Il y avait, dans la maison, le silence d'une maison vide. Quelque part, une pendule. Un craquement de plancher, très haut, qui n'était personne. Le propriétaire n'était pas là : il était sur le barrage, à cette heure, dans le froid, avec une femme qui n'était pas tout à fait la femme qu'il croyait connaître. Il pensait à ces deux-là. Un homme et une femme qui s'aimaient sans se l'être dit, et qui ne savaient pas que deux autres, enfouis dans leurs corps, regardaient par leurs yeux. Il pensait : *ce sont eux qui vont me juger.* Il pensait : *les vrais.*
 
 À une heure du matin, la lampe de la cuisinière grésilla. Les lentilles se mirent à embaumer.
 
-À une heure dix, il entendit des pas dans l'escalier.
+Un peu avant deux heures, il entendit des pas sur le gravier, puis une clé dans la serrure.

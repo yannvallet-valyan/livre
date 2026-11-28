@@ -9216,7 +9216,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Et Hugo ? Qu'est-ce qu'il dira ? Il a trente ans, il a déjà enterré sa mère, il a mon âge dans la tête. Il va falloir lui dire qu'il a une sœur d'une femme qu'il connaît à peine. Je ne saurai pas."
+     "s": "— Et Hugo ? Qu'est-ce qu'il dira ? Il a dix-neuf ans, il a déjà enterré sa mère, il est plus vieux que moi dans sa tête. Il va falloir lui dire qu'il a une sœur d'une femme qu'il connaît à peine. Je ne saurai pas."
     },
     {
      "t": "p",
@@ -9455,7 +9455,7 @@ window.BOOK = {
      "s": "Sophia referma le carnet. Elle le posa sur la table, contre le caillou de Mathis, à côté des deux stylos croisés. Puis elle alla sous la douche, et resta sous l'eau chaude jusqu'à ce qu'il n'y en ait plus."
     }
    ],
-   "words": 2388
+   "words": 2390
   },
   {
    "id": "39-le-mur",
@@ -10108,7 +10108,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait passé quatorze ans à comprendre pourquoi. Entre-temps, elle avait aimé un homme qui s'était réveillé un matin d'entre les rouillés, et qui était reparti comme il était venu. Elle laissait au refuge un fils de huit ans, qui avait les carnets de son père et ses yeux. Quatre ans plus tôt, elle avait déjà demandé un éclat, pour un voyage plus court, dont elle était revenue sans un mot à personne. Le jour de ses trente-quatre ans, elle en avait demandé un autre."
+     "s": "Elle avait passé quatorze ans à comprendre pourquoi. Entre-temps, elle avait aimé un homme qui s'était réveillé un matin d'entre les rouillés, et qui ne vivait que le jour, dans le corps d'un autre. Elle laissait au refuge un fils de huit ans, qui avait les yeux de son père et déjà, sous son lit, les carnets d'un autre homme. Quatre ans plus tôt, elle avait déjà demandé un éclat, pour un voyage plus court, dont elle était revenue sans un mot à personne. Le jour de ses trente-quatre ans, elle en avait demandé un autre."
     },
     {
      "t": "hr"
@@ -10243,7 +10243,7 @@ window.BOOK = {
      "s": "*Il fait jour. Il n'a plus peur.*"
     }
    ],
-   "words": 1585
+   "words": 1596
   },
   {
    "id": "42-la-derniere-nuit",
@@ -12099,7 +12099,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait traversé quelque chose. Elle ne savait pas quoi. Elle se rappelait une cuisine, une lampe, une main d'homme âgé sur la sienne, un front brûlant sous un petit éclat rouge. Elle se rappelait être descendue,, à travers des couches de sommeil de plus en plus épaisses, des voix de femmes qu'elle n'avait jamais entendues et qui l'appelaient par son nom, des nuits qui se superposaient comme des draps étendus, jusqu'à ce que plus rien ne lui appartienne, sinon une phrase, apprise par cœur, recopiée trois fois à l'encre pour la tenir. *À soixante, le corps comprend que tu restes.*"
+     "s": "Elle avait traversé quelque chose. Elle ne savait pas quoi. Elle se rappelait une cuisine, une lampe, une main d'homme âgé sur la sienne, un front brûlant sous un petit éclat rouge. Elle se rappelait être descendue, à travers des couches de sommeil de plus en plus épaisses, des voix de femmes qu'elle n'avait jamais entendues et qui l'appelaient par son nom, des nuits qui se superposaient comme des draps étendus, jusqu'à ce que plus rien ne lui appartienne, sinon une phrase, apprise par cœur, recopiée trois fois à l'encre pour la tenir. *À soixante, le corps comprend que tu restes.*"
     },
     {
      "t": "p",
@@ -12459,7 +12459,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle posa le charbon. Elle regarda le mur. Elle sentit le cœur battre dans sa poitrine, très fort,."
+     "s": "Elle posa le charbon. Elle regarda le mur. Elle sentit le cœur battre dans sa poitrine, très fort."
     }
    ],
    "words": 1486,
@@ -12573,7 +12573,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle laissa sur la table le carnet gris, les deux stylos, sa carte de lecteur de la bibliothèque municipale. Elle laissa la clé sous le paillasson,, puis la reprit, la remit dans sa poche, et la jeta dans le caniveau au bout de la rue des Fontaines."
+     "s": "Elle laissa sur la table le carnet gris, les deux stylos, sa carte de lecteur de la bibliothèque municipale. Elle laissa la clé sous le paillasson, puis la reprit, la remit dans sa poche, et la jeta dans le caniveau au bout de la rue des Fontaines."
     },
     {
      "t": "p",
@@ -12765,7 +12765,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il finit l'assiette. Il racla le fond avec un morceau de pain. Il dit :"
+     "s": "Il finit l'assiette. Il racla le fond avec un morceau de pain."
     },
     {
      "t": "p",
@@ -12777,14 +12777,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne put pas la lui retirer. C'était la main de Rose, et il la tenait: paume contre paume, le pouce sur le dos, sans rien demander de plus. Elle compta, parce qu'il fallait bien faire quelque chose. Un. Deux. Elle comptait les battements de son pouce contre sa peau. À vingt, il pencha la tête sur la table. À trente, il dormait."
+     "s": "Elle ne put pas la lui retirer. C'était la main de Rose, et il la tenait : paume contre paume, le pouce sur le dos, sans rien demander de plus. Elle compta, parce qu'il fallait bien faire quelque chose. Un. Deux. Elle comptait les battements de son pouce contre sa peau. À vingt, il pencha la tête sur la table. À trente, il dormait."
     },
     {
      "t": "p",
      "s": "Elle resta immobile jusqu'à l'aube, les doigts d'un autre dans les siens, à regarder la bougie se consumer, en pensant à la femme qui allait se réveiller dans ce lit, dans cette maison, avec le goût de cette nuit dans la bouche. Elle pensa qu'elle devait quelque chose à cette femme. Elle ne savait pas quoi. Elle sut seulement, à la dernière seconde, avant que le sommeil la reprenne, qu'elle le paierait."
     }
    ],
-   "words": 1363,
+   "words": 1361,
    "tome": 2
   },
   {
@@ -12850,7 +12850,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne dit rien. Elle prit la pâte, la rompit en deux miches, les roula, les entailla d'un coup de couteau. Elle les glissa au four. Elle se lava les mains dans l'évier. Elle regarda le mur, au-dessus, à côté du crucifix, où il y avait des traces de charbon effacées à la hâte. Elle y lut, des mots qui n'y étaient plus."
+     "s": "Elle ne dit rien. Elle prit la pâte, la rompit en deux miches, les roula, les entailla d'un coup de couteau. Elle les glissa au four. Elle se lava les mains dans l'évier. Elle regarda le mur, au-dessus, à côté du crucifix, où il y avait des traces de charbon effacées à la hâte. Elle y lut des mots qui n'y étaient plus."
     },
     {
      "t": "p",
@@ -13497,7 +13497,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle rit. Elle ne rit presque jamais. Elle riait avec le dos, sans bruit, en secouant la tête,."
+     "s": "Elle rit. Elle ne rit presque jamais. Elle riait avec le dos, sans bruit, en secouant la tête."
     },
     {
      "t": "hr"
@@ -13610,7 +13610,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Walther Kerr était resté debout à l'entrée de la place, sous le tilleul le plus éloigné, sans verre, sans musique. Il avait remis sa casquette. Il regardait la fête de loin, de la fenêtre d'un train, une maison où l'on aurait aimé entrer."
+     "s": "Walther Kerr était resté debout à l'entrée de la place, sous le tilleul le plus éloigné, sans verre, sans musique. Il avait remis sa casquette. Il regardait la fête de loin, comme on regarde, de la fenêtre d'un train, une maison où l'on aurait aimé entrer."
     },
     {
      "t": "p",
@@ -13656,7 +13656,7 @@ window.BOOK = {
      "s": "Elle l'avait déjà pris. Il lui faudrait, pour le restituer, vivre jusqu'au bout dans la peau d'une femme qui avait été heureuse sans elle."
     }
    ],
-   "words": 1216,
+   "words": 1219,
    "tome": 2
   },
   {
@@ -13675,7 +13675,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le savait depuis qu'elle était arrivée, au printemps, dans le corps de cette boulangère de vingt-huit ans. Elle avait cru pouvoir l'oublier. On n'oublie pas ce genre de savoir. On le range, on le recouvre d'un linge, on le laisse lever, comme une pâte."
+     "s": "Elle le savait depuis qu'elle était arrivée, en juin, dans le corps de cette boulangère de vingt-huit ans. Elle avait cru pouvoir l'oublier. On n'oublie pas ce genre de savoir. On le range, on le recouvre d'un linge, on le laisse lever, comme une pâte."
     },
     {
      "t": "p",
@@ -13880,7 +13880,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle chanta de nouveau : le premier couplet, le deuxième. Elle s'arrêta au bord du troisième,."
+     "s": "Elle chanta de nouveau : le premier couplet, le deuxième. Elle s'arrêta au bord du troisième."
     },
     {
      "t": "p",
@@ -14060,7 +14060,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je n'ai jamais connu ma mère."
+     "s": "— Je n'ai jamais vraiment connu ma mère."
     },
     {
      "t": "p",
@@ -14154,7 +14154,7 @@ window.BOOK = {
      "s": "— Comme ça, je me reconnais."
     }
    ],
-   "words": 1160,
+   "words": 1161,
    "tome": 2
   },
   {
@@ -14281,7 +14281,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle haïssait aussi le couloir, l'odeur de savon et de javel, les pas qui passaient, le chariot qui grinçait, les rires d'une infirmière, très loin, qu'elle entendait, dans un train, des gens qui s'amusent dans un autre wagon. Elle se sentait seule. Elle n'avait jamais été aussi seule. Il n'y avait personne pour lui tenir la main, personne à qui dire *j'ai peur*, personne à qui reprocher quoi que ce soit."
+     "s": "Elle haïssait aussi le couloir, l'odeur de savon et de javel, les pas qui passaient, le chariot qui grinçait, les rires d'une infirmière, très loin, qu'elle entendait comme on entend, dans un train, des gens qui s'amusent dans un autre wagon. Elle se sentait seule. Elle n'avait jamais été aussi seule. Il n'y avait personne pour lui tenir la main, personne à qui dire *j'ai peur*, personne à qui reprocher quoi que ce soit."
     },
     {
      "t": "p",
@@ -14354,7 +14354,7 @@ window.BOOK = {
      "s": "Elle se rappelait seulement ces deux mots, qui resteraient toute sa vie dans sa bouche comme une pierre qu'on ne crache pas. *Vas-y.* Elle les avait dits. Elle les avait voulus. Elle ne saurait jamais à qui."
     }
    ],
-   "words": 947,
+   "words": 950,
    "tome": 2
   },
   {
@@ -14500,7 +14500,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Dans le couloir, la sage-femme lui tendit un gilet d'hôpital et des chaussons de papier. Il les enfila. Dehors, il faisait jour. Il ne savait pas où il avait laissé sa voiture : il n'en avait pas. Il marcha jusqu'à la gare, et prit un billet avec l'argent d'un porte-monnaie qu'il ne se souvenait pas d'avoir emporté."
+     "s": "Dans le couloir, la sage-femme lui tendit un gilet d'hôpital et des chaussons de papier. Il les enfila. Dehors, il faisait jour. Il ne savait pas où il avait laissé sa voiture. Il la chercha sur le parking, ne la reconnut pas, renonça. Il marcha jusqu'à la gare, et prit un billet avec l'argent d'un porte-monnaie qu'il ne se souvenait pas d'avoir emporté."
     },
     {
      "t": "p",
@@ -14515,7 +14515,7 @@ window.BOOK = {
      "s": "Il se réveilla à Grenoble, avec les joues mouillées, sans savoir de quoi."
     }
    ],
-   "words": 965,
+   "words": 971,
    "tome": 2
   },
   {
@@ -14534,7 +14534,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "On la vidait. Il n'y avait pas d'autre mot. On avait détourné la rivière dans un tunnel de béton, et ce qui restait du fond, la glaise grasse des jardins, des prés, de la place de l'église, on le décapait à la pelle mécanique, par bandes,. La nuit, les camions roulaient avec leurs projecteurs, et la vallée était pleine de lumière jaune, de poussière et de cris de contremaîtres. Les maisons restaient debout, avec leurs volets, leurs numéros peints à la chaux, qu'on abattrait en septembre."
+     "s": "On la vidait. Il n'y avait pas d'autre mot. On avait détourné la rivière dans un tunnel de béton, et ce qui restait du fond, la glaise grasse des jardins, des prés, de la place de l'église, on le décapait à la pelle mécanique, par bandes. La nuit, les camions roulaient avec leurs projecteurs, et la vallée était pleine de lumière jaune, de poussière et de cris de contremaîtres. Les maisons restaient debout, avec leurs volets, leurs numéros peints à la chaux, qu'on abattrait en septembre."
     },
     {
      "t": "p",
@@ -14562,7 +14562,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le regarda mieux. Un homme de quarante ans, peut-être, au visage épais et doux, avec des mains de paysan. Il disait « merci » à tout le monde. Il avait salué un manœuvre qui avait fait tomber sa pelle. Quand il parlait aux gardes, il les appelait « messieurs ». Il n'avait pas l'air d'un homme qui commande."
+     "s": "Elle le regarda mieux. Un homme d'une trentaine d'années, qui en paraissait quarante, au visage épais et doux, avec des mains de paysan. Il disait « merci » à tout le monde. Il avait salué un manœuvre qui avait fait tomber sa pelle. Quand il parlait aux gardes, il les appelait « messieurs ». Il n'avait pas l'air d'un homme qui commande."
     },
     {
      "t": "p",
@@ -14686,7 +14686,7 @@ window.BOOK = {
      "s": "Elle résolut de ne rien faire de l'un ni de l'autre."
     }
    ],
-   "words": 1359,
+   "words": 1362,
    "tome": 2
   },
   {
@@ -14716,7 +14716,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle l'élevait seule, et elle l'élevait mal,: par excès de silence. Elle travaillait trop. Elle rentrait tard de l'agence de l'eau, avec des dossiers sous le bras, des cernes violets, une fatigue qui ressemblait à de la colère. Hélène gardait la petite. Hélène vieillissait. Elle avait soixante-sept ans à la naissance d'Iris, et le thé noir lui tremblait dans les mains."
+     "s": "Elle l'élevait seule, et elle l'élevait mal : par excès de silence. Elle travaillait trop. Elle rentrait tard de l'agence de l'eau, avec des dossiers sous le bras, des cernes violets, une fatigue qui ressemblait à de la colère. Hélène gardait la petite. Hélène vieillissait. Elle avait soixante-sept ans à la naissance d'Iris, et le thé noir lui tremblait dans les mains."
     },
     {
      "t": "p",
@@ -14876,7 +14876,7 @@ window.BOOK = {
      "s": "Ce fut son premier vrai mensonge. Elle en garda un goût de craie dans la bouche, pendant des années."
     }
    ],
-   "words": 1222,
+   "words": 1223,
    "tome": 2
   },
   {
@@ -15008,7 +15008,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était une promesse d'enfant, faite avec cette gravité qu'ont les enfants pour dire des choses qu'ils ne savent pas. Sophia la reçut. Elle le garda."
+     "s": "C'était une promesse d'enfant, faite avec cette gravité qu'ont les enfants pour dire des choses qu'ils ne savent pas. Sophia la reçut. Elle la garda."
     },
     {
      "t": "p",
@@ -15920,7 +15920,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Rose, au lavoir, avait lâché son linge. Elle regardait la route d'un air stupide,. Iris, au fond d'elle, se tint tranquille, de peur d'être trahie par le visage."
+     "s": "Rose, au lavoir, avait lâché son linge. Elle regardait la route d'un air stupide. Iris, au fond d'elle, se tint tranquille, de peur d'être trahie par le visage."
     },
     {
      "t": "p",
@@ -16624,7 +16624,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce n'était pas une pensée de Rose. C'était une phrase à l'envers, étrangère, que Rose ne comprit pas, et qu'elle oublia aussitôt,."
+     "s": "Ce n'était pas une pensée de Rose. C'était une phrase à l'envers, étrangère, que Rose ne comprit pas, et qu'elle oublia aussitôt."
     },
     {
      "t": "hr"
@@ -16787,7 +16787,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il lut les aveux. Ils étaient courts, fautifs, évidents : un homme qui s'accuse parce qu'on lui a demandé un coupable. Il ne les crut pas. Il avait vu Roch travailler, de loin, depuis juin : un grand garçon taciturne, qui sifflait en soulevant les poutres, qui s'excusait quand il faisait tomber un outil. On ne fait pas des boulons de six à douze, avec précision, dans l'ombre, quand on s'excuse d'un outil tombé."
+     "s": "Il lut les aveux. Ils étaient courts, fautifs, évidents : un homme qui s'accuse parce qu'on lui a demandé un coupable. Il ne les crut pas. Il avait vu Roch travailler, de loin, depuis juin : un grand garçon taciturne, qui sifflait en soulevant les poutres, qui s'excusait quand il faisait tomber un outil. On ne dévisse pas, avec précision, dans l'ombre, six boulons sur douze, quand on s'excuse d'un outil tombé."
     },
     {
      "t": "p",
@@ -16921,7 +16921,7 @@ window.BOOK = {
      "s": "*Le crayon est trop tendre. Je repasserai à l'encre.*"
     }
    ],
-   "words": 1158,
+   "words": 1156,
    "tome": 2
   },
   {
@@ -17520,7 +17520,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne le comprit pas d'un seul coup. Elle le comprit en trois temps,. *La règle est fausse.* *Il le savait.* *Il m'a laissée la croire.* Le dernier temps fut le plus long. Elle ne sentit pas la colère. Elle sentit un effondrement, plus froid, plus lent, très calme : un mur dont on découvre qu'il n'a jamais eu de fondations."
+     "s": "Elle ne le comprit pas d'un seul coup. Elle le comprit en trois temps. *La règle est fausse.* *Il le savait.* *Il m'a laissée la croire.* Le dernier temps fut le plus long. Elle ne sentit pas la colère. Elle sentit un effondrement, plus froid, plus lent, très calme : un mur dont on découvre qu'il n'a jamais eu de fondations."
     },
     {
      "t": "p",
@@ -18262,7 +18262,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne l'avait pas décidé comme une autre aurait décidé de partir en voyage. Elle l'avait décidé: en se disant, à chaque gorgée, qu'on s'arrêterait à la suivante. Le matin de la porte, Rose dormait encore, et Iris se leva, s'habilla, trouva dans l'armoire la robe du dimanche, une toile bleue à petits boutons, qu'elle brossa du plat de la main. Elle se coiffa : les cheveux ras n'avaient pas besoin de peigne. Elle regarda dans le miroir fêlé le visage de Rose, et le trouva plus grave qu'il ne devait l'être."
+     "s": "Elle ne l'avait pas décidé comme une autre aurait décidé de partir en voyage. Elle l'avait décidé comme on boit : en se disant, à chaque gorgée, qu'on s'arrêterait à la suivante. Le matin de la porte, Rose dormait encore, et Iris se leva, s'habilla, trouva dans l'armoire la robe du dimanche, une toile bleue à petits boutons, qu'elle brossa du plat de la main. Elle se coiffa : les cheveux ras n'avaient pas besoin de peigne. Elle regarda dans le miroir fêlé le visage de Rose, et le trouva plus grave qu'il ne devait l'être."
     },
     {
      "t": "p",
@@ -18443,7 +18443,7 @@ window.BOOK = {
      "s": "Elle revint trois heures trop tard."
     }
    ],
-   "words": 1102,
+   "words": 1106,
    "tome": 2
   },
   {
@@ -18853,7 +18853,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "L'enfant vint à l'aube. Il ne cria pas. Il ouvrit les yeux, qui étaient gris, d'un gris de glaise, d'un gris de lac, très attentifs. Étienne le prit. Il le tint contre lui une seconde de trop. Il le regarda. Elle vit qu'il s'était immobilisé, qu'il avait cessé de respirer."
+     "s": "L'enfant vint vers trois heures, au plus noir de la nuit. Il ne cria pas. Il ouvrit les yeux, qui étaient gris, d'un gris de glaise, d'un gris de lac, très attentifs. Étienne le prit. Il le tint contre lui une seconde de trop. Il le regarda. Elle vit qu'il s'était immobilisé, qu'il avait cessé de respirer."
     },
     {
      "t": "p",
@@ -18891,7 +18891,7 @@ window.BOOK = {
      "s": "Il ne mentait pas. Il ne disait pas tout."
     }
    ],
-   "words": 1513,
+   "words": 1520,
    "tome": 2
   },
   {
@@ -18937,7 +18937,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait eu peur. Il avait eu peur qu'elle parte, qu'elle comprenne, qu'elle le haïsse. Il avait eu peur de la perdre avant de l'avoir eue. Il avait choisi, par pudeur, de rester le médecin, l'ami, le vieil homme qui prête une chambre. Il lui avait appris les gestes. Il lui avait donné des conseils. Il lui avait offert, un soir de décembre, une blouse blanche, avec un écusson brodé. Il avait attendu qu'elle le remarque. Elle l'avait remarqué. Elle avait dit : « Merci, docteur. » Il avait eu les larmes aux yeux."
+     "s": "Il avait eu peur. Il avait eu peur qu'elle parte, qu'elle comprenne, qu'elle le haïsse. Il avait eu peur de la perdre avant de l'avoir eue. Il avait choisi, par pudeur, de rester le médecin, l'ami, le vieil homme qui prête une chambre. Il lui avait appris les gestes. Il lui avait donné des conseils. Il lui avait offert, un matin de janvier, une blouse blanche, avec un écusson brodé. Il avait attendu qu'elle le remarque. Elle l'avait remarqué. Elle avait dit : « Merci, docteur. » Il avait eu les larmes aux yeux."
     },
     {
      "t": "p",
@@ -19301,7 +19301,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Aujourd'hui, ça fait cinquante-deux, dit Étienne en ouvrant la porte du bureau."
+     "s": "— Aujourd'hui, ça fait cinquante-quatre, dit Étienne en ouvrant la porte du bureau."
     },
     {
      "t": "p",
@@ -19931,7 +19931,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Rose ferma les yeux. Elle se fendit, très bas, dans sa poitrine, qui n'était pas de la peur."
+     "s": "Rose ferma les yeux. Quelque chose se fendit, très bas, dans sa poitrine, qui n'était pas de la peur."
     },
     {
      "t": "p",
@@ -19955,7 +19955,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Non. C'est ma mère. Moi, je suis la fille de sa fille.*"
+     "s": "*Oui. La fille de sa fille.*"
     },
     {
      "t": "p",
@@ -20046,7 +20046,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elles s'entendirent: par règlement."
+     "s": "Elles s'entendirent comme s'entendent deux voisines de palier : par règlement."
     },
     {
      "t": "p",
@@ -20168,7 +20168,7 @@ window.BOOK = {
      "s": "Iris sourit, au fond d'elle. Elle sentit que cela valait mieux que ce qu'elle avait espéré."
     }
    ],
-   "words": 1674,
+   "words": 1676,
    "tome": 2
   },
   {
@@ -20250,7 +20250,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne bougea pas. Elle continua, très vite,:"
+     "s": "Il ne bougea pas. Elle continua, très vite :"
     },
     {
      "t": "p",
@@ -20300,7 +20300,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Rose l'avait trompé. Il le comprit: en deux temps, d'abord le mot, puis, beaucoup plus tard, le poids."
+     "s": "Rose l'avait trompé. Il le comprit comme on comprend une dette : en deux temps, d'abord le mot, puis, beaucoup plus tard, le poids."
     },
     {
      "t": "p",
@@ -20324,7 +20324,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle parlait à l'autre. Qu'elle ne la chassait pas. Qu'elle lui offrait, avec une hospitalité de paysanne, de rester. Il se rendit compte qu'il pleurait."
+     "s": "Elle parlait à l'autre. Il comprit qu'elle ne la chassait pas. Qu'elle lui offrait, avec une hospitalité de paysanne, de rester. Il se rendit compte qu'il pleurait."
     },
     {
      "t": "p",
@@ -20359,7 +20359,7 @@ window.BOOK = {
      "s": "Quelqu'un, au fond d'elle, murmura le dernier mot avec eux."
     }
    ],
-   "words": 1092,
+   "words": 1101,
    "tome": 2
   },
   {
@@ -21717,7 +21717,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je ne sais pas qui tu es, dit-il. Je sais que tu m'appelles « père » avec une tendresse que ni l'un ni l'autre n'avons méritée. Je sais que tu as gardé mon fils vivant, d'une certaine façon. Je sais que tu es gentil avec Madame Aubert. Je sais que tu m'as visité, il y a, la nuit, et que tu m'as laissé dormir. Je ne sais pas si je dois te remercier ou te maudire."
+     "s": "— Je ne sais pas qui tu es, dit-il. Je sais que tu m'appelles « père » avec une tendresse que ni l'un ni l'autre n'avons méritée. Je sais que tu as gardé mon fils vivant, d'une certaine façon. Je sais que tu es gentil avec Madame Aubert. Je sais que tu es venu me voir, certaines nuits, il y a des années, et que tu m'as laissé dormir. Je ne sais pas si je dois te remercier ou te maudire."
     },
     {
      "t": "hr"
@@ -21823,7 +21823,7 @@ window.BOOK = {
      "s": "Il mourut en mars. On le trouva dans son fauteuil, face à la baie, un petit caillou blanc serré dans la main."
     }
    ],
-   "words": 1025,
+   "words": 1029,
    "tome": 2
   },
   {
@@ -23912,7 +23912,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle n'avait pas osé l'appeler. Elle l'avait fait, pourtant, tout au fond d'elle,. Elle avait senti une présence, très proche, qui se levait, qui s'approchait, qui la regardait avec une attention grave, un peu moqueuse. La voix était venue du fond de ses os, brusque, sèche, sans tendresse."
+     "s": "Elle n'avait pas osé l'appeler. Elle l'avait fait, pourtant, tout au fond d'elle. Elle avait senti une présence, très proche, qui se levait, qui s'approchait, qui la regardait avec une attention grave, un peu moqueuse. La voix était venue du fond de ses os, brusque, sèche, sans tendresse."
     },
     {
      "t": "p",
@@ -24205,7 +24205,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne dit pas cela. Il dit,:"
+     "s": "Il ne dit pas cela. Il dit :"
     },
     {
      "t": "p",
@@ -24228,7 +24228,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Quand elle partit, il resta debout, la lampe de poche éteinte dans sa main vide, à regarder le chemin par lequel elle s'était éloignée. Il ne l'avait plus. Il la lui avait donnée. Il ne savait plus pourquoi. Il avait pensé : *il fait noir.* Il avait pensé : *elle en a besoin.* Il avait pensé, plus profondément : *je dois lui laisser quelque chose.*"
+     "s": "Quand elle partit, il resta debout, la main vide, à regarder le chemin par lequel elle s'était éloignée. Il ne l'avait plus. Il la lui avait donnée. Il ne savait plus pourquoi. Il avait pensé : *il fait noir.* Il avait pensé : *elle en a besoin.* Il avait pensé, plus profondément : *je dois lui laisser quelque chose.*"
     },
     {
      "t": "p",
@@ -24259,7 +24259,7 @@ window.BOOK = {
      "s": "Il resta là. Il mesura jusqu'à l'aube."
     }
    ],
-   "words": 997,
+   "words": 992,
    "tome": 2
   },
   {
@@ -24607,7 +24607,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Jean, derrière elle, se pencha sur le seuil. Il ramassa la petite lampe, qui brillait encore. Il l'éteignit, la glissa dans sa poche, sans un mot, et referma la porte sans la fermer à clé. Il se rappela la nuit où il était rentré trois heures plus tôt que d'ordinaire. Il se rappela une voix qui ne ressemblait pas à celle de sa femme. Il se rappela qu'il avait eu peur, qu'il avait pris sa main, qu'il l'avait gardée."
+     "s": "Jean, derrière elle, se pencha sur le seuil. Il ramassa la petite lampe, qui brillait encore. Il ne l'éteignit pas. Il la glissa dans sa poche, sans un mot, et referma la porte sans la fermer à clé. Plus tard, au Haut, il la poserait sur le paillasson, allumée, tournée vers le bas, comme on laisse une lumière dans l'entrée pour quelqu'un qui rentre tard. Il ne saurait pas pourquoi. Il ne le dirait jamais à Rose, qui la trouverait là et la garderait toute sa vie. Il se rappela la nuit où il était rentré trois heures plus tôt que d'ordinaire. Il se rappela une voix qui ne ressemblait pas à celle de sa femme. Il se rappela qu'il avait eu peur, qu'il avait pris sa main, qu'il l'avait gardée."
     },
     {
      "t": "hr"
@@ -24728,7 +24728,7 @@ window.BOOK = {
      "s": "Elle sut aussi, avec la sûreté de ceux qui ont connu quelqu'un, que celle qui dormait désormais au fond d'elle ne parlerait plus."
     }
    ],
-   "words": 1209,
+   "words": 1261,
    "tome": 2
   },
   {
@@ -25578,7 +25578,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait appris cela dans les carnets de son père. Il compta. À vingt, la poussée faiblit. À quarante, elle ne fut plus qu'une plainte. À soixante, elle se tut, ou plutôt elle se retira, avec la dignité de quelqu'un qui cède et qui s'en souviendra."
+     "s": "Il avait appris cela dans les carnets de K.. Il compta. À vingt, la poussée faiblit. À quarante, elle ne fut plus qu'une plainte. À soixante, elle se tut, ou plutôt elle se retira, avec la dignité de quelqu'un qui cède et qui s'en souviendra."
     },
     {
      "t": "p",
@@ -25617,7 +25617,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était la règle qu'on lui avait enseignée. Il l'avait lue cent fois, dans les carnets, de la main fine de son père : on remonte le sang, on habite l'ancêtre, on le garde endormi. On ne le blesse pas. Dans les carnets, c'était simple, une affaire de patience et de méthode. Il n'avait pas pensé qu'il pourrait entendre l'autre."
+     "s": "C'était la règle qu'on lui avait enseignée. Il l'avait lue cent fois, dans les carnets, de la main fine de K. : on remonte le sang, on habite l'ancêtre, on le garde endormi. On ne le blesse pas. Dans les carnets, c'était simple, une affaire de patience et de méthode. Il n'avait pas pensé qu'il pourrait entendre l'autre."
     },
     {
      "t": "p",
@@ -25679,7 +25679,7 @@ window.BOOK = {
      "s": "Puis il rentra se coucher, dans le lit de camp qu'il avait fait dresser derrière le rideau, à côté du bac numéro sept, et il resta longtemps les yeux ouverts, à écouter à l'intérieur de sa tête un homme qui ne dormait pas non plus."
     }
    ],
-   "words": 781,
+   "words": 779,
    "tome": 3
   },
   {
@@ -26058,7 +26058,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il y avait, sous ses trois lignes, une écriture qu'il connaissait. Fine, régulière, d'une propreté presque typographique. Une écriture qui ne rature pas, qui ne tremble pas, qui trace chaque lettre comme on tire un fil à plomb. Il l'avait vue des centaines de fois, dans les carnets de son père, dans les lignes du refuge, dans les marges des manuels. C'était l'écriture qu'il avait apprise à l'école, à six ans, de la main d'Agathe, en recopiant un modèle. Il avait appris à écrire en imitant la main d'un homme qu'il n'avait jamais vu."
+     "s": "Il y avait, sous ses trois lignes, une écriture qu'il connaissait. Fine, régulière, d'une propreté presque typographique. Une écriture qui ne rature pas, qui ne tremble pas, qui trace chaque lettre comme on tire un fil à plomb. Il l'avait vue des centaines de fois, dans les carnets de K., dans les lignes du refuge, dans les marges des manuels. C'était l'écriture qu'il avait apprise à l'école, à six ans, de la main d'Agathe, en recopiant un modèle. Il avait appris à écrire en imitant la main d'un homme qu'il n'avait jamais vu."
     },
     {
      "t": "p",
@@ -26070,7 +26070,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le relut. Il y eut un bruit dans sa poitrine, qui n'était pas son cœur. Il reconnut la phrase. Il l'avait lue, enfant, dans un carnet de son père, comme une remarque de laboratoire. Il la savait par cœur. Il savait ce qu'elle voulait dire. Elle parlait de Bastien. Elle était écrite *sur* Bastien, par quelqu'un qui le regardait dormir avec la tendresse d'un fils."
+     "s": "Il le relut. Il y eut un bruit dans sa poitrine, qui n'était pas son cœur. Il reconnut la phrase. Il l'avait lue, enfant, dans un carnet de K., comme une remarque de laboratoire. Il la savait par cœur. Il savait ce qu'elle voulait dire. Elle parlait de Bastien. Elle était écrite *sur* Bastien, par quelqu'un qui le regardait dormir avec la tendresse d'un fils."
     },
     {
      "t": "p",
@@ -26148,7 +26148,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Tour 1.* Il y était. *Variable inconnue.* C'était lui. L'écriture de son père notait ses actes comme on note ceux d'un étranger, avec le détachement des gens qui ont trop attendu. Il sentit une douleur très nette, très vive, qui n'était pas physique. Il pensa à son enfance, à Agathe, au dortoir B, à la voix de Ruben qui lui disait *parti devant*. Il pensa au mot *père*, qu'il n'avait jamais prononcé."
+     "s": "*Tour 1.* Il y était. *Variable inconnue.* C'était lui. L'écriture de K. notait ses actes comme on note ceux d'un étranger, avec le détachement des gens qui ont trop attendu. Il sentit une douleur très nette, très vive, qui n'était pas physique. Il pensa à son enfance, à Agathe, au dortoir B, à la voix de Ruben qui lui disait *parti devant*. Il pensa au mot *fils*, qu'il n'avait encore jamais eu à dire."
     },
     {
      "t": "p",
@@ -26504,7 +26504,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle pensa à sa mère. À une femme qui avait traversé cent ans pour l'avoir, et qu'elle ne se rappelait pas. À une inconnue aux cheveux ras qui lui avait chanté deux couplets. À un grain de beauté, au coin d'une paupière, qu'elle partageait avec une autre qu'elle n'avait jamais vue. Elle se demanda si elle était libre de sa vie. Elle se rendit compte qu'elle n'en avait jamais rien su."
+     "s": "Elle pensa à sa mère. À une femme aux cheveux ras qui lui avait chanté deux couplets, et qui était partie devant quand elle avait sept ans. À un grain de beauté, au coin d'une paupière, qu'elle partageait avec une autre qu'elle n'avait jamais vue. Elle se demanda si elle était libre de sa vie. Elle se rendit compte qu'elle n'en avait jamais rien su."
     },
     {
      "t": "hr"
@@ -26661,7 +26661,7 @@ window.BOOK = {
      "s": "Dans le couloir, elle s'aperçut qu'elle respirait mieux. Elle ne se l'avoua pas. Elle compta, par habitude, jusqu'à cinquante-neuf, et s'arrêta là, comme toujours."
     }
    ],
-   "words": 1112,
+   "words": 1106,
    "tome": 3
   },
   {
@@ -26870,7 +26870,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne s'en était jamais expliqué. Il savait que l'auteur de ces lignes était son père. Il l'avait compris au premier tour, à la main qui avait écrit dans son cahier, à la fatigue de l'écriture, à cette douceur qui se glissait dans chaque rapport. Il avait supposé que K. s'inquiétait de Bastien, de cet homme qu'il regardait dormir, depuis tant d'années, sans pouvoir lui parler. Il y avait quelque chose d'insupportable à penser que son père, du fond d'un corps qu'il ne possédait pas, avait de la pitié pour un étranger."
+     "s": "Il ne s'en était jamais expliqué. Il savait qui en était l'auteur : K., l'homme des carnets, celui qu'il avait appelé son père jusqu'à dix-huit ans, et qui serait son fils. Il l'avait reconnu au premier tour, à la main qui avait écrit dans son cahier, à la fatigue de l'écriture, à cette douceur qui se glissait dans chaque rapport. Il avait supposé que K. s'inquiétait de Bastien, de cet homme qu'il regardait dormir, depuis tant d'années, sans pouvoir lui parler. Il y avait quelque chose d'insupportable à penser que son fils, du fond d'un corps qu'il ne possédait pas, avait de la pitié pour un étranger."
     },
     {
      "t": "p",
@@ -26878,7 +26878,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait fini par comprendre que c'était la règle. Son père lui avait écrit toute sa vie de ne pas lui répondre."
+     "s": "Il avait fini par comprendre que c'était la règle. K. lui avait écrit toute sa vie de ne pas lui répondre."
     },
     {
      "t": "p",
@@ -26909,7 +26909,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "On frappa. Sa secrétaire entra, avec un dossier, un sourire de politesse, une fraîcheur de lundi matin. Elle lui dit : « Monsieur, Mme Varenne, l'hydrologue, demande à vous voir à neuf heures. » Il hocha la tête."
+     "s": "On frappa. Sa secrétaire entra, avec un dossier, un sourire de politesse, une fraîcheur de jeudi matin. Elle lui dit : « Monsieur, Mme Varenne, l'hydrologue, demande à vous voir à neuf heures. » Il hocha la tête."
     },
     {
      "t": "p",
@@ -26924,7 +26924,7 @@ window.BOOK = {
      "s": "Il ne le démentait pas. C'était sans importance. Il y a des fonctions, dans une boucle, qui exigent d'être détesté."
     }
    ],
-   "words": 926,
+   "words": 940,
    "tome": 3
   },
   {
@@ -27026,7 +27026,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Il avait quatorze ans quand c'est arrivé. Il aimait la citerne du bas, parce que l'eau y fait un bruit de cloche. Il sifflait faux. Sa mère est morte l'hiver suivant. Il n'a plus de famille."
+     "s": "— Il avait quatorze ans quand c'est arrivé. Il aimait la citerne du bas, parce que l'eau y fait un bruit de cloche. Il sifflait faux en lavant les bols. Sa mère est partie devant l'hiver suivant. Il n'a plus de famille."
     },
     {
      "t": "p",
@@ -27101,7 +27101,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne ajouta rien. Elle comprit qu'il ne demandait pas de pardon pour lui. Il le demandait pour tous."
+     "s": "Il n'ajouta rien. Elle comprit qu'il ne demandait pas de pardon pour lui. Il le demandait pour tous."
     },
     {
      "t": "p",
@@ -27129,7 +27129,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle s'arrêta. Elle allait dire : *à celui qui occupe ce corps la nuit.* Elle comprit, en une seconde, qu'il ne le savait pas. Il n'avait jamais rencontré Sacha. Il ne savait pas qu'il avait un frère de corps."
+     "s": "Elle s'arrêta. Elle allait dire : *à celui qui occupe ce corps la nuit.* Elle se demanda, en une seconde, s'il le savait. Il n'avait jamais rencontré Sacha. Il ne pouvait pas savoir qu'il avait un frère de corps."
     },
     {
      "t": "p",
@@ -27188,7 +27188,7 @@ window.BOOK = {
      "s": "Elle en garda beaucoup d'autres."
     }
    ],
-   "words": 1287,
+   "words": 1291,
    "tome": 3
   },
   {
@@ -27357,7 +27357,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne les raconta à personne, ensuite, pas même à l'enfant qui en naîtrait. Elle les garda à la façon dont on garde un objet qu'on a trop aimé pour l'exposer : dans un tiroir, sans y toucher, en sachant qu'il est là. Ils furent simples. Ils se retrouvaient à huit heures, à midi, à six heures, dans les endroits où personne ne venait : la salle des pompes, le dépôt des lampes, l'ancienne galerie nord. Ils parlaient. Ils riaient parfois, bêtement, d'un détail. Ils se tenaient la main, longtemps, sans rien dire. Elle avait vingt-trois ans. Il en avait trente et un, dans le corps d'un garçon de vingt-quatre qui n'avait jamais vécu. Ils ne savaient pas ce qu'ils faisaient. Ils le firent."
+     "s": "Elle ne les raconta à personne, ensuite, pas même à l'enfant qui en naîtrait. Elle les garda à la façon dont on garde un objet qu'on a trop aimé pour l'exposer : dans un tiroir, sans y toucher, en sachant qu'il est là. Ils furent simples. Ils se retrouvaient à huit heures, à midi, à six heures, dans les endroits où personne ne venait : la salle des pompes, le dépôt des lampes, l'ancienne galerie nord. Ils parlaient. Ils riaient parfois, bêtement, d'un détail. Ils se tenaient la main, longtemps, sans rien dire. Elle avait vingt-quatre ans. Il en avait trente et un, dans le corps d'un garçon de vingt-quatre qui n'avait jamais vécu. Ils ne savaient pas ce qu'ils faisaient. Ils le firent."
     },
     {
      "t": "p",
@@ -27479,7 +27479,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le lundi 19 octobre 2026, à deux heures sept du matin, une femme de trente-huit ans descendrait par l'escalier de service, avec une lampe et un badge, jusqu'à la galerie du barrage. Elle y resterait une heure. Elle en remonterait sans avoir rien dit, avec du sang sur la lèvre, et sa vie ne serait plus tout à fait la sienne. Il l'avait lu, enfant, dans une page des carnets de son père, qu'il avait recopiée deux fois pour mieux la retenir. *La paroi garde ce qu'elle portait.*"
+     "s": "Le lundi 19 octobre 2026, à deux heures sept du matin, une femme de trente-sept ans descendrait par l'escalier de service, avec une lampe et un badge, jusqu'à la galerie du barrage. Elle y resterait une heure. Elle en remonterait sans avoir rien dit, avec du sang sur la lèvre, et sa vie ne serait plus tout à fait la sienne. Il l'avait lu, enfant, dans une page des carnets de K., qu'il avait recopiée deux fois pour mieux la retenir. *La paroi garde ce qu'elle portait.*"
     },
     {
      "t": "p",
@@ -27506,7 +27506,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il l'avait imaginée. Il l'avait vue à travers les mots d'un autre, depuis l'enfance, dans les marges, dans les lignes en travers, dans des phrases qui tenaient en trois mots. *Élise, lucide.* *Élise, épuisée.* *É. rit, parfois.* Il avait vécu avec elle toute sa vie ainsi qu'on vit avec une photographie qu'on n'ose pas retourner. Il savait qu'elle était la mère de sa mère, qu'elle avait cédé, fui, tout perdu. Il savait qu'elle avait donné naissance à deux filles qui ne se rencontreraient pas. Il savait qu'elle portait en elle, en ce moment même, sans le savoir, la première des deux."
+     "s": "Il l'avait imaginée. Il l'avait vue à travers les mots d'un autre, depuis l'enfance, dans les marges, dans les lignes en travers, dans des phrases qui tenaient en trois mots. *Élise, lucide.* *Élise, épuisée.* *É. rit, parfois.* Il avait vécu avec elle toute sa vie ainsi qu'on vit avec une photographie qu'on n'ose pas retourner. Il savait qu'elle était la mère de sa mère, qu'elle avait cédé, fui, tout perdu. Il savait qu'elle avait donné naissance à deux filles qui ne seraient jamais sœurs. Il savait qu'elle portait en elle, en ce moment même, sans le savoir, la première des deux."
     },
     {
      "t": "p",
@@ -27530,7 +27530,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il comprit qu'il avait attendu ce visage depuis quarante ans."
+     "s": "Il comprit qu'il avait attendu ce visage depuis l'enfance."
     },
     {
      "t": "hr"
@@ -27588,7 +27588,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il pouvait l'empêcher. Il le savait. Il avait entre les mains un seul geste : sortir de l'ombre, lui dire un mot. *Ne partez pas.* *Il ne faut pas.* *Je suis votre petit-fils.* Il pouvait détourner d'un mot la chaîne qui menait à lui, à son père, à tous ceux qu'il aimait."
+     "s": "Il pouvait l'empêcher. Il le savait. Il avait entre les mains un seul geste : sortir de l'ombre, lui dire un mot. *Ne partez pas.* *Il ne faut pas.* *Je suis votre petit-fils.* Il pouvait détourner d'un mot la chaîne qui menait à lui, à son fils, à tous ceux qu'il aimait."
     },
     {
      "t": "p",
@@ -27619,7 +27619,7 @@ window.BOOK = {
      "s": "La paroi ne répondit pas. Mais le bourdonnement, très doucement, s'éteignit."
     }
    ],
-   "words": 1120,
+   "words": 1118,
    "tome": 3
   },
   {
@@ -28022,7 +28022,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Elle vivait,* écrivit Sacha. *Je l'ai vue. Je l'ai croisée une nuit. Elle avait des cheveux ras, un châle noir. Elle m'a regardé comme si elle me connaissait.*"
+     "s": "*Elle a vécu,* écrivit Sacha. *Jusqu'en 1999, dans l'appartement du Haut. Je l'ai croisée une nuit, avant l'eau. Elle avait des cheveux ras, un châle noir. Elle m'a regardé comme si elle me connaissait.*"
     },
     {
      "t": "p",
@@ -28116,7 +28116,7 @@ window.BOOK = {
      "s": "Il y eut ensuite des jours où il ne souffrit presque plus. Il se rendit au dortoir B chaque soir, à l'heure où l'on couchait les petits. Il restait sur le seuil. L'enfant le regardait avec sérieux, très poliment, ainsi qu'on regarde un monsieur qui passe. Il ne l'appelait pas papa. Il l'appelait « le monsieur au crayon ». Sacha le sut par Agathe, un soir. Il sourit. Il remonta dans la salle du fond. Il resta assis, longtemps, devant la table, les mains à plat. Il pensa que c'était une chose bête, une douleur ridicule, qu'il aurait dû être au-dessus de cela. Il ne l'était pas. Il apprit, ces nuits-là, la seule chose qui lui parut jamais valoir d'être apprise : qu'on peut souffrir sans faire payer sa souffrance à personne."
     }
    ],
-   "words": 1779,
+   "words": 1785,
    "tome": 3
   },
   {
@@ -28408,10 +28408,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Dans le dortoir B, un enfant de quatre ans rêvait qu'il tenait un crayon entre le pouce et le majeur. Il le tenait si bien qu'il en sourit dans son sommeil."
+     "s": "Dans le dortoir B, un enfant de presque quatre ans rêvait qu'il tenait un crayon entre le pouce et le majeur. Il le tenait si bien qu'il en sourit dans son sommeil."
     }
    ],
-   "words": 1341,
+   "words": 1342,
    "tome": 3
   },
   {
@@ -28757,7 +28757,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était vrai. Il n'avait pas choisi cette femme. Il l'avait lue dans les carnets d'un père qu'il n'avait jamais connu : *S.V., hydrologue, 37 ans, gauchère. Elle dira : « Je sais ce que vous faites pousser. »* Il l'avait attendue, ce matin-là, à la façon dont on attend un train dont on connaît l'horaire et qu'on voudrait manquer."
+     "s": "C'était vrai. Il n'avait pas choisi cette femme. Il l'avait lue dans les carnets de K., l'homme qu'il avait cru son père : *S.V., hydrologue, 37 ans, gauchère. Elle dira : « Je sais ce que vous faites pousser. »* Il l'avait attendue, ce matin-là, à la façon dont on attend un train dont on connaît l'horaire et qu'on voudrait manquer."
     },
     {
      "t": "hr"
@@ -28776,7 +28776,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il aurait dû sourire. Il ne sourit pas. Il eut, pendant une seconde, la tentation de se lever, de lui dire : *oui. Je sais que vous savez. Je sais que vous avez descendu cent douze marches à deux heures sept, que vous avez posé les mains sur la paroi, que quelque chose vous a répondu. Je sais que vous portez un enfant que vous ne connaissez pas encore.* Il serra les doigts sur le buvard. Il dit :"
+     "s": "Il aurait dû sourire. Il ne sourit pas. Il eut, pendant une seconde, la tentation de se lever, de lui dire : *oui. Je sais que vous savez. Je sais que vous avez descendu cent douze marches à deux heures sept, que vous avez posé les mains sur la paroi, que quelque chose vous a répondu. Je sais ce que vous allez me demander, et ce que je vais vous refuser.* Il serra les doigts sur le buvard. Il dit :"
     },
     {
      "t": "p",
@@ -28930,7 +28930,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le savait. C'était dans les carnets. Elle sortirait du laboratoire à midi, elle marcherait jusqu'au cabinet, elle frapperait à la porte. Il lui ouvrirait. Il ne dirait rien. Ils dîneraient. Ils se coucheraient, côte à côte, dans le grand lit du docteur, sans rien décider. Et cette nuit-là, elle ne se réveillerait pas seule. Il y aurait en elle une autre voix, celle d'une femme qui comptait et ne s'arrêtait pas à soixante, et dans l'homme à côté d'elle, une autre voix encore."
+     "s": "Il le savait. C'était dans les carnets. Elle sortirait du laboratoire à midi, elle marcherait jusqu'au cabinet, elle frapperait à la porte. Il lui ouvrirait. Il ne dirait rien. Ils dîneraient. Ils se coucheraient, côte à côte, dans le grand lit du docteur, sans rien décider. Et cette nuit-là, elle ne se réveillerait pas seule. Il y aurait en elle une autre voix, celle d'une femme qui comptait jusqu'à cinquante-neuf, et dans l'homme à côté d'elle, une autre voix encore."
     },
     {
      "t": "p",
@@ -28946,7 +28946,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Tour 47. J + 52. S.V. : badge retiré. Elle ne m'a pas détesté. J'ai laissé B.K. parler quatre minutes. Faute.*"
+     "s": "*Tour 47. J + 50. S.V. : badge retiré. Elle ne m'a pas détesté. J'ai laissé B.K. parler quatre minutes. Faute.*"
     },
     {
      "t": "p",
@@ -29415,7 +29415,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Théo naquit le 14 janvier 2029, à Genève, d'une femme que Bastien avait à peine connue. Elle s'appelait Mélanie. Elle l'avait quitté deux mois après la naissance, avec un chèque et une lettre. On lui avait confié l'enfant dans une couverture bleue, à la clinique, un matin de brouillard. Kerr l'avait pris dans ses bras. Il avait trente-huit ans, dans le corps de Bastien, et vingt-quatre dans la tête. Il n'avait jamais tenu de nouveau-né. Il avait senti, contre sa poitrine, un petit cœur qui battait très vite, et il avait pensé, très clairement : *je suis en train de commettre un crime.*"
+     "s": "Théo naquit le 14 janvier 2029, à Genève, d'une femme que Bastien avait à peine connue. Elle s'appelait Mélanie. Elle l'avait quitté deux mois après la naissance, avec un chèque et une lettre. On lui avait confié l'enfant dans une couverture bleue, à la clinique, un matin de brouillard. Kerr l'avait pris dans ses bras. Il avait trente-huit ans, dans le corps de Bastien, et vingt-sept dans la tête. Il n'avait jamais tenu de nouveau-né. Il avait senti, contre sa poitrine, un petit cœur qui battait très vite, et il avait pensé, très clairement : *je suis en train de commettre un crime.*"
     },
     {
      "t": "p",
@@ -29461,7 +29461,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le savait depuis qu'il avait lu, dans un carnet de son père, un tour sans date : *Le fils de B.K. : prend la pastille à 16 ans. À 17 ans, le corps est libre. K. entre.* Il avait refermé le carnet. Il avait dit : *non.* Il le lui avait répété cent fois, cet automne-là, dans le bureau de la maison blanche, en regardant le petit garçon de sept ans dessiner un bateau sur un cahier. Il s'était juré qu'il trouverait un autre moyen."
+     "s": "Il le savait depuis qu'il avait lu, dans un carnet de K., un tour sans date : *Le fils de B.K. : prend la pastille à 16 ans. À 17 ans, le corps est libre. K. entre.* Il avait refermé le carnet. Il avait dit : *non.* Il le lui avait répété cent fois, cet automne-là, dans le bureau de la maison blanche, en regardant le petit garçon de sept ans dessiner un bateau sur un cahier. Il s'était juré qu'il trouverait un autre moyen."
     },
     {
      "t": "p",
@@ -29575,7 +29575,7 @@ window.BOOK = {
      "s": "Il ne l'écrivit nulle part. Il garda cela pour lui, comme un caillou dans une poche qu'on ne sort que la nuit."
     }
    ],
-   "words": 1187,
+   "words": 1186,
    "tome": 3
   },
   {
@@ -29586,7 +29586,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "*Vallorce, 2026-2038. Premier tour.*"
+     "s": "*Vallorce et Genève, 2026-2045. Premier tour.*"
     },
     {
      "t": "p",
@@ -29625,15 +29625,15 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il y eut, en novembre 2026, la fermeture du laboratoire."
+     "s": "Il y eut, le 14 novembre 2026, l'extraction."
     },
     {
      "t": "p",
-     "s": "Il la regarda, de l'intérieur, avec cette lucidité froide qu'il avait toujours eue pour les catastrophes qu'il connaissait. Il vit les hommes en orange partir, les bacs vidés, les chaînes coupées. Il signa des papiers. Il vendit le terrain. Il licencia quarante personnes. Ménard lui serra la main, les larmes aux yeux : « Vous avez été un bon directeur, monsieur Kerr. » Il dit merci. Il pensa : *je n'ai rien fait pour le mériter.*"
+     "s": "Dans ce tour-là, personne ne coula de béton dans la galerie. Ménard n'eut pas de raison de le faire : personne ne lui avait annoncé un chiffre sur un piézomètre. Kerr regarda, de l'intérieur du directeur, les hommes de l'équipe suisse découper la paroi par blocs, avec la gangue de vase, emballer le nœud dans des caisses capitonnées, charger les caisses dans deux camionnettes blanches. Rien ne se brisa. Il le savait d'avance, et il eut quand même les mains moites jusqu'au soir. Il signa les bordereaux. Il regarda les camionnettes s'engager dans le tunnel, vers Genève."
     },
     {
      "t": "p",
-     "s": "Il vit Léthé se dissoudre, puis renaître sous un autre nom, à Genève, avec les bacs, le gisement, les brevets. Il vit un jeune homme, très ambitieux, un certain Marchand, prendre la tête des opérations. Il vit les premières pilules sortir des chaînes, vers 2030, sous le nom de *Léthé Doux*. Il vit un jeune chercheur en blouse blanche, avec une moustache, lui apporter un échantillon, dans son bureau. Le jeune chercheur disait : « C'est révolutionnaire. Ça efface la douleur. »"
+     "s": "Il vit ensuite la Fondation grandir. Le gisement revint à Vallorce par petites caisses, trois ans plus tard, quand on eut construit au bord du lac un laboratoire neuf, plus grand, en verre. Il vit Bastien devenir, aux yeux de tous, le patron de Léthé, et la grande maison blanche sur la place devenir la sienne. Il vit un technicien ambitieux, un certain Marchand, monter en grade. Il vit les premières pilules sortir des chaînes, vers 2030, sous le nom de *Léthé Doux*. Il vit un jeune chercheur en blouse blanche, avec une moustache, lui apporter un échantillon, dans son bureau. Le jeune chercheur disait : « C'est révolutionnaire. Ça efface la douleur. »"
     },
     {
      "t": "p",
@@ -29659,7 +29659,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le soir où Théo eut neuf ans, il demanda où était sa mère."
+     "s": "Un soir de septembre, l'année de ses neuf ans, Théo demanda où était sa mère."
     },
     {
      "t": "p",
@@ -29725,7 +29725,7 @@ window.BOOK = {
      "s": "Il se l'interdit comme on s'interdit de boire : un jour après l'autre."
     }
    ],
-   "words": 829,
+   "words": 884,
    "tome": 3
   },
   {
@@ -29776,7 +29776,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il resta longtemps immobile, la main sur le papier, avec cette sensation d'un vertige très lent, comme celui qu'on éprouve au bord d'un puits. Il n'avait jamais vu cela. En quarante-sept tours, il n'avait jamais, une seule fois, trouvé de réponse dans la marge. Ils s'étaient écrit, l'un à l'autre, par habitude, pendant vingt ans, ainsi qu'on laisse une lampe allumée dans une chambre vide : sans attendre que quelqu'un l'éteigne."
+     "s": "Il resta longtemps immobile, la main sur le papier, avec cette sensation d'un vertige très lent, comme celui qu'on éprouve au bord d'un puits. Il n'avait jamais vu cela. Depuis le premier tour, celui où ils s'étaient écrit pendant vingt ans, il n'avait jamais, une seule fois, trouvé de réponse dans la marge. Il avait continué d'écrire, tour après tour, par habitude, ainsi qu'on laisse une lampe allumée dans une chambre vide : sans attendre que quelqu'un l'éteigne."
     },
     {
      "t": "p",
@@ -29835,7 +29835,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce fut la plus longue conversation de leur vie. Ils y dirent tout ce qu'ils avaient tu depuis deux décennies : les peurs, les rancunes, les choses qu'on n'ose pas formuler. Kerr écrivit : *Je t'ai laissé mourir.* Sacha répondit : *Je t'ai laissé me laisser mourir.* Kerr écrivit : *Je voulais te sauver.* Sacha répondit : *Tu ne le pouvais pas.* Kerr écrivit : *Je le savais.* Sacha répondit : *Moi aussi.*"
+     "s": "Ce fut la plus longue conversation de leur vie. Ils y dirent tout ce qu'ils avaient tu depuis le premier tour : les peurs, les rancunes, les choses qu'on n'ose pas formuler. Kerr écrivit : *Je t'ai laissé mourir.* Sacha répondit : *Je t'ai laissé me laisser mourir.* Kerr écrivit : *Je voulais te sauver.* Sacha répondit : *Tu ne le pouvais pas.* Kerr écrivit : *Je le savais.* Sacha répondit : *Moi aussi.*"
     },
     {
      "t": "p",
@@ -29914,163 +29914,57 @@ window.BOOK = {
      "s": "À trois heures du matin, il se réveilla, sans savoir pourquoi. Il se leva. Il savait où aller. Il ne sut jamais lequel des deux avait décidé, ce soir-là, que ce serait lui."
     }
    ],
-   "words": 761,
+   "words": 769,
    "tome": 3
   },
   {
    "id": "t3-15d-la-lettre-jamais-postee",
-   "n": 22,
-   "label": "Chapitre 22",
+   "n": 0,
+   "label": "Chapitre 0",
    "title": "La lettre jamais postée",
    "blocks": [
     {
      "t": "p",
-     "s": "*Lyon, puis Vallorce, décembre 2045.*"
+     "s": "*Vallorce, 12 décembre 2045.*"
     },
     {
      "t": "p",
-     "s": "Elle trouva la lettre le soir de l'enterrement, dans le tiroir de la table de nuit, sous une boîte de pastilles et un chapelet qui n'était pas à sa mère."
+     "s": "Étienne Marle avait soixante-cinq ans, et il ne recevait plus personne après six heures."
     },
     {
      "t": "p",
-     "s": "C'était le 5 décembre 2045. Sophia était morte le 2, à cinquante-sept ans, dans la chambre au fond du couloir, d'une chose que les médecins nommaient *insuffisance*, sans dire de quoi. Elle avait demandé un enterrement très simple. Il y avait eu six personnes, une pluie fine, un prêtre qui avait lu un psaume qu'elle n'aimait pas. Iris avait tenu la main d'une voisine pour ne pas avoir à tenir la sienne. Elle avait dix-huit ans."
+     "s": "Il l'avait décidé l'hiver précédent, quand ses genoux avaient commencé à lui faire payer les escaliers. Il fermait le cabinet à dix-huit heures, accrochait la blouse au clou, éteignait la lampe de la salle d'attente, celle où il n'y avait toujours pas d'horloge. Il montait à pied jusqu'à la maison de l'impasse, faisait chauffer de l'eau, et lisait jusqu'à neuf heures dans le fauteuil de cuir. Il avait renoncé à se demander pourquoi il gardait, sur le rebord de la fenêtre de la cuisine, une paire de gants de jardinage qui ne servait plus depuis vingt-six ans."
     },
     {
      "t": "p",
-     "s": "Elle était revenue à l'appartement, au troisième étage, rue des Tanneurs. Elle avait posé ses clés, son manteau. Elle avait fait le tour des pièces, une à une, comme on visite un lieu qu'on n'a jamais vu. Le salon, avec le canapé jaune, la bibliothèque, l'encrier de verre. La cuisine, avec la petite table, le calendrier de la poste, l'odeur de café froid. La chambre de sa mère."
+     "s": "Ce soir-là, il neigeait. C'était la première neige."
     },
     {
      "t": "p",
-     "s": "Elle s'assit sur le lit. Elle ouvrit le tiroir. Elle n'avait pas de raison de le faire : elle cherchait un mouchoir."
+     "s": "On sonna à dix-huit heures vingt, alors qu'il venait de tourner la clé."
     },
     {
      "t": "p",
-     "s": "Il y avait une enveloppe."
-    },
-    {
-     "t": "p",
-     "s": "Elle était jaunie, froissée aux angles, très mince. Elle portait, d'une encre bleue qu'Iris reconnut à l'instant, un nom, une adresse : *Étienne Marle, médecin, rue de l'Église, Vallorce.* Le timbre n'avait pas été collé. L'enveloppe n'avait pas été fermée. En haut, à gauche, la date : *16 novembre 2026.*"
-    },
-    {
-     "t": "p",
-     "s": "Elle resta immobile."
-    },
-    {
-     "t": "p",
-     "s": "Elle avait appris, enfant, que sa mère n'avait jamais parlé de son père. Elle avait demandé une fois, vers six ans, où il était. Sa mère avait répondu : « Loin. » Elle avait demandé : « Il est mort ? » Sa mère avait dit : « Je ne sais pas. » Elle n'avait plus jamais posé la question. Elle avait compris, par le silence, que c'était une plaie."
-    },
-    {
-     "t": "p",
-     "s": "Elle prit l'enveloppe. Elle la retourna. Elle en tira une feuille, pliée en deux."
+     "s": "Il faillit ne pas ouvrir. Il entendit la sonnette une seconde fois, plus brève, plus timide, comme une question qu'on n'ose pas répéter. Il remit la clé dans la serrure."
     },
     {
      "t": "hr"
     },
     {
      "t": "p",
-     "s": "*Étienne,*"
+     "s": "Elle se tenait sur le seuil, sous la lampe de la rue, avec de la neige sur les épaules."
     },
     {
      "t": "p",
-     "s": "*Je ne sais pas si je t'écris ou si je me parle. Je ne sais plus faire la différence depuis un mois.*"
+     "s": "Elle avait dix-huit ans, ou peut-être un peu plus. Un manteau noir trop grand, un sac de voyage à la main, les cheveux tirés en arrière. Elle avait un front trop grand, des sourcils droits, une bouche qui ne se décidait pas à parler. Et au coin de la paupière gauche, minuscule, un grain de beauté qu'il fallait regarder de près pour le voir."
     },
     {
      "t": "p",
-     "s": "*Je suis partie pour Lyon il y a trois semaines, sans te le dire. Je ne veux pas que tu viennes. Je ne veux pas que tu m'appelles. Je veux que tu restes à Vallorce, avec ton fils, avec tes malades, avec tout ce que tu as de vrai. Je ne suis pas ce que tu crois. Je suis quelqu'un d'abîmé, qui a peur de ce qui est en elle.*"
+     "s": "Il le vit."
     },
     {
      "t": "p",
-     "s": "*Je suis enceinte.*"
-    },
-    {
-     "t": "p",
-     "s": "*Je ne te l'ai pas dit. Je l'ai appris ce matin, par un test, dans une salle de bains qui n'est pas la mienne. Je ne sais pas comment cela est arrivé. Je sais que c'est de toi. Je sais que nous n'avons jamais été ensemble, que je me souviens de trois nuits, que ces trois nuits sont pleines de trous. Je sais que ce n'est pas normal. Je sais que tu ne te souviendras de rien non plus : la dernière fois que je t'ai vu, tu m'as parlé de lentilles trop salées, et tu ne savais pas pourquoi.*"
-    },
-    {
-     "t": "p",
-     "s": "*Je veux garder cet enfant.*"
-    },
-    {
-     "t": "p",
-     "s": "*Je ne veux pas que tu le saches. Je ne veux pas que tu me retrouves. Je veux qu'elle grandisse loin de tout cela, de ce lac, de ce laboratoire, de cette chose qui a mangé ma vie. Je veux qu'elle soit simplement une enfant.*"
-    },
-    {
-     "t": "p",
-     "s": "*Je t'écris cette lettre, et je ne la posterai pas. Je la garderai. Un jour, peut-être, quand elle sera grande, quand je serai morte, elle la lira. Elle saura. Elle ira te voir, si elle en a envie. Elle aura le droit de te détester.*"
-    },
-    {
-     "t": "p",
-     "s": "*Dis-lui seulement qu'elle a été désirée.*"
-    },
-    {
-     "t": "p",
-     "s": "*Dis-lui que j'ai eu peur, et que j'ai gardé.*"
-    },
-    {
-     "t": "p",
-     "s": "*Sophia.*"
-    },
-    {
-     "t": "p",
-     "s": "*P.-S. Si tu te souviens un jour de ces trois nuits, souviens-toi aussi qu'il y avait quelqu'un d'autre que nous dans la pièce. Je ne sais pas qui. Je sais seulement qu'elle nous aimait.*"
-    },
-    {
-     "t": "hr"
-    },
-    {
-     "t": "p",
-     "s": "Iris relut la lettre trois fois. Puis elle la posa sur le lit, à côté d'elle. Elle regarda ses mains. Elles ne tremblaient pas."
-    },
-    {
-     "t": "p",
-     "s": "Elle pensa : *ma mère m'a menti.*"
-    },
-    {
-     "t": "p",
-     "s": "Elle pensa, dans la même seconde : *non. Elle m'a protégée.*"
-    },
-    {
-     "t": "p",
-     "s": "C'était une chose qu'elle ne savait pas encore faire, de ne pas choisir entre les deux. Elle se leva. Elle alla à la fenêtre. Il pleuvait toujours. Les gouttes coulaient en rigoles le long du carreau, brouillant les lumières de la rue. Elle regarda sa propre silhouette dans la vitre : une jeune femme brune, un front trop grand, des sourcils droits. Elle y chercha un visage. Elle crut, un instant, y voir celui d'un homme qu'elle ne connaissait pas, très doux, très las, qui lui souriait."
-    },
-    {
-     "t": "p",
-     "s": "Elle porta la main à sa bouche."
-    },
-    {
-     "t": "p",
-     "s": "Elle comprit qu'elle pleurait. Elle pleurait, depuis le début de la lecture, sans bruit, sans effort, ainsi qu'on perd de l'eau par une fissure. Elle ne pleurait pas pour sa mère. Elle pleurait pour la jeune femme de 2026 qui avait écrit cela, seule, un soir de novembre, à une table de cuisine, avec un stylo à encre bleue."
-    },
-    {
-     "t": "p",
-     "s": "*Elle avait trente-huit ans,* pensa-t-elle. *Elle avait peur. Elle a gardé.*"
-    },
-    {
-     "t": "p",
-     "s": "*Je lui dois d'y aller.*"
-    },
-    {
-     "t": "hr"
-    },
-    {
-     "t": "p",
-     "s": "Elle prit le train le lendemain, de la gare de Perrache, par un matin gris. Elle n'avait emporté qu'un sac. Elle avait mis la lettre dans la poche intérieure de son manteau, contre la poitrine. Elle regardait défiler, par la fenêtre, des champs trempés, des villages endormis, des rivières grises."
-    },
-    {
-     "t": "p",
-     "s": "Elle ne savait pas ce qu'elle allait dire. Elle avait pensé à plusieurs phrases. *Bonjour, je suis la fille de Sophia Varenne.* *Vous ne me connaissez pas.* *J'ai quelque chose pour vous.* Elles lui paraissaient toutes absurdes. Elle se dit qu'elle aviserait."
-    },
-    {
-     "t": "p",
-     "s": "Elle descendit à Vallorce à quinze heures. Le village était blanc de brume. Elle marcha, entre des maisons aux volets fermés, jusqu'à la rue de l'Église. Elle s'arrêta devant une porte à vitrage dépoli, avec une plaque de cuivre : *Docteur Étienne Marle.* Elle resta là, longtemps, la main levée, sans oser sonner."
-    },
-    {
-     "t": "p",
-     "s": "La porte s'ouvrit."
-    },
-    {
-     "t": "p",
-     "s": "Un vieil homme apparut, en blouse, une sacoche à la main. Il avait soixante-cinq ans, des cheveux gris, une cicatrice au-dessus du sourcil. Il s'arrêta net. Il regarda la jeune fille, immobile sur le seuil. Il ne dit rien. Il se tint là, la bouche entrouverte, le visage soudain très pâle."
+     "s": "Il ne sut jamais pourquoi il le vit tout de suite. Il savait seulement que, de tous les visages qu'il avait regardés en quarante ans de cabinet, il n'en avait jamais connu aucun aussi vite. Il sentit ses mains devenir froides. Il pensa, absurdement : *elle a pris le train.*"
     },
     {
      "t": "p",
@@ -30078,51 +29972,105 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je sais, dit-il."
+     "s": "— Entrez, dit-il. Vous êtes gelée."
     },
     {
      "t": "p",
-     "s": "— Vous ne me connaissez pas."
+     "s": "Elle entra. Il la fit asseoir dans la salle d'attente, près du radiateur. Il ralluma la lampe. Il ne remit pas sa blouse. Il alla dans la petite cuisine du cabinet et fit chauffer du lait, parce qu'il n'y avait que du lait, et du chocolat en poudre, qu'il gardait pour les enfants qui pleuraient après un vaccin. Il lui apporta la tasse. Elle la prit à deux mains."
     },
     {
      "t": "p",
-     "s": "— Non."
+     "s": "Il s'assit en face, sur une chaise de bois. Il ne lui demanda rien. Il attendit, comme il attendait les patients qui ne savent pas par où commencer."
     },
     {
      "t": "p",
-     "s": "— Alors comment…"
+     "s": "Elle but une gorgée. Elle posa la tasse. Elle sortit de sa poche une enveloppe."
+    },
+    {
+     "t": "hr"
     },
     {
      "t": "p",
-     "s": "— Je ne sais pas, dit Étienne."
+     "s": "C'était une enveloppe blanche, jaunie, déchirée sur le côté. Son nom y était écrit, à l'encre bleue, d'une écriture penchée qu'il reconnut avant même de l'avoir lue. *Docteur Étienne Marle, place de l'église, Vallorce.*"
     },
     {
      "t": "p",
-     "s": "Il fit un pas en arrière. Il tint la porte ouverte, d'une main un peu tremblante. Il dit, d'une voix qu'elle n'oublierait jamais :"
+     "s": "Il la prit. Il en tira une feuille, une seule."
     },
     {
      "t": "p",
-     "s": "— Entrez. Vous êtes gelée."
+     "s": "*Pardon de ne pas t'avoir attendu. Je ne sais pas ce qui s'est passé. Ne me cherche pas.*"
     },
     {
      "t": "p",
-     "s": "Elle entra."
+     "s": "Et en bas : *novembre 2026.*"
     },
     {
      "t": "p",
-     "s": "Il la fit asseoir dans la salle d'attente, près d'un radiateur. Il lui apporta une tasse de chocolat chaud, qu'elle prit à deux mains. Il s'assit en face, sur une chaise de bois, très droit. Il la regardait. Il ne lui demanda rien. Il attendit."
+     "s": "Il lut les trois lignes. Il les relut. Il resta un long moment immobile, la feuille entre les doigts, sans rien dire. Il pensait à un automne dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois. Il avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose. Il ne savait pas quoi."
     },
     {
      "t": "p",
-     "s": "Elle tira la lettre de son manteau. Elle la lui tendit."
+     "s": "*Je ne sais pas ce qui s'est passé.*"
     },
     {
      "t": "p",
-     "s": "Il la lut debout, devant la fenêtre, le dos tourné. Elle ne vit pas son visage. Elle vit seulement ses épaules, qui tremblaient. Quand il se retourna, il avait les yeux rouges. Il dit :"
+     "s": "Elle non plus."
     },
     {
      "t": "p",
-     "s": "— Elle était très belle."
+     "s": "Il eut, d'un coup, un rire très bref, qui lui fit mal à la poitrine. Il porta la main à sa bouche."
+    },
+    {
+     "t": "p",
+     "s": "— Elle est morte ? dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Le 2 décembre."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne savais pas."
+    },
+    {
+     "t": "p",
+     "s": "— Personne ne savait. Il y avait onze personnes à l'enterrement."
+    },
+    {
+     "t": "p",
+     "s": "Il hocha la tête. Il replia la feuille, très lentement, sur ses plis anciens. Il la remit dans l'enveloppe. Il ne la rendit pas tout de suite. Il la garda sur ses genoux, sous sa main à plat."
+    },
+    {
+     "t": "p",
+     "s": "— Elle ne me l'a jamais envoyée, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Non. Elle était dans le tiroir de la cuisine, sous la ficelle."
+    },
+    {
+     "t": "p",
+     "s": "— Pourquoi vous me l'apportez ?"
+    },
+    {
+     "t": "p",
+     "s": "La jeune fille regarda la tasse. Elle chercha ses mots. Elle dit enfin, d'une voix sèche, chiffrée, qui ressemblait tant à une autre qu'il dut détourner les yeux :"
+    },
+    {
+     "t": "p",
+     "s": "— Parce que c'est la seule chose qu'elle a laissée qui ne soit pas un relevé de lac."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il y eut un silence. Dehors, la neige tombait sur la place, dans le halo du lampadaire. Un chat passa, laissa des traces, disparut."
+    },
+    {
+     "t": "p",
+     "s": "— Vous êtes sa fille, dit Étienne."
     },
     {
      "t": "p",
@@ -30130,23 +30078,39 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Elle me détestait un peu."
+     "s": "— Vous avez quel âge ?"
     },
     {
      "t": "p",
-     "s": "— Non, dit Iris. Elle avait peur."
+     "s": "— Dix-huit ans. Née le 9 juillet 2027, à Lyon."
     },
     {
      "t": "p",
-     "s": "— C'est pareil, dit Étienne, avec un petit rire. Quand on est vieux, c'est pareil."
+     "s": "Il fit le calcul sans le vouloir. Il était médecin. Il le fit de la façon la plus bête, sur ses doigts, sous la table, comme un écolier. Octobre. Juillet. Il s'arrêta avant d'arriver au bout. Il referma la main."
     },
     {
      "t": "p",
-     "s": "Il vint se rasseoir. Il prit sa main, dans la sienne, sans façon, à la façon dont on le fait à une patiente. Il la garda, un instant. Il dit :"
+     "s": "— Elle vous a dit qui était votre père ?"
     },
     {
      "t": "p",
-     "s": "— Je ne sais pas ce que je suis pour toi."
+     "s": "— Elle m'a dit qu'elle ne le savait pas. Qu'il y avait eu un homme, à la montagne. Qu'elle l'aimait. Qu'elle avait eu peur d'elle-même."
+    },
+    {
+     "t": "p",
+     "s": "Étienne ne répondit pas. Il regarda les mains de la jeune fille, autour de la tasse. Elle tenait l'anse entre le pouce et le majeur, d'une façon bizarre que personne n'apprend. Il connaissait ce geste. Il ne savait pas d'où."
+    },
+    {
+     "t": "p",
+     "s": "Il aurait pu dire : *c'est peut-être moi.* Il aurait pu dire : *je ne sais pas non plus.* Il aurait pu lui raconter le mois troué, les nuits, une maternité de Lyon où il s'était réveillé pieds nus, un matin de juillet, avec un nouveau-né dans les bras, sans savoir comment il y était venu. Il ne l'avait jamais raconté à personne. Il avait fini par croire qu'il l'avait rêvé."
+    },
+    {
+     "t": "p",
+     "s": "Il ne dit rien de tout cela. Il pensa que cette enfant venait d'enterrer sa mère, qu'elle avait pris un train dans la neige pour rapporter trois lignes à un inconnu, et qu'on ne dépose pas, sur une jeune fille de dix-huit ans, le poids d'un rêve."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne sais pas ce que je suis pour vous, dit-il."
     },
     {
      "t": "p",
@@ -30158,7 +30122,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Vous êtes le monsieur de la lettre, dit Iris."
+     "s": "— Vous êtes le monsieur de la lettre, dit-elle."
     },
     {
      "t": "p",
@@ -30166,30 +30130,77 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je n'ai nulle part où aller."
+     "s": "Elle eut un sourire, minuscule, de travers, qui ne dura pas."
     },
     {
      "t": "p",
-     "s": "— Alors tu restes, dit-il."
+     "s": "— Je n'ai nulle part où aller, dit-elle. Je ne sais pas pourquoi je suis venue ici plutôt qu'ailleurs. Je ne connais personne dans cette vallée. Ma grand-mère m'a fait promettre de ne jamais y venir."
     },
     {
      "t": "p",
-     "s": "Elle le regarda. Elle vit un vieil homme, des yeux fatigués, une bonté sans emphase. Elle vit, derrière lui, comme à travers une vitre, un autre visage, plus jeune, plus dur, qui avait aimé une femme pendant trente-quatre nuits et qui ne s'en souvenait pas."
+     "s": "— Alors pourquoi vous êtes là ?"
     },
     {
      "t": "p",
-     "s": "Elle comprit qu'elle venait de trouver quelqu'un."
+     "s": "— Parce qu'elle m'a dit aussi, en mourant, de venir quand il le faudrait."
     },
     {
      "t": "p",
-     "s": "Elle ne dit pas merci. Elle serra seulement sa main, très fort. Il serra la sienne en retour. Ils restèrent ainsi, dans la salle d'attente vide, devant la tasse de chocolat qui fumait."
+     "s": "Étienne la regarda longtemps. Il pensa à une femme qui, dix-neuf ans plus tôt, avait écrit *ne me cherche pas* et ne l'avait pas envoyé. Il pensa qu'on n'écrit pas une phrase pareille à quelqu'un qu'on ne veut plus voir. On l'écrit à quelqu'un dont on a peur d'être retrouvé."
     },
     {
      "t": "p",
-     "s": "Il neigeait, dehors. C'était la première neige de l'hiver."
+     "s": "— Il y a une chambre, sous le toit, au-dessus du cabinet, dit-il. Elle est vide. Et j'ai besoin de quelqu'un, au cabinet. Mon infirmière est partie à la retraite en septembre. Vous savez faire un pansement ?"
+    },
+    {
+     "t": "p",
+     "s": "— J'ai soigné ma mère pendant trois ans."
+    },
+    {
+     "t": "p",
+     "s": "— Alors vous savez."
+    },
+    {
+     "t": "p",
+     "s": "— Vous ne me connaissez pas."
+    },
+    {
+     "t": "p",
+     "s": "— Non, dit Étienne. Alors vous restez."
+    },
+    {
+     "t": "p",
+     "s": "Elle le regarda. Elle ne dit pas merci. Elle serra seulement la tasse, un peu plus fort, entre ses mains."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il monta lui-même son sac jusqu'à la chambre mansardée, celle qui donnait sur le clocher. Il alluma le radiateur. Il sortit des draps de l'armoire, qui sentaient la lavande et le placard. Il ne dit pas que c'était la chambre de Claire. Sur le seuil, la jeune fille se retourna."
+    },
+    {
+     "t": "p",
+     "s": "— Je m'appelle Iris, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "Il ne sut pas pourquoi il avait dit cela. Elle non plus. Elle hocha la tête, comme si c'était normal, et ferma la porte."
+    },
+    {
+     "t": "p",
+     "s": "Il redescendit l'escalier. Il sortit sur la place, sans manteau, dans la neige. Devant la porte du cabinet, il s'arrêta. Il sortit de sa poche l'enveloppe, qu'il avait oublié de lui rendre. Il la regarda sous la lampe. Il la remit dans sa poche, contre sa poitrine."
+    },
+    {
+     "t": "p",
+     "s": "Il la garda vingt ans, dans le tiroir de son bureau, sous les ordonnances, avec les choses dont il ne savait pas pourquoi il les gardait."
     }
    ],
-   "words": 1450,
+   "words": 1432,
    "tome": 3
   },
   {
@@ -30330,7 +30341,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il l'attendait depuis vingt ans. Il avait lu son visage dans les carnets de son père, cent fois, de la plume d'un homme qui l'avait aimée : *front trop grand, sourcils droits, un grain de beauté au coin de la paupière gauche.* Il avait appris ces traits comme on apprend un poème. Il s'était juré de ne pas la reconnaître. Il s'était juré qu'il ne la regarderait pas trop."
+     "s": "Il l'attendait depuis vingt ans. Il avait lu son visage dans les carnets de K., cent fois, de la plume d'un fils qui l'avait aimée : *front trop grand, sourcils droits, un grain de beauté au coin de la paupière gauche.* Il avait appris ces traits comme on apprend un poème. Il s'était juré de ne pas la reconnaître. Il s'était juré qu'il ne la regarderait pas trop."
     },
     {
      "t": "p",
@@ -30398,14 +30409,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il lui offrit, plus tard, un caillou blanc. Il le fit sans y penser. Il avait trouvé, ce matin-là, sur le ponton, une pierre lisse, ronde, de la taille d'un œuf de caille. Il l'avait gardée dans sa poche pendant des mois, avant de la lui donner, le jour de ses dix-neuf ans, à la façon dont on donne un objet qu'on a longtemps porté pour quelqu'un d'autre."
+     "s": "Il lui offrit, plus tard, un caillou blanc, le jour de ses dix-neuf ans. Il l'avait ramassé le matin même, au bord de l'eau, sans y penser, et l'avait gardé dans son poing jusqu'à midi, à la façon dont on porte un objet pour quelqu'un d'autre."
     },
     {
      "t": "p",
      "s": "Il ne lui dit pas que c'était celui d'un enfant qu'il n'avait pas eu."
     }
    ],
-   "words": 1360,
+   "words": 1337,
    "tome": 3
   },
   {
@@ -30424,7 +30435,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne l'avait dit à personne. Elle n'avait pas de raison de le dire. Elle vivait depuis sept mois dans une chambre au-dessus de la pharmacie, avec un lavabo, un réchaud, une fenêtre sur les toits. Elle travaillait chez Étienne, le médecin du bourg, qui l'avait engagée sans trop poser de questions, parce qu'elle savait faire un pansement, que sa mère venait de mourir, et qu'elle avait l'air d'une enfant qui n'aurait pas supporté d'être refusée. Elle soignait des genoux, des grippes, des vieux. Elle gardait les yeux baissés. Elle n'avait presque pas d'amis."
+     "s": "Elle ne l'avait dit à personne. Elle n'avait pas de raison de le dire. Elle vivait depuis sept mois dans la chambre mansardée au-dessus du cabinet, avec un lavabo, un réchaud, une fenêtre sur le clocher. Elle travaillait chez Étienne, le médecin du bourg, qui l'avait engagée sans trop poser de questions, parce qu'elle savait faire un pansement, que sa mère venait de mourir, et qu'elle avait l'air d'une enfant qui n'aurait pas supporté d'être refusée. Elle soignait des genoux, des grippes, des vieux. Elle gardait les yeux baissés. Elle n'avait presque pas d'amis."
     },
     {
      "t": "p",
@@ -30455,7 +30466,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait une montre, au poignet, qu'il consultait sans arrêt. Il arpentait les rues du bourg, les mains dans les poches, sans trouver de place où s'asseoir. Il s'arrêta devant la pharmacie, vers midi. Il vit sa fenêtre ouverte, un rideau qui battait. *Elle est là.* *Il faut que je monte.* Il pensa : *je n'ai rien à lui donner.*"
+     "s": "Il avait une montre, au poignet, qu'il consultait sans arrêt. Il arpentait les rues du bourg, les mains dans les poches, sans trouver de place où s'asseoir. Il s'arrêta devant le cabinet, vers midi. Il vit sa fenêtre ouverte, un rideau qui battait. *Elle est là.* *Il faut que je monte.* Il pensa : *je n'ai rien à lui donner.*"
     },
     {
      "t": "p",
@@ -30610,7 +30621,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le servit. Ils burent en silence, côte à côte, face à la fenêtre, regardant les toits. Elle ne dit rien. Il ne dit rien. Il pensait : *dix-sept ans.* Il pensait : *vingt-huit mois.* Il pensait : *je pourrai tenir.*"
+     "s": "Elle le servit. Ils burent en silence, côte à côte, face à la fenêtre, regardant les toits. Elle ne dit rien. Il ne dit rien. Il pensait : *dix-sept ans.* Il pensait : *six mois.* Il pensait : *je pourrai tenir.*"
     },
     {
      "t": "p",
@@ -30618,7 +30629,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le soir, quand il redescendit, il croisa Étienne sur le trottoir. Le vieux médecin sortait de sa voiture, sa sacoche à la main. Il regarda le garçon. Il lui dit, après un temps :"
+     "s": "Le soir, quand il redescendit, il croisa Étienne dans l'escalier. Le vieux médecin rentrait d'une visite, sa sacoche à la main. Il regarda le garçon. Il lui dit, après un temps :"
     },
     {
      "t": "p",
@@ -30642,14 +30653,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il tapota l'épaule du garçon. Il entra dans la pharmacie. Théo resta un moment sur le trottoir, à regarder le ciel, qui rougissait au-dessus des toits."
+     "s": "Il tapota l'épaule du garçon. Il entra dans le cabinet. Théo resta un moment sur le trottoir, à regarder le ciel, qui rougissait au-dessus des toits."
     },
     {
      "t": "p",
      "s": "Il ne dit rien à personne. Il porta ce jour en lui, comme on porte un fruit."
     }
    ],
-   "words": 1015,
+   "words": 1013,
    "tome": 3
   },
   {
@@ -30699,15 +30710,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait connu, cet automne-là, une hydrologue, une femme sèche, qui écrivait à l'encre bleue. Elle était partie à Lyon, à la fin de l'année. Elle avait écrit, une fois, en 2027 ; il avait répondu ; ils ne s'étaient jamais revus. Il en gardait une sorte de pudeur, comme d'un tort. Il avait appris sa mort, en décembre 2045, par un avis dans le journal. Il avait pleuré, seul, dans son cabinet. Il ne savait pas pourquoi cela lui avait fait si mal."
+     "s": "Il avait connu, cet automne-là, une hydrologue, une femme sèche, qui écrivait à l'encre bleue. Elle était partie, un matin d'octobre, sans un mot. Il avait appelé quarante et une fois. Il ne l'avait jamais revue. Il en gardait une sorte de pudeur, comme d'un tort."
     },
     {
      "t": "p",
-     "s": "Trois jours plus tard, une jeune fille s'était présentée à sa porte."
-    },
-    {
-     "t": "p",
-     "s": "Elle tenait à la main une lettre, une vieille enveloppe jaunie, jamais postée. Elle avait un front trop grand, des sourcils droits, un grain de beauté au coin de l'œil. Elle avait dit : « Je suis la fille de Sophia Varenne. Elle m'a dit de vous donner ceci. » Il avait ouvert l'enveloppe. Il avait lu quelques lignes, d'une encre bleue, très fines. Il avait levé les yeux."
+     "s": "Il avait appris sa mort dix-neuf ans plus tard, un soir de neige, de la bouche d'une jeune fille qui se tenait sur le seuil de son cabinet, une enveloppe à la main. Elle avait un front trop grand, des sourcils droits, un grain de beauté au coin de l'œil. Il avait lu trois lignes d'encre bleue. Il avait levé les yeux."
     },
     {
      "t": "p",
@@ -30877,7 +30884,7 @@ window.BOOK = {
      "s": "Il sut seulement qu'il le ferait de nouveau."
     }
    ],
-   "words": 941,
+   "words": 884,
    "tome": 3
   },
   {
@@ -31219,7 +31226,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était vrai. Il le sentait dans les os. Il avait vécu dans Bastien, vingt ans, des matins, des nuits, des conseils d'administration. Il avait appris à mentir, à sourire, à tenir une fourchette devant un préfet. Il avait vieilli. Le corps de Théo était lisse, tiède, ignorant des choses. L'esprit qui l'habitait était un homme fatigué, plein de rides invisibles. Il avait demandé à son père, par lettre, dans les carnets, s'il avait le droit. Il n'avait pas reçu de réponse. Il avait compris que son père, qui écrivait si bien, n'avait pas su."
+     "s": "C'était vrai. Il le sentait dans les os. Il avait vécu dans Bastien, vingt ans, des matins, des nuits, des conseils d'administration. Il avait appris à mentir, à sourire, à tenir une fourchette devant un préfet. Il avait vieilli. Le corps de Théo était lisse, tiède, ignorant des choses. L'esprit qui l'habitait était un homme fatigué, plein de rides invisibles. Il avait demandé à K., par une ligne dans le cahier, s'il avait le droit. Il n'avait pas reçu de réponse. Il avait compris que K., qui écrivait si bien, n'avait pas su."
     },
     {
      "t": "p",
@@ -31421,13 +31428,13 @@ window.BOOK = {
      "s": "Elle l'embrassa trois semaines plus tard, sur le chemin de halage, un soir de neige. Elle fit le premier pas. Il n'avait pas osé le faire. Il le lui dit, bien plus tard, dans un autre siècle, devant une table de cuisine : qu'il avait compté chaque jour de ces trois semaines, et que c'était le seul calcul de sa vie qu'il n'avait pas été sûr de gagner."
     }
    ],
-   "words": 1207,
+   "words": 1206,
    "tome": 3
   },
   {
    "id": "t3-20b-le-premier-baiser",
-   "n": 28,
-   "label": "Chapitre 28",
+   "n": 0,
+   "label": "Chapitre 0",
    "title": "Le premier baiser",
    "blocks": [
     {
@@ -31436,39 +31443,86 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils s'embrassèrent le 4 février 2047, sur le chemin de halage, à dix-sept heures, sous une neige fine, sans l'avoir décidé."
+     "s": "Trois semaines après ses dix-huit ans, il s'arrêta au milieu du chemin de halage, et il ne sut plus rien dire."
     },
     {
      "t": "p",
-     "s": "Cela faisait trois semaines que Théo avait dix-huit ans. Trois semaines qu'ils se voyaient chaque soir. Elle avait pris l'habitude de le retrouver après son service, au bout du chemin de halage, entre un saule et un banc de bois. Ils marchaient. Ils parlaient. Ils ne s'étaient pas touchés. Ils se tenaient, l'un et l'autre, avec une application de funambules, à cette distance précise, de trente centimètres, qui est celle de tous les commencements."
+     "s": "Il avait tout préparé. Il préparait toujours tout. Il avait relu, la veille, dans le carnet de toile, les quatre lignes qu'il s'était lui-même laissées, des années plus tôt, d'une écriture fine : *Février. Le chemin. Elle fera le premier pas. Ne le fais pas à sa place.* Il avait trouvé la consigne humiliante. Il l'avait trouvée juste. Il avait dormi deux heures."
     },
     {
      "t": "p",
-     "s": "Ce soir-là, il neigeait. Il neigeait depuis l'aube, à petits flocons serrés, qui fondaient sur les épaules et le dos. Iris avait oublié son bonnet. Elle l'avait dit, en riant : « Tu es fou de rester là. » Il avait répondu : « Tu l'es aussi. » Ils s'étaient assis sur le muret, côte à côte, sans rien dire, à regarder la neige tomber sur le lac."
+     "s": "Il neigeait un peu. Ils sortaient du cabinet, comme chaque soir, à six heures, quand la nuit tombait déjà. Il l'avait attendue sur le perron, la tête nue, les mains dans les poches de son manteau. Ils avaient marché sans parler jusqu'au bout du ponton, puis repris le chemin de halage, le long du lac glacé. Les étoiles étaient immenses."
     },
     {
      "t": "p",
-     "s": "Elle dit, au bout d'un moment :"
+     "s": "Il s'arrêta."
     },
     {
      "t": "p",
-     "s": "— Tu sais que je pense à toi tout le temps."
+     "s": "— Je voudrais te dire quelque chose."
     },
     {
      "t": "p",
-     "s": "— Oui."
+     "s": "— Dis."
     },
     {
      "t": "p",
-     "s": "— Tu ne dis rien."
+     "s": "— Je ne sais pas comment."
     },
     {
      "t": "p",
-     "s": "— Je ne sais pas quoi dire."
+     "s": "— Dis-le comme ça vient."
     },
     {
      "t": "p",
-     "s": "— Tu devrais."
+     "s": "Il ne dit rien."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il ne dit rien parce que, pour la première fois depuis quarante-quatre ans, il n'y avait plus de phrase dans sa tête."
+    },
+    {
+     "t": "p",
+     "s": "Il en avait eu des milliers. Il les avait apprises, recopiées, raturées. Il savait dire *je t'aime* dans le cahier d'un autre, dans une marge, dans une lettre jamais envoyée. Il savait le dire à une enfant de huit ans qui ne le reconnaîtrait pas, à un vieillard qui comptait derrière un mur. Il ne savait pas le dire, debout, dans la neige, à une femme de dix-neuf ans qui le regardait avec ce front trop grand, ces sourcils droits, ce grain de beauté qu'il avait appris par cœur dans les carnets de K., et qui existait, ce soir, à soixante centimètres de lui."
+    },
+    {
+     "t": "p",
+     "s": "Il pensa : *elle va me trouver idiot.*"
+    },
+    {
+     "t": "p",
+     "s": "Il pensa : *elle a raison.*"
+    },
+    {
+     "t": "p",
+     "s": "Il respirait vite. Il avait les lèvres entrouvertes. Il la regardait, et il ne pouvait plus faire que cela."
+    },
+    {
+     "t": "p",
+     "s": "Elle fit le premier pas."
+    },
+    {
+     "t": "p",
+     "s": "Ce fut un baiser très court, très maladroit, qui sentait la neige et le tabac froid de son manteau à lui, qu'il ne fumait pas. Elle y mit plus de force qu'elle ne le voulait. Il ne répondit pas d'abord. Il se figea, comme un homme qui ne sait plus dans quel siècle il se trouve. Puis il leva les mains, très lentement, et il lui prit le visage, avec une précaution qu'il n'avait jamais eue pour rien, comme on prend un vase fêlé, et il l'embrassa à son tour."
+    },
+    {
+     "t": "p",
+     "s": "Il pensa, pendant ce temps-là, à une seule chose, et c'était presque une prière : *elle l'a choisi.*"
+    },
+    {
+     "t": "p",
+     "s": "C'était la seule chose qui comptait. Que ce soit elle. Qu'elle ne l'ait lu nulle part. Qu'il n'y ait, dans ce geste, ni registre, ni carnet, ni boucle : seulement une jeune femme qui en avait assez d'attendre un garçon trop poli."
+    },
+    {
+     "t": "p",
+     "s": "Quand ils se séparèrent, il avait les yeux fermés."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne pensais pas que ce serait si… réel, dit-il."
     },
     {
      "t": "p",
@@ -31476,158 +31530,34 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Ce que tu penses."
+     "s": "— Rien."
     },
     {
      "t": "p",
-     "s": "Il la regarda. Elle avait les cheveux blancs de flocons, le visage mouillé, les yeux brillants. Elle ressemblait à une enfant qui a couru. Elle ressemblait aussi, à cet instant, à une femme qu'il avait vue, dans une pièce rouge, un matin de novembre, qui comptait jusqu'à soixante."
+     "s": "Il ouvrit les yeux. Elle le regardait. Il eut l'impression qu'elle voyait, par-dessus le visage de Théo, quelqu'un de beaucoup plus vieux, et qu'elle ne s'en effrayait pas."
     },
     {
      "t": "p",
-     "s": "— Je pense que j'ai peur, dit-il."
+     "s": "— Je t'aime, dit-il."
     },
     {
      "t": "p",
-     "s": "— De quoi ?"
+     "s": "— Moi aussi, dit-elle, sans réfléchir."
     },
     {
      "t": "p",
-     "s": "— De te faire du mal."
-    },
-    {
-     "t": "p",
-     "s": "— Tu ne m'en feras pas."
-    },
-    {
-     "t": "p",
-     "s": "— Si."
-    },
-    {
-     "t": "p",
-     "s": "— Pourquoi ?"
-    },
-    {
-     "t": "p",
-     "s": "— Parce que je sais des choses, dit-il. Que je ne peux pas te dire."
-    },
-    {
-     "t": "p",
-     "s": "— Alors dis-moi une seule chose."
-    },
-    {
-     "t": "p",
-     "s": "— Laquelle ?"
-    },
-    {
-     "t": "p",
-     "s": "— Que tu m'aimes."
-    },
-    {
-     "t": "p",
-     "s": "Il ne répondit pas tout de suite. La neige tombait. Une barque, au loin, glissait sur l'eau grise. Il pensa à tout ce qu'il avait appris, cent fois, dans les carnets : que cette femme, un jour, le haïrait peut-être ; que leur fils, un jour, se noierait ; qu'elle partirait, seule, dans un autre siècle, pour mourir dans une autre vie. Il pensa à une phrase, dans un vieux registre rouge : *Il y a toujours quelqu'un qui reste.*"
-    },
-    {
-     "t": "p",
-     "s": "Il dit :"
-    },
-    {
-     "t": "p",
-     "s": "— Je t'aime."
-    },
-    {
-     "t": "p",
-     "s": "Il le dit sans élever la voix. Il le dit comme on dit un nom. Elle ferma les yeux."
-    },
-    {
-     "t": "p",
-     "s": "— Redis-le."
-    },
-    {
-     "t": "p",
-     "s": "— Je t'aime."
-    },
-    {
-     "t": "p",
-     "s": "— Encore."
-    },
-    {
-     "t": "p",
-     "s": "— Je t'aime. Je t'ai aimée avant de te connaître. Je t'ai aimée dans un livre. Je t'ai aimée par cœur."
-    },
-    {
-     "t": "p",
-     "s": "Elle rouvrit les yeux. Elle sourit. Elle tendit la main, lentement, très lentement, ainsi qu'on s'approche d'une bête. Elle la posa sur sa joue froide. Elle sentit sa chaleur, sous la neige. Elle sentit la barbe naissante, très douce. Elle dit :"
-    },
-    {
-     "t": "p",
-     "s": "— Tu trembles."
-    },
-    {
-     "t": "p",
-     "s": "— Oui."
-    },
-    {
-     "t": "p",
-     "s": "— C'est la première fois ?"
-    },
-    {
-     "t": "p",
-     "s": "— Non, dit-il. Mais c'est la première fois que c'est vrai."
+     "s": "Il sourit, de côté, en baissant les yeux. Il ne se contrôlait plus du tout."
     },
     {
      "t": "hr"
     },
     {
      "t": "p",
-     "s": "Elle l'embrassa."
+     "s": "Ils restèrent sur le chemin jusqu'à ce que la neige cesse."
     },
     {
      "t": "p",
-     "s": "Elle fit le premier pas, comme elle le dirait toujours ; il n'avait pas osé. Ce fut un baiser très simple, très sérieux, un peu maladroit, qui sentait la neige et le thé. Il dura peu. Ils se séparèrent à peine, front contre front, les yeux fermés, le souffle court."
-    },
-    {
-     "t": "p",
-     "s": "— Voilà, dit-elle."
-    },
-    {
-     "t": "p",
-     "s": "— Voilà."
-    },
-    {
-     "t": "p",
-     "s": "— Ça n'a pas fait mal."
-    },
-    {
-     "t": "p",
-     "s": "— Non."
-    },
-    {
-     "t": "p",
-     "s": "— Tu es sûr de ne pas avoir dix-sept ans ?"
-    },
-    {
-     "t": "p",
-     "s": "— J'en ai dix-huit."
-    },
-    {
-     "t": "p",
-     "s": "— Ça se voit, dit-elle, en riant."
-    },
-    {
-     "t": "p",
-     "s": "Ils rirent ensemble, tout bas, le front contre le front. La neige fondait dans leur cou. Il l'attira contre lui, dans ses bras. Elle posa la tête dans son épaule. Il la tint serrée, longtemps, sans bouger, en regardant le lac. Il sentit son cœur battre, très vite, contre sa poitrine. Il sentit, à l'intérieur, une chose qui se déliait."
-    },
-    {
-     "t": "p",
-     "s": "*C'est donc cela,* pensa-t-il."
-    },
-    {
-     "t": "p",
-     "s": "Il ne finit pas la phrase. Il n'en avait pas besoin."
-    },
-    {
-     "t": "p",
-     "s": "Ils restèrent ainsi jusqu'à la nuit. Il y eut un moment où la neige cessa. Les nuages s'ouvrirent, très haut, sur un morceau de ciel clair, d'un bleu presque vert. Iris leva la tête. Elle dit :"
+     "s": "Il y eut un moment où les nuages s'ouvrirent, très haut, sur un morceau de ciel clair, d'un bleu presque vert. Iris leva la tête. Elle dit :"
     },
     {
      "t": "p",
@@ -31635,7 +31565,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il regarda. Il y avait, dans la déchirure, une étoile, la première du soir. Elle brillait, solitaire, très pure."
+     "s": "Il y avait, dans la déchirure, une étoile, la première du soir. Elle brillait, solitaire."
     },
     {
      "t": "p",
@@ -31667,22 +31597,26 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle éclata de rire. Elle riait de tout son corps, à gorge déployée, avec cette joie sans retenue qu'elle n'avait jamais montrée à personne. Il se dit que c'était le plus beau son du monde. Il se dit qu'il le garderait, pour toujours, dans la poche de sa mémoire, avec les cailloux."
+     "s": "Elle éclata de rire. Elle riait de tout son corps, à gorge déployée, avec cette joie sans retenue qu'elle ne montrait à personne. Il se dit que c'était le plus beau son du monde. Il se dit qu'il le garderait, dans la poche de sa mémoire, avec les cailloux."
     },
     {
      "t": "p",
-     "s": "Il ne lui expliqua pas pourquoi *Biscotte.* Elle ne le sut jamais."
+     "s": "Il ne lui expliqua pas pourquoi *Biscotte*. Elle ne le sut jamais."
     },
     {
      "t": "p",
-     "s": "C'était le nom d'un chien. Celui d'une étoile que sa mère avait nommée, une nuit d'octobre, dans un autre corps, sous un ciel d'Orion. Il avait lu cela, quelque part, dans un carnet de toile. Il avait pensé, à l'époque : *c'est idiot.*"
+     "s": "C'était le nom d'une étoile que d'autres avaient nommée, une nuit de novembre, sur un barrage, sous un ciel d'Orion, dans un tour qui n'était pas celui-là. Il l'avait lu, enfant, dans un carnet. Il avait pensé, à l'époque : *c'est idiot.*"
     },
     {
      "t": "p",
      "s": "Il comprenait, maintenant, ce que c'est qu'un héritage : un nom donné par hasard à une chose qui brille."
+    },
+    {
+     "t": "p",
+     "s": "Il ne lui dit pas qu'il avait attendu ce baiser pendant cent ans."
     }
    ],
-   "words": 885,
+   "words": 785,
    "tome": 3
   },
   {
@@ -31759,7 +31693,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle surprit une scène, un soir de juin, qu'elle n'oublia jamais."
+     "s": "Elle surprit une scène, un soir de mai, qu'elle n'oublia jamais."
     },
     {
      "t": "p",
@@ -31779,7 +31713,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je m'appelle Kerr. J'ai quatre ans. Vous avez un crayon ?"
+     "s": "— Je m'appelle Kerr. J'ai quatre ans. Mon crayon est tout petit, maintenant."
     },
     {
      "t": "p",
@@ -31787,7 +31721,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Moi, je n'en ai pas. Maman dit que ça coûte cher."
+     "s": "— Maman dit que ça coûte cher."
     },
     {
      "t": "p",
@@ -31897,7 +31831,7 @@ window.BOOK = {
      "s": "— Je sais, dit Iris. C'est pour ça que je vous le confie."
     }
    ],
-   "words": 1142,
+   "words": 1138,
    "tome": 3
   },
   {
@@ -31962,7 +31896,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Étienne montait, avec un pain ou une bouteille, et s'asseyait à la table, sans qu'on l'invite. Il parlait d'un patient, d'un livre, d'un voisin. Il racontait des histoires qu'il avait déjà racontées. Iris riait. Théo ne riait pas : il écoutait. Il regardait ce vieil homme tendre, ironique, un peu tremblant, qui s'épuisait à les rendre heureux, et il pensait à un autre homme, dans une autre cuisine, qui laisserait un jour des lentilles trop salées devant une porte. Il pensait : *tu es leur arrière-arrière-grand-père, Étienne.* Il le pensait avec une tendresse qu'il ne se connaissait pas."
+     "s": "Étienne montait, avec un pain ou une bouteille, et s'asseyait à la table, sans qu'on l'invite. Il parlait d'un patient, d'un livre, d'un voisin. Il racontait des histoires qu'il avait déjà racontées. Iris riait. Théo ne riait pas : il écoutait. Il regardait ce vieil homme tendre, ironique, un peu tremblant, qui s'épuisait à les rendre heureux, et il pensait à un autre homme, dans une autre cuisine, qui laisserait un jour des lentilles trop salées devant une porte. Il pensait : *tu seras le grand-père de Sacha, Étienne.* Il le pensait avec une tendresse qu'il ne se connaissait pas."
     },
     {
      "t": "p",
@@ -32029,7 +31963,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il y eut, un soir de mars 2049, une nuit blanche."
+     "s": "Il y eut, un soir de juillet 2049, une nuit blanche."
     },
     {
      "t": "p",
@@ -32101,7 +32035,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle posa sa tête sur son épaule. Il ne bougea plus. Il sentit son souffle contre son cou. Il pensa à une phrase, dans un carnet de son père : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.* Il pensa que l'homme qui avait écrit cela l'avait écrit pour lui. Il pensa que le futur était déjà un souvenir, et qu'il en avait le droit d'être triste."
+     "s": "Elle posa sa tête sur son épaule. Il ne bougea plus. Il sentit son souffle contre son cou. Il pensa à une phrase, dans un carnet de K. : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.* Il pensa que l'homme qui avait écrit cela l'avait écrit pour lui. Il pensa que le futur était déjà un souvenir, et qu'il en avait le droit d'être triste."
     },
     {
      "t": "p",
@@ -32109,10 +32043,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était la seule promesse qu'il pouvait tenir. Il savait, en la faisant, qu'elle ne serait vraie que dix-sept ans."
+     "s": "C'était la seule promesse qu'il pouvait tenir. Il savait, en la faisant, qu'elle ne serait vraie que seize ans."
     }
    ],
-   "words": 1157,
+   "words": 1158,
    "tome": 3
   },
   {
@@ -32439,7 +32373,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était écrit, dans un carnet de son père, d'une plume sèche, sans adjectif : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid. Étienne l'accouche. Théo est derrière elle. Il dit : pardon.* Il avait lu la phrase à vingt-quatre ans, dans un dortoir du refuge, à la lueur d'une lampe. Il avait pensé : *je ne dirai pas pardon.* Il se l'était promis."
+     "s": "C'était écrit, dans un carnet de K., d'une plume sèche, sans adjectif : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid. Étienne l'accouche. Théo est derrière elle. Il dit : pardon.* Il avait lu la phrase à vingt-quatre ans, dans un dortoir du refuge, à la lueur d'une lampe. Il avait pensé : *je ne dirai pas pardon.* Il se l'était promis."
     },
     {
      "t": "p",
@@ -32447,7 +32381,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le dit dans l'oreille d'Iris, à trois heures dix, quand elle se cambrait contre lui, la tête rejetée en arrière, les cheveux collés aux tempes, et qu'il la tenait aux épaules, de ses deux mains, sans trouver où se mettre. Il le dit tout bas, comme on dit un mot qu'on ne contrôle pas. Il ne s'adressait pas à elle. Il s'adressait à l'enfant qui venait, à l'homme qu'il serait, à tout ce qui allait être, à cause de lui, un jour, une nuit, sur un lit d'hôpital en 2065."
+     "s": "Il le dit dans l'oreille d'Iris, à trois heures moins dix, quand elle se cambrait contre lui, la tête rejetée en arrière, les cheveux collés aux tempes, et qu'il la tenait aux épaules, de ses deux mains, sans trouver où se mettre. Il le dit tout bas, comme on dit un mot qu'on ne contrôle pas. Il ne s'adressait pas à elle. Il s'adressait à l'enfant qui venait, à l'homme qu'il serait, à tout ce qui allait être, à cause de lui, un jour, une nuit, dans une chambre, en décembre 2065."
     },
     {
      "t": "p",
@@ -32474,7 +32408,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "À quatre heures moins dix, il vit la tête."
+     "s": "Un peu avant trois heures, il vit la tête."
     },
     {
      "t": "p",
@@ -32497,7 +32431,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Iris prit l'enfant à quatre heures."
+     "s": "Iris prit l'enfant à trois heures et quart."
     },
     {
      "t": "p",
@@ -32620,11 +32554,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Sacha, né le 3 février 2050, 3 h 52. Mère : Iris. Père : moi.*"
+     "s": "*Sacha, né le 3 février 2050, 3 h 02. Mère : Iris. Père : moi.*"
     },
     {
      "t": "p",
-     "s": "Il ne rayait rien. Il regarda longuement les mots. Il pensa à un enfant de quatre ans qui avait demandé, un soir de juin, dans un dortoir : *Vous avez un crayon ?* Il pensa que les mots d'un livre pouvaient être faux et vrais à la fois."
+     "s": "Il ne rayait rien. Il regarda longuement les mots. Il pensa à un enfant de quatre ans qui avait dit, un soir de mai, dans un dortoir, à quelqu'un qui n'était pas là : *Mon crayon est tout petit, maintenant.* Il pensa que les mots d'un livre pouvaient être faux et vrais à la fois."
     },
     {
      "t": "p",
@@ -32635,7 +32569,7 @@ window.BOOK = {
      "s": "*Je n'ai pas le droit de l'aimer comme ça. Je l'aime.*"
     }
    ],
-   "words": 1208,
+   "words": 1217,
    "tome": 3
   },
   {
@@ -32654,7 +32588,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait un toit rouge, deux fenêtres carrées, une porte au milieu, une cheminée d'où montait une fumée en spirale. À côté, il y avait un soleil, avec des rayons trop longs, et un bonhomme à grosse tête, les bras en croix. Il dessinait cela à sept ans, en 2057, à la table de la cuisine, avec un crayon de papier, entre le pouce et le majeur, parce que quelqu'un lui avait appris à le tenir ainsi, et qu'il n'avait jamais su qui."
+     "s": "Elle avait un toit rouge, deux fenêtres carrées, une porte au milieu, une cheminée d'où montait une fumée en spirale. À côté, il y avait un soleil, avec des rayons trop longs, et un bonhomme à grosse tête, les bras en croix. Il dessinait cela à sept ans, en 2057, à la table de la cuisine, avec un crayon de papier, entre le pouce et le majeur, parce que son père le lui avait appris ainsi, sans jamais dire d'où lui venait ce geste."
     },
     {
      "t": "p",
@@ -32827,7 +32761,7 @@ window.BOOK = {
      "s": "Elle la garda jusqu'à sa mort."
     }
    ],
-   "words": 837,
+   "words": 838,
    "tome": 3
   },
   {
@@ -33378,19 +33312,19 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "*Vallorce, mars 2064.*"
+     "s": "*Vallorce, février 2064.*"
     },
     {
      "t": "p",
-     "s": "Il prit la pilule un mardi, à dix-huit heures douze, dans sa chambre, avec un verre d'eau."
+     "s": "Il prit sa première pastille un mardi de février, à dix-huit heures douze, à l'infirmerie de l'école, avant l'étude."
     },
     {
      "t": "p",
-     "s": "Il ne l'avait dit à personne. Il avait quatorze ans, en mars 2064, et il savait depuis longtemps que ce qu'on voulait lui cacher était précisément ce qu'il devait connaître. Il avait trouvé la boîte blanche dans le tiroir de sa mère, sous des écharpes. Un petit logo en forme de feuille. Deux lignes de mentions légales. Une date de péremption. Il l'avait gardée une semaine dans sa poche, à la façon dont on garde un caillou."
+     "s": "Il ne le dirait à personne. Il avait quatorze ans, en février 2064, et il savait depuis longtemps que ce qu'on voulait lui cacher était précisément ce qu'il devait connaître. La directrice avait fait une annonce, le lundi, dans la cour : un complément, pour le sommeil, offert par un laboratoire, distribué le soir à l'infirmerie, à qui voulait. Tout le monde en prenait. L'infirmière tendait une petite boîte blanche, avec un logo en forme de feuille, et une pastille ronde, qu'on mettait sous la langue. Il avait reconnu la boîte. Il l'avait déjà vue une fois, posée sur une table de salon, entre deux tasses de thé."
     },
     {
      "t": "p",
-     "s": "Il avait vu Lise, six mois plus tôt. Elle était venue, un après-midi de septembre, dans la maison d'en haut, avec un chemisier sans pli et un sourire trop doux. Elle avait parlé avec sa mère, dans le salon, pendant une heure. Il avait fait semblant de lire. Il avait tout entendu. Il avait entendu : « Léthé 2 », « traitement doux », « apaisement », « mémoire ». Il avait entendu sa mère dire non, et son père, Théo, ne rien dire."
+     "s": "Il avait vu Lise, six mois plus tôt. Elle était venue, un après-midi de septembre, dans la petite maison de la rue des Fontaines, avec un chemisier sans pli et un sourire trop doux. Elle avait parlé avec sa mère, dans le salon, pendant une heure. Il avait fait semblant de lire. Il avait tout entendu. Il avait entendu : « Léthé 2 », « traitement doux », « apaisement », « mémoire ». Il avait entendu sa mère dire non, et son père, Théo, ne rien dire."
     },
     {
      "t": "p",
@@ -33409,7 +33343,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne le sut jamais bien. Il crut, plus tard, qu'il l'avait fait pour savoir. Pour savoir ce que c'était, de ne plus entendre cette voix dans sa tête, ce murmure qui lui répétait, depuis l'enfance, des phrases qu'il n'avait pas écrites : *Compte. Je n'interviens pas. Le sang mène au passé.* Il les entendait la nuit, le jour, à l'école, dans son sommeil. Il pensait être fou. Il en parlait à personne."
+     "s": "Il ne le sut jamais bien. Il crut, plus tard, qu'il l'avait fait pour savoir. Pour savoir ce que c'était, de ne plus entendre cette voix dans sa tête, ce murmure qui lui répétait, depuis l'enfance, des phrases qu'il n'avait pas écrites : *Compte. Je n'interviens pas. Le sang mène au passé.* Il les entendait la nuit, le jour, à l'école, dans son sommeil. Il pensait être fou. Il n'en parlait à personne."
     },
     {
      "t": "p",
@@ -33421,7 +33355,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avala le cachet. Il but une gorgée d'eau. Il s'assit sur le lit, les mains sur les genoux, et il attendit."
+     "s": "L'infirmière la lui tendit. Il la mit sous sa langue. Il s'assit sur le banc du couloir, les mains sur les genoux, et il attendit."
     },
     {
      "t": "p",
@@ -33441,7 +33375,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il se leva. Il ouvrit la porte. Il appela :"
+     "s": "Il rentra à pied, sous la pluie, sans courir. Il ne monta pas dans sa chambre. Il traversa le jardin. Il appela, devant la porte de l'atelier :"
     },
     {
      "t": "p",
@@ -33449,7 +33383,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Personne ne répondit. Il descendit l'escalier. Il traversa le salon. Il trouva Théo dans la cabane du jardin, assis à la table, devant un cahier ouvert. Il avait les épaules affaissées, le visage creusé. Il leva les yeux. Il le regarda entrer. Il ne dit rien."
+     "s": "Il poussa la porte. Il trouva Théo assis à la table, devant un cahier ouvert. Il avait les épaules affaissées, le visage creusé. Il leva les yeux. Il le regarda entrer. Il ne dit rien."
     },
     {
      "t": "p",
@@ -33501,7 +33435,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Parce que je l'ai prise aussi, dit Théo. Il y a longtemps. Dans un autre corps."
+     "s": "— Parce que je l'ai donnée, une fois, dit Théo. Il y a longtemps. À quelqu'un qui me faisait confiance."
     },
     {
      "t": "p",
@@ -33578,9 +33512,17 @@ window.BOOK = {
     {
      "t": "p",
      "s": "Il resta dans les bras de son père, jusqu'à ce que la nuit tombe."
+    },
+    {
+     "t": "p",
+     "s": "Il prit la pastille tous les soirs, pendant trois semaines, à l'infirmerie, avant l'étude. Il dormit comme il n'avait jamais dormi. Il ne dit rien à sa mère. Son père ne dit rien non plus."
+    },
+    {
+     "t": "p",
+     "s": "Un jeudi de mars, à six heures dix, elle le trouverait assis sur son lit, les yeux ouverts, en train de compter, et il lui dirait qu'il ne retrouvait plus le prénom de Bastien."
     }
    ],
-   "words": 948,
+   "words": 1067,
    "tome": 3
   },
   {
@@ -33990,7 +33932,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le regarda longuement. Il vit un petit visage de quinze ans, très blanc, avec un grain de beauté au coin de la paupière gauche. Il vit des cils longs, une bouche entrouverte, un front trop grand. Il ne vit pas l'enfant qui lui avait demandé, un soir de février, s'il avait un crayon. Cet enfant n'était plus là. Il y avait, à sa place, un grand vide très calme, comme une pièce dont on a ôté les meubles."
+     "s": "Il le regarda longuement. Il vit un petit visage de quinze ans, très blanc, avec un grain de beauté au coin de la paupière gauche. Il vit des cils longs, une bouche entrouverte, un front trop grand. Il ne vit pas l'enfant qui dessinait toujours la même maison. Cet enfant n'était plus là. Il y avait, à sa place, un grand vide très calme, comme une pièce dont on a ôté les meubles."
     },
     {
      "t": "p",
@@ -34018,7 +33960,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il sortit de sa poche un petit éclat rouge, de la taille d'un grain de blé, tiède, légèrement luisant. Il le tint entre le pouce et le majeur, très haut, comme on tient un crayon. Il le regarda un instant. Il pensa à un autre éclat, posé sur un front, dans une autre chambre, un jour qu'il n'avait pas vécu. Il pensa à son propre père, qu'il ne connaîtrait jamais. *Je suis en train de faire ce qu'on m'a fait.*"
+     "s": "Il sortit de sa poche un petit éclat rouge, de la taille d'un grain de blé, tiède, légèrement luisant. Il le tint entre le pouce et le majeur, très haut, comme on tient un crayon. Il le regarda un instant. Il pensa à un autre éclat, posé sur un front, dans une autre chambre, un jour qu'il n'avait pas vécu. Il pensa qu'il avait huit ans, ce soir-là, et qu'il dormait. *Je suis en train de faire ce qu'on m'a fait.*"
     },
     {
      "t": "p",
@@ -34045,7 +33987,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ferma les yeux. Une masse très lourde, très ancienne, se mit à bouger dans sa poitrine. La plage d'Annecy. Un garçon de cinq ans dans un maillot rayé. Un autre, de seize ans, avec un gâteau et une bougie. Théo. *Tous. J'en ai pris trois.* Il eut envie de se lever, de hurler, de briser la fenêtre, de sortir dans la neige. Il ne bougea pas."
+     "s": "Il ferma les yeux. Une masse très lourde, très ancienne, se mit à bouger dans sa poitrine. La plage d'Annecy. Un garçon de cinq ans dans un maillot rayé. Un autre, de seize ans, avec un gâteau et une bougie. *Bastien. Théo. Sacha. J'en ai pris trois.* Il eut envie de se lever, de hurler, de briser la fenêtre, de sortir dans la neige. Il ne bougea pas."
     },
     {
      "t": "p",
@@ -34061,7 +34003,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il savait qu'elle était là. Il savait qu'elle avait bu la tisane, et que la tisane ne l'avait pas tout à fait gardée : elle s'était levée, elle avait traversé la chambre à tâtons, elle se tenait maintenant dans l'entrebâillement de la porte, la main sur la bouche, retenue contre le mur par un sommeil qui n'était pas le sien. Il savait qu'elle entendait tout. Il avait lu cela aussi, dans un carnet de son père : *Elle est derrière la porte. Elle ne bouge pas.*"
+     "s": "Il savait qu'elle était là. Il savait qu'elle avait bu la tisane, et que la tisane ne l'avait pas tout à fait gardée : elle s'était levée, elle avait traversé la chambre à tâtons, elle se tenait maintenant dans l'entrebâillement de la porte, la main sur la bouche, retenue contre le mur par un sommeil qui n'était pas le sien. Il savait qu'elle entendait tout. Il avait lu cela aussi, dans un carnet de K. : *Elle est derrière la porte. Elle ne bouge pas.*"
     },
     {
      "t": "p",
@@ -34119,7 +34061,7 @@ window.BOOK = {
      "s": "Il savait que c'était faux."
     }
    ],
-   "words": 1150,
+   "words": 1145,
    "tome": 3
   },
   {
@@ -34138,11 +34080,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il se tint debout à côté d'elle, les mains dans les poches de son manteau, le visage fermé. Il ne la toucha pas. Il n'avait plus le droit. Elle ne le regarda pas non plus. Elle tenait entre ses doigts un petit caillou blanc, rond, lisse, de la taille d'un œuf de caille, qu'il lui avait donné dix-neuf ans plus tôt. Elle le serrait si fort que ses phalanges avaient blanchi."
+     "s": "Il se tint debout à côté d'elle, les mains dans les poches de son manteau, le visage fermé. Il ne la toucha pas. Il n'avait plus le droit. Elle ne le regarda pas non plus. Elle tenait entre ses doigts un caillou blanc, lisse, qu'il lui avait donné dix-neuf ans plus tôt. Elle le serrait si fort que ses phalanges avaient blanchi."
     },
     {
      "t": "p",
-     "s": "Il regarda le cercueil descendre. C'était du sapin clair, sans vernis, que le menuisier du village avait préparé en deux jours. Il regarda la terre tomber dessus, une pelletée, deux, trois. Il compta. Il pensa à une petite voix dans un dortoir, un soir de juin, qui demandait : *Vous avez un crayon ?* Il pensa à une autre, très loin, dans un autre siècle, qui demanderait : *Vous êtes mon père ?*"
+     "s": "Il regarda le cercueil descendre. C'était du sapin clair, sans vernis, que le menuisier du village avait préparé en deux jours. Il regarda la terre tomber dessus, une pelletée, deux, trois. Il compta. Il pensa à une petite voix dans un dortoir, un soir de mai, qui disait : *Mon crayon est tout petit, maintenant.* Il pensa à une autre, très loin, dans un autre siècle, qui demanderait : *Vous êtes mon père ?*"
     },
     {
      "t": "p",
@@ -34280,7 +34222,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le dit à tous. Il le dit à celui qui dormait en haut, à celui qui dormait dessous, à celle qui n'était pas encore née. Il le dit au lac."
+     "s": "Il le dit à tous. Il le dit à celle qui dormait en haut, à celui qui dormait dessous, à celle qui n'était pas encore née. Il le dit au lac."
     },
     {
      "t": "p",
@@ -34307,7 +34249,7 @@ window.BOOK = {
      "s": "Il le savait déjà : c'était un chiffre qu'on ne prononce que pour quelqu'un qu'on aime."
     }
    ],
-   "words": 1093,
+   "words": 1085,
    "tome": 3
   },
   {
@@ -34723,7 +34665,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le regarda. Elle comprit qu'il avait fait un choix : celui de croire à l'histoire la plus simple, la plus triste, et qu'il y tiendrait toute sa vie, parce qu'il n'en avait pas d'autre. Elle voulut lui dire : *non. C'est faux.* Elle ouvrit la bouche. Elle la referma."
+     "s": "Elle le regarda. Elle comprit qu'il avait fait un choix : celui de croire à l'histoire la plus simple, la plus triste, et qu'il y tiendrait jusqu'à ce qu'on lui en donne une autre. Elle voulut lui dire : *non. C'est faux.* Elle ouvrit la bouche. Elle la referma."
     },
     {
      "t": "p",
@@ -34833,7 +34775,7 @@ window.BOOK = {
      "s": "— Je sais, dit Kerr. Je compte."
     }
    ],
-   "words": 1026,
+   "words": 1025,
    "tome": 3
   },
   {
@@ -35135,7 +35077,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait attendu. Il avait compté, depuis un soir de décembre, quand il était petit, dans la salle du fond, devant une lampe et une femme qui refermait un cahier noir : *pas encore.* Il avait dit : *je le lirai quand je serai grand.* Il avait dit cela en regardant ses mains. Il l'avait répété pendant huit ans, comme une consigne."
+     "s": "Il avait attendu. Il avait compté, depuis le soir de ses dix ans, dans la salle du fond, devant une lampe et une femme qui refermait un cahier noir : *pas encore.* Il avait dit : *je le lirai quand je serai grand.* Il avait dit cela en regardant ses mains. Il l'avait répété pendant huit ans, comme une consigne."
     },
     {
      "t": "p",
@@ -35143,7 +35085,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il n'avait pas demandé la permission. Il n'en avait plus besoin : Agathe, à soixante ans, avait laissé la clé dans la porte, d'un geste qui voulait dire *je ne le vois pas.* Il alla dans la salle des archives. Il alluma la lampe. Il s'assit à la grande table, devant les quarante-trois carnets noirs qu'une femme avait lus en neuf nuits, quinze ans plus tôt."
+     "s": "Il n'avait pas demandé la permission. Il n'en avait plus besoin : Agathe, à soixante et un ans, avait laissé la clé dans la porte, d'un geste qui voulait dire *je ne le vois pas.* Il alla dans la salle des archives. Il alluma la lampe. Il s'assit à la grande table, devant les quarante-trois carnets noirs qu'une femme avait lus en neuf nuits, quinze ans plus tôt."
     },
     {
      "t": "p",
@@ -35195,6 +35137,41 @@ window.BOOK = {
     {
      "t": "p",
      "s": "Il eut honte. Il ne sut pas pourquoi."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "La onzième nuit, il trouva la page."
+    },
+    {
+     "t": "p",
+     "s": "Elle était glissée dans le dernier carnet, entre deux feuillets qui ne la retenaient plus. Elle était d'une encre plus pâle. Elle ne portait pas de numéro. Quelqu'un l'avait dépliée, puis repliée, souvent : les plis étaient blancs. Il reconnut l'écriture, la même, fine, droite. Il lut :"
+    },
+    {
+     "t": "p",
+     "s": "*Tour 31. J + 140. Kerr naît le 3 mai 2156. Père biologique : hôte T. (corps). Père de l'esprit : non identifié. Je ne suis pas le père.*"
+    },
+    {
+     "t": "p",
+     "s": "Et dessous, d'une autre main, ronde, un peu inclinée vers la droite, au crayon, si légère qu'il dut approcher la lampe :"
+    },
+    {
+     "t": "p",
+     "s": "*Moi.*"
+    },
+    {
+     "t": "p",
+     "s": "Il resta immobile jusqu'au matin. Il ne pleura pas. Il n'eut pas mal, d'abord. Il eut froid. Il pensa à un tournevis, à une vis gardée dans une poche, à un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Il pensa au mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi."
+    },
+    {
+     "t": "p",
+     "s": "*Je savais,* pensa-t-il. *Je ne voulais pas le savoir.*"
+    },
+    {
+     "t": "p",
+     "s": "Il replia la page, suivant les plis blancs. Il la remit à sa place."
     },
     {
      "t": "hr"
@@ -35261,7 +35238,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je ne suis pas ton père."
+     "s": "— Je ne peux pas me dire ton père."
     },
     {
      "t": "p",
@@ -35273,7 +35250,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je le sais depuis longtemps, dit Kerr. Je l'ai su avant de lire."
+     "s": "— Je l'ai lu, dit Kerr. Une page sans numéro. Tour 31. Il y a un mot au crayon, en dessous."
     },
     {
      "t": "p",
@@ -35309,7 +35286,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Parce que c'est Sacha qui l'est, dit Kerr."
+     "s": "— Parce que tu l'as promis à maman, dit Kerr."
     },
     {
      "t": "p",
@@ -35365,18 +35342,18 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il y avait, entre eux, une vérité. Il ne la connaissait pas. Il la sentait, ainsi qu'on sent, dans le noir, un meuble qu'on n'a pas encore heurté."
+     "s": "Il y avait, entre eux, une vérité. Ils la connaissaient tous les deux. Elle tenait dans un mot au crayon, sous une ligne d'encre pâle, et aucun des deux n'avait le droit de la prononcer."
     },
     {
      "t": "p",
-     "s": "Il se promit de ne pas le chercher."
+     "s": "Il se promit de ne pas la dire."
     },
     {
      "t": "p",
-     "s": "Il le chercherait toute sa vie."
+     "s": "Il la tint six ans."
     }
    ],
-   "words": 996,
+   "words": 1205,
    "tome": 3
   },
   {
@@ -35546,7 +35523,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il pensa : *je ne peux pas lui dire.* *Je ne peux pas lui dire que je l'ai su avant lui. Que je l'ai lu dans un carnet. Que Lucie lui donnera une fille en 2178, et que la fille s'appellera Lison, et qu'elle aura ses cheveux, et qu'il l'adorera.* *Je ne peux pas lui dire que je serai parti avant la naissance.*"
+     "s": "Il pensa : *je ne peux pas lui dire.* *Je ne peux pas lui dire que je l'ai su avant lui. Que je l'ai lu dans un carnet. Que Lucie lui donnera une fille en 2178, et que la fille s'appellera Lison, et qu'elle aura ses cheveux, et qu'il l'adorera.* *Je ne peux pas lui dire que je partirai quand elle saura à peine marcher.*"
     },
     {
      "t": "p",
@@ -35676,7 +35653,7 @@ window.BOOK = {
      "s": "Il s'en souviendrait. Il s'en souvenait déjà."
     }
    ],
-   "words": 1003,
+   "words": 1005,
    "tome": 3
   },
   {
@@ -35822,7 +35799,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je sais ce que je dis, répondit Walther. J'ai attendu quarante ans, devant un mur. J'ai appris deux ou trois choses."
+     "s": "— Je sais ce que je dis, répondit Walther. J'ai attendu deux siècles, dans un mur. J'ai appris deux ou trois choses."
     },
     {
      "t": "p",
@@ -35919,11 +35896,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Agathe mourut le 2 mars 2178, à quatre heures du matin, dans la chambre qu'elle occupait depuis soixante ans."
+     "s": "Agathe mourut le 2 mars 2178, à quatre heures du matin, dans la chambre qu'elle occupait depuis quarante ans."
     },
     {
      "t": "p",
-     "s": "Elle n'avait pas voulu qu'on la transporte à l'infirmerie. Elle avait dit, d'une voix qui ne tremblait plus : « Ici, j'ai mes murs. » On lui avait installé un lit plus haut, des oreillers, une lampe. Il y avait sur la commode un verre d'eau qu'elle ne buvait plus, un livre ouvert qu'elle ne lisait plus, une photographie de sa mère. Il y avait, sur la chaise, un jeune homme de vingt-deux ans, en pull sombre, qui ne dormait pas non plus."
+     "s": "Elle n'avait pas voulu qu'on la transporte à l'infirmerie. Elle avait dit, d'une voix qui ne tremblait plus : « Ici, j'ai mes murs. » On lui avait installé un lit plus haut, des oreillers, une lampe. Il y avait sur la commode un verre d'eau qu'elle ne buvait plus, un livre ouvert qu'elle ne lisait plus, une photographie de sa mère. Il y avait, sur la chaise, un jeune homme de vingt et un ans, en pull sombre, qui ne dormait pas non plus."
     },
     {
      "t": "p",
@@ -36184,7 +36161,7 @@ window.BOOK = {
      "s": "*Mais bientôt.*"
     }
    ],
-   "words": 1078,
+   "words": 1080,
    "tome": 3
   },
   {
@@ -36314,7 +36291,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était leur place. Ils y avaient passé des centaines d'heures, à manger du pain, à réparer des joints, à regarder tourner l'eau. Kerr y avait lu, à douze ans, son premier carnet. Walther y avait attendu, à quarante ans, une femme qui ne revenait pas."
+     "s": "C'était leur place. Ils y avaient passé des centaines d'heures, à manger du pain, à réparer des joints, à regarder tourner l'eau. Kerr y avait lu, à douze ans, son premier manuel de pompes. Walther y avait attendu, des années, une femme qui ne revenait pas."
     },
     {
      "t": "p",
@@ -36354,7 +36331,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je ne suis pas ton père, dit-il, d'une voix éteinte."
+     "s": "— Je n'ai pas le droit d'être ton père, dit-il, d'une voix éteinte."
     },
     {
      "t": "p",
@@ -36386,7 +36363,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Walther releva la tête. Il le regarda, les yeux rouges, le visage nu. Il avait cinquante ans. Il en avait cent. Il avait été ingénieur à vingt-huit ans, amant d'une femme du futur à vingt-neuf, mort un soir de novembre devant une table. Il avait vécu une autre vie, dans un autre corps, comme un hôte d'emprunt dans la maison d'un inconnu. Il avait tenu un enfant, qui n'était pas à lui, qui l'était entièrement."
+     "s": "Walther releva la tête. Il le regarda, les yeux rouges, le visage nu. Il avait cinquante ans. Il en avait cent. Il avait été ingénieur à vingt-huit ans, mort à trente et un, un soir de novembre, devant une table, et l'amant d'une femme du futur deux siècles plus tard. Il avait vécu une autre vie, dans un autre corps, comme un hôte d'emprunt dans la maison d'un inconnu. Il avait tenu un enfant, qui n'était pas à lui, qui l'était entièrement."
     },
     {
      "t": "p",
@@ -36504,7 +36481,7 @@ window.BOOK = {
      "s": "Il le fit à la façon dont on fait une dernière chose : en prenant tout son temps, pour que la machine tienne cent ans."
     }
    ],
-   "words": 1109,
+   "words": 1119,
    "tome": 3
   },
   {
@@ -36523,7 +36500,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était le 9 mai 2180. Il avait vingt-quatre ans. Tanguy en avait vingt-trois ; il portait, depuis deux ans, une alliance en laiton qu'il tournait sans cesse autour de son doigt. Il avait une fille de dix-huit mois, qui s'appelait Lison, qui marchait déjà, qui disait « Ker » pour appeler son parrain. Il avait grossi encore. Il avait un petit ventre, un début de calvitie. Il était heureux. Cela se voyait de loin."
+     "s": "C'était le 9 mai 2180. Il avait vingt-quatre ans. Tanguy en avait vingt-trois ; il portait, depuis trois ans, une alliance en laiton qu'il tournait sans cesse autour de son doigt. Il avait une fille de dix-huit mois, qui s'appelait Lison, qui marchait déjà, qui disait « Ker » pour appeler son parrain. Il avait grossi encore. Il avait un petit ventre, un début de calvitie. Il était heureux. Cela se voyait de loin."
     },
     {
      "t": "p",
@@ -36550,7 +36527,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils burent un vin chaud, assis sur le banc de pierre, dans l'air tiède de mai. Les étoiles étaient sorties. Tanguy parlait de tout, de rien : de la récolte de pommes de terre, d'une querelle d'eau avec les voisins, d'une dent de lait d'Lison qu'il avait trouvée dans son assiette. Kerr écoutait. Il hochait la tête. Il avait mis, dans son manteau, un petit paquet."
+     "s": "Ils burent un vin chaud, assis sur le banc de pierre, dans l'air tiède de mai. Les étoiles étaient sorties. Tanguy parlait de tout, de rien : de la récolte de pommes de terre, d'une querelle d'eau avec les voisins, d'une dent de lait de Lison qu'il avait trouvée dans son assiette. Kerr écoutait. Il hochait la tête. Il avait mis, dans son manteau, un petit paquet."
     },
     {
      "t": "p",
@@ -36718,7 +36695,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il s'approchèrent, d'un même mouvement. Ils se prirent dans les bras, très fort, longuement, sans un mot. Tanguy sentait le feu de bois, le lait, la pomme. Il sanglotait, le front contre l'épaule de Kerr. Il disait, par saccades : « Ce n'est pas juste. Ce n'est pas juste. » Kerr, les yeux fermés, lui frottait le dos, d'un geste lent."
+     "s": "Ils s'approchèrent, d'un même mouvement. Ils se prirent dans les bras, très fort, longuement, sans un mot. Tanguy sentait le feu de bois, le lait, la pomme. Il sanglotait, le front contre l'épaule de Kerr. Il disait, par saccades : « Ce n'est pas juste. Ce n'est pas juste. » Kerr, les yeux fermés, lui frottait le dos, d'un geste lent."
     },
     {
      "t": "p",
@@ -36788,7 +36765,7 @@ window.BOOK = {
      "s": "Il le garda toute sa vie."
     }
    ],
-   "words": 1047,
+   "words": 1048,
    "tome": 3
   },
   {
@@ -37079,6 +37056,14 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'était endormie au fond de Mathis, le 14 novembre, à l'aube, dans une chambre de 2026 où un enfant n'avait plus peur du noir. Onze jours plus tard, sur le lit de camp de la réserve, elle avait rouvert les yeux dans son propre corps, avec la peur du noir d'un autre dans les mains et un automne entier qui ne lui appartenait plus. Walther, qui n'avait pas quitté la pièce d'à côté, l'avait trouvée assise, le front encore rouge. Elle lui avait fait promettre. Personne ne devait savoir, et Kerr moins que personne : elle lui avait déjà dit au revoir, et l'on ne dit pas au revoir deux fois à un enfant de huit ans. Elle était partie avant l'aube, par la porte des citernes."
+    },
+    {
+     "t": "p",
      "s": "Elle lui écrivit pendant seize ans, et ne lui envoya rien."
     },
     {
@@ -37180,7 +37165,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*J'ai eu, hier, un accès de fièvre. J'ai cru que je mourais. Je ne voulais pas. Je me suis dit : « Pas avant de lui avoir dit la vérité. » Je me suis dit : « Pas avant de lui avoir dit qui est son père. » Et puis j'ai réfléchi : ce n'est pas à moi de le faire. C'est à lui. C'est à celui qui s'est tu pendant soixante ans.*"
+     "s": "*J'ai eu, hier, un accès de fièvre. J'ai cru que je mourais. Je ne voulais pas. Je me suis dit : « Pas avant de lui avoir dit la vérité. » Je me suis dit : « Pas avant de lui avoir dit qui est son père. » Et puis j'ai réfléchi : ce n'est pas à moi de le faire. C'est à lui. C'est à celui qui se tait depuis que tu es né.*"
     },
     {
      "t": "p",
@@ -37243,7 +37228,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Tu es né un 3 mai, à trois heures du matin, d'une femme qui comptait et d'un homme qui attendait. Tu n'as jamais été une erreur. Tu as été une réponse.*"
+     "s": "*Tu es né un 3 mai, à cinq heures et quart du matin, d'une femme qui comptait et d'un homme qui attendait. Tu n'as jamais été une erreur. Tu as été une réponse.*"
     },
     {
      "t": "p",
@@ -37278,7 +37263,7 @@ window.BOOK = {
      "s": "Elle marcha jusqu'à la poste."
     }
    ],
-   "words": 1116,
+   "words": 1262,
    "tome": 3
   },
   {
@@ -37301,7 +37286,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait cinquante ans de visage, et cent vingt de patience."
+     "s": "Il avait cinquante ans de visage, et deux siècles de patience."
     },
     {
      "t": "p",
@@ -37512,11 +37497,11 @@ window.BOOK = {
    "id": "t3-36d-le-caillou-de-lison",
    "n": 52,
    "label": "Chapitre 52",
-   "title": "Le caillou d'Lison",
+   "title": "Le caillou de Lison",
    "blocks": [
     {
      "t": "p",
-     "s": "*La vallée, 21 septembre 2197.*"
+     "s": "*La vallée, 21 septembre 2195.*"
     },
     {
      "t": "p",
@@ -37524,7 +37509,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était le 21 septembre 2197. Il pleuvait. Elle revenait de l'atelier de tissage, les doigts engourdis, une fatigue jaune dans les épaules. Elle avait les cheveux roux de Tanguy, noués en une tresse lourde, et les yeux gris de sa mère. Elle marchait vite, la tête rentrée, comme tous ceux qui ont trop à faire. Elle poussa la porte de la maison, jeta son châle sur une chaise."
+     "s": "C'était le 21 septembre 2195. Il pleuvait. Elle revenait de l'atelier de tissage, les doigts engourdis, une fatigue jaune dans les épaules. Elle avait les cheveux roux de Tanguy, noués en une tresse lourde, et les yeux gris de sa mère. Elle marchait vite, la tête rentrée, comme tous ceux qui ont trop à faire. Elle poussa la porte de la maison, jeta son châle sur une chaise."
     },
     {
      "t": "p",
@@ -37532,7 +37517,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il était assis à la table, devant une tasse qu'il ne buvait pas. Il avait vieilli. Il avait cinquante ans, des cheveux presque blancs, un dos un peu voûté. Il avait toujours le visage rond, les taches de rousseur, le rire facile. Mais il y avait, dans ses yeux, depuis longtemps, une espèce de tristesse patiente, qu'elle ne s'expliquait pas."
+     "s": "Il était assis à la table, devant une tasse qu'il ne buvait pas. Il avait vieilli. Il avait trente-neuf ans, des cheveux qui grisonnaient déjà, un dos un peu voûté. Il avait toujours le visage rond, les taches de rousseur, le rire facile. Mais il y avait, dans ses yeux, depuis longtemps, une espèce de tristesse patiente, qu'elle ne s'expliquait pas."
     },
     {
      "t": "p",
@@ -37797,7 +37782,7 @@ window.BOOK = {
      "s": "Puis il sortit, sans bruit, comme on sort d'une église."
     }
    ],
-   "words": 978,
+   "words": 979,
    "tome": 3
   },
   {
@@ -37820,7 +37805,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "On disait de lui, au refuge, qu'il avait « un trou ». Quelque part, dans les années de sa jeunesse, il manquait un morceau. Il ne savait pas lequel. Il parlait de sa mère, de ses noces, de la naissance d'Lison. Il parlait d'un jardin, d'un pommier, d'une niche dans une galerie, avec une lampe et un jeu de dames sans pions. Il disait : « J'avais un ami. » On lui demandait : « Comment il s'appelait ? » Il répondait : « Je ne sais pas. Je ne sais plus. » Il souriait, un peu tristement, comme quelqu'un qui cherche ses lunettes sur son nez."
+     "s": "On disait de lui, au refuge, qu'il avait « un trou ». Quelque part, dans les années de sa jeunesse, il manquait un morceau. Il ne savait pas lequel. Il parlait de sa mère, de ses noces, de la naissance de Lison. Il parlait d'un jardin, d'un pommier, d'une niche dans une galerie, avec une lampe et un jeu de dames sans pions. Il disait : « J'avais un ami. » On lui demandait : « Comment il s'appelait ? » Il répondait : « Je ne sais pas. Je ne sais plus. » Il souriait, un peu tristement, comme quelqu'un qui cherche ses lunettes sur son nez."
     },
     {
      "t": "p",
@@ -38070,13 +38055,13 @@ window.BOOK = {
      "s": "Il s'était arrêté à cinquante-neuf, avec une application d'enfant, et il attendait, patiemment, que quelqu'un dise la suite."
     }
    ],
-   "words": 909,
+   "words": 910,
    "tome": 3
   },
   {
    "id": "t3-37c-le-cafe",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 0,
+   "label": "Chapitre 0",
    "title": "Le café",
    "blocks": [
     {
@@ -38089,31 +38074,23 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle croyait le connaître. C'était le directeur du laboratoire, Bastien Kerr, trente-cinq ans, costume anthracite, sourire de publicité. Elle lui avait remis son badge, à contrecœur, un vendredi. Elle l'avait entendu dire d'une voix douce : « Je suis désolé, madame Varenne. » Elle avait pensé : *il ment mal.* Elle avait pensé aussi, sans savoir pourquoi : *il est triste.*"
+     "s": "Elle croyait le connaître. C'était le directeur du laboratoire, Bastien Kerr, trente-cinq ans, costume anthracite, sourire de publicité. La première fois, ce fut le vendredi 6, dans son bureau vitré, quand il lui retira son badge. Il le fit poliment, en s'excusant, et lui conseilla de prendre une semaine de congé. Elle se leva. Elle était déjà à la porte quand elle se retourna, sans savoir pourquoi, et dit :"
     },
     {
      "t": "p",
-     "s": "La deuxième fois, c'était le jeudi suivant, dans le couloir de l'administration, un peu avant sept heures. Elle arrivait en avance, son sac de documents sous le bras, un gobelet de café tiède à la main. Il se tenait contre la fenêtre, le front presque posé sur la vitre, comme quelqu'un qui attend un train. Il regardait la cour. Elle crut qu'il ne l'avait pas entendue."
+     "s": "— Vous avez l'air fatigué, monsieur Kerr."
     },
     {
      "t": "p",
-     "s": "— Vous avez l'air fatigué, dit-elle."
+     "s": "— Je le suis."
     },
     {
      "t": "p",
-     "s": "Il se retourna. Il la regarda, avec une expression qu'elle ne put définir : comme si elle venait de lui rappeler un mot oublié."
+     "s": "— Il y a du café dans la salle de pause. Il est mauvais, mais il est chaud."
     },
     {
      "t": "p",
-     "s": "— Oui, dit-il."
-    },
-    {
-     "t": "p",
-     "s": "— Venez prendre un café. Il y en a dans la salle de pause. Il est mauvais, mais il est chaud."
-    },
-    {
-     "t": "p",
-     "s": "Il ouvrit la bouche, comme pour accepter. Puis son visage se ferma d'un seul coup."
+     "s": "Il la regarda avec une expression qu'elle ne put définir : comme si elle venait de lui rappeler un mot oublié. Il ouvrit la bouche, comme pour accepter. Puis son visage se ferma d'un seul coup."
     },
     {
      "t": "p",
@@ -38129,74 +38106,42 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle sourit. Elle continua son chemin. *Drôle d'homme.* Elle pensa : *il parle comme quelqu'un qui n'a pas le droit.* Elle oublia, dans la journée."
+     "s": "Elle sortit. Elle pensa : *drôle d'homme.* Elle pensa : *il parle comme quelqu'un qui n'a pas le droit.* Elle oublia, dans la journée. Elle avait d'autres choses à penser : un ingénieur à convaincre, une brèche, un P7."
     },
     {
      "t": "hr"
     },
     {
      "t": "p",
-     "s": "Elle repassa le soir devant la salle des bacs, avec les clés de Ménard. Elle vit de la lumière sous la porte. Elle poussa. Il était là, seul, debout devant le dernier bac, les gants à la main. Il lui tournait le dos. Elle s'arrêta sur le seuil."
+     "s": "La deuxième fois, ce fut le soir du 13, dans le préfabriqué de Ménard."
     },
     {
      "t": "p",
-     "s": "— Vous devriez dormir."
+     "s": "Elle y était assise depuis deux heures, une tasse de café entre les mains, qu'on lui avait posée là sans lui demander son avis. Elle n'appelait personne. Elle écoutait les deux hommes parler en même temps, de deux côtés du parking, l'un de sûreté, l'autre de contrats. Ménard au téléphone avec la préfecture. Kerr au téléphone avec Genève, puis Genève, puis Genève."
     },
     {
      "t": "p",
-     "s": "Il sursauta. Il se retourna. Elle vit qu'il avait pleuré, et qu'il ne l'avait pas caché."
+     "s": "Vers huit heures, Kerr entra dans le préfabriqué pour chercher un document. Il avait le téléphone collé à l'oreille, la cravate défaite. Il raccrocha au milieu d'une phrase. Il resta debout, au milieu de la pièce, le combiné à la main, comme un homme qui a oublié pourquoi il est venu."
     },
     {
      "t": "p",
-     "s": "— Je vais le faire, dit-il."
+     "s": "Il la vit. Il ne dit rien."
     },
     {
      "t": "p",
-     "s": "— Quand ?"
+     "s": "Elle ne sut jamais pourquoi elle fit ce geste. Elle lui tendit sa tasse. Elle était encore à moitié pleine."
     },
     {
      "t": "p",
-     "s": "— Bientôt."
+     "s": "Il la regarda. Il eut, pendant une seconde, le même visage que dans le bureau vitré, sept jours plus tôt : celui d'un homme à qui l'on rappelle un mot. Puis il tendit la main, et il prit la tasse."
     },
     {
      "t": "p",
-     "s": "— Vous le dites comme quelqu'un qui n'y croit pas."
+     "s": "Il but une gorgée. Il grimaça."
     },
     {
      "t": "p",
-     "s": "— J'y crois, dit-il. Mais pas dans cet ordre."
-    },
-    {
-     "t": "p",
-     "s": "Elle ne comprit pas. Elle ne demanda rien. Elle posa sur la table le gobelet qu'elle tenait, encore fumant, qu'elle venait de se servir pour elle. Elle dit : « Prenez-le. » Il le prit. Il le tint à deux mains, longtemps, sans le boire."
-    },
-    {
-     "t": "p",
-     "s": "— Merci, dit-il."
-    },
-    {
-     "t": "p",
-     "s": "— Ce n'est rien."
-    },
-    {
-     "t": "p",
-     "s": "— Si, dit-il. C'est la première fois."
-    },
-    {
-     "t": "p",
-     "s": "— La première fois que quoi ?"
-    },
-    {
-     "t": "p",
-     "s": "— Que quelqu'un me l'offre."
-    },
-    {
-     "t": "p",
-     "s": "Il but une gorgée. Il grimaça. Il dit :"
-    },
-    {
-     "t": "p",
-     "s": "— Il est vraiment très mauvais."
+     "s": "— Il est vraiment très mauvais, dit-il."
     },
     {
      "t": "p",
@@ -38212,141 +38157,84 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il sourit."
+     "s": "Il sourit. Ce n'était pas le sourire de publicité. C'était un sourire plus jeune, plus maladroit, qui ne lui allait pas, et qui lui allait pourtant. Il lui rendit la tasse. Il dit :"
+    },
+    {
+     "t": "p",
+     "s": "— Merci."
+    },
+    {
+     "t": "p",
+     "s": "— Ce n'est rien."
+    },
+    {
+     "t": "p",
+     "s": "— Si, dit-il. C'est la première fois."
+    },
+    {
+     "t": "p",
+     "s": "— La première fois que quoi ?"
+    },
+    {
+     "t": "p",
+     "s": "— Que quelqu'un me l'offre deux fois."
+    },
+    {
+     "t": "p",
+     "s": "Son téléphone sonna. Il regarda l'écran. Le visage se referma, d'un coup, comme une porte. Il décrocha, dit « Oui », d'une voix qui n'était plus la même, et sortit."
+    },
+    {
+     "t": "p",
+     "s": "Sophia regarda la tasse. Elle ne la finit pas. Elle ne la jeta pas non plus. Elle la plia, quand elle fut vide, en quatre, et la glissa dans la poche de son manteau. Elle ne sut jamais pourquoi."
     },
     {
      "t": "hr"
     },
     {
      "t": "p",
-     "s": "La troisième fois, ce fut le 16 novembre, deux jours après le coulis, au parking."
+     "s": "La troisième fois, ce fut le 16, sur le parking, en redescendant de la cabine avec Étienne."
     },
     {
      "t": "p",
-     "s": "Elle partait. Elle avait fait ses cartons : trois fioles de lacs, un cahier, un stylo à encre bleue. Elle avait passé sa dernière journée à ranger, à signer, à serrer des mains. Elle chargeait le coffre quand il apparut, à quelques pas, un manteau sur le bras. Il avait l'air de quelqu'un qui n'a pas osé venir plus tôt."
+     "s": "Il chargeait des cartons dans le coffre d'une voiture de location. Il avait l'air d'un homme qui a dormi. Il lui parla de la plage, de son fils, de cinq secondes où Théo avait été vivant au réveil. C'était Bastien Kerr qui parlait : elle le sut, plus tard, sans pouvoir dire comment. Un homme qui n'avait jamais vu le préfabriqué ce soir-là, ni la tasse, ni le bureau vitré."
     },
     {
      "t": "p",
-     "s": "— Madame Varenne."
+     "s": "Puis il se retourna, au moment de monter dans la voiture. Et ce ne fut plus tout à fait lui."
     },
     {
      "t": "p",
-     "s": "— Monsieur Kerr."
+     "s": "Le changement fut minuscule. Une façon de tenir la portière, entre le pouce et le majeur. Un pli entre les sourcils. Une voix un peu plus lente, un peu plus basse, celle qui avait dit *Il est vraiment très mauvais.*"
     },
     {
      "t": "p",
-     "s": "— Je ne vous retiens pas."
+     "s": "— Prenez soin de votre fille, dit-il."
     },
     {
      "t": "p",
-     "s": "— Vous ne me retenez pas."
+     "s": "Elle n'avait pas de fille. Il était déjà assis au volant."
     },
     {
      "t": "p",
-     "s": "— Je voulais vous dire une chose."
+     "s": "Elle regarda la voiture s'engager dans le tunnel. Elle mit la main dans sa poche. Il y avait le vieux dessin de son père, plié en quatre ; la mouche couleur de rouille ; et un gobelet de carton, plié lui aussi, qui sentait encore le café mauvais."
     },
     {
      "t": "p",
-     "s": "— Dites."
+     "s": "Elle ne fit jamais le lien. Elle garda le gobelet, avec la fiole, avec le carnet, avec tout ce qu'on garde au cas où."
     },
     {
      "t": "p",
-     "s": "Il hésita. Il regarda ses mains. Il dit, très vite, comme on arrache un pansement :"
+     "s": "Il resta dans la poche de ce manteau jusqu'à sa mort. Sa fille le trouverait, un jour de décembre, en vidant une armoire à Lyon, et ne saurait pas quoi en faire. Elle le garderait aussi."
+    },
+    {
+     "t": "hr"
     },
     {
      "t": "p",
-     "s": "— Prenez soin de votre fille."
-    },
-    {
-     "t": "p",
-     "s": "Elle resta immobile, une fiole dans chaque main. Elle sentit, au creux du ventre, ce quelque chose qui s'endormait et qui, pourtant, continuait. Elle ne répondit pas tout de suite. Elle dit :"
-    },
-    {
-     "t": "p",
-     "s": "— Je n'ai pas de fille."
-    },
-    {
-     "t": "p",
-     "s": "— Pas encore."
-    },
-    {
-     "t": "p",
-     "s": "— Vous êtes voyant ?"
-    },
-    {
-     "t": "p",
-     "s": "— Non, dit-il. Seulement quelqu'un qui a lu."
-    },
-    {
-     "t": "p",
-     "s": "Elle posa les fioles dans le coffre. Elle se redressa. Elle le regarda, enfin, en face, d'un regard long, sec, scrutateur. Elle dit :"
-    },
-    {
-     "t": "p",
-     "s": "— Je ne sais pas qui vous êtes."
-    },
-    {
-     "t": "p",
-     "s": "— Non."
-    },
-    {
-     "t": "p",
-     "s": "— Mais je crois que vous êtes venu pour nous."
-    },
-    {
-     "t": "p",
-     "s": "Il ne répondit pas. Il serra le manteau contre lui."
-    },
-    {
-     "t": "p",
-     "s": "— Je voulais vous dire une chose, reprit-elle. Je ne comprends rien à ce qui s'est passé. Je ne comprends pas la moitié de ce qu'on me cache. Mais, l'autre matin, au pied de la brèche, j'ai senti que quelqu'un, derrière moi, portait quelque chose avec moi. Je ne sais pas si c'était vous. Je crois que oui."
-    },
-    {
-     "t": "p",
-     "s": "Elle posa sa main sur la sienne, doucement. Il ferma les yeux. Un sanglot silencieux le secoua, des épaules aux genoux. Il ne retira pas la main."
-    },
-    {
-     "t": "p",
-     "s": "— Alors merci d'être passé, dit-elle."
-    },
-    {
-     "t": "p",
-     "s": "— Madame."
-    },
-    {
-     "t": "p",
-     "s": "— Quoi ?"
-    },
-    {
-     "t": "p",
-     "s": "— Il y aura une enfant. Elle sera aimée. Elle aura des enfants, qui auront des enfants."
-    },
-    {
-     "t": "p",
-     "s": "— Vous êtes un descendant ?"
-    },
-    {
-     "t": "p",
-     "s": "— Je suis un détour, dit-il."
-    },
-    {
-     "t": "p",
-     "s": "Elle sourit. Elle sentit des larmes monter, qu'elle laissa venir. Elle monta dans sa voiture. Elle mit le contact. Elle vit, dans le rétroviseur, un homme en costume sombre, debout sur le parking vide, qui levait la main, très lentement, ainsi qu'on dit au revoir."
-    },
-    {
-     "t": "p",
-     "s": "Elle ne le revit jamais."
-    },
-    {
-     "t": "p",
-     "s": "Elle garda, dans la poche de son manteau, un gobelet de papier plié en quatre, qui sentait encore le café mauvais. Elle ne sut jamais pourquoi elle l'avait pris."
-    },
-    {
-     "t": "p",
-     "s": "Il resta dans sa poche jusqu'à sa mort."
+     "s": "*Je ne saurai jamais*, écrivit Kerr plus tard, dans un carnet de toile, *si c'était la même femme qui m'avait offert deux fois le même café. Dans l'autre tour, celui où elle fuit, elle ne m'en offre jamais. C'est à cela que je reconnais les tours : à ce qu'on m'y donne.*"
     }
    ],
-   "words": 896,
+   "words": 880,
    "tome": 3
   },
   {
@@ -38592,7 +38480,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il pensa à une femme de cinquante-sept ans, assise sur un lit de Lyon, en janvier 2066, qui disait à un homme de quatre-vingt-cinq ans : « Il faut que je parte. » Il pensa à elle, à sa voix, à la façon dont elle avait posé la main sur son front. *Elle ne m'a jamais reconnu.* Il pensa : *moi non plus, quand je l'ai revue.*"
+     "s": "Il pensa à une femme de trente-huit ans, assise sur un lit de Lyon, en janvier 2066, qui disait à un homme de quatre-vingt-cinq ans : « Il faut que je parte. » Il pensa à elle, à sa voix, à la façon dont elle avait posé la main sur son front. *Elle ne m'a jamais reconnu.* Il pensa : *moi non plus, quand je l'ai revue.*"
     },
     {
      "t": "p",
@@ -38787,7 +38675,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce n'était pas vrai. Il le savait. Mais il y aurait Walther, qui mourrait un 15 novembre devant une table ; il y aurait Rose, qui pleurerait pendant des années ; il y aurait Jean, qui comprendrait trop tard. Il y aurait, dans quarante ans, un adolescent qui s'appellerait Sacha, et qui se jetterait dans un lac."
+     "s": "Ce n'était pas vrai. Il le savait. Mais il y aurait Walther, qui mourrait un 15 novembre devant une table ; il y aurait Rose, qui pleurerait pendant des années ; il y aurait Jean, qui comprendrait trop tard. Il y aurait, dans quarante ans, un adolescent qui s'appellerait Sacha, et qu'on enterrerait un matin de gel."
     },
     {
      "t": "p",
@@ -38872,7 +38760,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "L'autre lui ressemblait, et ne lui ressemblait pas. Elle avait le même front trop grand, la même courbe de bouche. Mais ses cheveux étaient longs, noirs, attachés d'un ruban. Elle paraissait plus jeune, plus fragile. Elle serrait ses bras contre elle, comme quelqu'un qui a froid. Elle regardait la première avec une expression stupéfaite, pleine d'une peur qu'elle ne comprenait pas."
+     "s": "L'autre lui ressemblait, et ne lui ressemblait pas. Elle avait le même front trop grand, la même courbe de bouche. Mais ses cheveux étaient longs, noirs, attachés d'un ruban. Elle paraissait plus fragile. Elle serrait ses bras contre elle, comme quelqu'un qui a froid. Elle regardait la première avec une expression stupéfaite, pleine d'une peur qu'elle ne comprenait pas."
     },
     {
      "t": "p",
@@ -38880,7 +38768,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La plus âgée parla la première."
+     "s": "La première parla."
     },
     {
      "t": "p",
@@ -39097,7 +38985,7 @@ window.BOOK = {
      "s": "C'était un seuil."
     }
    ],
-   "words": 1120,
+   "words": 1115,
    "tome": 3
   },
   {
@@ -39120,7 +39008,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait trente-cinq ans dans un corps qui n'était pas le sien, et quarante-quatre dans sa tête. Il se sentait extraordinairement léger."
+     "s": "Il avait trente-cinq ans dans un corps qui n'était pas le sien, et, dans sa tête, un âge qu'il avait cessé de compter. Il se sentait extraordinairement léger."
     },
     {
      "t": "p",
@@ -39283,7 +39171,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il s'arrêta. Il regarda l'eau. Il pensa à Sacha, qui, quarante ans plus tard, entrerait dans un autre lac, avec une pierre dans la poche. Il pensa à un papier laissé sur une berge : *Pardon. Je ne pouvais pas faire autrement. Compte.*"
+     "s": "Il s'arrêta. Il regarda l'eau. Il pensa à lui-même, qui, quarante ans plus tard, entrerait dans ce lac-ci, dans le corps de Théo. Il pensa à un papier laissé sur une table de cuisine : *Pardon. Je ne pouvais pas faire autrement. Compte.*"
     },
     {
      "t": "p",
@@ -39326,7 +39214,7 @@ window.BOOK = {
      "s": "*Mais bientôt.*"
     }
    ],
-   "words": 979,
+   "words": 985,
    "tome": 3
   },
   {
@@ -39376,7 +39264,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne l'avait jamais connu. Il s'appelait Walther. Il avait vingt-huit ans, un cahier d'ingénieur, une lettre à sa sœur qu'il ne posterait pas. Il s'était assis un soir de novembre à la table d'une cuisine qui n'était pas la sienne. Il avait dit : « Quelqu'un doit être là. » Il était mort deux jours plus tard."
+     "s": "Il l'avait connu sous un autre visage. Il s'appelait Walther. En 1958, il avait trente et un ans, un cahier d'ingénieur, une lettre à sa sœur qu'il ne posterait pas. Il s'était assis un matin de novembre à la table d'une cuisine qui n'était pas la sienne. Il avait dit : « Quelqu'un doit être là. » Il était mort le lendemain soir."
     },
     {
      "t": "p",
@@ -39411,7 +39299,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était vrai. L'épitaphe disait ce qu'elle avait gardé : une cuisine, un toit, une table, quarante-cinq ans de ménage. Elle n'y avait pas mis l'homme. Elle l'avait tu, comme on tait une plaie qu'on ne veut pas montrer. Elle avait peut-être raison. Mais Kerr, qui avait quarante-quatre ans de souvenirs et vingt-quatre ans de corps, savait ce que c'est qu'une personne qui n'est pas nommée : un enfant sans nom dans une maison sans nom."
+     "s": "C'était vrai. L'épitaphe disait ce qu'elle avait gardé : une cuisine, un toit, une table, quarante-cinq ans de ménage. Elle n'y avait pas mis l'homme. Elle l'avait tu, comme on tait une plaie qu'on ne veut pas montrer. Elle avait peut-être raison. Mais Kerr, qui portait plus d'un siècle de souvenirs dans un corps de trente-cinq ans, savait ce que c'est qu'une personne qui n'est pas nommée : un enfant sans nom dans une maison sans nom."
     },
     {
      "t": "p",
@@ -39419,7 +39307,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ses doigts tremblaient. La craie crissait, glissait, se brisait presque. Les lettres vinrent de travers, inégales, tordues, comme celles d'un enfant, ou d'un très vieillard. Il pleurait, et le brouillard les lui mettait sur la joue. Il écrivit tout d'un coup, d'un seul souffle, trois mots, qu'il n'avait pas prévus :"
+     "s": "Ses doigts tremblaient. La craie crissait, glissait, se brisait presque. Les lettres vinrent de travers, inégales, tordues, comme celles d'un enfant, ou d'un très vieillard. Il pleurait, et le brouillard les lui mettait sur la joue. Il écrivit tout d'un coup, d'un seul souffle, deux mots, qu'il n'avait pas prévus :"
     },
     {
      "t": "p",
@@ -39427,7 +39315,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il s'arrêta. Il regarda l'inscription. Il eut envie de la rayer. Il ne la rayera pas."
+     "s": "Il s'arrêta. Il regarda l'inscription. Il eut envie de la rayer. Il ne la raya pas."
     },
     {
      "t": "p",
@@ -39439,7 +39327,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne savait pas à qui il parlait. À Rose, à Walther, à la mère qu'il n'avait pas connue, au père qu'il avait connu sans le savoir. Il parla à tous. Il resta ainsi, un moment, à genoux, le front presque contre le granit."
+     "s": "Il ne savait pas à qui il parlait. À Rose, à Walther, à une mère partie quand il avait huit ans, à un père qui n'avait jamais pu dire son nom. Il parla à tous. Il resta ainsi, un moment, à genoux, le front presque contre le granit."
     },
     {
      "t": "p",
@@ -39462,7 +39350,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il s'était levé. Il avait marché. Il s'était arrêté, par pudeur, quand il avait aperçu quelqu'un devant la tombe. Il l'avait regardé écrire, d'un regard calme, attentif, sans curiosité. Il avait vu les larmes. Il avait vu la craie. Il avait lu les trois mots, de loin."
+     "s": "Il s'était levé. Il avait marché. Il s'était arrêté, par pudeur, quand il avait aperçu quelqu'un devant la tombe. Il l'avait regardé écrire, d'un regard calme, attentif, sans curiosité. Il avait vu les larmes. Il avait vu la craie. Il avait lu les deux mots, de loin."
     },
     {
      "t": "p",
@@ -39490,14 +39378,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La pluie, ce jour-là, efface la craie avant midi."
+     "s": "La pluie, ce jour-là, effaça la craie avant midi."
     },
     {
      "t": "p",
-     "s": "Mais le soir, les trois mots étaient dans la pierre."
+     "s": "Mais le soir, les deux mots étaient dans la pierre."
     }
    ],
-   "words": 1043,
+   "words": 1054,
    "tome": 3
   },
   {
@@ -39536,7 +39424,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait vingt-quatre ans d'âge, quarante-six tours de métier, et les mains qui tremblaient comme celles d'un enfant surpris à voler."
+     "s": "Il avait vingt-quatre ans d'âge, des carnets entiers appris par cœur, et les mains qui tremblaient comme celles d'un enfant surpris à voler."
     },
     {
      "t": "hr"
@@ -39559,7 +39447,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne savait pas non plus que c'était la phrase de Sophia, plus tard, devant Étienne : *Il mettait trop de sel.* Il ne le saurait qu'en 2180, dans un autre corps, à la lecture d'une vieille lettre."
+     "s": "Il ne savait pas non plus que c'était la phrase de Sophia, plus tard, devant Étienne : *Il mettait trop de sel.* Il ne le saurait que plus tard, dans un autre corps, à la lecture d'une vieille lettre."
     },
     {
      "t": "p",
@@ -39602,7 +39490,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il y avait, dans la maison, un silence de maison qui dort. Quelque part, une pendule. Un craquement de plancher, très haut. Une toux étouffée, de l'autre côté de la cloison. Un vieux chat, peut-être. Il pensait à ceux qui dormaient là-haut. Un homme et une femme qui s'aimaient sans se l'être dit, et qui ne savaient pas que deux autres, enfouis dans leurs corps, regardaient par leurs yeux. Il pensait : *ce sont eux qui vont me juger.* Il pensait : *les vrais.*"
+     "s": "Il y avait, dans la maison, le silence d'une maison vide. Quelque part, une pendule. Un craquement de plancher, très haut, qui n'était personne. Le propriétaire n'était pas là : il était sur le barrage, à cette heure, dans le froid, avec une femme qui n'était pas tout à fait la femme qu'il croyait connaître. Il pensait à ces deux-là. Un homme et une femme qui s'aimaient sans se l'être dit, et qui ne savaient pas que deux autres, enfouis dans leurs corps, regardaient par leurs yeux. Il pensait : *ce sont eux qui vont me juger.* Il pensait : *les vrais.*"
     },
     {
      "t": "p",
@@ -39610,10 +39498,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "À une heure dix, il entendit des pas dans l'escalier."
+     "s": "Un peu avant deux heures, il entendit des pas sur le gravier, puis une clé dans la serrure."
     }
    ],
-   "words": 840,
+   "words": 869,
    "tome": 3
   },
   {
@@ -39624,15 +39512,15 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "*Même nuit, 1 h 10.*"
+     "s": "*Même nuit, un peu avant deux heures.*"
     },
     {
      "t": "p",
-     "s": "Ils descendirent ensemble, côte à côte, en silence, la main dans la main, à la façon dont on descend chercher un bruit."
+     "s": "Ils arrivèrent du barrage, côte à côte, à un mètre l'un de l'autre, gelés jusqu'aux os."
     },
     {
      "t": "p",
-     "s": "Il les entendit venir. Il entendit le parquet de l'étage, puis la rampe, puis les trois marches du bas, qui craquaient. Il se tenait assis à la table, droit, les mains jointes. Il avait l'air d'un homme qui attend une sentence. Il eut le temps de penser : *ils ont froid.* Il avait l'oreille fine, pour ces choses-là."
+     "s": "Il les entendit venir. Il entendit le gravier de l'impasse, un piétinement de froid sur le seuil, la clé qui hésitait dans la serrure, puis tournait. Il se tenait assis à la table, droit, les mains jointes. Il avait l'air d'un homme qui attend une sentence. Il eut le temps de penser : *ils ont froid.* Il le savait depuis l'enfance : le vent avait tourné au nord, cette nuit-là, et il avait gelé en une heure."
     },
     {
      "t": "p",
@@ -39640,11 +39528,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle entra la première. Elle avait passé sur sa chemise de nuit un manteau d'homme, trop grand, qu'elle serrait des deux mains contre sa poitrine. Elle avait trente-sept ans, les cheveux ébouriffés, une cicatrice en anneau au pouce gauche. Elle avait le visage de Sophia, dur, fermé, un peu pâle. Mais elle ne marchait pas comme Sophia : elle posait le pied avec précaution, comme on avance sur une surface que l'on croit fragile. Elle n'avait pas les yeux de Sophia. C'étaient ceux de quelqu'un qui s'attend toujours à ce que le sol manque."
+     "s": "Elle entra la première. Elle portait la parka de Sophia, trop grande pour la façon dont elle s'y tenait, qu'elle serrait des deux mains contre sa poitrine. Elle avait trente-sept ans, la longue tresse défaite par le vent, une cicatrice en anneau au pouce gauche. Elle avait le visage de Sophia, dur, fermé, un peu pâle. Mais elle ne marchait pas comme Sophia : elle posait le pied avec précaution, comme on avance sur une surface que l'on croit fragile. Elle n'avait pas les yeux de Sophia. C'étaient ceux de quelqu'un qui s'attend toujours à ce que le sol manque."
     },
     {
      "t": "p",
-     "s": "Il entra derrière elle, en robe de chambre. Il avait quarante-six ans, une cicatrice au-dessus du sourcil gauche, des épaules lourdes. Il avait le visage d'Étienne, ouvert, patient, un peu las. Il n'avait pas les mains d'Étienne. Il les tenait loin du corps, un peu écartées, comme celles d'un homme qui ne sait pas encore ce que ses doigts savent faire."
+     "s": "Il entra derrière elle, les clés d'un autre à la main. Il avait quarante-six ans, une cicatrice au-dessus du sourcil gauche, des épaules lourdes. Il avait le visage d'Étienne, ouvert, patient, un peu las. Il n'avait pas les mains d'Étienne. Il les tenait loin du corps, un peu écartées, comme celles d'un homme qui ne sait pas encore ce que ses doigts savent faire."
     },
     {
      "t": "p",
@@ -39652,7 +39540,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils virent l'homme assis. Ils virent la casserole, sur le feu. Ils virent le costume anthracite, la politesse de façade, le sourire. Ils reconnurent le directeur de Léthé."
+     "s": "Ils virent la lumière qu'ils n'avaient pas allumée. Ils virent l'homme assis. Ils virent la casserole, sur le feu. Ils virent le costume anthracite, la politesse de façade, le sourire. Ils reconnurent le directeur de Léthé."
     },
     {
      "t": "p",
@@ -39696,7 +39584,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Il est une heure du matin."
+     "s": "— Il est deux heures du matin."
     },
     {
      "t": "p",
@@ -39889,7 +39777,7 @@ window.BOOK = {
      "s": "Il baissa la tête. Il resta ainsi, un instant, immobile. Quand il la releva, ses yeux n'avaient plus la même couleur."
     }
    ],
-   "words": 1139,
+   "words": 1171,
    "tome": 3
   },
   {
@@ -39980,7 +39868,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je l'ai pris sans y penser. Dans le lavoir, au premier soir. Un nom qui est venu tout seul. Je me suis dit : *c'est le nom d'un homme que j'aurais pu être.* Je me suis dit : *c'est idiot.*"
+     "s": "— Je l'ai pris sans y penser. Sur le barrage, la deuxième nuit. Un nom qui est venu tout seul. Je me suis dit : *c'est le nom d'un homme que j'aurais pu être.* Je me suis dit : *c'est idiot.*"
     },
     {
      "t": "p",
@@ -40213,7 +40101,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Il existe un autre tour, dit Kerr. Celui que j'ai vu quarante-six fois. Là-bas, vous ne franchissez rien en octobre. Vous attendez. Vous vous cherchez à la loyale. Et c'est elle, Sophia, qui finit par vous l'offrir : un mois plus tard, par écrit, en sachant. Elle lit qu'elle aura une fille, qui s'appellera Anne. Elle écrit oui. Elle offre une nuit, une seule, la dernière, à deux personnes qu'elle a appris à connaître dans son propre corps. C'est un consentement. Le seul de toute cette histoire."
+     "s": "— Il existe un autre tour, dit Kerr. Celui que les carnets m'ont raconté quarante-six fois. Là-bas, vous ne franchissez rien en octobre. Vous attendez. Vous vous cherchez à la loyale. Et c'est elle, Sophia, qui finit par vous l'offrir : un mois plus tard, par écrit, en sachant. Elle lit qu'elle aura une fille, qui s'appellera Anne. Elle écrit oui. Elle offre une nuit, une seule, la dernière, à deux personnes qu'elle a appris à connaître dans son propre corps. C'est un consentement. Le seul de toute cette histoire."
     },
     {
      "t": "p",
@@ -40328,7 +40216,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il tut le lac, la pierre, le mot laissé sur la berge. Il tut la maladie de Sacha, les pilules, l'éclat. Il ne leur dit pas que le garçon dont il parlait avait quinze ans quand il s'était noyé, et que son père, celui qui parlait, l'avait laissé faire."
+     "s": "Il tut le lac, le mot laissé sur une table de cuisine. Il tut la maladie de Sacha, les pilules, l'éclat. Il ne leur dit pas que le garçon dont il parlait avait quinze ans quand on l'avait mis en terre, et que son père, celui qui parlait, lui avait posé l'éclat sur le front."
     },
     {
      "t": "p",
@@ -40399,7 +40287,7 @@ window.BOOK = {
      "s": "— Et si nous ne faisions rien ?"
     }
    ],
-   "words": 1164,
+   "words": 1172,
    "tome": 3
   },
   {
@@ -40865,7 +40753,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ouvrit les yeux. Elle regarda le plafond, un plafond blanc, une fissure, une lampe de chevet. Elle sentit, à côté d'elle, un corps chaud, un souffle. Elle tourna la tête. Un homme dormait, le visage enfoui dans l'oreiller, une main posée sur le drap. Elle ne le connaissait pas. Elle le connaissait trop."
+     "s": "Elle ouvrit les yeux. Elle regarda le plafond, des poutres qui n'étaient pas celles de sa chambre, une lampe de chevet. Elle sentit, à côté d'elle, un corps chaud, un souffle, une main d'homme, large, posée sur sa hanche gauche. Elle tourna la tête. Il dormait encore, un bras sous la nuque, avec ce léger sifflement qu'il avait en dormant. Elle le connaissait. Elle ne savait plus comment elle était arrivée là."
     },
     {
      "t": "p",
@@ -40881,22 +40769,26 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle posa la tête sur l'oreiller. Elle regarda le plafond. Elle dit, tout haut, dans la chambre grise, très doucement :"
+     "s": "Il ouvrit les yeux au même instant, avec la même stupeur. Ils se regardèrent une seconde, comme deux inconnus dans un train."
     },
     {
      "t": "p",
-     "s": "— Qu'est-ce qu'on a fait ?"
+     "s": "— Sophia, dit-il."
     },
     {
      "t": "p",
-     "s": "Personne ne répondit."
+     "s": "— Je ne…"
+    },
+    {
+     "t": "p",
+     "s": "— Moi non plus."
     },
     {
      "t": "p",
      "s": "Au rez-de-chaussée, dans la cuisine, les lentilles refroidissaient, trop salées, dans la casserole oubliée."
     }
    ],
-   "words": 923,
+   "words": 943,
    "tome": 3
   },
   {
