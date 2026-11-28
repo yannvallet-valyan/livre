@@ -28,7 +28,7 @@ Il se rappelait ses mains. Elles avaient tremblé en rendant le badge.
 
 *Elle ne saura jamais.* *C'est ce que les carnets appellent un coût.* Il serra l'aiguille.
 
-Puis il pensa à une femme qui comptait, quelque part, dans le corps de cette même Sophia, jusqu'à soixante, au pied d'un mur ; et à un homme qui frappait de l'autre côté. Il pensa à deux Iris qui, dans quelques heures, se rencontreraient sans se connaître. Il pensa : *deux femmes qui vont m'attendre sans le savoir.*
+Puis il pensa à une femme qui comptait, quelque part, dans le corps de cette même Sophia, jusqu'à soixante, au pied d'un mur ; et à un homme qui frappait de l'autre côté. Deux Iris, dans quelques heures, se rencontreraient sans se connaître. *Deux femmes qui vont m'attendre sans le savoir.*
 
 Il pensa à Sacha.
 

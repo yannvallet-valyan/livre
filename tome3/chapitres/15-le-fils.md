@@ -58,7 +58,7 @@ C'était un petit cachet blanc, de la taille d'une lentille. Il l'avait fait fab
 
 — Alors pourquoi ?
 
-Kerr ne répondit pas. Il resta debout, les mains à plat sur la table. Il pensa à la phrase qu'il avait écrite, un jour, dans le manuel : *On n'habite l'ancêtre que lorsqu'il dort.* Il pensa à l'enfant. Il pensa à la façon dont il lui avait appris à dire merci.
+Kerr ne répondit pas. Il resta debout, les mains à plat sur la table. Il pensa à la phrase qu'il avait écrite, un jour, dans le manuel : *On n'habite l'ancêtre que lorsqu'il dort.* L'enfant. La façon dont il lui avait appris à dire merci.
 
 — Tu me fais confiance ? dit-il.
 

@@ -62,7 +62,7 @@ Il marcha jusqu'au lac.
 
 Il y arriva vers quatre heures. La lune, à son dernier quartier, était haute au-dessus de la crête. Il faisait un froid sec, immobile. L'eau, devant lui, était noire, lisse, d'une immobilité d'huile. Il y avait, à gauche, le ponton de bois, où un enfant de cinq ans, dans un maillot rayé, avait tendu un jour un caillou blanc à un photographe. Il y avait, à droite, la crête, les sapins, le ciel à peine plus clair que la nuit. Il y avait, au loin, très haut, le barrage, qui dressait sa paume.
 
-Il s'assit sur le muret. Il regarda l'eau pendant très longtemps.
+Il s'assit sur le muret. Il regarda l'eau.
 
 Il pensait à un autre lac. Il pensait à une plage, à Annecy, en août 2022. Il pensait à un petit corps, sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Il pensait à cet homme, à cet autre homme, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. Il pensait : *je lui dois trois minutes.*
 

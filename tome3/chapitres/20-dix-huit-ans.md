@@ -126,7 +126,7 @@ Elle rit. Elle reprit un verre. Il reprit le torchon. Ils finirent de laver, dan
 
 — Bon anniversaire, Théo.
 
-Il resta debout dans la grande pièce, devant l'évier, longtemps, les mains dans l'eau.
+Il resta devant l'évier, les mains dans l'eau, jusqu'à ce qu'elle refroidisse.
 
 Il comprit qu'il venait de recevoir ce qu'il avait redouté le plus : qu'on lui accorde ce qu'il n'avait pas mérité.
 

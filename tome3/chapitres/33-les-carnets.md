@@ -50,7 +50,7 @@ Et dessous, d'une autre main, ronde, un peu inclinée vers la droite, au crayon,
 
 *Moi.*
 
-Il resta immobile jusqu'au matin. Il ne pleura pas. Il n'eut pas mal, d'abord. Il eut froid. Il pensa à un tournevis, à une vis gardée dans une poche, à un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Il pensa au mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi.
+Le matin le trouva à la même place. Il ne pleura pas. Il n'eut pas mal, d'abord. Il eut froid. Il pensa à un tournevis, à une vis gardée dans une poche, à un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Il pensa au mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi.
 
 *Je savais,* pensa-t-il. *Je ne voulais pas le savoir.*
 

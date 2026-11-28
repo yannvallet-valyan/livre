@@ -114,7 +114,7 @@ Il n'y eut pas de réponse. Bastien rouvrit les yeux. L'enfant le regardait, un 
 
 — À qui ?
 
-Bastien le regarda longtemps. Il vit le front, les sourcils, la petite bouche obstinée. Il vit, dans ce visage, quelqu'un qu'il ne connaissait pas, qui n'était ni lui ni l'autre Théo, et qui lui appartenait pourtant, à sa manière, comme on appartient à un endroit qu'on n'a jamais habité.
+Bastien le regarda. Il vit le front, les sourcils, la petite bouche obstinée. Il vit, dans ce visage, quelqu'un qu'il ne connaissait pas, qui n'était ni lui ni l'autre Théo, et qui lui appartenait pourtant, à sa manière, comme on appartient à un endroit qu'on n'a jamais habité.
 
 — À quelqu'un qui s'occupe de toi, dit-il. Quand je ne suis pas là.
 
@@ -164,9 +164,9 @@ Il plia la serviette. Il ramassa les papiers de biscuits. Il prit l'enfant par l
 
 Kerr ne répondit pas. Il ouvrit la portière, attacha l'enfant dans son siège, vérifia la sangle deux fois. Il s'assit au volant. Il ne démarra pas tout de suite.
 
-Il pensa qu'il avait volé à cet homme vingt ans, et qu'il lui rendait une heure, et qu'il appelait cela une bonté.
+Il avait volé à cet homme vingt ans, il lui rendait une heure, et il appelait cela une bonté.
 
-Il pensa qu'il recommencerait l'année suivante.
+Il recommencerait l'année suivante.
 
 Il démarra.
 

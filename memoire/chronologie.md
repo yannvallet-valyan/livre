@@ -1,5 +1,7 @@
 # Chronologie (toutes lignes)
 
+> Pour 1958, le tour brisé (2026-2066) et le refuge (2130-2229), avec les âges et les scènes racontées dans deux tomes : → `chronologie-trilogie.md` (fait foi pour les tomes 2 et 3).
+
 Jours de semaine vérifiés contre le calendrier réel. Lune 2026 : nuit 4-5 oct. dernier quartier (se lève vers minuit) ; 8-9 nov. sans lune ; 13-14 nov. fin croissant couché tôt. Vacances de la Toussaint 2026 : sam. 17 oct. → lun. 2 nov.
 
 ## Avant 2026

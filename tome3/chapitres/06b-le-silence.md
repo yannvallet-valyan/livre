@@ -40,7 +40,7 @@ C'étaient des listes. Des noms, des dates, des lieux. Des tours, numérotés. *
 
 *Elle a dit : « Je ne suis pas un chiffre. » Je l'ai écrit. Je n'ai pas su où le mettre. Il n'y a pas de rubrique pour ça.*
 
-Elle se tint debout, la feuille à la main, très longtemps. Elle se demanda ce qu'elle ressentait. Elle chercha la colère, qui était là, solide, fidèle. Elle chercha autre chose, derrière. Elle trouva une espèce de gêne, d'étonnement, de pitié. Elle dit à voix haute :
+Elle se tint debout, la feuille à la main. Elle se demanda ce qu'elle ressentait. Elle chercha la colère, qui était là, solide, fidèle. Elle chercha autre chose, derrière. Elle trouva une espèce de gêne, d'étonnement, de pitié. Elle dit à voix haute :
 
 — Il ne sait pas faire autrement.
 

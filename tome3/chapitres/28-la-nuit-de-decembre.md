@@ -30,13 +30,11 @@ Il avait su que ce serait ainsi. Il avait lu la scène cent fois. Il ne l'avait 
 
 Un silence.
 
-— Tu ne m'entends pas, mais ça n'a pas d'importance. Je te parle à toi. Pas au corps. À toi. Tu es quelque part, là-dedans, tout au fond. Écoute-moi.
+Il lui dit le reste à voix basse : qu'il parlait à lui, pas au corps ; que ce serait très doux ; que le corps resterait ici, et qu'on dirait qu'il était parti devant ; qu'il serait dans la roche, dans l'eau, dans la nuit, et qu'il ne serait pas seul. C'étaient les phrases du carnet. Il les avait apprises pour ne pas avoir à les chercher ce soir-là. Il découvrit qu'on peut réciter en pleurant sans que la voix change.
 
 Il serra la main plus fort.
 
-— J'ai quelque chose pour toi. Tu ne le sentiras pas. Ce sera très doux. C'est un éclat de ce qui t'a pris. Il va te porter ailleurs. Ton corps restera ici, vide, et ils diront que tu es parti devant. Toi, tu seras dans la roche, dans l'eau, dans la nuit. Tu ne seras pas seul.
-
-Il sortit de sa poche un petit éclat rouge, de la taille d'un grain de blé, tiède, légèrement luisant. Il le tint entre le pouce et le majeur, très haut, comme on tient un crayon. Il le regarda un instant. Il pensa à un autre éclat, posé sur un front, dans une autre chambre, un jour qu'il n'avait pas vécu. Il pensa qu'il avait huit ans, ce soir-là, et qu'il dormait. *Je suis en train de faire ce qu'on m'a fait.*
+Il sortit de sa poche un petit éclat rouge, de la taille d'un grain de blé, tiède, légèrement luisant. Il le tint entre le pouce et le majeur, très haut, comme un crayon. Un autre éclat, sur un autre front, dans une autre chambre, une nuit qu'il n'avait pas vue : il avait huit ans, ce soir-là, et il dormait. *Je suis en train de faire ce qu'on m'a fait.*
 
 *Non*, se dit-il. *Moi, je sais pourquoi.*
 
@@ -44,7 +42,7 @@ Il ne le crut pas.
 
 ---
 
-— Maintenant, tu vas compter, dit-il. Pas avec ta bouche. Dans ta tête. Jusqu'à cinquante-neuf. Tu t'arrêteras là. C'est la porte qui dira le reste.
+Il lui dit de compter, dans sa tête, pas avec la bouche, jusqu'à cinquante-neuf, et de s'arrêter là. La porte dirait le reste.
 
 Il se pencha. Il posa l'éclat sur le front de l'enfant. Il dit, si bas qu'il crut ne pas l'avoir dit :
 

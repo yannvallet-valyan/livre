@@ -134,7 +134,7 @@ Il prit le crayon. Il écrivit, sous la phrase ancienne :
 
 *Le corps. C'est le corps. Je n'étais pas là, mais c'est le corps. Je suis le père.*
 
-Il resta longtemps à regarder ce qu'il venait d'écrire. Il ne se sentit pas heureux. Il se sentit comme un homme qui a trouvé la clé d'une porte et qui n'ose pas l'ouvrir, parce qu'il entend, derrière, quelqu'un respirer.
+Il relut ce qu'il venait d'écrire, sans pouvoir le quitter des yeux. Il ne se sentit pas heureux. Il se sentit comme un homme qui a trouvé la clé d'une porte et qui n'ose pas l'ouvrir, parce qu'il entend, derrière, quelqu'un respirer.
 
 Il ne l'ouvrit pas.
 

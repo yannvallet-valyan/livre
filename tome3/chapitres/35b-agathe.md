@@ -114,7 +114,7 @@ Il ne bougea plus. Il écouta le silence. Il comprit, au bout d'un moment, que l
 
 Il pleura.
 
-Il pleura longtemps, à côté d'elle, la tête sur la couverture, sans bruit. Il pleura comme il n'avait pas pleuré depuis le départ d'Iris. Il pleura pour une vieille femme qui n'avait jamais dit « mon fils », et qui avait dit, à sa manière, tout ce qu'on peut dire.
+Il pleura, à côté d'elle, la tête sur la couverture, sans bruit. Il pleura comme il n'avait pas pleuré depuis le départ d'Iris. Il pleura pour une vieille femme qui n'avait jamais dit « mon fils », et qui avait dit, à sa manière, tout ce qu'on peut dire.
 
 ---
 

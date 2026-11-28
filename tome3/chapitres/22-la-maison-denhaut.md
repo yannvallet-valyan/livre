@@ -66,7 +66,7 @@ Il ne répondit pas.
 
 Il y eut, un soir de juillet 2049, une nuit blanche.
 
-Il se réveilla à trois heures, brusquement, sans savoir pourquoi. Il resta immobile dans le lit, les yeux ouverts. Il entendit un bruit : un petit bruit mouillé, étouffé, venu de la salle de bains. Il se leva. Il alla jusqu'à la porte. Il la poussa.
+Il se réveilla à trois heures, brusquement, sans savoir pourquoi. Il ne bougea pas, les yeux ouverts dans le noir. Il entendit un bruit : un petit bruit mouillé, étouffé, venu de la salle de bains. Il se leva. Il alla jusqu'à la porte. Il la poussa.
 
 Elle était assise sur le rebord de la baignoire, en chemise de nuit, une main à plat sur le ventre, l'autre serrée dans un mouchoir. Elle pleurait sans bruit. Elle leva la tête. Elle avait les cheveux collés aux joues, le regard égaré. Elle dit :
 
@@ -100,7 +100,7 @@ Elle rit, un petit rire cassé.
 
 — Je sais.
 
-Elle posa sa tête sur son épaule. Il ne bougea plus. Il sentit son souffle contre son cou. Il pensa à une phrase, dans un carnet de K. : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.* Il pensa que l'homme qui avait écrit cela l'avait écrit pour lui. Il pensa que le futur était déjà un souvenir, et qu'il en avait le droit d'être triste.
+Elle posa sa tête sur son épaule. Il ne bougea plus. Il sentit son souffle contre son cou. Il pensa à une phrase, dans un carnet de K. : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.* L'homme qui avait écrit cela l'avait écrit pour lui. Le futur était déjà un souvenir, et il avait le droit d'en être triste.
 
 — Je serai là, dit-il.
 

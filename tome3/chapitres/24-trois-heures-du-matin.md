@@ -70,7 +70,7 @@ Il la regarda. Il vit, dans ses yeux gris, d'un gris de glaise, une attention fi
 
 Il n'avait pas préparé la phrase. Elle lui sortit de la bouche comme un oiseau qu'on ne sait pas qu'on tient.
 
-Elle ne bougea pas. Elle regarda l'enfant. Elle regarda le plafond, les poutres noires, la fumée du poêle. Elle ne dit rien pendant très longtemps.
+Elle ne bougea pas. Elle regarda l'enfant. Elle regarda le plafond, les poutres noires, la fumée du poêle. Elle ne dit rien.
 
 — Pas aujourd'hui ? dit-elle enfin.
 
@@ -100,7 +100,7 @@ Il écrivit, au matin, dans le cahier noir :
 
 *Sacha, né le 3 février 2050, 3 h 02. Mère : Iris. Père : moi.*
 
-Il ne rayait rien. Il regarda longuement les mots. Il pensa à un enfant de quatre ans qui avait dit, un soir de mai, dans un dortoir, à quelqu'un qui n'était pas là : *Mon crayon est tout petit, maintenant.* Il pensa que les mots d'un livre pouvaient être faux et vrais à la fois.
+Il ne rayait rien. Il regarda longuement les mots. Il pensa à un enfant de quatre ans qui avait dit, un soir de mai, dans un dortoir, à quelqu'un qui n'était pas là : *Mon crayon est tout petit, maintenant.* Les mots d'un livre pouvaient être faux et vrais à la fois.
 
 Il écrivit, en dessous :
 

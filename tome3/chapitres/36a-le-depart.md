@@ -128,7 +128,7 @@ Il s'arrêta. Il ne dit pas soixante.
 
 La braise s'ouvrit.
 
-Walther, resté seul dans la petite salle voûtée, regarda la lumière rouge se refermer, comme une paupière. Il resta debout longtemps, la lampe à la main. Il ne pleura pas. Il avait déjà trop pleuré, dans sa vie, pour avoir encore de larmes. Il dit, tout haut, à la pièce vide, d'une voix très douce :
+Walther, resté seul dans la petite salle voûtée, regarda la lumière rouge se refermer, comme une paupière. La lampe à la main, il ne bougea pas. Il ne pleura pas. Il avait déjà trop pleuré, dans sa vie, pour avoir encore de larmes. Il dit, tout haut, à la pièce vide, d'une voix très douce :
 
 — Mon fils.
 

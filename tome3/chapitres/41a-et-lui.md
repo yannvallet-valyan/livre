@@ -14,7 +14,7 @@ Elle était là, sous un if : une pierre grise, simple, sans ornement, de la hau
 
 *Et la maison.*
 
-Il resta debout devant, très longtemps.
+Il resta debout devant.
 
 ---
 
@@ -28,7 +28,7 @@ Il savait cela. Il en avait pleuré.
 
 Il ne savait pas pourquoi cette tombe, plus qu'une autre, lui faisait si mal.
 
-Il s'accroupit. Il posa la main à plat sur la pierre, froide, humide, rugueuse. Il pensa : *elle l'a attendu quarante ans.* *Elle l'a attendu dans un homme qui n'était pas lui.* Il pensa que la famille de Rose avait, dans son sang, une phrase, comme tout le monde, que personne ne disait jamais : *il y a toujours quelqu'un qui reste.*
+Il s'accroupit. Il posa la main à plat sur la pierre, froide, humide, rugueuse. *Elle l'a attendu quarante ans,* pensa-t-il. *Dans un homme qui n'était pas lui.* La famille de Rose avait, dans son sang, une phrase, comme tout le monde, que personne ne disait jamais : *il y a toujours quelqu'un qui reste.*
 
 Il sortit la craie de sa poche.
 
@@ -36,7 +36,7 @@ Il sortit la craie de sa poche.
 
 Il tint la craie entre le pouce et le majeur.
 
-Il avait hésité longtemps, sur le chemin. Il avait pensé à ne rien faire. Il avait pensé à écrire un nom, une date, un mot. Il avait pensé à *Merci.* Il avait pensé à *Pardon.* Il avait pensé à tout ce qu'on dit aux morts quand on les a aimés trop tard. Aucun mot ne lui avait paru juste.
+Il avait hésité longtemps, sur le chemin. Il avait pensé à ne rien faire. À écrire un nom, une date, un mot. *Merci.* *Pardon.* Tout ce qu'on dit aux morts quand on les a aimés trop tard. Aucun mot ne lui avait paru juste.
 
 Il pensa, en regardant la pierre : *elle a dit « la maison ». Elle n'a pas dit « lui ».*
 
@@ -70,7 +70,7 @@ Il s'était levé. Il avait marché. Il s'était arrêté, par pudeur, quand il 
 
 Il resta immobile jusqu'à ce que l'inconnu eût disparu. Alors il sortit de l'ombre.
 
-Il s'approcha de la pierre. Il lut. Il resta longtemps silencieux. Il passa le pouce sur les lettres : elles s'effacèrent, à peine, laissant une traînée blanche sur son doigt.
+Il s'approcha de la pierre. Il lut. Il ne dit rien d'abord. Il passa le pouce sur les lettres : elles s'effacèrent, à peine, laissant une traînée blanche sur son doigt.
 
 Il dit, à mi-voix :
 

@@ -8,7 +8,7 @@ Ce fut un soir de décembre 2163 qu'Iris du présent décida de partir.
 
 Elle ne le décida pas ainsi qu'on décide d'un voyage. Elle le comprit, un peu à la façon dont on comprend qu'on a mal : par la répétition d'un détail. Elle était assise dans la salle des archives, devant un registre, une lampe, une tasse de lentilles refroidie. Elle lisait, sans le lire, une liste de noms. Elle tourna la page. Elle tomba sur une ligne. *Mathis Delorme, 9 ans, hôte probable de la voyageuse I.*
 
-Elle la regarda longtemps.
+Elle la regarda.
 
 Elle l'avait déjà lue. Elle l'avait lue vingt fois, dans les carnets de Sacha, dans les listes d'Oriane, dans la marge d'une carte. Elle n'avait jamais osé la regarder en face. Elle savait ce que cela voulait dire. Elle savait depuis ses vingt ans qu'on lui proposerait, un jour, de remonter par le sang jusqu'à un garçon de neuf ans, dans un village de montagne, à la veille d'un grand événement. Elle savait qu'elle y trouverait sa mère.
 
@@ -132,7 +132,7 @@ Elle se dégagea. Elle le regarda en face. Elle avait les yeux pleins de larmes,
 
 — Jamais, dit Walther. Tant que vous ne me l'aurez pas permis.
 
-Elle hocha la tête. Elle l'embrassa, sur la bouche, longtemps, ainsi qu'on embrasse quelqu'un qu'on ne reverra pas. Puis elle recula. Elle ramassa le chiffon, par terre, machinalement, et le posa sur la vanne.
+Elle hocha la tête. Elle l'embrassa sur la bouche, comme on embrasse quelqu'un qu'on ne reverra pas. Puis elle recula. Elle ramassa le chiffon, par terre, machinalement, et le posa sur la vanne.
 
 — Il y a une fuite, dit-elle.
 

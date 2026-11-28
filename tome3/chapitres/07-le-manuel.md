@@ -24,7 +24,7 @@ Il l'écrivit lentement, sans hésiter. C'était vrai. C'était la seule chose d
 
 Puis il arriva à la règle.
 
-Il s'arrêta. Il resta longtemps le stylo en l'air, devant la baie noire où se reflétait son visage, le visage d'un homme de trente-cinq ans qui n'était pas lui. Il pensa à Bastien, au fond. Il pensa à toutes les nuits, au fond de tous les corps, où des gens attendaient qu'on leur rende leurs mains.
+Il s'arrêta. Le stylo resta en l'air, devant la baie noire où se reflétait son visage, le visage d'un homme de trente-cinq ans qui n'était pas lui. Bastien, au fond. Et toutes les nuits, au fond de tous les corps, où des gens attendaient qu'on leur rende leurs mains.
 
 Il écrivit : *On n'habite l'ancêtre que lorsqu'il dort.*
 
@@ -34,7 +34,7 @@ Il l'écrivit comme une loi. Il l'écrivit avec la tranquillité d'un homme qui 
 
 *Ils ne feront pas ce que je fais,* répéta-t-il à voix haute, dans la pièce vide.
 
-Il se rendit compte, alors, de ce qu'il venait de dire. Il comprit qu'il venait d'écrire une loi pour tout le monde, sauf pour lui. Il saisit qu'il avait inventé, en une phrase, le premier mensonge de sa vie d'adulte, et que ce mensonge le protégeait. Il ne se sentit pas coupable. Il se sentit seulement très seul.
+Alors il entendit ce qu'il venait de dire : une loi pour tout le monde, sauf pour lui. Le premier mensonge de sa vie d'adulte tenait en une phrase, et c'était lui qu'il protégeait. Il ne se sentit pas coupable. Il se sentit seulement très seul.
 
 ---
 
@@ -42,19 +42,19 @@ Il écrivit la dernière ligne vers cinq heures, quand la baie commençait à p�
 
 Il la savait déjà. Il l'avait lue, enfant, au bas d'un manuel. Il l'avait copiée, à six ans, de la main d'Agathe, sur une ardoise, sans comprendre. Il la connaissait ainsi qu'on connaît une berceuse. Il hésita pourtant, une seconde, le stylo contre le papier, avec le sentiment étrange d'avoir déjà vécu ce moment. Il se dit qu'il pouvait écrire autre chose. Il se dit qu'il pouvait ne rien écrire.
 
-Il pensa à son père. Il pensa à sa mère. Il pensa à ceux qui, dans le refuge, un siècle plus tard, ouvriraient ces pages, les apprendraient par cœur, partiraient. Il pensa à une femme qui le regarderait, un matin, dans une pièce où l'on compte, avec des yeux qu'il ne connaissait pas encore.
+Son père. Sa mère. Ceux qui, dans le refuge, un siècle plus tard, ouvriraient ces pages, les apprendraient par cœur, partiraient. Une femme qui le regarderait, un matin, dans une pièce où l'on compte, avec des yeux qu'il ne connaissait pas encore.
 
 Il écrivit :
 
 *Que la boucle tourne.*
 
-Il reposa le stylo. Il ne bougea plus. Il comprit que s'il n'avait pas écrit cette phrase, il n'aurait pas existé. Il se rendit compte que s'il l'avait écrite parce qu'il l'avait lue, c'était parce que quelqu'un l'avait écrite avant lui, et que ce quelqu'un, c'était lui. Il ne sentit pas la vertigineuse sensation qu'on attendrait. Il sentit une fatigue très ancienne, très douce, celle d'un enfant qu'on couche.
+Il reposa le stylo. S'il n'avait pas écrit cette phrase, il n'aurait pas existé. Il l'avait écrite parce qu'il l'avait lue ; il l'avait lue parce qu'il l'avait écrite. Le vertige ne vint pas. Vint une fatigue très ancienne, très douce, celle d'un enfant qu'on couche.
 
 Il glissa les feuillets dans une enveloppe. Il y inscrivit, d'une écriture fine : *Ce qui efface.* Il la déposa dans le tiroir du bureau, sous une plaquette Léthé, entre un agenda et une photographie retournée.
 
 Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière.
 
-Il savait aussi qu'il ne devait pas y penser. Il y pensa quand même, longtemps, en regardant le lac se lever dans le jour.
+Il ne devait pas y penser. Il y pensa jusqu'à ce que le lac sorte de la nuit.
 
 Dans sa tête, très bas, quelqu'un murmura : *Pardon.*
 

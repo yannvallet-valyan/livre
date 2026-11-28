@@ -68,7 +68,7 @@ Sacha s'arrêta. Il resta debout, sur le seuil, dans la lumière rase du soir. I
 
 Sacha ne comprit pas. Il ne chercha pas à comprendre. Il s'approcha. Il s'agenouilla à côté de la chaise. Il posa la tête sur les genoux de son père, comme il le faisait enfant. Il sentit la main de Théo se poser sur ses cheveux, hésitante, puis plus ferme.
 
-Ils restèrent ainsi très longtemps.
+Ils ne bougèrent plus.
 
 — J'ai peur, dit Sacha.
 
@@ -98,7 +98,7 @@ La main s'arrêta sur ses cheveux. Il y eut un silence, d'une espèce particuli�
 
 Il pleurait. Sacha le sentit, aux secousses de la main. Il resta immobile, la joue contre la laine du pantalon. Il ferma les yeux. Il compta : un, deux, trois. Il compta jusqu'à cinquante-neuf. Quand il arriva au bout, il s'arrêta.
 
-Dans le calme de ses pensées, il y avait, à présent, quelque chose qui manquait. Il le sentit comme on sent une dent qui s'en va. Il comprit qu'il venait de perdre, pour toujours, une voix. Il comprit aussi qu'il n'était plus seul.
+Dans le calme de ses pensées, il y avait, à présent, quelque chose qui manquait. Il le sentit comme on sent une dent qui s'en va. Il venait de perdre, pour toujours, une voix. Et pourtant il n'était plus seul.
 
 Il ne le dit pas.
 

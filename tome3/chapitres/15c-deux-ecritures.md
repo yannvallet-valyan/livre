@@ -20,15 +20,13 @@ La seconde était plus ronde. Elle ressemblait, de loin, à la première, mais e
 
 *Tu n'es pas obligé.*
 
-Kerr se figea.
-
-Il resta longtemps immobile, la main sur le papier, avec cette sensation d'un vertige très lent, comme celui qu'on éprouve au bord d'un puits. Il n'avait jamais vu cela. Depuis le premier tour, celui où ils s'étaient écrit pendant vingt ans, il n'avait jamais, une seule fois, trouvé de réponse dans la marge. Il avait continué d'écrire, tour après tour, par habitude, ainsi qu'on laisse une lampe allumée dans une chambre vide : sans attendre que quelqu'un l'éteigne.
+Kerr se figea, la main sur le papier. Un vertige très lent, de bord de puits. Il n'avait jamais vu cela. Depuis le premier tour, celui où ils s'étaient écrit pendant vingt ans, il n'avait jamais, une seule fois, trouvé de réponse dans la marge. Il avait continué d'écrire, tour après tour, par habitude, ainsi qu'on laisse une lampe allumée dans une chambre vide : sans attendre que quelqu'un l'éteigne.
 
 Il tourna la page, lentement. Rien. Il revint. Les deux lignes y étaient toujours.
 
 *Tu n'es pas obligé.*
 
-Il prit le crayon. Il le tint, entre le pouce et le majeur. Il hésita très longtemps. Il écrivit :
+Il prit le crayon. Il le tint, entre le pouce et le majeur. Il hésita. Il écrivit :
 
 *Pardon.*
 
@@ -86,7 +84,7 @@ Kerr regarda la question. Il sourit.
 
 *Non,* écrivit Sacha. *C'est mieux.*
 
-Kerr éteignit la lampe. Il resta dans l'obscurité, la tête sur la table, le cahier sous la joue. Il sentit le papier contre sa peau, tiède, léger, vivant. Il pensa à un petit garçon qui dessinait une maison, à un jeune homme penché sur un cahier, à un vieillard qui comptait dans le noir. Il pensa que tous ces gens étaient lui. Il pensa qu'aucun n'était seul.
+Kerr éteignit la lampe. Il resta dans l'obscurité, la tête sur la table, le cahier sous la joue. Il sentit le papier contre sa peau, tiède, léger, vivant. Un petit garçon qui dessinait une maison, un jeune homme penché sur un cahier, un vieillard qui comptait dans le noir : tous ces gens étaient lui, et aucun n'était seul.
 
 Il s'endormit comme un enfant.
 

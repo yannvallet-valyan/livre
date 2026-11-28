@@ -20,7 +20,7 @@ Elle ne dit rien. Elle attendit.
 
 — Je ne sais pas si c'était de l'amour. C'était le besoin d'être jugé par quelqu'un qui n'aurait pas peur de moi.
 
-Elle le regarda, longtemps. Elle comprit qu'il venait de lui dire la chose la plus intime qu'il possédait. Elle sentit, au fond d'elle, quelque chose d'inconnu se mettre à travailler : une envie de protéger, non pas d'aimer, mais de ne pas décevoir.
+Elle le regarda. Elle comprit qu'il venait de lui dire la chose la plus intime qu'il possédait. Elle sentit, au fond d'elle, quelque chose d'inconnu se mettre à travailler : une envie de protéger, non pas d'aimer, mais de ne pas décevoir.
 
 — Qu'est-ce qu'elle est devenue ? dit-elle.
 
@@ -34,7 +34,7 @@ Elle ne savait pas pourquoi elle l'affirmait. Elle l'affirma avec une telle cert
 
 — Je ne sais pas comment. Mais oui.
 
-Il resta un moment silencieux. Il dit, doucement :
+Il se tut. Il dit, doucement :
 
 — Merci.
 
@@ -82,7 +82,7 @@ Il ne lui en parla jamais. Elle le devina. Elle posa, un soir, sa tête contre s
 
 Ils eurent vingt-deux mois.
 
-Elle ne les raconta à personne, ensuite, pas même à l'enfant qui en naîtrait. Elle les garda à la façon dont on garde un objet qu'on a trop aimé pour l'exposer : dans un tiroir, sans y toucher, en sachant qu'il est là. Ils furent simples. Ils se retrouvaient à huit heures, à midi, à six heures, dans les endroits où personne ne venait : la salle des pompes, le dépôt des lampes, l'ancienne galerie nord. Ils parlaient. Ils riaient parfois, bêtement, d'un détail. Ils se tenaient la main, longtemps, sans rien dire. Elle avait vingt-quatre ans. Il en avait trente et un, dans le corps d'un garçon de vingt-quatre qui n'avait jamais vécu. Ils ne savaient pas ce qu'ils faisaient. Ils le firent.
+Elle ne les raconta à personne, ensuite, pas même à l'enfant qui en naîtrait. Elle les garda à la façon dont on garde un objet qu'on a trop aimé pour l'exposer : dans un tiroir, sans y toucher, en sachant qu'il est là. Ils furent simples. Ils se retrouvaient à huit heures, à midi, à six heures, dans les endroits où personne ne venait : la salle des pompes, le dépôt des lampes, l'ancienne galerie nord. Ils parlaient. Ils riaient parfois, bêtement, d'un détail. Ils se tenaient la main, sans rien dire. Elle avait vingt-quatre ans. Il en avait trente et un, dans le corps d'un garçon de vingt-quatre qui n'avait jamais vécu. Ils ne savaient pas ce qu'ils faisaient. Ils le firent.
 
 À la fin de l'été 2155, elle sut qu'elle attendait un enfant.
 
@@ -128,7 +128,7 @@ Il eut un petit rire, très étouffé, le premier qu'elle lui avait entendu. Il 
 
 — Je crois que nous faisons quelque chose de très vrai, dit-elle. Je ne sais pas si ce n'est pas la même chose.
 
-Ils restèrent longtemps debout, l'un contre l'autre, dans la salle des pompes, entre les manomètres. L'eau, dans les conduites, battait à petits coups, comme un pouls. Il lui dit, à l'oreille, d'une voix qui tremblait :
+Ils restèrent debout, l'un contre l'autre, dans la salle des pompes, entre les manomètres. L'eau, dans les conduites, battait à petits coups, comme un pouls. Il lui dit, à l'oreille, d'une voix qui tremblait :
 
 — Quelqu'un doit être là.
 
