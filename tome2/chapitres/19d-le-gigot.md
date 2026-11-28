@@ -1,4 +1,4 @@
-# Chapitre 42 — Le gigot
+# Chapitre 37 — Le gigot
 
 *(premier jet)*
 

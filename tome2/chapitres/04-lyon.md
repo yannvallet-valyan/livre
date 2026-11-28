@@ -1,4 +1,4 @@
-# Chapitre 8 — Lyon
+# Chapitre 7 — Lyon
 
 *(premier jet)*
 

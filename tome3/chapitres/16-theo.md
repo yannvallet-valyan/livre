@@ -1,4 +1,4 @@
-# Chapitre 26 — Théo
+# Chapitre 24 — Théo
 
 *(premier jet)*
 

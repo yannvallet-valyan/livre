@@ -1,4 +1,4 @@
-# Chapitre 24 — La lettre jamais postée
+# Interlude — La lettre jamais postée
 
 *(premier jet)*
 

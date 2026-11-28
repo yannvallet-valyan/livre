@@ -1,4 +1,4 @@
-# Chapitre 30 — La lettre
+# Chapitre 26 — La lettre
 
 *(premier jet)*
 

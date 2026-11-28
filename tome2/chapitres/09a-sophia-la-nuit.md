@@ -1,4 +1,4 @@
-# Chapitre 18 — Sophia, la nuit
+# Interlude — Sophia, la nuit
 
 *(premier jet)*
 

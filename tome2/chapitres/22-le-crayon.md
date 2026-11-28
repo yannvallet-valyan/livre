@@ -1,4 +1,4 @@
-# Chapitre 45 — Le crayon
+# Chapitre 40 — Le crayon
 
 *(premier jet)*
 

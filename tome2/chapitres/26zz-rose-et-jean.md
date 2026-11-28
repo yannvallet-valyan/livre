@@ -1,4 +1,4 @@
-# Chapitre 58 — Rose et Jean
+# Chapitre 52 — Rose et Jean
 
 *(premier jet)*
 

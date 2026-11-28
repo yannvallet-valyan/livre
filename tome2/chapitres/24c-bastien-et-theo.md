@@ -1,4 +1,4 @@
-# Chapitre 53 — Bastien et Théo
+# Interlude — Bastien et Théo
 
 *(premier jet)*
 

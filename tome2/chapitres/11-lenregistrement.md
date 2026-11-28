@@ -1,4 +1,4 @@
-# Chapitre 25 — L'enregistrement
+# Interlude — L'enregistrement
 
 *(premier jet)*
 

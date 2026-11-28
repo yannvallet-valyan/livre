@@ -1,4 +1,4 @@
-# Chapitre 3 — Ce qu'elle ne se rappelait pas
+# Interlude — Ce qu'elle ne se rappelait pas
 
 *(premier jet)*
 

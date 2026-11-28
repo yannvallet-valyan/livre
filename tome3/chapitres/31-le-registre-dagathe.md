@@ -1,4 +1,4 @@
-# Chapitre 44 — Le registre d'Agathe
+# Chapitre 40 — Le registre d'Agathe
 
 *(premier jet)*
 

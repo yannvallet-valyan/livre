@@ -1,4 +1,4 @@
-# Chapitre 35 — Le deuxième hiver
+# Chapitre 31 — Le deuxième hiver
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 50 — La salle des pompes
+# Chapitre 46 — La salle des pompes
 
 *(premier jet)*
 

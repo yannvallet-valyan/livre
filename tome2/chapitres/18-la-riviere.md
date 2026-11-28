@@ -1,4 +1,4 @@
-# Chapitre 37 — La rivière
+# Chapitre 33 — La rivière
 
 *(premier jet)*
 
