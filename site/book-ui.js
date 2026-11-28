@@ -44,6 +44,11 @@
       '<p class="lede"><em>En 2137, l\'humanité oublie. Élise Varenne part pour 2026, dans le corps de son arrière-arrière-grand-mère. Elle va découvrir que la Rouille n\'a pas d\'origine. Elle a seulement un cycle.</em></p>' +
       '<p class="meta">' + t1.filter((c) => c.n).length + " chapitres · ~" + total.toLocaleString("fr-FR") + " mots · ~" + pages(total) + ' pages · premier jet</p>';
     const info2 = (BOOK.tomes && BOOK.tomes[2]) || null;
+    h += '<div class="covers">' +
+      '<a href="la-rouille.epub" download="la-rouille.epub" title="Télécharger le tome 1 (EPUB)"><img src="cover-mini.jpg" width="360" height="540" alt="Couverture du tome 1 : La Rouille" loading="lazy"><span>Tome 1</span></a>' +
+      (t2.length ? '<a href="la-dame-du-lac.epub" download="la-dame-du-lac.epub" title="Télécharger le tome 2 (EPUB)"><img src="cover-tome2-mini.jpg" width="360" height="540" alt="Couverture du tome 2 : La Dame du lac" loading="lazy"><span>Tome 2</span></a>' : '') +
+      (t3.length ? '<a href="lhomme-du-jour.epub" download="lhomme-du-jour.epub" title="Télécharger le tome 3 (EPUB)"><img src="cover-tome3-mini.jpg" width="360" height="540" alt="Couverture du tome 3 : L\'Homme du jour" loading="lazy"><span>Tome 3</span></a>' : '') +
+      '</div>';
     h += '<div class="dl"><a href="la-rouille.epub" download="la-rouille.epub">Tome 1 : La Rouille <small>EPUB · Kindle, Kobo, Apple Livres</small></a>' +
       (t2.length ? '<a href="la-dame-du-lac.epub" download="la-dame-du-lac.epub">Tome 2 : La Dame du lac <small>EPUB · premier jet, mis à jour au fil de l\'écriture</small></a>' +
         '<p class="meta"><a href="#tome-2" data-goto="tome-2">Lire le tome 2 en ligne ↓</a></p>' : '') +
