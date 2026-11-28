@@ -100,12 +100,12 @@ Elle reprit :
 
 Elle plia la feuille. Elle la glissa dans une enveloppe. Elle écrivit, au dos, l'adresse du refuge, d'une main qui ne tremblait pas.
 
-Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il neigeait, au dehors, des flocons sans poids, qui fondaient sur les toits. Elle pensa à un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »
+Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il pleuvait, au dehors, une pluie fine de printemps, qui luisait sur les toits. Elle pensa à un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »
 
 Elle dit tout haut, dans la pièce vide :
 
 — Oui. Mais pas pour toujours.
 
-Elle se leva. Elle mit son manteau. Elle sortit, dans la neige, la lettre contre le cœur.
+Elle se leva. Elle mit son manteau. Elle sortit, sous la pluie, la lettre contre le cœur.
 
 Elle marcha jusqu'à la poste.

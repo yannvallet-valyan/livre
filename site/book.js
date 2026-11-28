@@ -15454,7 +15454,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle apprit les horaires : les équipes de nuit qui prenaient à dix heures, les gardes à minuit, les camions de ravitaillement à trois. Elle apprit les noms, qu'on criait d'un bout à l'autre des échafaudages : Orsini, le Piémontais de la pompe, qui chantait en travaillant, une chanson de montagne qu'elle avait presque reconnue ; Bastide, un grand roux qui jurait à chaque mot ; le petit Marcel, quinze ans, qu'on avait embauché pour porter les thermos et qui dormait, la nuit, sur un sac de ciment, la bouche ouverte. Elle apprit qu'on les payait à la semaine, trente-six francs de l'heure, et qu'on retenait sur la paie les outils perdus. Elle apprit qu'on mourait, parfois : un homme, en mai, écrasé par une benne, qu'on avait enterré dans le cimetière du Bas, au coin des étrangers. On n'en avait pas parlé."
+     "s": "Elle apprit les horaires : les équipes de nuit qui prenaient à dix heures, les gardes à minuit, les camions de ravitaillement à trois. Elle apprit les noms, qu'on criait d'un bout à l'autre des échafaudages : Orsini, le Piémontais de la pompe, qui chantait en travaillant, une chanson de montagne qu'elle avait presque reconnue ; Bastide, un grand roux qui jurait à chaque mot ; le petit Marcel, quinze ans, qu'on avait embauché pour porter les thermos et qui dormait, la nuit, sur un sac de ciment, la bouche ouverte. Elle apprit qu'on les payait à la semaine, cent quarante francs de l'heure, et qu'on retenait sur la paie les outils perdus. Elle apprit qu'on mourait, parfois : un homme, en mai, écrasé par une benne, qu'on avait enterré dans le cimetière du Bas, au coin des étrangers. On n'en avait pas parlé."
     },
     {
      "t": "p",
@@ -15520,7 +15520,7 @@ window.BOOK = {
      "s": "Elle résolut de ne rien faire de l'un ni de l'autre."
     }
    ],
-   "words": 1362,
+   "words": 1363,
    "tome": 2
   },
   {
@@ -18945,7 +18945,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Vallorce. 7 h 12. 412,06. Pluie.*"
+     "s": "*Vallorce. 7 h 12. 421,30. Pluie.*"
     },
     {
      "t": "p",
@@ -18975,7 +18975,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Iris y fut conviée le dimanche 5 mai 2046. Elle n'avait pas voulu venir. C'était Théo qui avait insisté, avec cette douceur obstinée qu'il mettait dans ses requêtes. « Mon père voudrait te connaître. » « Il ne veut rien. » « Il ne veut pas me voir seul. » Elle avait mis la robe grise de sa mère, qu'elle avait raccourcie, et des souliers trop neufs."
+     "s": "Iris y fut conviée le dimanche 6 mai 2046. Elle n'avait pas voulu venir. C'était Théo qui avait insisté, avec cette douceur obstinée qu'il mettait dans ses requêtes. « Mon père voudrait te connaître. » « Il ne veut rien. » « Il ne veut pas me voir seul. » Elle avait mis la robe grise de sa mère, qu'elle avait raccourcie, et des souliers trop neufs."
     },
     {
      "t": "p",
@@ -38139,7 +38139,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils n'en avaient jamais vu."
+     "s": "Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'aux corvées de jour, en rang, par la porte des citernes, et l'on rentrait avant que le soleil passe la crête."
     },
     {
      "t": "p",
@@ -38163,7 +38163,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Non."
+     "s": "— Pas comme ça."
     },
     {
      "t": "p",
@@ -38234,7 +38234,7 @@ window.BOOK = {
      "s": "Il tint dix ans. C'était déjà beaucoup."
     }
    ],
-   "words": 1279,
+   "words": 1311,
    "tome": 3
   },
   {
@@ -40420,7 +40420,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il neigeait, au dehors, des flocons sans poids, qui fondaient sur les toits. Elle pensa à un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »"
+     "s": "Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il pleuvait, au dehors, une pluie fine de printemps, qui luisait sur les toits. Elle pensa à un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »"
     },
     {
      "t": "p",
@@ -40432,14 +40432,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle se leva. Elle mit son manteau. Elle sortit, dans la neige, la lettre contre le cœur."
+     "s": "Elle se leva. Elle mit son manteau. Elle sortit, sous la pluie, la lettre contre le cœur."
     },
     {
      "t": "p",
      "s": "Elle marcha jusqu'à la poste."
     }
    ],
-   "words": 1262,
+   "words": 1263,
    "tome": 3
   },
   {
@@ -40454,11 +40454,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La lettre arriva au refuge le 19 mai 2180, dans un sac de courrier, entre un catalogue de graines et une facture d'électricité."
+     "s": "La lettre arriva au refuge le 19 mai 2180, dans le sac de toile que le porteur montait de la vallée une fois par semaine, entre un catalogue de graines et une circulaire de la préfecture."
     },
     {
      "t": "p",
-     "s": "Walther la prit des mains de la factrice, sans la regarder. Il la glissa dans la poche de sa veste, avec le reste. Il était à ce moment-là dans la cour, un tournevis dans l'autre main, occupé à réparer le loquet d'une porte. Il fit encore le loquet. Il vérifia qu'il tenait. Il rangea le tournevis dans sa trousse. Il ne se pressait pas."
+     "s": "Walther la prit des mains du porteur, sans la regarder. Il la glissa dans la poche de sa veste, avec le reste. Il était à ce moment-là dans la cour, un tournevis dans l'autre main, occupé à réparer le loquet d'une porte. Il fit encore le loquet. Il vérifia qu'il tenait. Il rangea le tournevis dans sa trousse. Il ne se pressait pas."
     },
     {
      "t": "p",
@@ -40666,7 +40666,7 @@ window.BOOK = {
      "s": "Il se dit que c'était la plus longue attente qu'un homme ait jamais faite. Il se dit qu'elle n'avait pas été vaine."
     }
    ],
-   "words": 1236,
+   "words": 1248,
    "tome": 3
   },
   {
@@ -41609,7 +41609,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. L'eau du lac n'existait plus : la vidange avait laissé une plaine de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*"
+     "s": "Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. L'eau du lac s'était retirée à deux cents mètres du mur : la vidange avait laissé, au pied du barrage, une bande de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*"
     },
     {
      "t": "p",
@@ -41687,7 +41687,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui. Elle regarda la plaine de boue. Elle ne bougea plus."
+     "s": "Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui. Elle regarda la boue, et plus loin l'eau noire. Elle ne bougea plus."
     },
     {
      "t": "p",
@@ -41743,10 +41743,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Au matin, le lac sans eau était gris, immobile, déserté. Il ne restait, au pied du barrage, qu'un dessin à la craie, que le soleil effaça."
+     "s": "Au matin, la grève était grise, immobile, désertée. Il ne restait, au pied du barrage, qu'un dessin à la craie, que le soleil effaça."
     }
    ],
-   "words": 974,
+   "words": 985,
    "tome": 3
   },
   {

@@ -92,7 +92,7 @@ Il y eut un été, plus tard, où ils allèrent ensemble au sommet de l'ancienne
 
 On n'y montait pas. Une échelle de fer, rongée par la rouille, grimpait le long d'un puits de pierre, sur quarante mètres, jusqu'à une trappe qui s'ouvrait dans le ciel. Ils y montèrent, un soir de juin, malgré l'interdiction, en se tenant l'un derrière l'autre. Ils sortirent sur une plate-forme de béton, battue par le vent, d'où l'on voyait, par-dessus la crête, un grand paysage de nuit : des montagnes noires, un ciel immense, une rivière d'étoiles.
 
-Ils n'en avaient jamais vu.
+Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'aux corvées de jour, en rang, par la porte des citernes, et l'on rentrait avant que le soleil passe la crête.
 
 Ils restèrent assis, au bord du vide, les jambes pendantes, sans parler. Kerr avait les yeux pleins de larmes. Il ne comprenait pas pourquoi. Il dit enfin, dans un souffle :
 
@@ -104,7 +104,7 @@ Ils restèrent assis, au bord du vide, les jambes pendantes, sans parler. Kerr a
 
 — Tu ne l'avais jamais vu ?
 
-— Non.
+— Pas comme ça.
 
 — Moi non plus, dit Tanguy.
 

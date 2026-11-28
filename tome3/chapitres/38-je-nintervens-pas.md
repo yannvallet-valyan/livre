@@ -6,7 +6,7 @@
 
 Il s'appelait K. pour tout le monde, et pour lui-même depuis si longtemps qu'il avait presque cessé de se demander à qui appartenait l'autre nom.
 
-Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. L'eau du lac n'existait plus : la vidange avait laissé une plaine de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*
+Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. L'eau du lac s'était retirée à deux cents mètres du mur : la vidange avait laissé, au pied du barrage, une bande de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*
 
 Il avait écrit cela trente fois, dans trente tours. Il le relisait comme on relit son propre nom.
 
@@ -46,7 +46,7 @@ Il resta jusqu'à six heures.
 
 La lumière jaune de la cabine s'éteignit une fois, puis une autre, puis une troisième, puis se ralluma. C'était le signal : celui que, dans quarante-six ans, une autre femme verrait de sa fenêtre sans comprendre. Il le connaissait. Il l'avait vu naître, ce signal, dans un tour qui n'était déjà plus le sien.
 
-Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui. Elle regarda la plaine de boue. Elle ne bougea plus.
+Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui. Elle regarda la boue, et plus loin l'eau noire. Elle ne bougea plus.
 
 Il se tint contre le pilier, sans bouger, sans respirer. Il crut qu'elle le voyait. Elle ne le voyait pas.
 
@@ -74,4 +74,4 @@ Il se releva. Il reprit le boîtier. Il écrivit une dernière ligne :
 
 Il ne sut jamais pourquoi il avait écrit « donné ». Il avait voulu écrire « laissé ». Il avait écrit « donné », et il laissa.
 
-Au matin, le lac sans eau était gris, immobile, déserté. Il ne restait, au pied du barrage, qu'un dessin à la craie, que le soleil effaça.
+Au matin, la grève était grise, immobile, désertée. Il ne restait, au pied du barrage, qu'un dessin à la craie, que le soleil effaça.

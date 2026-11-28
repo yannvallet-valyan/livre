@@ -146,7 +146,7 @@ Elle relut la phrase. Elle prit le crayon. Elle le tint, sans y penser, entre le
 
 Le lendemain matin, à sept heures douze, elle descendit au bord du lac, devant l'échelle limnimétrique peinte sur le mur de la digue, et nota dans le carnet de sa mère, à la suite de la dernière ligne, d'une écriture qui n'était pas encore la sienne :
 
-*Vallorce. 7 h 12. 412,06. Pluie.*
+*Vallorce. 7 h 12. 421,30. Pluie.*
 
 Elle ne signa pas. Elle referma le carnet. Elle se retourna.
 
