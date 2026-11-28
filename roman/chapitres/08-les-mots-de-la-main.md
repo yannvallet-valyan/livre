@@ -38,7 +38,7 @@ Le soir, elle appela le cabinet médical de la place de l'église et prit le pre
 
 Le docteur Marle recevait dans une maison de pierre aux volets verts, au premier étage, au-dessus de la pharmacie. La salle d'attente n'avait pas d'horloge. Sophia le remarqua en s'asseyant, et cela lui parut étrange qu'un médecin choisisse de ne pas montrer l'heure à ceux qui attendent.
 
-Étienne Marle avait quarante-six ans, des tempes grises, une cicatrice fine au-dessus du sourcil gauche et une voix douce qui semblait toujours sur le point de rire. Il la fit asseoir, s'assit en face d'elle plutôt que derrière son bureau, et l'écouta sans l'interrompre.
+Étienne Marle avait quarante-six ans, un mètre quatre-vingt-cinq, des épaules lourdes qui le faisaient paraître plus calme qu'il n'était, des cheveux châtains grisonnants aux tempes, des yeux gris derrière des lunettes de lecture qu'il oubliait sur son front, une cicatrice fine au-dessus du sourcil gauche et une voix douce qui semblait toujours sur le point de rire. Il la fit asseoir, s'assit en face d'elle plutôt que derrière son bureau, et l'écouta sans l'interrompre.
 
 Le bureau ressemblait à son occupant : un peu trop grand, un peu en désordre, chaleureux malgré lui. Un échiquier au coin de la table, une partie en cours, les pièces blanches en mauvaise posture. Une sacoche de cuir craquelé sur le portemanteau. Et, sur le rebord de la fenêtre, une paire de gants de jardinage, terreux, usés aux doigts, qui n'avaient rien à faire dans un cabinet médical. Sophia les regarda un peu trop longtemps. Il s'en aperçut.
 

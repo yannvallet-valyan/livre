@@ -6,7 +6,7 @@ Le dernier dimanche de mai 1958, Rose fit le pain comme les autres dimanches, et
 
 Elle se leva à quatre heures, avant le coq, avant l'enfant. Elle alluma le poêle avec les sarments de la veille. Elle sortit la pâte du pétrin, où elle avait levé toute la nuit sous un linge, et la retourna sur la table de noyer, d'un coup de reins, comme sa mère le lui avait appris. Elle la travailla en silence. Elle avait les avant-bras blancs jusqu'au coude. Elle aimait cette heure-là : la maison qui dormait, le feu qui prenait, ses propres mains qui savaient sans qu'elle leur demande.
 
-Jean rentra à cinq heures et demie, du chantier, avec la nuit sur les épaules.
+Jean rentra à cinq heures et demie, du chantier, avec la nuit sur les épaules. C'était un grand garçon maigre de vingt-neuf ans, les épaules rentrées d'avoir porté du bois, le nez fort, le menton un peu fuyant sous la barbe de la nuit, une mèche brune qui lui retombait sur le front et qu'il rejetait d'un coup de menton, faute de mains propres.
 
 Il ne dit rien. Il ne disait jamais rien en rentrant. Il pendit son béret au clou, ôta ses bottes sur le seuil, les posa dehors, côte à côte, la pointe vers la rue. Il vint à la table. Il posa ses deux mains à plat sur la pâte, à côté de celles de Rose, sans la pétrir, juste pour la sentir.
 

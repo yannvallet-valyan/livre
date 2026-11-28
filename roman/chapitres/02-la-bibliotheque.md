@@ -14,6 +14,8 @@ Avant Élise, c'était sa mère qui lisait les recettes. Marthe Varenne avait un
 
 Marthe s'était éteinte en 2124, au milieu d'une recette de pain de lentilles. Elle s'était arrêtée à *pétrir*, avait regardé ses mains, et n'avait plus jamais rien dit. Depuis, Élise lisait à sa place. Elle lisait sur le même livre, au même endroit, debout devant les mêmes bancs. Certains jours, elle avait l'impression que les auditeurs ne s'étaient pas aperçus du changement.
 
+Elle avait trente-quatre ans. Elle était petite, plus petite que n'avait été sa mère, avec la maigreur de refuge et la peau pâle, un peu grise, de ceux qui n'ont jamais vu un ciel. Ses cheveux bruns, elle les coupait elle-même, ras, aux ciseaux de la cuisine, parce que les longs prenaient le temps et les poux. Elle avait un front large, très dégagé, des yeux sombres, une bouche qui ne s'ouvrait que pour lire ou pour compter. On disait d'elle qu'elle avait l'air de quelqu'un qui écoute à travers un mur.
+
 — *Laisser frémir*, répéta Élise, et elle referma le livre.
 
 La Rouille ne faisait pas mal. C'était ce qu'il y avait de plus cruel. Elle prenait d'abord les visages, puis les mots, et les gestes simples pour finir : nouer un lacet, ouvrir une porte, porter une cuillère à sa bouche. À la fin, elle prenait la chose qui sait qu'on est quelqu'un. On disait de ceux-là qu'ils étaient « rouillés jusqu'au cœur ». Ils restaient assis, les yeux ouverts, paisibles, comme des maisons dont on aurait laissé la porte ouverte, et il fallait les nourrir comme des oiseaux.
