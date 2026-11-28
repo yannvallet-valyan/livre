@@ -14,7 +14,7 @@ Il répondait : « Non. »
 
 Elle ne demandait pas pourquoi. Elle avait peur de la réponse.
 
-Il ne savait pas pourquoi lui-même. Il savait seulement que c'était la maison, et qu'elle était vraie. Qu'il y avait, quelque part, une maison comme celle-là, avec une fumée qui monte, et que, quand il la dessinait, il avait chaud. Il ne l'avait jamais vue. Il se rappelait pourtant, du bout des doigts, la texture des tuiles.
+Lui-même n'aurait pas su dire pourquoi. Il savait seulement que c'était la maison, et qu'elle était vraie. Qu'il y avait, quelque part, une maison comme celle-là, avec une fumée qui monte, et que, quand il la dessinait, il avait chaud. Il ne l'avait jamais vue. Il se rappelait pourtant, du bout des doigts, la texture des tuiles.
 
 Quand il avait fini, il écrivait, dans un coin de la feuille, d'une écriture fine, très droite, qui ne ressemblait pas à une écriture d'enfant : *Compte.*
 
@@ -80,7 +80,7 @@ Il y eut un silence. La mère prit la main de son père dans la sienne. Elle la 
 
 Sacha, derrière la porte, retint son souffle.
 
-Il ne comprenait pas. Il comprenait seulement que son père avait peur de lui, et que cette peur était de l'amour. Il resta immobile. Il compta, dans sa tête, de un à cinquante-neuf, très lentement, sans savoir pourquoi. Quand il arriva au bout, les voix s'étaient tues.
+Il ne comprit qu'une chose : son père avait peur de lui, et cette peur était de l'amour. Il compta, sans bouger, dans sa tête, de un à cinquante-neuf, très lentement, sans savoir pourquoi. Quand il arriva au bout, les voix s'étaient tues.
 
 Il retourna se coucher.
 
@@ -90,6 +90,6 @@ Il y inscrivit, en bas, d'une écriture fine :
 
 *Je vous vois.*
 
-Sa mère le trouva le soir, sur la table. Elle le lut. Elle resta longtemps debout, sans bouger. Elle prit la feuille. Elle la plia en quatre. Elle la glissa dans son corsage, contre sa peau.
+Sa mère le trouva le soir, sur la table. Elle le lut. Elle ne bougea pas. Elle prit la feuille. Elle la plia en quatre. Elle la glissa dans son corsage, contre sa peau.
 
 Elle la garda jusqu'à sa mort.

@@ -28,11 +28,11 @@ Il avait vingt-quatre ans. Il en avait toujours eu vingt-quatre. Dans ce corps d
 
 Il fouilla les tiroirs. Un agenda : *Bastien Kerr, directeur, Laboratoire d'études sédimentaires, Vallorce.* Des plaquettes : *LÉTHÉ — Pour un oubli choisi.* Un badge, avec sa photo souriante. Un cahier à couverture noire, vierge. Une enveloppe sans timbre : *Ce qui efface.*
 
-Il saisit qu'il était arrivé. Il comprit aussi qu'il était arrivé *chez quelqu'un*.
+Il était arrivé. Il était arrivé *chez quelqu'un*.
 
 C'était la règle qu'on lui avait enseignée. Il l'avait lue cent fois, dans les carnets, de la main fine de K. : on remonte le sang, on habite l'ancêtre, on le garde endormi. On ne le blesse pas. Dans les carnets, c'était simple, une affaire de patience et de méthode. Il n'avait pas pensé qu'il pourrait entendre l'autre.
 
-Le soir tomba. Il resta dans le bureau, dans le noir, à regarder le lac s'éteindre. À neuf heures, la poussée revint, plus faible, mais tenace, et il comprit qu'il ne s'agissait pas d'un souvenir. Bastien Kerr n'était pas parti. Il attendait, à l'intérieur, qu'on veuille bien lui rendre ses mains.
+Le soir tomba. Il resta dans le bureau, dans le noir, à regarder le lac s'éteindre. À neuf heures, la poussée revint, plus faible, mais tenace, et ce n'était pas un souvenir. Bastien Kerr n'était pas parti. Il attendait, à l'intérieur, qu'on veuille bien lui rendre ses mains.
 
 — Je ne vous veux pas de mal, dit Kerr à voix haute, dans la pièce vide.
 
@@ -44,9 +44,9 @@ C'était faux. Il ne savait pas encore à quel point.
 
 ---
 
-Il apprit les gestes de Bastien en trois jours. Sa poignée de main, le sourire de publicité, la politesse un peu trop parfaite, comme un manteau qu'on ne boutonne pas. Il comprit qu'on ne se faisait pas aimer en étant sincère : on se faisait respecter en étant poli. Il garda cela.
+Il apprit les gestes de Bastien en trois jours. Sa poignée de main, le sourire de publicité, la politesse un peu trop parfaite, comme un manteau qu'on ne boutonne pas. On ne se faisait pas aimer en étant sincère : on se faisait respecter en étant poli. Il garda cela.
 
-Il lut tout ce qu'il y avait à lire. Les rapports de culture, le plan des bacs, le cahier des volontaires. Il alla voir, une nuit, la salle du fond. Il regarda longuement les aiguilles rouges, dans la vase, qui s'étaient inclinées vers lui, toutes ensemble, comme des herbes sous le vent.
+Il lut tout ce qu'il y avait à lire. Les rapports de culture, le plan des bacs, le cahier des volontaires. Il alla voir, une nuit, la salle du fond. Il regarda les aiguilles rouges, dans la vase, qui s'étaient inclinées vers lui, toutes ensemble, comme des herbes sous le vent.
 
 *C'est elle.* *C'est d'ici que tout vient.*
 
@@ -60,4 +60,4 @@ Il savait aussi que cet homme n'avait pas de premier tour. Que ses carnets le di
 
 Il regarda le vieux gardien jusqu'à ce que la lumière s'éteigne.
 
-Puis il rentra se coucher, dans le lit de camp qu'il avait fait dresser derrière le rideau, à côté du bac numéro sept, et il resta longtemps les yeux ouverts, à écouter à l'intérieur de sa tête un homme qui ne dormait pas non plus.
+Puis il rentra se coucher, dans le lit de camp qu'il avait fait dresser derrière le rideau, à côté du bac numéro sept, et il garda les yeux ouverts, à écouter à l'intérieur de sa tête un homme qui ne dormait pas non plus.

@@ -62,7 +62,7 @@ Il s'arrêta. Il reposa la plume. Il relut. Il corrigea un mot, puis un autre. I
 
 *Le registre ne dit pas toujours la vérité. Mais quand il dit « parti devant », c'est qu'on ne sait plus ce qu'on a perdu.*
 
-Il ferma le cahier. Il le posa sur la table de nuit. Il resta longtemps immobile, à regarder l'enfant dormir.
+Il ferma le cahier. Il le posa sur la table de nuit. Il regarda l'enfant dormir, sans bouger.
 
 ---
 

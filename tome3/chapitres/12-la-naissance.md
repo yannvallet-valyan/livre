@@ -144,7 +144,7 @@ Iris le regardait sortir. Elle posa sa main sur la tête de l'enfant. Elle dit, 
 
 — Pardon.
 
-Elle resta longtemps éveillée, après qu'il fut parti.
+Après son départ, elle ne dormit pas.
 
 Elle regardait le plafond de pierre, la bougie qui achevait de se consumer, le petit visage endormi contre sa poitrine. Elle sentait qu'elle aurait dû être heureuse. Elle l'était. Elle était aussi épuisée, déchirée, glacée de peur. Elle était en colère contre Walther, qui n'était pas venu à temps. Elle avait honte de sa colère. Elle était en colère contre Sacha, qui venait d'écrire *père : moi* sur un carnet, avec un sourire d'enfant qu'on dispense de punition. Elle était en colère contre elle-même, qui n'avait pas eu le courage de le détromper.
 

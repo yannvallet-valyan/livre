@@ -24,7 +24,7 @@ Elle ne cria pas. Elle ne bougea pas. Elle dit, d'une voix très égale, qui n'�
 
 — Je vois bien, dit Noé.
 
-Il fit un pas. Il se plaça légèrement devant elle, d'un geste que ni l'un ni l'autre ne remarqua. Il regarda l'homme assis. Il le regarda longtemps, d'un regard calme, attentif, sans peur, ainsi qu'on regarde une carte.
+Il fit un pas. Il se plaça légèrement devant elle, d'un geste que ni l'un ni l'autre ne remarqua. Il regarda l'homme assis. Il le regarda d'un regard calme, attentif, sans peur, ainsi qu'on regarde une carte.
 
 — Vous êtes entré par la fenêtre, dit-il.
 

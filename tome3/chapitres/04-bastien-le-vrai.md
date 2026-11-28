@@ -22,7 +22,7 @@ Personne ne répondit. La main continua d'écrire.
 
 ---
 
-Il se réveilla en sursaut, à six heures, la bouche sèche, le front mouillé. Il resta longtemps assis sur le bord du lit de camp, les pieds nus sur le lino froid, à regarder le bac numéro sept. Les aiguilles rouges, dans la vase, s'étaient redressées. Elles pointaient toutes dans sa direction.
+Il se réveilla en sursaut, à six heures, la bouche sèche, le front mouillé. Il s'assit au bord du lit de camp, les pieds nus sur le lino froid, et regarda le bac numéro sept. Les aiguilles rouges, dans la vase, s'étaient redressées. Elles pointaient toutes dans sa direction.
 
 Il alla au bureau. Il y trouva des choses qu'il n'avait pas laissées. Le cahier noir était ouvert à la page du jour, rempli d'une écriture qui n'était pas la sienne. La lampe était tournée vers le fauteuil. Sur le coin du buvard, il y avait un verre de thé, froid, avec une rondelle de citron qu'il n'aimait pas.
 
@@ -30,7 +30,7 @@ Il ne dit rien à personne. Il ne savait pas quoi dire.
 
 Il se rappela vaguement que, la veille, il avait reçu quelqu'un. Un homme du ministère, ou de l'ARS. Un homme poli, avec qui il avait parlé longtemps. Il ne savait plus le sujet. Il ne se rappelait pas non plus avoir mangé, avoir téléphoné, avoir décroché. Il avait des trous. Il en avait de plus en plus. Il les mettait sur le compte du chagrin, du travail, de l'âge. Il avait trente-cinq ans.
 
-Il se regarda dans la glace des toilettes, longtemps. Il vit un homme aux tempes déjà grises, au visage lisse, un peu trop attentif. Il se dit : *c'est moi.* *C'est vraiment moi ?*
+Il se regarda dans la glace des toilettes. Il vit un homme aux tempes déjà grises, au visage lisse, un peu trop attentif. Il se dit : *c'est moi.* *C'est vraiment moi ?*
 
 ---
 
@@ -44,7 +44,7 @@ Il avait sa photographie sur le bureau. Il la retournait chaque matin, face cont
 
 Ce matin-là, elle était à l'endroit.
 
-Il la regarda longtemps. Quelqu'un, la veille, l'avait retournée pour l'observer. Il sentit une chaleur étrange lui monter dans la poitrine, qui n'était ni de la colère ni de la peur : la certitude, très calme, qu'on avait regardé son fils sans lui faire de mal.
+Quelqu'un, la veille, l'avait retournée pour l'observer. Il sentit une chaleur étrange lui monter dans la poitrine, qui n'était ni de la colère ni de la peur : la certitude, très calme, qu'on avait regardé son fils sans lui faire de mal.
 
 Il remit la photographie à l'envers. Il ne savait pas pourquoi cela lui avait fait du bien.
 
@@ -62,12 +62,12 @@ Il en parla, le mercredi, à sa secrétaire. Elle le regarda avec inquiétude.
 
 — Vous ne riez jamais, monsieur.
 
-Il resta silencieux. Il ne dit pas : *je n'étais pas là.* Il ne dit pas : *quelqu'un d'autre était dans ma peau.* Il dit seulement, avec ce sourire poli qu'il ne contrôlait plus :
+Il ne dit pas : *je n'étais pas là.* Il ne dit pas : *quelqu'un d'autre était dans ma peau.* Il dit seulement, avec ce sourire poli qu'il ne contrôlait plus :
 
 — Je vous remercie.
 
 Il alla s'enfermer dans son bureau. Il se tint là toute la matinée, les mains jointes, devant la photographie retournée. Il ne pleura pas. Il écouta, au fond de sa tête, un très petit bruit, régulier, doux, comme une porte qu'on referme avec précaution.
 
-Il saisit qu'il n'était plus seul dans sa maison.
+Il n'était plus seul dans sa maison.
 
-Il comprit aussi, avec cette lucidité des hommes qui ont tout perdu, qu'il n'avait plus rien à défendre.
+Et, avec cette lucidité des hommes qui ont tout perdu, il n'avait plus rien à défendre.

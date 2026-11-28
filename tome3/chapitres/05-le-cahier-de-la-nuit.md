@@ -10,7 +10,7 @@ Kerr le comprit à la fin de la deuxième semaine, un matin de la fin septembre,
 
 Le cahier était ouvert.
 
-Il le regarda à la façon dont on regarde un animal qui ne devrait pas être là. Puis il s'assit, lentement, et le fit glisser vers lui.
+Il le regarda comme un animal entré par erreur. Puis il s'assit, lentement, et le fit glisser vers lui.
 
 Il y avait, sous ses trois lignes, une écriture qu'il connaissait. Fine, régulière, d'une propreté presque typographique. Une écriture qui ne rature pas, qui ne tremble pas, qui trace chaque lettre comme on tire un fil à plomb. Il l'avait vue des centaines de fois, dans les carnets de K., dans les lignes du refuge, dans les marges des manuels. C'était l'écriture qu'il avait apprise à l'école, à six ans, de la main d'Agathe, en recopiant un modèle. Il avait appris à écrire en imitant la main d'un homme qu'il n'avait jamais vu.
 
@@ -20,7 +20,7 @@ Il lut : *Il dort mieux. Bien.*
 
 Il le relut. Il y eut un bruit dans sa poitrine, qui n'était pas son cœur. Il reconnut la phrase. Il l'avait lue, enfant, dans un carnet de K., comme une remarque de laboratoire. Il la savait par cœur. Il savait ce qu'elle voulait dire. Elle parlait de Bastien. Elle était écrite *sur* Bastien, par quelqu'un qui le regardait dormir avec la tendresse d'un fils.
 
-Il ne comprit pas.
+Cela n'avait pas de sens.
 
 ---
 
@@ -30,7 +30,7 @@ Il ne dormait plus. Il avait appris à ne pas dormir pendant les premières sema
 
 Vers deux heures du matin, il sentit quelque chose.
 
-Ce fut d'abord un frémissement, un changement de pression, comme quand on descend dans un tunnel. Puis une présence, légère, patiente, qui s'insinuait doucement dans le corps ainsi qu'on entre dans une maison où l'on a toujours habité. Il voulut résister. Il n'y parvint pas. Il comprit qu'on n'entrait pas contre lui, qu'on entrait *avec* lui, par une porte qu'il avait lui-même laissée ouverte.
+Ce fut d'abord un frémissement, un changement de pression, comme quand on descend dans un tunnel. Puis une présence, légère, patiente, qui s'insinuait doucement dans le corps ainsi qu'on entre dans une maison où l'on a toujours habité. Il voulut résister. Il n'y parvint pas. On n'entrait pas contre lui : on entrait *avec* lui, par une porte qu'il avait lui-même laissée ouverte.
 
 Il perdit le contrôle de sa main droite.
 
@@ -38,9 +38,7 @@ Elle se leva. Elle prit le crayon, le cahier, le tint entre le pouce et le majeu
 
 *Variable B.K. : désormais partagée. Je n'interviens pas.*
 
-Il comprit alors, sans pouvoir le dire, qui c'était.
-
-Il ne le savait pas encore. Il le sentit. Il sentit le poids exact d'une présence qu'il avait portée toute sa vie sans la connaître, à la façon dont on sent l'ombre de quelqu'un derrière une porte. Il sentit qu'on le regardait avec une attention infinie, qu'on lisait ce qu'il pensait, qu'on avait honte.
+Il ne savait pas encore qui c'était. Il le sentit. Le poids exact d'une présence qu'il avait portée toute sa vie sans la connaître, l'ombre de quelqu'un derrière une porte. Il sentit qu'on le regardait avec une attention infinie, qu'on lisait ce qu'il pensait, qu'on avait honte.
 
 *Qui êtes-vous ?* pensa-t-il.
 
@@ -54,11 +52,11 @@ Il apprit à partager.
 
 Cela ne se fit pas d'un coup. Il fallut dix nuits pour comprendre que l'autre ne le combattait pas. Il ne demandait rien. Il écrivait, il mesurait, il notait. Il laissait des mots dans le cahier, que Kerr trouvait le matin, tout tièdes. *Coulis : niveau 2. Piézomètre 4 : anomalie. Gardien : lève la main trois fois.* Des phrases sèches, de laboratoire, qui n'avaient pas besoin de lui.
 
-Il comprit un matin, devant une page, que ce n'était pas un hôte. Ni un voyageur. Ni un ennemi. C'était un témoin.
+Un matin, devant une page, il sut que ce n'était pas un hôte. Ni un voyageur. Ni un ennemi. C'était un témoin.
 
 Il le comprit à une ligne seulement : *Tour 1. J + 12. Variable inconnue : cesse de me chercher. Je ne dois pas lui parler. Pas encore.*
 
-*Tour 1.* Il y était. *Variable inconnue.* C'était lui. L'écriture de K. notait ses actes comme on note ceux d'un étranger, avec le détachement des gens qui ont trop attendu. Il sentit une douleur très nette, très vive, qui n'était pas physique. Il pensa à son enfance, à Agathe, au dortoir B, à la voix de Ruben qui lui disait *parti devant*. Il pensa au mot *fils*, qu'il n'avait encore jamais eu à dire.
+*Tour 1.* Il y était. *Variable inconnue.* C'était lui. L'écriture de K. notait ses actes comme on note ceux d'un étranger, avec le détachement des gens qui ont trop attendu. Il sentit une douleur très nette, très vive, qui n'était pas physique. Son enfance, Agathe, le dortoir B, la voix de Ruben qui disait *parti devant*. Le mot *fils*, qu'il n'avait encore jamais eu à dire.
 
 *Il est là,* pensa-t-il. *Il est dans ce corps, la nuit. Il me regarde.*
 
@@ -68,6 +66,6 @@ Il le rouvrit à la fin de l'automne, pour y lire une seule phrase, que la main 
 
 *Je sais que tu me lis. Écris-moi.*
 
-Il resta longtemps le crayon à la main. Puis il écrivit, d'une écriture qui était la sienne, qui était la leur :
+Le crayon attendit, au-dessus de la page. Puis il écrivit, d'une écriture qui était la sienne, qui était la leur :
 
 *Pas encore.*

@@ -30,7 +30,7 @@ Il vit ensuite la Fondation grandir. Le gisement revint à Vallorce par petites 
 
 Il le regarda. *C'est vrai.*
 
-Il pensa que c'était la plus grande vérité qu'on lui eût dite, et qu'elle suffirait à détruire un monde.
+C'était la plus grande vérité qu'on lui eût dite, et elle suffirait à détruire un monde.
 
 ---
 

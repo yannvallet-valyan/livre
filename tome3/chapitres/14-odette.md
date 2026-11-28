@@ -66,7 +66,7 @@ Elle ne le savait pas par les carnets. Elle le savait par lui. Il lui avait dit,
 
 Elle ne l'avait dit à personne.
 
-Elle avait fait une promesse silencieuse, au refuge, la veille de partir. Elle l'avait faite à l'enfant endormi, dans le dortoir B. Elle lui avait dit à l'oreille : *Je t'aime plus que lui.* Elle avait pleuré, après, longtemps, au fond de la galerie nord. Elle n'était pas sûre d'avoir dit la vérité.
+Elle avait fait une promesse silencieuse, au refuge, la veille de partir. Elle l'avait faite à l'enfant endormi, dans le dortoir B. Elle lui avait dit à l'oreille : *Je t'aime plus que lui.* Elle avait pleuré, après, au fond de la galerie nord. Elle n'était pas sûre d'avoir dit la vérité.
 
 ---
 
@@ -84,7 +84,7 @@ Elle n'avait pas voulu lui faire de mal. Elle voulait lui donner quelque chose. 
 
 Elle comprit, à cet instant, qu'elle venait de lui voler quelque chose. Pas une chose qu'elle avait. Une chose qu'elle n'aurait pas dû avoir : le droit de dire *ma mère* devant elle.
 
-Elle ne s'en excusa pas. Elle se leva, remit ses chaussures, partit la première. Elle s'appuya, dehors, contre le mur du lavoir, le dos contre la pierre froide, et resta longtemps sans bouger.
+Elle ne s'en excusa pas. Elle se leva, remit ses chaussures, partit la première. Elle s'appuya, dehors, contre le mur du lavoir, le dos contre la pierre froide, et ne bougea plus.
 
 ---
 
@@ -204,7 +204,7 @@ Elle ne dit rien. Elle le prit dans ses bras. Elle sentit contre elle un corps m
 
 — Je sais, dit-il. Je me suis assis moi-même.
 
-Il lui tint la tête contre lui, longtemps. Elle pleura. Il ne dit rien. Il se tint debout dans le couloir, les bras autour d'elle, ainsi qu'on reste debout au bord d'un puits, avec l'impression très calme d'avoir toujours su.
+Il lui tint la tête contre lui. Elle pleura. Il ne dit rien. Il se tint debout dans le couloir, les bras autour d'elle, ainsi qu'on reste debout au bord d'un puits, avec l'impression très calme d'avoir toujours su.
 
 *Quelqu'un doit être là,* pensa-t-il.
 

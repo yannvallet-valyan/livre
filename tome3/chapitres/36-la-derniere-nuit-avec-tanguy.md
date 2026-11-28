@@ -134,7 +134,7 @@ Il se redressa. Il regarda la maison, la terrasse, les pommiers, le chemin. Il e
 
 Il sortit par la porte du jardin. Il referma sans bruit.
 
-Tanguy se réveilla à sept heures. Il chercha Kerr du regard. Il trouva le caillou, posé sur le banc, avec trois mots. Il resta longtemps à le regarder. Il ne savait pas pourquoi il avait pleuré dans son sommeil.
+Tanguy se réveilla à sept heures. Il chercha Kerr du regard. Il trouva le caillou, posé sur le banc, avec trois mots. Il ne put pas en détacher les yeux. Il ne savait pas pourquoi il avait pleuré dans son sommeil.
 
 Il le mit dans sa poche.
 

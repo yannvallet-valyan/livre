@@ -100,7 +100,7 @@ Elle le regarda.
 
 Elle prit le badge. Elle le regarda un moment, puis le posa sur le bureau, de côté, très exactement, ainsi qu'on pose un objet qui ne sert plus. Elle se leva. Elle ne dit pas merci. Elle ne dit pas non plus qu'elle le détestait. Elle le regarda une dernière fois, avec une espèce de pitié furieuse, d'ennemie qui a reconnu un malade, et sortit.
 
-Il resta seul, dans son bureau de verre, avec les deux cartes sur le buvard. Il resta longtemps immobile.
+Il resta seul, dans son bureau de verre, avec les deux cartes sur le buvard. Il ne bougea plus.
 
 *Elle ira voir Étienne ce soir.*
 
@@ -108,7 +108,7 @@ Il le savait. C'était dans les carnets. Elle sortirait du laboratoire à midi, 
 
 *Il faut que ça arrive vite.*
 
-Il se le dit sans honte. C'était la seule chose qu'il avait apprise en quarante-six tours : qu'on n'arrête pas une histoire en la retardant, qu'on ne fait que la rendre plus longue à souffrir. Il pensa à une jeune femme qui avait cru aux chiffres. Il pensa à un homme qu'elle aimerait. Il pensa que ce serait, au fond, une chose bonne, que ces deux-là se rencontrent. Il sut qu'il se mentait.
+Il se le dit sans honte. C'était la seule chose qu'il avait apprise en quarante-six tours : qu'on n'arrête pas une histoire en la retardant, qu'on ne fait que la rendre plus longue à souffrir. Une jeune femme qui avait cru aux chiffres ; un homme qu'elle aimerait. Ce serait, au fond, une chose bonne, que ces deux-là se rencontrent. Il sut qu'il se mentait.
 
 Il ouvrit le cahier noir. Il écrivit, sans trembler :
 

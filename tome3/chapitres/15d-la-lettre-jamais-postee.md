@@ -44,7 +44,7 @@ Il la prit. Il en tira une feuille, une seule.
 
 Et en bas : *novembre 2026.*
 
-Il lut les trois lignes. Il les relut. Il resta un long moment immobile, la feuille entre les doigts, sans rien dire. Il pensait à un automne dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois. Il avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose. Il ne savait pas quoi.
+Il lut les trois lignes. Il les relut. La feuille entre les doigts, il ne dit rien. Il pensait à un automne dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois. Il avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose. Il ne savait pas quoi.
 
 *Je ne sais pas ce qui s'est passé.*
 
@@ -114,7 +114,7 @@ Elle eut un sourire, minuscule, de travers, qui ne dura pas.
 
 — Parce qu'elle m'a dit aussi, en mourant, de venir quand il le faudrait.
 
-Étienne la regarda longtemps. Il pensa à une femme qui, dix-neuf ans plus tôt, avait écrit *ne me cherche pas* et ne l'avait pas envoyé. Il pensa qu'on n'écrit pas une phrase pareille à quelqu'un qu'on ne veut plus voir. On l'écrit à quelqu'un dont on a peur d'être retrouvé.
+Étienne la regarda. Il pensa à une femme qui, dix-neuf ans plus tôt, avait écrit *ne me cherche pas* et ne l'avait pas envoyé. On n'écrit pas une phrase pareille à quelqu'un qu'on ne veut plus voir. On l'écrit à quelqu'un dont on a peur d'être retrouvé.
 
 — Il y a une chambre, sous le toit, au-dessus du cabinet, dit-il. Elle est vide. Et j'ai besoin de quelqu'un, au cabinet. Mon infirmière est partie à la retraite en septembre. Vous savez faire un pansement ?
 

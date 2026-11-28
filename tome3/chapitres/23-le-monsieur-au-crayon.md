@@ -52,7 +52,7 @@ Il arrivait à six heures, quand les enfants prenaient leur repas. Il s'asseyait
 
 Il apprit les lettres en un mois. Les chiffres en deux. Les phrases, en six semaines, avec une rapidité qui fit sourire Agathe, derrière la porte. Il écrivit son premier mot un soir de février, sur une page vierge, d'une écriture ronde, tremblée, avec un *r* qui roulait comme une pierre. Il écrivit : *Kerr.*
 
-L'homme le regarda longtemps. Il ne dit rien. Il passa le bout du doigt sous les lettres, sans les toucher. Il dit :
+L'homme le regarda. Il ne dit rien. Il passa le bout du doigt sous les lettres, sans les toucher. Il dit :
 
 — C'est ton nom.
 

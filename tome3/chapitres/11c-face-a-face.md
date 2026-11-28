@@ -130,7 +130,7 @@ Sacha ferma les yeux. Il sentit, dans la gorge de Tobie, un nœud qui ne se déf
 
 — *Fils.* Je le penserai. Je ne le dirai pas. Je voulais que vous le sachiez.
 
-Walther ne dit rien. Il resta immobile quelques secondes. Puis, d'un geste qu'aucun des deux n'avait décidé, les deux mains de Tobie se refermèrent l'une sur l'autre, très fort, comme deux paumes qui se serrent. Il y eut un petit bruit, celui de doigts qui se frottent.
+Walther ne dit rien. Quelques secondes passèrent. Puis, d'un geste qu'aucun des deux n'avait décidé, les deux mains de Tobie se refermèrent l'une sur l'autre, très fort, comme deux paumes qui se serrent. Il y eut un petit bruit, celui de doigts qui se frottent.
 
 — Voilà, dit Sacha. On s'est serré la main.
 

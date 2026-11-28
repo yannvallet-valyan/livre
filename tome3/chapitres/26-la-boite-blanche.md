@@ -22,7 +22,7 @@ Il fit ce qu'il devait faire : il ne fit rien.
 
 Il se tint dans le salon, près de la fenêtre, les mains dans le dos, avec cette politesse silencieuse qu'il avait portée toute sa vie. Il regarda Lise parler, avec cette fluidité commerciale qui ne sentait pas le mensonge parce qu'elle y croyait. Il regarda Iris l'écouter, les bras croisés, les sourcils froncés. Il regarda Sacha tourner une page.
 
-Il regarda la boîte blanche sur la table. Un petit logo en forme de feuille. Deux lignes de mentions légales. Une date de péremption. Il pensa que c'était une chose étonnamment légère, pour ce qu'elle contenait.
+Il regarda la boîte blanche sur la table. Un petit logo en forme de feuille. Deux lignes de mentions légales. Une date de péremption. C'était une chose étonnamment légère, pour ce qu'elle contenait.
 
 Il aurait pu la jeter par la fenêtre. Il aurait pu dire : *non. Madame, vous partez.* Il aurait pu prendre Lise par le bras, la conduire jusqu'à sa voiture, lui dire à l'oreille : *je sais ce que vous avez fait en 2040.* Il aurait pu.
 
@@ -38,7 +38,7 @@ Elle avait dit cela d'une voix nette, un peu dure. Lise sourit, mit les mains à
 
 — Alors réponds-moi comme une amie, dit Iris. C'est quoi, cette pastille ?
 
-Il regarda Lise. Il vit passer sur son visage une chose très ancienne, très rapide, qu'il connaissait : la honte d'une enfant de treize ans qui a branché un téléphone sur une table de nuit. Il pensa à sa propre honte. Il pensa que toutes les hontes se ressemblent, et que c'est peut-être ce qui nous tient ensemble.
+Il regarda Lise. Il vit passer sur son visage une chose très ancienne, très rapide, qu'il connaissait : la honte d'une enfant de treize ans qui a branché un téléphone sur une table de nuit. Sa propre honte lui revint. Toutes les hontes se ressemblent ; c'est peut-être ce qui nous tient ensemble.
 
 Lise répondit : « Un extrait de roche. »
 
@@ -110,7 +110,7 @@ Elle se retourna. Elle le regarda longuement. Elle eut un sourire, un petit sour
 
 Elle vint vers lui. Elle posa sa main sur sa joue, froide, un peu moite. Elle l'embrassa sur le front, ainsi qu'on embrasse un enfant malade. Elle sortit. Elle laissa la porte entrouverte.
 
-Il se tint debout au milieu de la cabane, longtemps, les yeux sur les cahiers noirs. Il pensa à ce qu'il venait de faire : il avait dit la vérité, une fois, par maladresse, et elle l'avait reçue comme un cadeau. Il pensa que c'était le plus cruel des cadeaux.
+Il se tint debout au milieu de la cabane, les yeux sur les cahiers noirs. Il pensa à ce qu'il venait de faire : il avait dit la vérité, une fois, par maladresse, et elle l'avait reçue comme un cadeau. C'était le plus cruel des cadeaux.
 
 Il écrivit, cette nuit-là, dans un cahier :
 

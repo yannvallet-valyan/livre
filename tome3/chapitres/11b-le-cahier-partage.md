@@ -28,7 +28,7 @@ Elle choisit la seconde, pour une raison qu'elle ne s'avoua pas : parce qu'elle 
 
 Il la lut debout, dans la salle du fond.
 
-Elle l'avait posée sur la table, sans un mot, entre un bol de lentilles et une lampe. Elle était restée sur le seuil. Il avait ouvert la bouche pour parler, puis avait vu l'encre pâle, la ligne, le numéro absent. Il avait pris la feuille. Il l'avait tenue, à la lumière, pendant très longtemps.
+Elle l'avait posée sur la table, sans un mot, entre un bol de lentilles et une lampe. Elle était restée sur le seuil. Il avait ouvert la bouche pour parler, puis avait vu l'encre pâle, la ligne, le numéro absent. Il avait pris la feuille. Il l'avait tenue à la lumière.
 
 — C'est de ma main, dit-il.
 
@@ -138,7 +138,7 @@ Il ne ressentit pas ce qu'il avait cru ressentir. Il avait imaginé, pendant des
 
 Il pensa à un enfant de trois ans, aux poings serrés sous le menton. *Il n'a pas mon front.* *Il a le sien.*
 
-Il fut jaloux. Il le fut avec une netteté qui le surprit, à la façon dont on est surpris par un goût d'enfance. Il eut honte : il se dit qu'un homme qui a vécu un siècle n'a pas le droit de jalouser un garçon sorti d'une cuisine. Il l'était pourtant, de la tête aux pieds. Il pensa : *il l'a eue. Il a été là. Il a eu le jour.* Il pensa qu'on lui avait volé quelque chose qu'il n'avait jamais possédé, et qu'il n'avait pas même le droit de le réclamer. Il se leva, renversa la lampe, la rattrapa de justesse. Il se tint debout, les poings serrés, au milieu de la salle, à respirer comme un homme qui vient de courir. Il se dit, tout bas : *c'est bien. C'est très bien.* Il ne le crut pas. Il le répéta quand même, trois fois, comme on répète un nom pour s'en souvenir.
+Il fut jaloux. Il le fut avec une netteté qui le surprit, à la façon dont on est surpris par un goût d'enfance. Il eut honte : il se dit qu'un homme qui a vécu un siècle n'a pas le droit de jalouser un garçon sorti d'une cuisine. Il l'était pourtant, de la tête aux pieds. Il pensa : *il l'a eue. Il a été là. Il a eu le jour.* On lui avait volé quelque chose qu'il n'avait jamais possédé, et il n'avait pas même le droit de le réclamer. Il se leva, renversa la lampe, la rattrapa de justesse. Il se tint debout, les poings serrés, au milieu de la salle, à respirer comme un homme qui vient de courir. Il se dit, tout bas : *c'est bien. C'est très bien.* Il ne le crut pas. Il le répéta quand même, trois fois, comme on répète un nom pour s'en souvenir.
 
 Il prit le crayon. Il écrivit, sans se presser, d'une écriture fine, droite, qui ne tremblait pas :
 
@@ -152,7 +152,7 @@ Et plus bas encore, d'une ligne si petite qu'on pouvait ne pas la voir :
 
 *Prenez soin de lui. Moi, je ne sais pas faire.*
 
-Il referma le cahier. Il le posa sur la table, parallèle au bord. Il alla, par le couloir, jusqu'au dortoir B, où dormaient les enfants. Il entra sans bruit. Il s'avança entre les lits, jusqu'à un petit garçon de trois ans qui dormait sur le ventre, les poings serrés sous le menton. Il resta longtemps debout, sans toucher à rien.
+Il referma le cahier. Il le posa sur la table, parallèle au bord. Il alla, par le couloir, jusqu'au dortoir B, où dormaient les enfants. Il entra sans bruit. Il s'avança entre les lits, jusqu'à un petit garçon de trois ans qui dormait sur le ventre, les poings serrés sous le menton. Il ne toucha à rien.
 
 Il posa, sur la table de nuit, un crayon. Un simple crayon de bois, taillé de sa main.
 
@@ -160,4 +160,4 @@ Il le posa parallèlement au bord. Il sortit.
 
 Au matin, l'enfant le prit, sans savoir d'où il venait. Il le tint entre le pouce et le majeur. Il dessina un soleil.
 
-Il y eut ensuite des jours où il ne souffrit presque plus. Il se rendit au dortoir B chaque soir, à l'heure où l'on couchait les petits. Il restait sur le seuil. L'enfant le regardait avec sérieux, très poliment, ainsi qu'on regarde un monsieur qui passe. Il ne l'appelait pas papa. Il l'appelait « le monsieur au crayon ». Sacha le sut par Agathe, un soir. Il sourit. Il remonta dans la salle du fond. Il resta assis, longtemps, devant la table, les mains à plat. Il pensa que c'était une chose bête, une douleur ridicule, qu'il aurait dû être au-dessus de cela. Il ne l'était pas. Il apprit, ces nuits-là, la seule chose qui lui parut jamais valoir d'être apprise : qu'on peut souffrir sans faire payer sa souffrance à personne.
+Il y eut ensuite des jours où il ne souffrit presque plus. Il se rendit au dortoir B chaque soir, à l'heure où l'on couchait les petits. Il restait sur le seuil. L'enfant le regardait avec sérieux, très poliment, ainsi qu'on regarde un monsieur qui passe. Il ne l'appelait pas papa. Il l'appelait « le monsieur au crayon ». Sacha le sut par Agathe, un soir. Il sourit. Il remonta dans la salle du fond. Il s'assit devant la table, les mains à plat, et la nuit passa. C'était une chose bête, une douleur ridicule ; il aurait dû être au-dessus de cela. Il ne l'était pas. Il apprit, ces nuits-là, la seule chose qui lui parut jamais valoir d'être apprise : qu'on peut souffrir sans faire payer sa souffrance à personne.

@@ -76,7 +76,7 @@ Elle ne dit rien. Elle sentit, dans sa poitrine, une pierre s'alourdir. Elle ava
 
 — Parce que ta mère m'a demandé de ne pas le faire. Et que je lui ai promis.
 
-Il baissa les yeux. Il resta un long moment à regarder ses mains. Elle crut qu'il allait pleurer. Il ne pleura pas. Il dit :
+Il baissa les yeux. Il regarda ses mains. Elle crut qu'il allait pleurer. Il ne pleura pas. Il dit :
 
 — C'est le monsieur du soir.
 

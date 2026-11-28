@@ -112,7 +112,7 @@ Elle se leva. Elle contourna la table. Elle l'entoura de ses bras, d'un geste br
 
 — Pour moi, dit Tanguy. Il comprendra.
 
-Elle ne demanda pas ce que cela voulait dire. Elle resta dans ses bras, contre lui, longtemps, comme quand elle était petite. Dehors, la pluie battait les vitres. Dans la cheminée, une bûche s'effondra, en gerbe d'étincelles.
+Elle ne demanda pas ce que cela voulait dire. Elle resta dans ses bras, comme quand elle était petite. Dehors, la pluie battait les vitres. Dans la cheminée, une bûche s'effondra, en gerbe d'étincelles.
 
 ---
 
