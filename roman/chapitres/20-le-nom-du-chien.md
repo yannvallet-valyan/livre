@@ -1,4 +1,4 @@
-# Chapitre 16 — Le nom du chien
+# Chapitre 17 — Le nom du chien
 
 *(premier jet)*
 

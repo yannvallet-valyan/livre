@@ -1,4 +1,4 @@
-# Chapitre 33 — Le deuxième hiver
+# Chapitre 34 — Le deuxième hiver
 
 *(premier jet)*
 

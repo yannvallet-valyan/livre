@@ -1,4 +1,4 @@
-# Chapitre 30 — La maison d'en haut
+# Chapitre 31 — La maison d'en haut
 
 *(premier jet)*
 

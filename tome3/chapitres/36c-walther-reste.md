@@ -1,4 +1,4 @@
-# Chapitre 51 — Walther reste
+# Chapitre 52 — Walther reste
 
 *(premier jet)*
 

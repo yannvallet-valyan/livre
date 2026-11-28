@@ -61,6 +61,8 @@ Reste intégré : voyage court d'Iris du présent dans **Odette** (1958) + 9 h 4
 
 ## Plan « plus de vie » (V3.74, d'après l'analyse de l'auteur)
 Objectif indicatif ≈ 82 k mots par tome, sans nouvelle intrigue, sans nouveau personnage majeur ni nouveau voyage. Ordre : T2 Iris/Théo et Iris/Sacha → T3 Sacha (jalousie de Walther, « pas nécessaire ») → T1 Élise/Sophia → T3 Iris/Walther → refuge → années douces → conséquences de la fin.
-- Fait : T2 `22a-tu-pars-quand`, `22c-le-sel`.
-- À faire T2 : la rencontre et la méfiance d'Iris (2046, autour de `16`) ; Sacha 2059-2063 et l'adolescence (entre `22c` et `24`) ; Rose et Jean avant Iris.
+- Fait : T2 `16a-les-carnets-gris`, `22a-tu-pars-quand`, `22c-le-sel`, `22d-nager` ; T1 `09a-les-petites-choses` ; T3 `09c-les-traces`.
+- À faire T2 : Rose et Jean avant Iris (printemps 1958) ; Sacha et ses camarades à 13-14 ans.
+- À faire T1 : Élise/Noé avant le départ (2137) ; Élise imagine Iris ; Anselme seul.
+- À faire T3 : Iris/Walther (hésitations, intimité) ; refuge au quotidien ; Kerr et Bastien ; conséquences de la fin.
 - Attention : Walther est le père de **Kerr**, pas de Sacha (le père de Sacha est Kerr, dans Théo).

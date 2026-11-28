@@ -1,4 +1,4 @@
-# Chapitre 41 — Ce que Rose sait
+# Chapitre 42 — Ce que Rose sait
 
 *(premier jet)*
 

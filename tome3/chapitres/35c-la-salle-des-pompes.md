@@ -1,4 +1,4 @@
-# Chapitre 47 — La salle des pompes
+# Chapitre 48 — La salle des pompes
 
 *(premier jet)*
 

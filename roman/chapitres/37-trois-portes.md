@@ -1,4 +1,4 @@
-# Chapitre 32 — Trois portes
+# Chapitre 33 — Trois portes
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 36 — Le grain de beauté
+# Chapitre 37 — Le grain de beauté
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 31 — Le monsieur au crayon
+# Chapitre 32 — Le monsieur au crayon
 
 *(premier jet)*
 

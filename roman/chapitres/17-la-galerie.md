@@ -1,4 +1,4 @@
-# Chapitre 14 — La galerie
+# Chapitre 15 — La galerie
 
 *(premier jet)*
 

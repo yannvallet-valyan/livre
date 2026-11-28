@@ -1,4 +1,4 @@
-# Chapitre 46 — Le sel
+# Chapitre 47 — Le sel
 
 *(premier jet)*
 
@@ -80,7 +80,7 @@ Elle ouvrit la bouche. Elle la referma. Elle sentit, sous sa colère, quelque ch
 
 — Je l'aurais serré plus fort, dit-elle. Quand il venait goûter. Je lui aurais donné plus de chocolat. Je l'aurais regardé.
 
-Théo ne répondit pas. Il se leva. Il prit la casserole sur le poêle, la vida dans le seau à épluchures, la rinça sous le robinet, longtemps, à l'eau froide, en frottant le fond avec ses ongles. Il la reposa sur l'égouttoir.
+Théo ne répondit pas. Il se leva. Il prit la casserole sur le poêle, la vida dans le seau à épluchures, la rinça sous le robinet, à l'eau froide, en frottant le fond avec ses ongles. Il la reposa sur l'égouttoir.
 
 — Je vais à l'atelier, dit-il.
 

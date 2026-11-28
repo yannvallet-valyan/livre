@@ -1,4 +1,4 @@
-# Chapitre 52 — La pastille
+# Chapitre 54 — La pastille
 
 *(premier jet)*
 

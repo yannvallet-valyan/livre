@@ -1,4 +1,4 @@
-# Chapitre 32 — Le dîner des Kerr
+# Chapitre 33 — Le dîner des Kerr
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 14 — Le cahier partagé
+# Chapitre 15 — Le cahier partagé
 
 *(premier jet)*
 

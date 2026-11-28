@@ -1,4 +1,4 @@
-# Chapitre 10 — Deux encres
+# Chapitre 11 — Deux encres
 
 *(premier jet)*
 

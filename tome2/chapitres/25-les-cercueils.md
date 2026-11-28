@@ -1,4 +1,4 @@
-# Chapitre 51 — Les cercueils
+# Chapitre 53 — Les cercueils
 
 *(premier jet)*
 

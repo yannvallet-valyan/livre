@@ -1,4 +1,4 @@
-# Chapitre 41 — Le registre d'Agathe
+# Chapitre 42 — Le registre d'Agathe
 
 *(premier jet)*
 

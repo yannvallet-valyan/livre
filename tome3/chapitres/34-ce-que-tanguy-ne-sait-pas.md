@@ -1,4 +1,4 @@
-# Chapitre 44 — Ce que Tanguy ne sait pas
+# Chapitre 45 — Ce que Tanguy ne sait pas
 
 *(premier jet)*
 
