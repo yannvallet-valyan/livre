@@ -4,9 +4,9 @@
 
 *Le refuge, mai 2180 – décembre 2191.*
 
-La lettre arriva au refuge le 19 mai 2180, dans un sac de courrier, entre un catalogue de graines et une facture d'électricité.
+La lettre arriva au refuge le 19 mai 2180, dans le sac de toile que le porteur montait de la vallée une fois par semaine, entre un catalogue de graines et une circulaire de la préfecture.
 
-Walther la prit des mains de la factrice, sans la regarder. Il la glissa dans la poche de sa veste, avec le reste. Il était à ce moment-là dans la cour, un tournevis dans l'autre main, occupé à réparer le loquet d'une porte. Il fit encore le loquet. Il vérifia qu'il tenait. Il rangea le tournevis dans sa trousse. Il ne se pressait pas.
+Walther la prit des mains du porteur, sans la regarder. Il la glissa dans la poche de sa veste, avec le reste. Il était à ce moment-là dans la cour, un tournevis dans l'autre main, occupé à réparer le loquet d'une porte. Il fit encore le loquet. Il vérifia qu'il tenait. Il rangea le tournevis dans sa trousse. Il ne se pressait pas.
 
 Il avait cinquante ans de visage, et deux siècles de patience.
 
