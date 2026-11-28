@@ -14,7 +14,7 @@ La troisième, qu'il l'aimait quand même.
 
 ---
 
-Odette Girard vint le voir le jour de son retour. Elle frappa à la porte à la tombée du soir, sans avoir été invitée, un panier de pain au bras. Elle était pâle. Elle avait les mains qui tremblaient comme de la gélatine.
+Odette Girard vint le voir trois jours après l'accident du canal. Elle frappa à la porte à la tombée du soir, sans avoir été invitée, un panier de pain au bras. Elle était pâle. Elle avait les mains qui tremblaient comme de la gélatine.
 
 — Je ne peux pas la regarder, dit-elle. Je ne peux pas vous regarder non plus. J'ai fait quelque chose de très laid.
 

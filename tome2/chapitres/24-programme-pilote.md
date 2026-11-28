@@ -94,7 +94,7 @@ Le lendemain, la boîte n'était plus dans le tiroir.
 
 Il ne dormait pas, mais il rêvait.
 
-C'était la seule chose qu'il n'avait pas apprise à gérer, après tant d'années : le rêve éveillé, ce moment où, dans l'atelier, au cœur de la nuit, assis devant sa table, un cahier ouvert devant lui, il se mettait à voir. Il ne voyait pas des images. Il voyait des visages. Il voyait les visages de tous ceux qu'il avait aimés, en file, dans l'ordre inverse des temps : une femme qui riait, un homme qui comptait, un enfant qui dessinait une maison.
+C'était la seule chose qu'il n'avait pas appris à gérer, après tant d'années : le rêve éveillé, ce moment où, dans l'atelier, au cœur de la nuit, assis devant sa table, un cahier ouvert devant lui, il se mettait à voir. Il ne voyait pas des images. Il voyait des visages. Il voyait les visages de tous ceux qu'il avait aimés, en file, dans l'ordre inverse des temps : une femme qui riait, un homme qui comptait, un enfant qui dessinait une maison.
 
 Il avait trente-quatre ans, ce soir de septembre 2063, et le visage d'un autre.
 

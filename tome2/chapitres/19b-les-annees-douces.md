@@ -14,7 +14,7 @@ Sacha avait un an. Il marchait déjà, d'une démarche d'ivrogne, en se tenant a
 
 — Il range, répéta le vieux médecin. Regarde.
 
-Iris regarda. L'enfant venait de poser la dernière boîte, très exactement parallèle au bord de la table. Il recula d'un pas. Il examina son travail. Il tendit la main, déplaça la boîte de deux millimètres, et sourit, satisfait. Elle se sentit froid dans le dos. Elle ne sut pas pourquoi.
+Iris regarda. L'enfant venait de poser la dernière boîte, très exactement parallèle au bord de la table. Il recula d'un pas. Il examina son travail. Il tendit la main, déplaça la boîte de deux millimètres, et sourit, satisfait. Elle sentit un froid dans le dos. Elle ne sut pas pourquoi.
 
 ---
 

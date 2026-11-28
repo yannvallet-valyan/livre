@@ -52,7 +52,7 @@ Il n'était pas à l'église ce matin-là. Il arriva tard, quand la nuit tombait
 
 Rose, qui rentrait, le vit de loin. Elle s'arrêta. Elle se cacha derrière un cyprès.
 
-Il posa son bouquet. Il resta immobile, la tête baissée, les mains jointes. Il dit quelque chose, très bas, en allemand. Il se signa, à la façon protestante, du bout des doigts, sans croix. Il resta ainsi un moment, puis se redressa, remit sa casquette, et partit.
+Il posa son bouquet. Il resta immobile, la tête baissée, les mains jointes. Il dit quelque chose, très bas, en allemand. Il ne se signa pas : il inclina seulement la tête, à la façon des protestants. Il resta ainsi un moment, puis se redressa, remit sa casquette, et partit.
 
 Elle ne bougea pas. Elle regarda la petite tombe, où brillait, dans la nuit qui tombait, un bouquet de bruyère mauve.
 

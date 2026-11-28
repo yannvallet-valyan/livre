@@ -6,7 +6,7 @@
 
 Il s'appelait K. pour tout le monde, et pour lui-même depuis si longtemps qu'il avait presque cessé de se demander à qui appartenait l'autre nom.
 
-Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. L'eau du lac s'était retirée à deux cents mètres du mur : la vidange avait laissé, au pied du barrage, une bande de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*
+Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. Le lac ne tenait plus qu'en une flaque noire, contre le mur : partout ailleurs, la vidange avait laissé une plaine de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*
 
 Il avait écrit cela trente fois, dans trente tours. Il le relisait comme on relit son propre nom.
 

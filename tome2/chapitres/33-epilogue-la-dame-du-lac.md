@@ -4,7 +4,7 @@
 
 Le 14 novembre au soir, quand le camion eut déposé les derniers meubles au Haut, Rose revint seule.
 
-Elle remonta la vallée à pied, sous la pluie fine, par le chemin des crêtes, un châle sur la tête. Elle marcha deux heures. Elle arriva au belvédère, au-dessus de l'ancien village, à la tombée de la nuit, et resta debout dans le vent. Il n'y avait plus de hameau. Il y avait un grand miroir gris, très calme, qui avait commencé de monter par le fond. On devinait, par transparence, le toit d'une maison, la pointe d'un clocher. Elle regarda. Elle ne pleura pas.
+Elle remonta la vallée à pied, sous la pluie fine, par le chemin des crêtes, un châle sur la tête. Elle marcha deux heures. Elle arriva au belvédère, au-dessus de l'ancien village, à la tombée de la nuit, et resta debout dans le vent. Il n'y avait plus de hameau. Il y avait un grand miroir gris, très calme, qui avait commencé de monter par le fond. Les toits dépassaient encore, posés sur l'eau comme des barques retournées, et la pointe du clocher. Elle regarda. Elle ne pleura pas.
 
 Elle redescendit à la nuit. En arrivant à l'appartement au-dessus de la boulangerie, elle trouva sur le paillasson, posée là, allumée, tournée vers le bas, une petite lampe de poche qui n'appartenait à personne. Elle la reconnut sans savoir d'où : un cylindre gris, lisse, tiède. Un cône de lumière blanche tombait sur le seuil. La pile était neuve.
 
@@ -72,7 +72,7 @@ Elle compta jusqu'à cinquante-neuf. Elle s'arrêta.
 
 Elle mourut en 1999, à soixante-sept ans, dans son lit, une nuit d'octobre.
 
-Elle avait les cheveux blancs, coupés ras, qu'elle n'avait jamais laissé repousser. Elle avait vu le lac se vider, en 1980, de ses deux yeux ouverts, le matin où son fils avait trouvé la veine. Elle avait vu, un jour de 1985, une jeune femme perdue, aux yeux gris, apparaître devant la porte du Haut et lui demander en tremblant si elle était bien « la mère d'Anselme ». Elle avait dit oui. Un an plus tard, elle l'avait revue à l'église, en robe blanche, au bras de son fils, et elle ne lui avait jamais rappelé leur première rencontre. Elle l'avait seulement regardée, longuement, avec l'attention d'une femme qui a une dette envers une inconnue.
+Elle avait les cheveux blancs, coupés ras, qu'elle n'avait jamais laissé repousser. Elle avait vu le lac se vider, en 1980, de ses deux yeux ouverts, le matin où son fils avait trouvé la veine. Elle avait vu, un jour du printemps 1986, une jeune femme perdue, aux yeux gris, apparaître devant la porte du Haut et lui demander en tremblant si elle était bien « la mère d'Anselme ». Elle avait dit oui. Quelques mois plus tard, elle l'avait revue à l'église, en robe blanche, au bras de son fils, et elle ne lui avait jamais rappelé leur première rencontre. Elle l'avait seulement regardée, longuement, avec l'attention d'une femme qui a une dette envers une inconnue.
 
 Elle avait vu partir Jean, en 1971, sans bruit, dans un lit d'hôpital, avec ces mots d'adieu qu'il avait toujours eus pour les bêtes malades : *Ferme à clé, si tu as peur la nuit.*
 

@@ -26,7 +26,7 @@ Elle prit l'enfant. Ses mains tremblaient un peu. Iris ne le remarqua pas. Elle 
 
 ---
 
-Le car de six heures quarante la déposa à Grenoble à dix. Elle n'avait jamais vu une ville, depuis le début de sa deuxième vie, sinon de loin, par les yeux de ceux qui en revenaient. Il y avait des tramways. Il y avait des gens qui se hâtaient sur les trottoirs, sans rien savoir, avec des cartables, des journaux, des cigarettes, et chaque visage, chaque démarche, lui causait une douleur sourde : ils étaient tous vivants, tous si pressés d'aller là où ils iraient.
+Le car de six heures quarante la déposa à Grenoble à dix. Elle n'avait jamais vu une ville, depuis le début de sa deuxième vie, sinon de loin, par les yeux de ceux qui en revenaient. Il y avait des trolleybus. Il y avait des gens qui se hâtaient sur les trottoirs, sans rien savoir, avec des cartables, des journaux, des cigarettes, et chaque visage, chaque démarche, lui causait une douleur sourde : ils étaient tous vivants, tous si pressés d'aller là où ils iraient.
 
 La préfecture avait un perron de pierre grise, des colonnes, un huissier à chaîne d'argent. Elle monta les marches. Elle dit qu'elle voulait voir le préfet.
 
@@ -74,7 +74,7 @@ Elle sortit sur le perron, aveuglée. Il faisait grand jour, un jour d'octobre v
 
 Elle descendit. Elle marcha sans but dans les rues, avec la robe bleue qui lui serrait les épaules, les souliers du dimanche qui lui faisaient mal. Elle passa devant une boulangerie, une mercerie, un café dont la porte vitrée laissait échapper une odeur de chicorée. Elle s'arrêta devant une vitrine de librairie. Il y avait là, exposés, des livres à couverture jaune, un atlas, un missel, une revue qui annonçait en gros caractères *LE BARRAGE DE VALLORCE, TRIOMPHE DU GÉNIE FRANÇAIS.*
 
-Elle resta à regarder la photographie du mur. Un cliché en noir et blanc, pris du haut d'un hélicoptère. On y voyait la courbe, le canal, les camions minuscules, la vallée nue. On ne voyait pas le village. Il avait été effacé, par une retouche, d'un coup de pinceau sur le négatif.
+Elle resta à regarder la photographie du mur. Un cliché en noir et blanc, pris d'avion. On y voyait la courbe, le canal, les camions minuscules, la vallée nue. On ne voyait pas le village. Il avait été effacé, par une retouche, d'un coup de pinceau sur le négatif.
 
 Elle entra dans le café. Elle commanda un verre d'eau. Elle but, à petites gorgées, au comptoir, sous le regard indifférent d'un patron qui essuyait des verres. Elle sentit, dans sa poche, les quelques pièces de Rose. Elle les posa sur le zinc. Le patron les compta, en remua deux du bout du doigt, lui rendit un franc.
 

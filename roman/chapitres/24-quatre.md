@@ -122,7 +122,7 @@ La deuxième nuit, la page était pleine.
 
 Sophia posa le carnet sur ses genoux. Dehors, il commençait à pleuvoir. Elle regarda tomber la pluie, sans penser à rien.
 
-Puis elle prit son téléphone, et elle appela Étienne, et elle lui dit qu'elle avait oublié son écharpe au café, et qu'elle voulait qu'il la lui rende lui-même, ce soir, chez elle, et qu'il fasse des lentilles, parce qu'elle avait la recette, et qu'elle voulait savoir si c'était bon.
+Puis elle prit son téléphone, et elle appela Étienne, et elle lui dit qu'elle avait oublié son écharpe au café, ce qui n'était plus vrai depuis deux jours, et qu'elle voulait qu'il la lui rende lui-même, ce soir, chez elle, et qu'il fasse des lentilles, parce qu'elle avait la recette, et qu'elle voulait savoir si c'était bon.
 
 C'était trop salé. Ils le mangèrent quand même, dans la cuisine de Sophia, à la table du carnet, en riant de la même chose sans savoir laquelle.
 

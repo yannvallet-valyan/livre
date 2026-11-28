@@ -6,19 +6,19 @@ La nuit du 13 au 14 novembre, il n'y avait plus de lune.
 
 Elle marchait sans lampe, par le chemin de halage, sur la berge de ciment qui longeait le canal. Le chantier dormait. Pour la première fois depuis juin, les camions s'étaient tus, les pelles mécaniques se tenaient au repos sur leurs chenilles, comme des bêtes fatiguées. On attendait l'aube. On attendait six heures. Au bout de la vallée, le mur montait, noir, immense, plus haut que tout, et fermait le ciel comme une main.
 
-Elle le voyait pour la première fois d'aussi près. Elle ne savait pas si c'étaient les jambes de Rose qui la portaient ou les siennes. Elle ne sentait plus de frontière. Elle avait laissé la maison derrière elle, avec la table mise pour cinq, avec Jean, la tête dans les mains, avec l'enfant endormi, avec toutes les choses qu'on laisse en partant et qu'on regrettera plus tard.
+Elle le voyait pour la première fois d'aussi près. Elle ne savait pas si c'étaient les jambes de Rose qui la portaient ou les siennes. Elle ne sentait plus de frontière. Elle avait laissé la maison derrière elle, avec la table mise pour cinq, la soupe froide dans les assiettes, la chaise vide de Jean, avec toutes les choses qu'on laisse en partant et qu'on regrettera plus tard.
 
 *Je ne reviendrai pas,* pensa-t-elle. *Pas comme ça.*
 
-Elle atteignit le pied du mur à trois heures moins le quart.
+Elle atteignit le pied du mur vers trois heures et demie.
 
 ---
 
-Elle avait quitté la maison à deux heures et demie, après qu'on eut ôté la nappe.
+Elle avait quitté la maison vers trois heures, quand les lumières du chantier s'étaient éteintes toutes, sauf une.
 
-Jean n'avait pas bougé de sa chaise. Elle avait posé la main sur son épaule, en passant : un geste de Rose, un peu raide, qu'elle avait appris à imiter. Il avait levé les yeux. Il avait dit : « Tu reviens ? » Elle avait répondu : « Avant l'aube. » Il avait hoché la tête. Il savait. Elle ne s'était pas demandé depuis combien de temps.
+Elle avait posé la main sur le dossier de la chaise de Jean, en passant : un geste de Rose, un peu raide, qu'elle avait appris à imiter. Il était parti à quatre heures, avec l'enfant, vers le Haut. Il avait dit, du bas de l'escalier : « Je reviendrai à l'aube. » Elle avait su qu'il reviendrait, et qu'il trouverait quelqu'un sur le seuil. Elle ne savait pas qui.
 
-Elle avait embrassé Anselme. Elle avait respiré son odeur, de lait, de laine, de poussière chaude. Elle lui avait glissé dans la main un caillou, un petit galet gris qu'elle avait ramassé sur la berge, sans savoir pourquoi. Il avait refermé les doigts, dans son sommeil, sans s'éveiller.
+Elle avait dans sa poche un caillou, un petit galet gris qu'elle avait ramassé sur la berge pour Anselme et qu'elle n'avait pas eu le temps de lui glisser dans la main, à quatre heures, quand on le lui avait pris. Elle le serra. Elle sentit encore, sur ses lèvres, l'odeur de l'enfant, de lait, de laine, de poussière chaude.
 
 À la porte, elle s'était arrêtée.
 

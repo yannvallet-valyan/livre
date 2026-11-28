@@ -4,7 +4,7 @@
 
 Sophia Varenne ne s'était jamais pardonné d'avoir dit oui.
 
-Elle ne le disait pas. Elle n'en parlait à personne, pas même à sa mère. Elle le gardait au fond d'elle, avec les cahiers de relevés et les fioles, dans la même case : celle des choses qu'on range pour ne plus avoir à les regarder. Elle avait quarante-cinq ans, en cet hiver de 2033. Elle travaillait à l'agence de l'eau, à la direction régionale de Lyon, dans un bureau du quatrième étage dont la fenêtre donnait sur un parking. Elle avait une fille de six ans, un deux-pièces à crédit, un chat qui n'était pas le sien et une migraine chronique que les médecins appelaient « de tension ».
+Elle ne le disait pas. Elle n'en parlait à personne, pas même à sa mère. Elle le gardait au fond d'elle, avec les cahiers de relevés et les fioles, dans la même case : celle des choses qu'on range pour ne plus avoir à les regarder. Elle avait quarante-cinq ans, en cet hiver de 2034. Elle travaillait à l'agence de l'eau, à la direction régionale de Lyon, dans un bureau du quatrième étage dont la fenêtre donnait sur un parking. Elle avait une fille de six ans, un deux-pièces à crédit, un chat qui n'était pas le sien et une migraine chronique que les médecins appelaient « de tension ».
 
 Elle se levait à cinq heures. Elle préparait le petit-déjeuner d'Iris : du pain grillé, du lait chaud, une cuillère de miel. Elle laissait la petite à sa grand-mère, qui venait l'habiller. Elle prenait le métro à sept heures dix. Elle revenait à sept heures du soir. Elle mangeait avec sa fille, en silence, en lui posant des questions courtes : « Tu as été sage ? Tu as fait tes devoirs ? » Elle ne s'attardait pas. Elle craignait, à rester trop longtemps, d'entendre ce que l'enfant ne disait pas.
 
@@ -48,7 +48,7 @@ C'était une promesse, qu'elle s'était faite à elle-même. Elle voulait que sa
 
 Elle l'aimait. Elle ne le lui disait pas. Elle le lui montrait comme elle pouvait : en repassant ses blouses, en lui rapportant des gommes de Paris, en lui coupant les ongles, le dimanche, à la lumière, avec une patience de chirurgien.
 
-Un soir de mars 2033, Iris lui demanda, assise sur le rebord de la baignoire :
+Un soir de mars 2034, Iris lui demanda, assise sur le rebord de la baignoire :
 
 — Maman, pourquoi tu me regardes toujours comme ça ?
 

@@ -4,7 +4,7 @@
 
 Hélène l'emmena voir le fleuve le jour de ses neuf ans.
 
-C'était un dimanche de juillet 2036, un de ces dimanches de Lyon où la chaleur monte des pavés comme d'un four. Elles avaient pris le funiculaire jusqu'à Saint-Paul, puis longé la Saône, puis traversé la Presqu'île, en suivant des rues que la vieille femme connaissait par cœur et qu'elle ne nommait jamais. Hélène avait soixante-seize ans. Elle marchait lentement, s'arrêtant à chaque coin de rue pour reprendre son souffle, un cabas de toile à la main, avec la dignité de ceux qui ne se plaignent pas. Elle avait mis sa robe grise, celle des grandes occasions, et un chapeau de paille qu'elle n'avait pas porté depuis la mort de son mari. Elle n'avait pas eu de mari. Elle disait cela : « mon mari », pour parler de l'homme qu'elle avait quitté.
+C'était un dimanche de juillet 2036, un de ces dimanches de Lyon où la chaleur monte des pavés comme d'un four. Elles avaient pris le funiculaire jusqu'à Saint-Paul, puis longé la Saône, puis traversé la Presqu'île, en suivant des rues que la vieille femme connaissait par cœur et qu'elle ne nommait jamais. Hélène avait soixante-seize ans. Elle marchait lentement, s'arrêtant à chaque coin de rue pour reprendre son souffle, un cabas de toile à la main, avec la dignité de ceux qui ne se plaignent pas. Elle avait mis sa robe grise, celle des grandes occasions, et un chapeau de paille qu'elle n'avait pas porté depuis Vallorce. Elle disait encore « mon mari », quarante-cinq ans après, pour parler de l'homme qu'elle avait quitté.
 
 Elles s'assirent sur un banc des quais du Rhône, à l'ombre d'un platane. Le fleuve passait en dessous, large, lent, couleur de bronze, avec des péniches qui glissaient comme des bêtes endormies. Des enfants criaient plus loin, sur une plage de galets. Des couples marchaient, bras dessus, bras dessous, en parlant bas. Hélène sortit de son cabas deux cornets de glace, qu'elle avait gardés dans un linge humide, et en tendit un à Iris.
 
@@ -56,7 +56,7 @@ Iris ne bougeait pas. Elle serrait son cornet, dont la glace fondait sur ses doi
 
 — Et puis, une nuit, dit Hélène, il s'est tourné vers moi. Il m'a regardée. Il m'a dit : « Madame, pardon. Je crois que je me suis trompée de lit. » Avec la voix d'une autre. Je n'ai jamais pu le chasser de mes oreilles. Je suis partie le lendemain. J'avais une petite fille de deux ans. Je l'ai prise sous le bras. J'ai pris le train.
 
-— Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1985. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même.
+— Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1986. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même.
 
 Elle posa son cornet sur le banc, à côté d'elle, sans l'avoir entamé. Elle se mit à essuyer ses doigts, un à un, avec un mouchoir de batiste brodé d'un H.
 
@@ -110,4 +110,4 @@ Elle n'attendait aucune réponse. La voix compta jusqu'à cinquante-neuf. Puis, 
 
 — Ça suffit. Dors.
 
-Hélène resta là jusqu'au matin, la main à plat sur ce petit front brûlant, à regarder dormir un enfant qui ressemblait à son père.
+Hélène resta là jusqu'au matin, la main à plat sur ce petit front brûlant, à regarder dormir une enfant qui ressemblait à son grand-père.

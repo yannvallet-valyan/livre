@@ -92,7 +92,7 @@ Il ne cassa pas.
 
 À six heures précises, tout au fond de la vallée, un homme tourna une roue. Il y eut un bruit sourd, comme celui d'une grande porte qu'on referme. L'eau, dans le canal, hésita. Elle remonta contre le mur. Elle commença à se répandre sur le sol, lentement, avec une patience d'animal, en léchant les seuils, les herbes, les ornières. Elle monta d'abord d'un doigt. Puis d'une main. Puis du genou.
 
-Elle noya la première maison, celle de la boulangère, à six heures quarante. Elle noya la troisième à gauche à huit heures. Elle ne s'arrêta pas.
+Elle entra dans la première maison, celle de la boulangère, à six heures quarante. Elle passa le seuil de la troisième à gauche à huit heures. Elle ne s'arrêta pas.
 
 Iris la sentit monter, à travers Rose, à travers les parois du camion, à travers tout ce qui la séparait d'elle. Elle ne lutta pas. Elle sentit le fil s'éteindre doucement, comme une mèche qu'on étouffe entre deux doigts. Elle ne ressentit pas de peur. Elle ressentit une grande fatigue, une lourdeur, une chaleur de sommeil, comme celle d'un enfant qu'on couche.
 

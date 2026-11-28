@@ -58,7 +58,7 @@ Il ne comprit pas. Il ne demanda pas. Il resta, la main contre sa joue, jusqu'à
 
 ---
 
-À quatre heures, ils vinrent la chercher : le maire Fortier, le gendarme Fabre, et Walther Kerr, en manteau gris, avec un papier qu'on lui avait déjà montré trois fois. Elle ferma la porte au nez de l'ingénieur. Jean supplia à travers le bois. Il resta longtemps, le front contre la planche, à dire son nom. Puis il partit, avec l'enfant dans les bras, dans le dernier camion, vers le Haut.
+À quatre heures, ils vinrent la chercher : le maire Fortier, le gendarme Fabre, et Walther Kerr, en manteau gris, avec un papier qu'on lui avait déjà montré trois fois. Elle ferma la porte au nez de l'ingénieur. Jean supplia à travers le bois. Il resta longtemps, le front contre la planche, à dire son nom. Puis il partit, avec l'enfant dans les bras, dans le camion, vers le Haut.
 
 — Je reviendrai à l'aube, dit-il, du bas de l'escalier. Avec des hommes, s'il le faut.
 
@@ -100,7 +100,7 @@ Elle regarda Odette s'éloigner, sur le chemin, entre les haies, sous la pluie. 
 
 ---
 
-Walther Kerr passa vers une heure du matin.
+Walther Kerr repassa vers une heure du matin.
 
 Elle l'aperçut par la fenêtre sans rideau : un homme seul, en pardessus, qui remontait le chemin en direction du mur. Il s'arrêta devant la maison. Il leva les yeux. Il vit la lampe, la table mise, une seule silhouette dans la cuisine, devant cinq assiettes.
 
@@ -108,11 +108,13 @@ Il resta là un long moment, tête nue sous la pluie, comme un homme qui regarde
 
 Puis il repartit.
 
+La pluie cessa vers deux heures. Le froid tomba d'un coup, et la boue du chemin se mit à durcir.
+
 Rose ne bougea pas. Elle resta assise devant la table pour cinq, seule avec les cinq assiettes, les cinq verres, les quatre absents. Et dans la femme, une autre femme, qui retenait sa respiration.
 
 Personne ne toucha à la soupe. Elle refroidit sur la table.
 
-À deux heures et demie, Iris se leva.
+Vers trois heures, toutes les lumières du chantier s'éteignirent, sauf une, verte. Iris se leva.
 
 Ce n'était pas elle, c'était Rose. Mais Rose, sans un mot, avec la lenteur d'une femme qui obéit à une prière, ouvrit la porte, mit son châle, descendit les marches. Personne ne tenta de la retenir.
 

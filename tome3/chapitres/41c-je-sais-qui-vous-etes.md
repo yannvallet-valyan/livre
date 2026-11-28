@@ -60,7 +60,7 @@ Elle ne bougea pas. Mais quelque chose, dans son visage, se déroba, comme un vo
 
 — Ce sont les noms de nos hôtes, dit-il.
 
-— Non, dit Kerr. Ce sont les vôtres. Vous êtes Élise, archiviste de 2137, Lucide, née en 2103. Et vous, Noé, historien, né en 2101, qui avez refusé la mission, et qui l'avez suivie. Vous êtes arrivés le 17 septembre, dans les corps de Sophia et d'Étienne, par le cristal. Vous avez pris la voiture jusqu'à la galerie. Vous avez cherché une brèche. Vous ne l'avez pas encore trouvée.
+— Non, dit Kerr. Ce sont les vôtres. Vous êtes Élise, archiviste de 2137, Lucide, née en 2103. Et vous, Noé, historien, né en 2101, qui avez refusé la mission, et qui l'avez suivie. Vous êtes arrivée le 15 septembre, sur la grève, dans le corps de Sophia. Vous, Noé, vous étiez là depuis le début du mois, dans celui d'Étienne : vous êtes parti deux jours après elle, et le courant ne respecte pas l'ordre des départs. Vous avez pris la voiture jusqu'à la galerie. Vous avez cherché une brèche. Vous ne l'avez pas encore trouvée.
 
 Il parlait vite, d'une voix égale, à la façon dont on récite. Il sentait son cœur battre aux tempes. Il ajouta :
 

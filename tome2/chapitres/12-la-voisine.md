@@ -74,7 +74,7 @@ Il le savait. Il le savait depuis trois semaines. Rose le comprit en le regardan
 
 Rose voulut parler. Elle ne put pas. Elle sentit ses lèvres s'ouvrir, et personne, ni elle ni l'autre, ne dit rien.
 
-— Je travaille à la pompe depuis juillet, dit Jean. J'avais les clés. J'en avais assez de voir ce qu'ils nous font. J'ai fait ça tout seul, la nuit du jeudi. Rose n'y est pour rien. Elle dormait. Elle dort toujours, la nuit, vous pouvez demander à ma mère.
+— Je travaille à la pompe depuis juillet, dit Jean. J'avais les clés. J'en avais assez de voir ce qu'ils nous font. J'ai fait ça tout seul, la nuit du mercredi. Rose n'y est pour rien. Elle dormait. Elle dort toujours, la nuit, vous pouvez demander à ma mère.
 
 — Votre mère est morte, dit le gendarme.
 

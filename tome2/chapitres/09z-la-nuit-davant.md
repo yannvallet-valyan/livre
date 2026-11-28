@@ -8,15 +8,15 @@ C'est ce qu'elle se dirait ensuite, pour se pardonner : qu'elle avait pris le te
 
 Les gardes passaient à minuit et à trois heures. Ils faisaient le tour des baraques, puis de la pompe, puis du chemin de halage. Ils marchaient vite. Ils parlaient peu. L'un d'eux, un petit homme sec, qu'on appelait le Chinois sans que personne sache pourquoi, sifflait toujours le même air. Elle avait fini par le siffler elle aussi, dans la cuisine, sans s'en apercevoir.
 
-Orsini buvait le jeudi. Elle l'avait compris le deuxième jeudi, en le voyant sortir de la baraque, un peu après neuf heures, d'un pas moins sûr, en riant tout seul. Il s'asseyait sur une caisse près de la pompe, sortait de sa poche une flasque, la tenait entre ses mains comme une relique, et buvait, à petites gorgées, en regardant le ciel. Il disait des mots en piémontais, à voix basse, à quelqu'un d'invisible. Il pleurait, quelquefois.
+Orsini buvait le mercredi. Elle l'avait compris le deuxième mercredi, en le voyant sortir de la baraque, un peu après neuf heures, d'un pas moins sûr, en riant tout seul. Il s'asseyait sur une caisse près de la pompe, sortait de sa poche une flasque, la tenait entre ses mains comme une relique, et buvait, à petites gorgées, en regardant le ciel. Il disait des mots en piémontais, à voix basse, à quelqu'un d'invisible. Il pleurait, quelquefois.
 
 Elle s'était dit : *il est comme moi.* Elle ne s'était pas laissé le temps de se demander pourquoi.
 
 ---
 
-Le soir du jeudi 20 août, elle fit quelque chose qu'elle ne s'expliqua pas.
+Le soir du mercredi 20 août, elle fit quelque chose qu'elle ne s'expliqua pas.
 
-Elle resta dans la cuisine, à la lueur de la lampe, devant le petit autel, à regarder le crucifix. Elle n'était pas croyante. Elle ne l'avait jamais été. Elle avait grandi à Lyon dans une famille où l'on ne parlait de Dieu que pour dire « Dieu merci ». Mais elle se tint là, une heure, debout, les mains jointes, comme elle avait vu faire à Rose, en cherchant ce qu'on peut bien dire à un homme cloué qui n'a pas répondu à personne.
+Elle resta dans la cuisine, à la lueur de la lampe, devant le petit autel, à regarder le crucifix. Elle n'était pas croyante. Elle ne l'avait jamais été. Elle avait grandi à Lyon dans une famille où l'on ne parlait de Dieu que pour dire « Dieu merci ». Mais elle se tint là, une heure, debout, les mains jointes, comme elle avait vu faire à Rose, en cherchant ce qu'on peut bien dire à un homme cloué qui n'a jamais répondu à personne.
 
 Elle dit : *Je ne sais pas si c'est bien.*
 

@@ -54,11 +54,11 @@ Il n'y avait personne pour lui répondre. Il n'en attendait pas.
 
 Il resta là une heure, peut-être plus. Il entendit la fontaine se taire. Il entendit un chien qui hurlait, très loin, dans les hauteurs. Il parla à la pièce vide, à mi-voix, avec cette douceur de ceux qui n'ont plus rien à gagner. Il dit : « Je suis désolé, madame Roch. » Il dit : « J'ai fait de mon mieux. » Il dit : « Ce n'était pas assez. » Il dit : « J'aurais voulu vous dire autre chose. » Il ne dit pas quoi.
 
-Il sortit de sa poche une lettre. Elle était pliée en quatre. Il la regarda, un moment, sans l'ouvrir. *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich.* Il la posa sur la table, entre les assiettes. Puis il la reprit. Il savait qu'il ne la posterait pas. Il la remit dans sa poche, contre sa poitrine, à l'endroit où l'on garde une médaille.
+Il pensa à une lettre, restée dans le tiroir du bas de la baraque, sous les plans, avec son timbre et son adresse. *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich.* Il savait qu'il ne la posterait pas. Il posa la main sur sa poitrine, à l'endroit où l'on garde une médaille, comme si elle y était.
 
 Il pensa : *quelqu'un doit être là.*
 
-Il l'avait dit à Rose, un jour de septembre, sur le palier d'un notaire. Il ne l'avait pas dit pour elle. Il l'avait dit pour lui, pour avoir une raison. Il se demanda, à cet instant, s'il n'avait pas choisi sa propre fin le jour où il avait prononcé la phrase.
+Il l'avait dit à Rose, un jour d'octobre, sur le palier d'un notaire. Il ne l'avait pas dit pour elle. Il l'avait dit pour lui, pour avoir une raison. Il se demanda, à cet instant, s'il n'avait pas choisi sa propre fin le jour où il avait prononcé la phrase.
 
 ---
 
@@ -92,7 +92,7 @@ On ne retrouva jamais l'ingénieur Kerr.
 
 La Compagnie déclara qu'il était rentré en Suisse, pour raisons de famille. Un communiqué parut à Grenoble : *M. W. Kerr a quitté Vallorce à la fin des travaux.* Sa sœur Margrit, à Zurich, reçut en décembre une carte pliée en deux, sans signature, qui disait : *Votre frère a bien travaillé. Il est parti en paix.* Elle la garda dans un tiroir toute sa vie. Elle n'eut jamais de nouvelles.
 
-Dans la baraque des ingénieurs, un tiroir resta fermé. Il contenait des plans, un portefeuille, un canif, une photographie d'enfants sur une plage. Il contenait aussi, au fond, un cahier noir, dont l'écriture n'était pas celle du défunt.
+Dans la baraque des ingénieurs, un tiroir resta fermé. Il contenait des plans, un portefeuille, un canif, une photographie d'enfants sur une plage, une lettre timbrée qu'on ne posta pas. Il contenait aussi, au fond, un cahier noir, dont l'écriture n'était pas celle du défunt.
 
 Il y avait, tout au fond du lac, au pied d'un mur de béton, sous quatre-vingt-dix mètres d'eau, une troisième maison à gauche dont la porte était ouverte. Dans la cuisine, sur une table de noyer, il y avait cinq assiettes. Dans la dernière, la plus proche de la chaise tirée, il restait un peu de soupe.
 

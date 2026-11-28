@@ -4,7 +4,7 @@
 
 Le dimanche 12 octobre 2059, le gigot fut raté.
 
-Ce n'était la faute de personne. Iris l'avait acheté chez le boucher de la place, un grand morceau de cinq cents grammes, dans lequel elle avait planté trois gousses d'ail. Elle l'avait enfourné à onze heures. Étienne, qui passait à midi, avait ouvert le four « pour voir », et l'avait refermé trop vite. Théo, qui lisait dans le salon, n'avait pas pensé à surveiller la sauce. Sacha, neuf ans, avait demandé si on pouvait mettre du chocolat dedans. À une heure, le gigot était gris, dur, entouré de sa graisse figée. À une heure et quart, la sauce avait collé. À une heure et demie, on se mettait à table.
+Ce n'était la faute de personne. Iris l'avait acheté chez le boucher de la place, un gigot de deux kilos, dans lequel elle avait planté trois gousses d'ail. Elle l'avait enfourné à onze heures. Étienne, qui passait à midi, avait ouvert le four « pour voir », et l'avait refermé trop vite. Théo, qui lisait dans le salon, n'avait pas pensé à surveiller la sauce. Sacha, neuf ans, avait demandé si on pouvait mettre du chocolat dedans. À une heure, le gigot était gris, dur, entouré de sa graisse figée. À une heure et quart, la sauce avait collé. À une heure et demie, on se mettait à table.
 
 — C'est cuit, dit Iris.
 
