@@ -122,7 +122,7 @@ Le père Combe resta debout dans la sacristie, les mains pendantes après que le
 
 ---
 
-Rose assista à la dernière journée. C'était le jeudi 13, vers quatre heures de l'après-midi, par un ciel de plomb. Elle était venue pour sa grand-mère, enterrée au fond du vieux cimetière, sous un if. Elle avait pris Anselme par la main. Elle se tenait à l'écart, avec les femmes du village, immobile, les lèvres serrées.
+Rose assista à la dernière journée. C'était le matin du 11, pendant que les cloches sonnaient pour les morts de l'autre guerre ; c'est pour cela qu'elle n'était pas à l'église. Elle était venue pour sa grand-mère, enterrée au fond du vieux cimetière, sous un if. Elle avait pris Anselme par la main. Elle se tenait à l'écart, avec les femmes du village, immobile, les lèvres serrées.
 
 Marius ouvrit la tombe de l'aïeule, qui s'appelait Eugénie Peyret et qui était morte au printemps, six mois plus tôt. La terre était noire, grasse, odorante. Il creusa. La pelle cogna sur le bois, qui s'effrita. Il écarta les planches. Il y eut un silence long. Il releva la tête, très lentement, et regarda Rose.
 
@@ -146,7 +146,7 @@ Et au fond d'elle, très bas, quelqu'un murmura : *Rose.*
 
 ---
 
-Elle rentra à pied, les yeux secs. Elle fit le souper : une soupe de lard et de pommes de terre, du pain, une pomme cuite. Elle coucha Anselme. Elle attendit que Jean et l'enfant dorment. Puis elle s'assit à la table, seule, devant la lampe, et dit à voix haute, calmement, comme on parle à une voisine :
+Elle rentra à pied, les yeux secs. Le soir, après l'église et la soupe, elle attendit que Jean et l'enfant dorment. Puis elle s'assit à la table, seule, devant la lampe, et dit à voix haute, calmement, comme on parle à une voisine :
 
 — Je sais ce que tu vas faire.
 

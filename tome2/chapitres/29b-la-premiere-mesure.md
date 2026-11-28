@@ -6,7 +6,7 @@ Il se réveilla dans un corps qui ne criait pas.
 
 C'était la première chose qu'il remarqua : le silence. Il avait attendu, la poussée de l'hôte qui hurle, le cognement contre les parois, la plainte. Il n'y avait rien. Il y avait seulement, au fond, une sorte de tiédeur apaisée, de soupir, comme celle d'un homme qui s'endort dans un fauteuil, un soir, devant un feu. Il pensa : *il dort.* Il pensa : *il sait.*
 
-Il ouvrit les yeux. Il était debout, sur la berge de ciment, devant un mur immense, qui montait vers un ciel sans lune. Il avait dans la main droite un petit boîtier, à écran vert, qui bourdonnait, et dans la gauche un cahier noir. Il portait un pardessus sombre, trop chaud, une casquette de toile. Il ne savait plus où il avait laissé le reste.
+Il ouvrit les yeux. Il était debout, sur la berge de ciment, devant un mur immense, qui montait vers un ciel sans lune. Il avait dans la main gauche un petit boîtier, à écran vert, qui bourdonnait, et sous le bras un cahier noir. Il portait un pardessus sombre, trop chaud, un chapeau. Il ne savait plus où il avait laissé le reste.
 
 *Mesure.*
 
@@ -34,7 +34,7 @@ Il ne savait pas pourquoi il pensait cela.
 
 ---
 
-Elle arriva vers trois heures moins le quart.
+Elle arriva vers trois heures et demie.
 
 Il l'entendit avant de la voir : un pas de femme, mesuré, qui marchait sur la berge, au rythme d'un compte qu'il reconnut sans l'identifier. Il se retourna, doucement, sans se lever, avec le souci qu'il avait déjà de ne pas effrayer. Il vit, dans le noir, une silhouette trapue, un châle sur les épaules, une tête nue aux cheveux ras. Il vit un visage rond. Il ne vit pas les yeux, d'abord.
 
@@ -70,6 +70,6 @@ Il s'arrêta. Il regarda la phrase. Il y ajouta, d'une écriture plus petite, pr
 
 Il rangea le crayon. Il referma le cahier. Il se releva, avec la raideur d'un homme qui a trop veillé. Au-dessus de lui, le mur, immense, noir, attendait. Il le regarda sans haine.
 
-Il ne savait pas que dans trois heures, à six heures précises, quelqu'un tournerait une roue, et qu'il serait le seul témoin.
+Il ne savait pas que dans deux heures et demie, à six heures précises, quelqu'un tournerait une roue, et qu'il serait le seul témoin.
 
 Il resta là. Il mesura jusqu'à l'aube.

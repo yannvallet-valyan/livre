@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-On déménageait le village depuis une semaine ; le grand convoi du mardi au jeudi vida les dernières maisons.
+On déménagea le village pendant la semaine de la Toussaint ; le grand convoi, du mardi 4 au jeudi 6 novembre, vida les dernières maisons.
 
 Les camions arrivèrent à l'aube, des GMC kaki que la Compagnie avait loués à l'armée, avec des bâches trouées et des ridelles rouillées. Ils s'alignèrent sur la place de l'église, moteurs au ralenti, en soufflant des nuages de gasoil dans le brouillard. Les chauffeurs sautaient des cabines, les mains dans les poches, et attendaient, sans savoir où poser leur regard. Ils étaient dix. Ils venaient de Grenoble, de Chambéry, de Turin. Ils parlaient à voix basse, comme des croque-morts.
 
@@ -12,7 +12,7 @@ Madame Pellissier refusa de monter.
 
 — Je ne bouge pas, dit-elle.
 
-— Madame, on ferme vendredi à six heures.
+— Madame, on ferme la vanne le 14.
 
 — Je suis née ici.
 
@@ -36,19 +36,19 @@ Il détourna la tête. Il s'essuya les yeux d'un revers de manche, discrètement
 
 ---
 
-Rose emballa la maison la veille.
+Rose, elle, attendit. Elle n'emballa sa maison que la semaine suivante, quand le village était déjà vide.
 
 Elle le fit seule, méthodiquement, avec cette énergie de désespoir qu'ont les femmes de sa condition quand le malheur est inévitable. Elle ôta les rideaux, qu'elle plia. Elle décrocha les casseroles de cuivre, qu'elle enveloppa de journaux. Elle descendit les assiettes, les verres, les couverts, qu'elle rangea dans des caisses de bois, entre des couches de paille. Elle laissa seulement ceux de la table.
 
 Elle ne pleura pas. Elle avait fait son deuil au printemps, sans le savoir. Elle regardait les murs nus, les clous, les marques claires des cadres. Elle découvrait des choses qu'elle avait cessé de voir : un trou dans le plâtre, où Jean avait enfoncé un clou trop gros ; une tache de suie au-dessus du poêle, en forme de main ; une date, gravée dans l'encadrement de la porte, d'une main d'enfant : *1941.* C'était la sienne. Elle avait neuf ans.
 
-Elle s'assit sur la marche du seuil, au soir. Elle laissa passer le temps. Elle regarda le soleil descendre derrière la crête. Elle regarda le village se vider, maison après maison, comme un grand corps qu'on vide de son sang.
+Elle s'assit sur la marche du seuil, au soir. Elle laissa passer le temps. Elle regarda le soleil descendre derrière la crête. Elle regarda le village vide, maison après maison, comme un grand corps qu'on a vidé de son sang.
 
 Odette passa. Elle ne dit rien. Elle portait un panier de pains. Elle le posa sur la marche, à côté de Rose, et s'assit à côté d'elle. Elles restèrent ainsi, côte à côte, dans le silence du soir, sans se regarder, avec les ombres qui s'allongeaient dans la rue.
 
-— Tu pars demain ? demanda Rose.
+— Tu pars quand ? demanda Rose.
 
-— Je pars demain, avant l'aube. Mon mari a trouvé une place à Chambéry.
+— Je pars vendredi, à l'aube, après la vanne. Mon mari a trouvé une place à Chambéry.
 
 — À la scierie ?
 
@@ -82,11 +82,11 @@ Elle s'éloigna. Rose la regarda partir, d'un pas raide, droit, qui ne ressembla
 
 ---
 
-Le dernier camion du jeudi partit à neuf heures du soir.
+Le dernier camion partit le jeudi 13, à neuf heures du soir.
 
-Il s'ébranla lentement, dans le brouillard, avec un bruit de ferraille et de moteur forcé. Il emmenait la famille Combe, un buffet, deux matelas et une vache qui meuglait. On entendit sa plainte, sur la route, qui se perdait en montant.
+Il s'ébranla lentement, dans le brouillard, avec un bruit de ferraille et de moteur forcé. Il emmenait les derniers outils du chantier, des planches, et une vache égarée que personne n'avait réclamée, qui meuglait. On entendit sa plainte, sur la route, qui se perdait en montant.
 
-Le village était vide, à trois maisons près. On n'entendait plus que le vent, la fontaine, l'horloge de l'église, qui sonnait encore les heures, parce que personne n'avait pensé à l'arrêter.
+Le village était vide, à une maison près. On n'entendait plus que le vent, la fontaine, l'horloge de l'église, qui sonnait encore les heures, parce que personne n'avait pensé à l'arrêter.
 
 Walther Kerr fit sa dernière ronde à dix heures. Il marcha seul dans les rues désertes, le pardessus boutonné, une lampe à la main. Il regardait les portes ouvertes, les volets battants, les cours encombrées de débris. Il s'arrêta devant chaque maison, à tour de rôle. Il mit une craie à sa poche, qu'il ne sortit pas.
 

@@ -91,7 +91,7 @@ Il y eut un silence. Sophia fit un pas. Elle s'agenouilla à côté de sa fille,
 
 Iris comprit qu'elle ne savait pas de laquelle elle parlait.
 
-Hélène leva la main. Elle la posa sur les cheveux de Sophia, gris, ras, coupés court, d'une femme qui a travaillé toute sa vie. Elle caressa lentement cette tête.
+Hélène leva la main. Elle la posa sur les cheveux de Sophia, gris, longs, noués en une tresse lâche, d'une femme qui a travaillé toute sa vie. Elle caressa lentement cette tête.
 
 — Tu l'as tenue, dit-elle. Tu ne l'as jamais trahie. Tu m'as juste désobéi.
 

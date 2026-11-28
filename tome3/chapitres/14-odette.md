@@ -74,7 +74,7 @@ Elle rencontra l'autre au lavoir.
 
 Elle l'avait attendue plusieurs nuits. Elle s'était assise sur le rebord du grand bassin, les pieds dans l'eau, la jupe relevée, et avait écouté. Elle avait entendu, à travers le mur de la maison voisine, un chant très bas, qui s'arrêtait toujours au bord du troisième couplet. Elle avait posé la main sur la pierre. Elle avait chanté à son tour, très bas, les mêmes mots, dans la même voix.
 
-*Elle a mon front.* C'est la première chose qu'elle pensa en la voyant entrer, une nuit de juillet, en châle noir, pieds nus, les cheveux ras. *Elle a le front de maman.*
+*Elle a mon front.* C'est la première chose qu'elle pensa en la voyant entrer, une nuit de juillet, en châle noir, pieds nus, les tresses défaites sur les épaules. *Elle a le front de maman.*
 
 Elle ne le dit pas. Elle dit : « Vous êtes en retard. » Elle sentit que sa voix ne tremblait pas. Elle en fut surprise.
 

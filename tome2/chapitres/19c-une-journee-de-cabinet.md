@@ -8,7 +8,7 @@ Ils arrivaient à huit heures, par séries, en chaussons de feutre, avec leurs o
 
 — Aujourd'hui, ça fait cinquante-quatre, dit Étienne en ouvrant la porte du bureau.
 
-— Cinquante-deux quoi ?
+— Cinquante-quatre quoi ?
 
 — Années de médecine. Je me suis inscrit à dix-huit ans, en 1998, et je n'ai pas encore compris à quoi ça servait.
 
@@ -34,11 +34,11 @@ Elle y passa une heure.
 
 Il ouvrit le dossier suivant. Il lut, d'un air de dégoût :
 
-— Monsieur Fabre. Constipation chronique. Je vous le laisse.
+— Monsieur Fabre. Constipation chronique. Je te le laisse.
 
 — Je ne vous le prends pas.
 
-— Vous avez le don.
+— Tu as le don.
 
 — Pas pour ça.
 
@@ -50,19 +50,19 @@ Ils rirent. C'était un rire bref, de collègues, qui les surprit tous les deux.
 
 Ils mangèrent debout, dans la petite cuisine derrière le cabinet, devant la fenêtre qui donnait sur la place. Il y avait un pain entamé, du beurre dans une soucoupe, un reste de fromage. Étienne coupait son œuf avec méthode, en quadrillant le jaune. Il dit, la bouche pleine :
 
-— Hier, la femme du maire m'a dit que vous étiez « une fille bien ».
+— Hier, la femme du maire m'a dit que tu étais « une fille bien ».
 
 — Elle ne me connaît pas.
 
-— Elle vous a vue deux fois au marché. Elle a conclu. C'est une qualité, chez elle.
+— Elle t'a vue deux fois au marché. Elle a conclu. C'est une qualité, chez elle.
 
 — Et vous, qu'est-ce que vous avez répondu ?
 
-— Que vous étiez insupportable.
+— Que tu étais insupportable.
 
 — Merci.
 
-— Pour qu'elle ne vous envie pas.
+— Pour qu'elle ne t'envie pas.
 
 Iris mordit dans son pain. Elle regarda la place : un chien qui traversait, un enfant en cartable, le facteur qui s'arrêtait devant la maison blanche des Kerr. Elle ne pensait à rien de précis. Elle pensait à la tension de Madame Combe. Elle découvrait que c'était délicieux, de penser à des choses précises.
 
@@ -82,7 +82,7 @@ Il posa sa fourchette. Il la regarda, par-dessus ses lunettes. Il avait ses peti
 
 — Qui vous le redonne ?
 
-— Vous, par exemple. Il y a des dimanches.
+— Toi, par exemple. Il y a des dimanches.
 
 Elle ne répondit pas. Elle pensa : *ne dis pas ça.* Elle l'entendit le dire quand même, avec une douceur de vieux pull : « C'est idiot, n'est-ce pas ? » Elle dit : « Non. » Il dit : « Alors tant pis. » Il reprit son œuf.
 
@@ -98,6 +98,6 @@ L'après-midi fut plus calme. Une grippe, un abcès, une jeune mère qui voulait
 
 — Ils ont servi à couper un cordon. Celui de ton fils.
 
-Il referma le placard. Il dit : « Rentrez. Théo vous attend. » Elle prit son manteau. Dans la salle d'attente, il y avait encore une chaise de travers. Elle la redressa. Elle sortit.
+Il referma le placard. Il dit : « Rentre. Théo t'attend. » Elle prit son manteau. Dans la salle d'attente, il y avait encore une chaise de travers. Elle la redressa. Elle sortit.
 
 Dehors, il faisait presque nuit. Le lac, au bout de la rue, avait pris la couleur de l'ardoise. Elle se retourna. Dans la fenêtre du cabinet, le vieux médecin se tenait debout, la lampe allumée derrière lui, les mains dans le dos, et il la regardait partir avec un air d'étonnement poli, comme on regarde un cadeau qu'on n'a pas demandé.

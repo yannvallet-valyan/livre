@@ -6,7 +6,7 @@ Ils vécurent ensemble quatre ans, dans la maison d'en haut.
 
 Étienne leur avait cédé les deux pièces au-dessus du cabinet, avec le poêle et la vue sur la place. Il n'avait posé aucune condition. Il montait le soir, trois marches à la fois pour un homme de soixante-huit ans, déposer sur la table un pain, un bocal de confiture, un livre qu'il avait aimé. Il disait : « Je ne veux pas déranger. » Puis il restait. Iris faisait du thé. Théo, qui ne mangeait presque pas, regardait le vieux médecin avec un respect étrange, une douceur très ancienne.
 
-Elle apprit le métier d'infirmière en un an. Elle apprit à poser des sutures, à retourner un malade sans lui faire mal, à tenir la main de ceux qui s'en vont sans les retenir. Étienne l'observait, le sourcil gauche un peu plissé. Il lui apprit le geste pour calmer un enfant qui hurle : la main à plat sur le sternum, le pouce immobile. Il le fit une fois, devant elle, sur un nourrisson. Elle lui dit :
+Elle continua d'apprendre. Elle sut bientôt poser des sutures, à retourner un malade sans lui faire mal, à tenir la main de ceux qui s'en vont sans les retenir. Étienne l'observait, le sourcil gauche un peu plissé. Il lui apprit le geste pour calmer un enfant qui hurle : la main à plat sur le sternum, le pouce immobile. Il le fit une fois, devant elle, sur un nourrisson. Elle lui dit :
 
 — Ma mère le faisait.
 
@@ -80,7 +80,7 @@ Il comptait, dans l'ombre. Elle l'entendait.
 
 Sacha naquit le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.
 
-Les douleurs avaient commencé à la tombée du jour, un dimanche, dans la cuisine, pendant qu'elle épluchait des pommes de terre. Elle avait posé le couteau. Elle s'était tenue à l'évier, les phalanges blanches, en respirant par le nez. Théo, qui lisait, avait levé la tête. Il n'avait rien dit. Il s'était levé, avait pris sa main, l'avait conduite jusqu'à la chambre du haut. Il avait allumé le poêle. Il avait préparé le lit, avec des draps propres, une alèse, des serviettes qu'il avait fait bouillir. Il avait travaillé en silence, avec une efficacité d'infirmier.
+Les douleurs avaient commencé à la tombée du jour, un mercredi, dans la cuisine, pendant qu'elle épluchait des pommes de terre. Elle avait posé le couteau. Elle s'était tenue à l'évier, les phalanges blanches, en respirant par le nez. Théo, qui lisait, avait levé la tête. Il n'avait rien dit. Il s'était levé, avait pris sa main, l'avait conduite jusqu'à la chambre du haut. Il avait allumé le poêle. Il avait préparé le lit, avec des draps propres, une alèse, des serviettes qu'il avait fait bouillir. Il avait travaillé en silence, avec une efficacité d'infirmier.
 
 — Tu sais faire, dit-elle.
 

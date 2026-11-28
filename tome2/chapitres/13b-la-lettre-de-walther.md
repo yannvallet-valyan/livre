@@ -28,7 +28,7 @@
 
 *Tu sais que je n'ai jamais eu ce genre de chance.*
 
-*Il y a une semaine, le gendarme est venu me remettre un dossier. Un sabotage, à la pompe, le 20 août. Le chantier a perdu dix jours. Un ouvrier a été blessé, un père de famille, qui est à l'hôpital. Le dossier contenait les aveux du mari de cette femme, un nommé Roch, un brave homme, qui s'est dénoncé lui-même. Il contenait aussi la déposition d'une voisine. La voisine disait que c'était elle. Elle ne disait pas cela, d'ailleurs : elle disait que c'était la femme qui sortait la nuit, qu'elle était somnambule, qu'elle avait peur pour elle.*
+*Avant-hier, le gendarme est venu me remettre un dossier. Un sabotage, à la pompe, le 20 août. Le chantier a perdu dix jours. Un ouvrier a été blessé, un père de famille, qui est à l'hôpital. Le dossier contenait les aveux du mari de cette femme, un nommé Roch, un brave homme, qui s'est dénoncé lui-même. Il contenait aussi la déposition d'une voisine. La voisine disait que c'était elle. Elle ne disait pas cela, d'ailleurs : elle disait que c'était la femme qui sortait la nuit, qu'elle était somnambule, qu'elle avait peur pour elle.*
 
 *Je sais ce que tu penses. Tu penses que j'aurais dû transmettre le dossier au juge. Je le pense aussi.*
 
@@ -50,7 +50,7 @@
 
 *Margrit, je te demande une faveur.*
 
-*Si tu apprends, un jour, que le barrage de Vallorce est tombé, ou qu'il y a eu un accident, ou que j'ai fait quelque chose que Papa n'aurait pas aimé, ne dis pas à Maman que j'étais seul. Dis-lui que j'étais entouré. Dis-lui qu'il y avait ici des gens qui m'aimaient bien, un maire à moustaches, des ouvriers qui chantaient en italien, un curé qui me tendait la main à la sortie de la messe, bien que je sois luthérien. Dis-lui qu'il y avait une femme qui m'a dit « non » avec grâce.*
+*Si tu apprends, un jour, que le barrage de Vallorce est tombé, ou qu'il y a eu un accident, ou que j'ai fait quelque chose que Papa n'aurait pas aimé, ne dis pas à Maman que j'étais seul. Dis-lui que j'étais entouré. Dis-lui qu'il y avait ici des gens qui m'aimaient bien, un maire à moustaches, des ouvriers qui chantaient en italien, un curé qui me tendait la main à la sortie de la messe, bien que je sois protestant. Dis-lui qu'il y avait une femme qui m'a dit « non » avec grâce.*
 
 *Dis-lui que je n'ai pas eu peur.*
 

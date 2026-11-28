@@ -16,7 +16,7 @@ Anselme dormait encore, couché sur le ventre, les poings serrés. Elle lui touc
 
 ---
 
-Elle était boulangère de métier, sans en avoir le fonds. Odette Girard, la voisine, faisait le pain pour tout le hameau, mais la belle-mère d'autrefois lui avait appris à pétrir, et Rose faisait le sien, deux miches par jour, qu'elle vendait en sous-main aux trois familles du haut qui n'aimaient pas Odette. Cela rapportait trente francs. Les jours de fête, quatre-vingts. Elle les glissait dans une boîte de fer-blanc, dans l'armoire, sous le drap brodé. Elle appelait cela *la boîte du départ*.
+Elle était boulangère de métier, sans en avoir le fonds. Odette Girard, la voisine, faisait le pain pour tout le hameau, mais la belle-mère d'autrefois lui avait appris à pétrir, et Rose faisait le sien, deux miches par jour, qu'elle vendait en sous-main aux trois familles du haut qui n'aimaient pas Odette. Cela rapportait quatre-vingts francs. Les jours de fête, le double. Elle les glissait dans une boîte de fer-blanc, dans l'armoire, sous le drap brodé. Elle appelait cela *la boîte du départ*.
 
 Elle ne disait jamais *départ* à voix haute.
 

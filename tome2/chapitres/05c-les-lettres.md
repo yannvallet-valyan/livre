@@ -4,7 +4,7 @@
 
 Elle commença par écrire.
 
-C'était la solution des gens bien élevés. Elle avait appris, à Lyon, que quand on veut changer le monde on envoie une lettre, qu'on la tape à la machine, qu'on la signe. Elle n'avait pas de machine. Elle avait un crayon, trois feuilles arrachées à un cahier d'écolier, et la lampe de la cuisine. Elle s'installa à la table de noyer, dans la nuit, pendant que Rose dormait, et se mit à composer une supplique.
+C'était la solution des gens bien élevés. Elle avait appris, à Lyon, que quand on veut changer le monde on envoie une lettre, au propre, et qu'on la signe. Ici, il n'y avait ni écran ni imprimante, pas même une machine à écrire. Elle avait un crayon, trois feuilles arrachées à un cahier d'écolier, et la lampe de la cuisine. Elle s'installa à la table de noyer, dans la nuit, pendant que Rose dormait, et se mit à composer une supplique.
 
 Elle écrivit à la préfecture. Elle écrivit au ministère. Elle écrivit au député, au Conseil général, à l'évêque de Grenoble, au directeur de la Compagnie. Elle écrivit onze lettres en onze nuits, d'une écriture ronde, volontairement maladroite, d'élève de petite école. Elle y disait : *Monsieur, il y a sous le lac de Vallorce un gisement qu'il ne faut pas noyer.* Elle y disait : *Monsieur, je vous supplie de faire sonder la glaise.* Elle y disait : *Monsieur, je suis une mère.* Elle ne signait pas. Elle datait chaque lettre de la veille, pour que personne ne remonte à la nuit.
 

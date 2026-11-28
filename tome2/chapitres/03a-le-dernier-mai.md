@@ -104,11 +104,11 @@ L'après-midi, pendant que Jean dormait, elle ouvrit le coffret.
 
 Elle ne l'ouvrait presque jamais. C'était un petit coffret de bois peint, aux fleurs passées, que sa mère lui avait donné le jour de ses noces et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, liée d'un fil rouge. Quelques lettres, qu'elle ne relisait pas. Un chapelet de verre, bleu, dont il manquait deux grains.
 
-Paul aurait eu cinq ans en juin.
+Paul aurait eu quatre ans.
 
 Elle prit la mèche entre ses doigts. Elle la tint contre la lumière de la fenêtre. Elle ne pleura pas. Elle ne pleurait plus pour Paul depuis longtemps ; elle avait décidé, un matin, qu'on ne pleure pas devant le pain, et la maison était toujours pleine de pain. Elle le regarda simplement, ce fil de soleil qui restait d'un enfant, et elle pensa, pour la première fois, à l'eau.
 
-*Ils vont la noyer aussi.* La chambre où il était né. Le berceau qu'on avait descendu au grenier. Le cimetière du Bas, où il dormait dans un coin, sous une petite croix que Jean avait taillée lui-même. On avait dit qu'on déplacerait les tombes. On n'avait pas dit lesquelles.
+*Ils vont la noyer aussi.* La chambre où il était né. Le berceau qu'on avait descendu au grenier. Le cimetière du Bas, où il dormait dans le coin des enfants, sous un carré de lauze que Jean avait posé lui-même. On avait dit qu'on déplacerait les tombes. On n'avait pas dit lesquelles.
 
 Elle remit la mèche dans la boîte. Elle referma le couvercle. Elle resta un moment, la boîte sur les genoux, à écouter Jean ronfler dans la pièce voisine et Anselme parler tout seul dans la cour, à une poule.
 

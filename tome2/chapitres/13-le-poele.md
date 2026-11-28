@@ -64,7 +64,7 @@ Il le referait.
 
 ---
 
-Jean Roch fut relâché le 30 septembre, faute de pièces. Le juge ne le crut pas : il le laissa partir parce qu'on ne retient pas un homme sans dossier. Il traversa les rues du chef-lieu à pied, quatorze kilomètres, avec un sac qui contenait ses lacets, son béret et une pomme que lui avait donnée un gardien. Quand il passa devant la baraque des ingénieurs, une fenêtre était ouverte. Un homme, derrière, lisait des plans. Il ne leva pas la tête.
+Jean Roch fut relâché le 30 septembre, faute de pièces. Le juge ne le crut pas : il le laissa partir parce qu'on ne retient pas un homme sans dossier. Il rentra du chef-lieu à pied, quatorze kilomètres, avec un sac qui contenait ses lacets, son béret et une pomme que lui avait donnée un gardien. Quand il passa devant la baraque des ingénieurs, une fenêtre était ouverte. Un homme, derrière, lisait des plans. Il ne leva pas la tête.
 
 Jean ne sut jamais à qui il devait sa liberté. Il en conçut, à jamais, une confiance un peu bête dans la justice de la terre.
 

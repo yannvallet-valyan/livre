@@ -58,7 +58,7 @@ Elle partit. Elle ne se retourna pas.
 
 ---
 
-Elle remonta par la rue des Fontaines, jusqu'à sa boulangerie. Elle alluma une lampe. Elle sortit le levain, les sacs de farine, le sel. Elle commença les fournées de la nuit, comme elle le faisait tous les soirs, avec une précision d'automate. Elle pétrissait, à pleines mains, avec la hargne de ceux qui ne veulent pas penser. Elle cherchait, dans le geste, une espèce d'oubli.
+Elle remonta par la rue de l'église, jusqu'à sa boulangerie. Elle alluma une lampe. Elle sortit le levain, les sacs de farine, le sel. Elle commença les fournées de la nuit, comme elle le faisait tous les soirs, avec une précision d'automate. Elle pétrissait, à pleines mains, avec la hargne de ceux qui ne veulent pas penser. Elle cherchait, dans le geste, une espèce d'oubli.
 
 Elle ne le trouva pas. Elle pensa à la voix de Rose, qui chantait. Elle pensa à celle qu'on entendait par instants à travers le mur, la nuit : une voix rauque, très basse, qui chantait deux couplets. Elle posa ses mains à plat sur le plan de travail, le front sur le bois, les épaules secouées.
 

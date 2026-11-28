@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-L'abbé Perrin avait soixante et onze ans, une sciatique, et une église qu'on allait raser. Il avait reçu la veille, de la préfecture, une lettre de trois lignes qui lui accordait, « à titre gracieux », de déplacer le mobilier du culte avant le 12 novembre. Il l'avait lue deux fois, puis il l'avait glissée dans son bréviaire, à l'endroit des Vêpres, parce qu'il ne savait pas quoi en faire d'autre.
+L'abbé Perrin avait soixante et onze ans, une sciatique, et une église qu'on allait raser. Il avait reçu la veille, de la préfecture, une lettre de trois lignes qui lui accordait, « à titre gracieux », de déplacer le mobilier du culte avant le 14 novembre. Il l'avait lue deux fois, puis il l'avait glissée dans son bréviaire, à l'endroit des Vêpres, parce qu'il ne savait pas quoi en faire d'autre.
 
 Rose vint le voir le mardi 4 novembre, après la messe de sept heures. Elle attendit que l'église soit vide. Elle s'agenouilla devant le confessionnal, mais n'entra pas. Elle dit à travers la grille, à voix basse :
 
@@ -80,6 +80,6 @@ Elle ne répondit pas à la phrase. Elle ne le put pas. Elle sentit les larmes d
 
 ---
 
-L'abbé Perrin ne revit pas Rose avant le 14 novembre. Il fit enlever les statues le 10, les vitraux le 11, les bancs le 12. Il garda l'autel pour la fin. La veille, il y fit dire une messe de requiem à laquelle vinrent quarante personnes. Il en reconnut trente-neuf. La quarantième était l'ingénieur suisse, chapeau à la main, debout au fond, qui ne priait pas et ne partait pas. Il regardait la nuque d'une femme du premier rang, aux cheveux ras. Quand elle se retourna, il baissa les yeux.
+L'abbé Perrin ne revit pas Rose avant le 14 novembre. Il fit enlever les statues le 10, les vitraux le 11, les bancs le 12. Il garda l'autel pour la fin. La veille, il y fit dire une messe de requiem à laquelle vinrent quarante personnes. Il en reconnut trente-neuf. La quarantième était l'ingénieur suisse, casquette à la main, debout au fond, qui ne priait pas et ne partait pas. Il regardait la nuque d'une femme du premier rang, aux cheveux ras. Quand elle se retourna, il baissa les yeux.
 
 Il nota, dans son registre, à la date du 13 novembre : *Un luthérien à la messe. Je ne sais pas ce qu'il cherchait. Il avait l'air d'un homme qui demande pardon à quelqu'un qui ne l'a pas entendu.*
