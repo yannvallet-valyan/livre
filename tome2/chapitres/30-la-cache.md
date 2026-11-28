@@ -1,4 +1,4 @@
-# Chapitre 58 — La cache
+# Chapitre 60 — La cache
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 56 — L'homme en blanc
+# Chapitre 58 — L'homme en blanc
 
 *(premier jet)*
 

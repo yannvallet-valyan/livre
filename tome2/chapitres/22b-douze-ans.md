@@ -1,4 +1,4 @@
-# Chapitre 44 — Ce que savent les autres
+# Chapitre 45 — Ce que savent les autres
 
 *(premier jet)*
 

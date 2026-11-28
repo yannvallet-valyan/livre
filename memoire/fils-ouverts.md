@@ -58,3 +58,9 @@ Reste intégré : voyage court d'Iris du présent dans **Odette** (1958) + 9 h 4
 - ⚠ Restent à écrire (plan) : naissance de Kerr 2156 / Ruben 2159 déjà couverts ; Kerr/Iris du passé au lac 2047 (couvert par `16-theo`) ; chapitres d'ouverture 2150 à relire contre le plan.
 - À faire : passe de style manuelle T3 ; publication site + EPUB T3 (`build-epub.py` ne gère que les tomes 1-2).
 - ⏸ Coda `42-tour-48` : à revoir plus tard (décision de l'auteur, V3.70). Piste : finir l'histoire de la famille et ouvrir sur un autre lieu / une autre époque plutôt que sur un tour 48.
+
+## Plan « plus de vie » (V3.74, d'après l'analyse de l'auteur)
+Objectif indicatif ≈ 82 k mots par tome, sans nouvelle intrigue, sans nouveau personnage majeur ni nouveau voyage. Ordre : T2 Iris/Théo et Iris/Sacha → T3 Sacha (jalousie de Walther, « pas nécessaire ») → T1 Élise/Sophia → T3 Iris/Walther → refuge → années douces → conséquences de la fin.
+- Fait : T2 `22a-tu-pars-quand`, `22c-le-sel`.
+- À faire T2 : la rencontre et la méfiance d'Iris (2046, autour de `16`) ; Sacha 2059-2063 et l'adolescence (entre `22c` et `24`) ; Rose et Jean avant Iris.
+- Attention : Walther est le père de **Kerr**, pas de Sacha (le père de Sacha est Kerr, dans Théo).

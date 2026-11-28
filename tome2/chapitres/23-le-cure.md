@@ -1,4 +1,4 @@
-# Chapitre 46 — Le curé
+# Chapitre 48 — Le curé
 
 *(premier jet)*
 

@@ -20570,9 +20570,371 @@ window.BOOK = {
    "tome": 2
   },
   {
-   "id": "t2-22b-douze-ans",
+   "id": "t2-22a-tu-pars-quand",
    "n": 44,
    "label": "Chapitre 44",
+   "title": "Tu pars quand ?",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Après l'enterrement de Léon, Sacha cessa de manger le pain."
+    },
+    {
+     "t": "p",
+     "s": "Il mangeait le reste : la soupe, les pommes de terre, la viande quand on en avait, les pommes du verger qu'Étienne laissait dans un cageot devant la porte. Mais il laissait le pain. Il le prenait, le rompait en deux, posait les moitiés de part et d'autre de son assiette, bien alignées, et n'y touchait plus. À la fin du repas, il les rangeait dans sa poche."
+    },
+    {
+     "t": "p",
+     "s": "Iris ne dit rien la première semaine. La deuxième, elle trouva les morceaux sous le saule creux, au bord du lac, dans la cabane des deux garçons. Ils étaient posés sur une planche, à côté d'un transistor muet et d'une rangée de cailloux. Les oiseaux n'y avaient pas touché. Ils avaient séché, tous, en gardant la forme exacte de la main qui les avait rompus."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'accroupit sous les branches. Elle compta les morceaux. Il y en avait vingt-huit. Quatorze jours."
+    },
+    {
+     "t": "p",
+     "s": "Elle les laissa où ils étaient."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le soir, elle en parla à Théo, dans l'atelier."
+    },
+    {
+     "t": "p",
+     "s": "Il réparait une chaise. Il le faisait souvent, ces années-là : il ramassait les meubles qu'on jetait sur la place, les ramenait au fond du jardin, les démontait, les recollait, les rendait à des gens qui ne les avaient pas demandés. Il disait que c'était pour occuper ses mains. Elle pensait que c'était pour occuper ses nuits."
+    },
+    {
+     "t": "p",
+     "s": "— Il lui garde sa part, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "Théo serra le serre-joint. Il ne leva pas la tête."
+    },
+    {
+     "t": "p",
+     "s": "— Léon mangeait toujours son pain en premier, dit-il. Avant la soupe. Sacha se moquait de lui."
+    },
+    {
+     "t": "p",
+     "s": "— Tu le savais ?"
+    },
+    {
+     "t": "p",
+     "s": "— Je les regardais."
+    },
+    {
+     "t": "p",
+     "s": "— Qu'est-ce qu'on fait ?"
+    },
+    {
+     "t": "p",
+     "s": "— Rien."
+    },
+    {
+     "t": "p",
+     "s": "— Théo."
+    },
+    {
+     "t": "p",
+     "s": "— Rien, répéta-t-il, plus doucement. Il arrêtera quand il aura fini de compter."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'assit sur l'établi, les mains entre les genoux. La lampe tirait des ombres longues sur les murs de planches. Il y avait des copeaux par terre, une odeur de colle chaude, et au fond, sur une étagère, une rangée de cahiers noirs qu'elle n'avait jamais ouverts. Elle les regarda. Elle regarda son homme, penché sur une chaise qui n'était à personne."
+    },
+    {
+     "t": "p",
+     "s": "— Compter jusqu'où ? dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "Il ne répondit pas."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le dimanche suivant, Sacha ne voulut pas aller au lac."
+    },
+    {
+     "t": "p",
+     "s": "Il resta dans sa chambre, assis sur le lit, à dessiner. Iris passa trois fois devant la porte entrouverte. La troisième fois, elle vit qu'il ne dessinait pas la maison. Il dessinait une main. Une main d'enfant, à la paume tournée vers le haut, avec deux doigts soudés et le pouce trop court. Il la reprenait, encore et encore, sur la même feuille, au fusain, jusqu'à ce que le papier noircisse et se troue."
+    },
+    {
+     "t": "p",
+     "s": "Elle entra. Elle s'assit à côté de lui. Il ne leva pas les yeux."
+    },
+    {
+     "t": "p",
+     "s": "— Il avait une main comme ça, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais."
+    },
+    {
+     "t": "p",
+     "s": "— Je l'ai oubliée."
+    },
+    {
+     "t": "p",
+     "s": "— Non. Tu la dessines."
+    },
+    {
+     "t": "p",
+     "s": "— Je la dessine parce que je l'oublie, dit Sacha. Ce matin, je ne savais plus quel doigt était court. J'ai dû regarder le dessin d'hier."
+    },
+    {
+     "t": "p",
+     "s": "Il posa le fusain. Il essuya ses doigts noirs sur son pantalon, méthodiquement, un par un. Il dit, sans changer de voix :"
+    },
+    {
+     "t": "p",
+     "s": "— Je savais qu'il allait mourir."
+    },
+    {
+     "t": "p",
+     "s": "— Tu l'as dit. Après l'enterrement."
+    },
+    {
+     "t": "p",
+     "s": "— Je le savais avant. Depuis le printemps. Je l'ai entendu."
+    },
+    {
+     "t": "p",
+     "s": "— Entendu qui ?"
+    },
+    {
+     "t": "p",
+     "s": "Il haussa les épaules. Il regarda le mur, au-dessus de son lit, où il avait punaisé une carte des lacs de Savoie découpée dans un livre de géographie."
+    },
+    {
+     "t": "p",
+     "s": "— Quelqu'un qui le sait toujours, dit-il. Il parle dans le fond. Pas fort. Il dit des choses comme ça : *Léon, à l'automne.* Je ne le crois pas, d'habitude. Cette fois, je l'ai cru trop tard."
+    },
+    {
+     "t": "p",
+     "s": "Iris sentit son dos se glacer. Elle ne bougea pas. Elle avait appris, avec cet enfant, qu'une question trop vive le refermait comme une huître."
+    },
+    {
+     "t": "p",
+     "s": "— Il te fait peur ? dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Non. Il est triste. Il s'excuse tout le temps."
+    },
+    {
+     "t": "p",
+     "s": "— Il te dit d'autres choses ?"
+    },
+    {
+     "t": "p",
+     "s": "Sacha réfléchit. Il fronça les sourcils, de cette façon qu'il avait, depuis tout petit, quand il cherchait la réponse exacte plutôt que la réponse qu'on voulait."
+    },
+    {
+     "t": "p",
+     "s": "— Pas sur toi, dit-il enfin."
+    },
+    {
+     "t": "p",
+     "s": "Elle se tut. Elle prit sa main, la noire, et la garda sur ses genoux. Il la laissa faire. Ils restèrent ainsi, l'un à côté de l'autre, devant la feuille trouée, jusqu'à ce que la cloche de l'église sonne midi."
+    },
+    {
+     "t": "p",
+     "s": "Elle remarqua seulement le soir, en défaisant le lit, qu'il avait dit *sur toi*. Il n'avait pas dit *sur nous*."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Ce fut Théo qui eut la question."
+    },
+    {
+     "t": "p",
+     "s": "Iris l'entendit par hasard. Elle montait du cabinet avec une pile de linge propre, un jeudi de novembre, vers six heures, à l'heure où la nuit tombe déjà sur la place. La porte de la cuisine était ouverte. Le père et le fils étaient assis face à face, de part et d'autre de la table, devant l'échiquier d'Étienne. Ils ne jouaient pas. Les pièces étaient rangées, chacune sur sa case, et personne n'avait avancé de pion."
+    },
+    {
+     "t": "p",
+     "s": "— Tu pars quand ? dit Sacha."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'arrêta dans l'escalier. La pile de draps contre la poitrine."
+    },
+    {
+     "t": "p",
+     "s": "Elle n'entendit rien pendant un moment. Puis le bruit d'une chaise. Puis la voix de Théo, très basse, très calme, une voix qu'elle ne lui connaissait que la nuit :"
+    },
+    {
+     "t": "p",
+     "s": "— Qui t'a dit que je partais ?"
+    },
+    {
+     "t": "p",
+     "s": "— Personne. Tu regardes la porte."
+    },
+    {
+     "t": "p",
+     "s": "— Tout le monde regarde la porte."
+    },
+    {
+     "t": "p",
+     "s": "— Pas comme ça. Tu la regardes comme Léon regardait la fenêtre, à la fin. Pour savoir combien de temps."
+    },
+    {
+     "t": "p",
+     "s": "Un silence. Une pièce qu'on déplace sur le bois, avec un petit claquement de buis."
+    },
+    {
+     "t": "p",
+     "s": "— Pas tout de suite, dit Théo."
+    },
+    {
+     "t": "p",
+     "s": "— C'est pas une réponse."
+    },
+    {
+     "t": "p",
+     "s": "— Non."
+    },
+    {
+     "t": "p",
+     "s": "— Alors dis-en une."
+    },
+    {
+     "t": "p",
+     "s": "— Pas avant que tu saches nager."
+    },
+    {
+     "t": "p",
+     "s": "Sacha eut un petit rire, bref, incrédule, un rire d'enfant à qui l'on fait une farce."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais nager."
+    },
+    {
+     "t": "p",
+     "s": "— Tu sais flotter, dit Théo. Ce n'est pas pareil. Nager, c'est savoir revenir au bord quand on ne le voit plus."
+    },
+    {
+     "t": "p",
+     "s": "— Et si je n'apprends pas ?"
+    },
+    {
+     "t": "p",
+     "s": "— Tu apprendras."
+    },
+    {
+     "t": "p",
+     "s": "— Et si je fais exprès de ne pas apprendre ?"
+    },
+    {
+     "t": "p",
+     "s": "Il n'y eut pas de réponse. Iris, dans l'escalier, entendit un bruit qu'elle mit du temps à reconnaître : celui d'un homme qui se retient de pleurer et qui n'y parvient qu'à moitié, une respiration qui accroche, deux fois, puis se reprend."
+    },
+    {
+     "t": "p",
+     "s": "— Joue, dit Théo. C'est à toi. Les blancs."
+    },
+    {
+     "t": "p",
+     "s": "Elle monta les dernières marches en faisant craquer le bois, exprès. Quand elle entra, ils étaient penchés sur l'échiquier tous les deux, très absorbés. Sacha venait d'avancer un cavalier. Théo regardait le cavalier comme si la partie entière en dépendait."
+    },
+    {
+     "t": "p",
+     "s": "— Vous jouez ? dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Il me bat, dit Théo."
+    },
+    {
+     "t": "p",
+     "s": "— Il triche, dit Sacha. Il me laisse gagner."
+    },
+    {
+     "t": "p",
+     "s": "Elle posa le linge sur la chaise. Elle mit la soupe à chauffer. Elle ne leur dit rien de ce qu'elle avait entendu. Elle ne le dit jamais à personne."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Cette nuit-là, elle ne s'endormit pas."
+    },
+    {
+     "t": "p",
+     "s": "Théo s'était couché tard, contre elle, sans un mot. Elle sentait son souffle dans son cou, régulier, trop régulier, celui d'un homme qui fait semblant. Elle attendit une heure. Puis elle dit, dans le noir, sans se retourner :"
+    },
+    {
+     "t": "p",
+     "s": "— Il a peur que tu partes."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais."
+    },
+    {
+     "t": "p",
+     "s": "— Tu vas partir ?"
+    },
+    {
+     "t": "p",
+     "s": "Elle sentit son bras se crisper autour d'elle. Elle compta trois battements de son cœur contre son dos."
+    },
+    {
+     "t": "p",
+     "s": "— Un jour, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Tout le monde part un jour."
+    },
+    {
+     "t": "p",
+     "s": "— Oui."
+    },
+    {
+     "t": "p",
+     "s": "— Alors ce n'est pas une réponse non plus."
+    },
+    {
+     "t": "p",
+     "s": "— Non, dit Théo."
+    },
+    {
+     "t": "p",
+     "s": "Elle se retourna. Elle chercha son visage, dans l'obscurité, du bout des doigts. Elle trouva sa joue. Elle était mouillée."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne posa pas d'autre question. Elle avait trente-quatre ans, un fils qui gardait le pain d'un mort, un homme qui pleurait sans bruit dans son lit, et elle décida, cette nuit-là, avec une lucidité dont elle eut honte toute sa vie, qu'elle préférait ne pas savoir."
+    },
+    {
+     "t": "p",
+     "s": "Le lendemain, Sacha mangea son pain."
+    },
+    {
+     "t": "p",
+     "s": "Il le mangea en premier, avant la soupe, très vite, sans lever les yeux. Théo le regarda faire. Il ne dit rien. Il poussa vers lui, de l'autre côté de la table, le sien."
+    }
+   ],
+   "words": 1394,
+   "tome": 2
+  },
+  {
+   "id": "t2-22b-douze-ans",
+   "n": 45,
+   "label": "Chapitre 45",
    "title": "Ce que savent les autres",
    "blocks": [
     {
@@ -20994,9 +21356,404 @@ window.BOOK = {
    "tome": 2
   },
   {
+   "id": "t2-22c-le-sel",
+   "n": 46,
+   "label": "Chapitre 46",
+   "title": "Le sel",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Ils se disputèrent pour la première fois à propos du sel, un samedi d'octobre 2062, et ce n'était pas du sel qu'il s'agissait."
+    },
+    {
+     "t": "p",
+     "s": "Elle avait fait des lentilles. Elle en faisait souvent, l'automne, avec un oignon, une carotte, une feuille de laurier, parce que Sacha les aimait et que le boucher de la place avait encore augmenté ses prix. Elle les avait goûtées à midi. Elle les avait trouvées justes. Quand elle revint du cabinet, à sept heures, la casserole était sur le coin du poêle, le couvercle de travers, et la cuillère en bois posée à côté, parallèle au bord de la cuisinière."
+    },
+    {
+     "t": "p",
+     "s": "Elle goûta. Elle recracha dans l'évier."
+    },
+    {
+     "t": "p",
+     "s": "— Qui a salé ?"
+    },
+    {
+     "t": "p",
+     "s": "Théo, à table, lisait le journal de la veille. Il leva les yeux."
+    },
+    {
+     "t": "p",
+     "s": "— Moi."
+    },
+    {
+     "t": "p",
+     "s": "— Pourquoi ?"
+    },
+    {
+     "t": "p",
+     "s": "— Elles n'avaient pas de goût."
+    },
+    {
+     "t": "p",
+     "s": "— Elles avaient le goût des lentilles."
+    },
+    {
+     "t": "p",
+     "s": "— Elles étaient fades, dit-il, sans élever la voix. Je les ai un peu relevées."
+    },
+    {
+     "t": "p",
+     "s": "— Un peu ?"
+    },
+    {
+     "t": "p",
+     "s": "Elle lui tendit la cuillère. Il la prit, goûta, réfléchit, comme s'il s'agissait d'un problème de chimie. Il dit :"
+    },
+    {
+     "t": "p",
+     "s": "— Elles sont bien."
+    },
+    {
+     "t": "p",
+     "s": "— Elles sont immangeables, Théo. Elles sont trop salées. Tu sales toujours trop. Tu sales le pain, tu sales les œufs, tu sales le café le jour où tu te trompes de boîte. On dirait que tu veux qu'on se souvienne de chaque bouchée."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne savait pas pourquoi elle avait dit cela. Elle vit qu'il pâlissait. Il posa la cuillère. Il replia le journal, très lentement, en deux, puis en quatre."
+    },
+    {
+     "t": "p",
+     "s": "— Pardon, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Ne dis pas pardon."
+    },
+    {
+     "t": "p",
+     "s": "— Je refais autre chose."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne veux pas que tu refasses autre chose. Je veux que tu me dises pourquoi tu ne dors jamais."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le silence qui suivit ne ressemblait à aucun des leurs."
+    },
+    {
+     "t": "p",
+     "s": "Ils en avaient beaucoup, d'ordinaire. Des silences de maison, de fatigue, de lecture, des silences de lit, des silences de dimanche. Celui-là était un silence de tribunal. Sacha, qui faisait ses devoirs dans la pièce voisine, cessa d'écrire. Iris l'entendit poser son crayon."
+    },
+    {
+     "t": "p",
+     "s": "— Je dors, dit Théo."
+    },
+    {
+     "t": "p",
+     "s": "— Non. Tu te couches. Tu fermes les yeux. Tu respires comme quelqu'un qui dort. Et quand je me réveille à trois heures, tu n'es pas là. Tu es dans l'atelier. La lampe est allumée. Je la vois de la fenêtre de la salle de bains."
+    },
+    {
+     "t": "p",
+     "s": "— Je répare des chaises."
+    },
+    {
+     "t": "p",
+     "s": "— À trois heures du matin, tu n'as pas de colle à la main. Tu as un crayon."
+    },
+    {
+     "t": "p",
+     "s": "Il ne nia pas. Il la regardait, de l'autre côté de la table, avec ces yeux gris très calmes qu'elle aimait depuis seize ans et qui, ce soir, lui faisaient peur. Elle continua. Elle n'arrivait plus à s'arrêter."
+    },
+    {
+     "t": "p",
+     "s": "— Tu comptes mes pas. Je le sais. Le matin, quand je vais à la cuisine. Tu les comptes. Je t'ai entendu les murmurer, une fois, à moitié endormi : *vingt-six.* Tu sais combien j'en fais quand je suis pressée. Tu sais tout. Tu sais quand Sacha va tomber malade avant qu'il tousse. Tu savais pour Léon."
+    },
+    {
+     "t": "p",
+     "s": "— Iris."
+    },
+    {
+     "t": "p",
+     "s": "— Tu savais pour Léon, répéta-t-elle, plus bas."
+    },
+    {
+     "t": "p",
+     "s": "Il baissa les yeux."
+    },
+    {
+     "t": "p",
+     "s": "Elle attendit qu'il dise non. Il ne le dit pas. Il regarda ses mains, posées à plat de part et d'autre du journal plié, et elle vit ses doigts se tendre sur le bois, comme pour s'empêcher de faire un geste."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne pouvais rien faire, dit-il enfin."
+    },
+    {
+     "t": "p",
+     "s": "— Tu aurais pu le dire."
+    },
+    {
+     "t": "p",
+     "s": "— À qui ? À Étienne, qui l'a soigné nuit et jour ? À sa mère ? À toi ?"
+    },
+    {
+     "t": "p",
+     "s": "— À moi."
+    },
+    {
+     "t": "p",
+     "s": "— Et tu aurais fait quoi ?"
+    },
+    {
+     "t": "p",
+     "s": "Elle ouvrit la bouche. Elle la referma. Elle sentit, sous sa colère, quelque chose de plus froid, de plus ancien, qui remontait comme l'eau dans une cave : la certitude qu'il avait raison, et qu'elle le détestait pour cela."
+    },
+    {
+     "t": "p",
+     "s": "— Je l'aurais serré plus fort, dit-elle. Quand il venait goûter. Je lui aurais donné plus de chocolat. Je l'aurais regardé."
+    },
+    {
+     "t": "p",
+     "s": "Théo ne répondit pas. Il se leva. Il prit la casserole sur le poêle, la vida dans le seau à épluchures, la rinça sous le robinet, longtemps, à l'eau froide, en frottant le fond avec ses ongles. Il la reposa sur l'égouttoir."
+    },
+    {
+     "t": "p",
+     "s": "— Je vais à l'atelier, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— C'est ça."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne vais pas écrire. Je vais réparer la chaise de Mme Combe."
+    },
+    {
+     "t": "p",
+     "s": "— Fais ce que tu veux."
+    },
+    {
+     "t": "p",
+     "s": "Il sortit. La porte du jardin claqua, à peine, comme si même elle s'excusait."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Elle resta seule dans la cuisine, debout, les bras croisés."
+    },
+    {
+     "t": "p",
+     "s": "Sacha apparut sur le seuil de sa chambre, en chaussettes, un cahier de géographie contre la poitrine. Il avait douze ans et demi. Il avait le visage fermé qu'il prenait quand on criait, un visage d'adulte qui ne lui allait pas."
+    },
+    {
+     "t": "p",
+     "s": "— Vous vous disputez, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Non."
+    },
+    {
+     "t": "p",
+     "s": "— Si."
+    },
+    {
+     "t": "p",
+     "s": "— Un peu, dit Iris."
+    },
+    {
+     "t": "p",
+     "s": "Il hocha la tête. Il alla à la huche, sortit le pain, en coupa deux tranches, très droites. Il ouvrit le buffet, prit le pot de confiture de mûres qu'Étienne avait faite en septembre, la tartina, en mit une sur une assiette et la posa devant sa mère. Il garda l'autre."
+    },
+    {
+     "t": "p",
+     "s": "— C'est pas le sel, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais."
+    },
+    {
+     "t": "p",
+     "s": "— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages."
+    },
+    {
+     "t": "p",
+     "s": "Iris le regarda. Elle ne demanda pas de quel corps il parlait."
+    },
+    {
+     "t": "p",
+     "s": "— Il t'a dit ça quand ?"
+    },
+    {
+     "t": "p",
+     "s": "— L'été. Au lac. Je lui avais demandé pourquoi il mettait du sel sur les pêches."
+    },
+    {
+     "t": "p",
+     "s": "Elle eut malgré elle un rire, un vrai, qui la prit par surprise et lui fit monter les larmes. Elle s'assit. Elle mordit dans la tartine. La confiture d'Étienne était trop cuite, collante, presque noire, et elle était délicieuse."
+    },
+    {
+     "t": "p",
+     "s": "— Il met du sel sur les pêches, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Oui. Et sur les fraises."
+    },
+    {
+     "t": "p",
+     "s": "— Sur les fraises ?"
+    },
+    {
+     "t": "p",
+     "s": "— Une fois. Il a dit que c'était comme ça qu'on faisait chez lui."
+    },
+    {
+     "t": "p",
+     "s": "— Chez lui, c'est ici."
+    },
+    {
+     "t": "p",
+     "s": "Sacha haussa les épaules. Il mangeait sa tartine à petites bouchées, régulières, en regardant la fenêtre noire. Il dit, sans la regarder :"
+    },
+    {
+     "t": "p",
+     "s": "— Tu devrais aller le voir."
+    },
+    {
+     "t": "p",
+     "s": "— Pourquoi moi ?"
+    },
+    {
+     "t": "p",
+     "s": "— Parce que lui, il ne viendra pas. Il attend toujours qu'on vienne."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Elle y alla à onze heures, en chemise de nuit, avec un châle et une assiette."
+    },
+    {
+     "t": "p",
+     "s": "Il était bien en train de réparer la chaise de Mme Combe. Il avait démonté le dossier, gratté la vieille colle au couteau, et il ajustait un barreau neuf, en bois clair, en le tournant entre ses doigts pour en vérifier l'aplomb. Les cahiers noirs étaient sur l'étagère, rangés, fermés. Le crayon était dans un pot, avec les autres."
+    },
+    {
+     "t": "p",
+     "s": "Elle posa l'assiette sur l'établi. Une tartine de mûres. Il la regarda, sans comprendre, puis il comprit."
+    },
+    {
+     "t": "p",
+     "s": "— Il est encore debout ? dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Il est couché. Il m'a dit de venir."
+    },
+    {
+     "t": "p",
+     "s": "— Il a bien fait."
+    },
+    {
+     "t": "p",
+     "s": "— Ne t'en réjouis pas trop vite."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'assit sur le tabouret. Il continua de tourner le barreau. Elle le regarda faire, un long moment, sans parler. La lampe grésillait. Une souris gratta derrière les planches."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne te demande pas de tout me dire, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais."
+    },
+    {
+     "t": "p",
+     "s": "— Je te demande de ne pas me laisser croire que je deviens folle."
+    },
+    {
+     "t": "p",
+     "s": "Il posa le barreau."
+    },
+    {
+     "t": "p",
+     "s": "— Tu n'es pas folle, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Alors tu ne dors pas."
+    },
+    {
+     "t": "p",
+     "s": "— Non."
+    },
+    {
+     "t": "p",
+     "s": "— Jamais ?"
+    },
+    {
+     "t": "p",
+     "s": "— Pas comme toi."
+    },
+    {
+     "t": "p",
+     "s": "— Et tu sais des choses avant qu'elles arrivent."
+    },
+    {
+     "t": "p",
+     "s": "Il la regarda. Elle vit qu'il pesait chaque mot, qu'il en écartait plusieurs, qu'il en gardait un seul."
+    },
+    {
+     "t": "p",
+     "s": "— Certaines, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Lesquelles ?"
+    },
+    {
+     "t": "p",
+     "s": "— Pas les bonnes, dit Théo. Jamais les bonnes. Je ne savais pas que tu ferais une tartine de mûres. Je ne savais pas que tu viendrais."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne répondit pas. Elle se leva, prit l'assiette, la lui mit dans les mains. Il mordit dans la tartine, très sérieusement, et fit la grimace."
+    },
+    {
+     "t": "p",
+     "s": "— C'est trop sucré, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Mets du sel."
+    },
+    {
+     "t": "p",
+     "s": "Il rit. Elle rit aussi, malgré elle, le châle de travers, debout dans l'atelier froid, au milieu des copeaux. Ils rirent jusqu'à ce que la souris, derrière les planches, s'enfuie."
+    },
+    {
+     "t": "p",
+     "s": "En remontant, elle se retourna sur le seuil. Il avait repris le barreau. Mais il ne le tournait plus. Il regardait l'étagère des cahiers, la main posée à plat sur l'établi, comme pour la tenir fermée."
+    }
+   ],
+   "words": 1436,
+   "tome": 2
+  },
+  {
    "id": "t2-22z-la-toussaint",
-   "n": 45,
-   "label": "Chapitre 45",
+   "n": 47,
+   "label": "Chapitre 47",
    "title": "La Toussaint",
    "blocks": [
     {
@@ -21131,8 +21888,8 @@ window.BOOK = {
   },
   {
    "id": "t2-23-le-cure",
-   "n": 46,
-   "label": "Chapitre 46",
+   "n": 48,
+   "label": "Chapitre 48",
    "title": "Le curé",
    "blocks": [
     {
@@ -21302,8 +22059,8 @@ window.BOOK = {
   },
   {
    "id": "t2-24-programme-pilote",
-   "n": 47,
-   "label": "Chapitre 47",
+   "n": 49,
+   "label": "Chapitre 49",
    "title": "Programme pilote",
    "blocks": [
     {
@@ -21592,8 +22349,8 @@ window.BOOK = {
   },
   {
    "id": "t2-24c-bastien-et-theo",
-   "n": 48,
-   "label": "Chapitre 48",
+   "n": 50,
+   "label": "Chapitre 50",
    "title": "Bastien et Théo",
    "blocks": [
     {
@@ -21828,8 +22585,8 @@ window.BOOK = {
   },
   {
    "id": "t2-25-les-cercueils",
-   "n": 49,
-   "label": "Chapitre 49",
+   "n": 51,
+   "label": "Chapitre 51",
    "title": "Les cercueils",
    "blocks": [
     {
@@ -22205,8 +22962,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26-la-pastille",
-   "n": 50,
-   "label": "Chapitre 50",
+   "n": 52,
+   "label": "Chapitre 52",
    "title": "La pastille",
    "blocks": [
     {
@@ -22488,8 +23245,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26b-lise-la-nuit",
-   "n": 51,
-   "label": "Chapitre 51",
+   "n": 53,
+   "label": "Chapitre 53",
    "title": "Lise, la nuit",
    "blocks": [
     {
@@ -22796,8 +23553,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26z-les-camions",
-   "n": 52,
-   "label": "Chapitre 52",
+   "n": 54,
+   "label": "Chapitre 54",
    "title": "Les camions",
    "blocks": [
     {
@@ -23000,8 +23757,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26zz-rose-et-jean",
-   "n": 53,
-   "label": "Chapitre 53",
+   "n": 55,
+   "label": "Chapitre 55",
    "title": "Rose et Jean",
    "blocks": [
     {
@@ -23204,8 +23961,8 @@ window.BOOK = {
   },
   {
    "id": "t2-27-la-table-pour-cinq",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 56,
+   "label": "Chapitre 56",
    "title": "La table pour cinq",
    "blocks": [
     {
@@ -23442,8 +24199,8 @@ window.BOOK = {
   },
   {
    "id": "t2-28-la-derniere-nuit-de-sacha",
-   "n": 55,
-   "label": "Chapitre 55",
+   "n": 57,
+   "label": "Chapitre 57",
    "title": "La dernière nuit de Sacha",
    "blocks": [
     {
@@ -23863,8 +24620,8 @@ window.BOOK = {
   },
   {
    "id": "t2-29-lhomme-en-blanc",
-   "n": 56,
-   "label": "Chapitre 56",
+   "n": 58,
+   "label": "Chapitre 58",
    "title": "L'homme en blanc",
    "blocks": [
     {
@@ -24113,8 +24870,8 @@ window.BOOK = {
   },
   {
    "id": "t2-29b-la-premiere-mesure",
-   "n": 57,
-   "label": "Chapitre 57",
+   "n": 59,
+   "label": "Chapitre 59",
    "title": "La première mesure",
    "blocks": [
     {
@@ -24264,8 +25021,8 @@ window.BOOK = {
   },
   {
    "id": "t2-30-la-cache",
-   "n": 58,
-   "label": "Chapitre 58",
+   "n": 60,
+   "label": "Chapitre 60",
    "title": "La cache",
    "blocks": [
     {
@@ -24509,8 +25266,8 @@ window.BOOK = {
   },
   {
    "id": "t2-31-la-vanne",
-   "n": 59,
-   "label": "Chapitre 59",
+   "n": 61,
+   "label": "Chapitre 61",
    "title": "La vanne",
    "blocks": [
     {
@@ -24733,8 +25490,8 @@ window.BOOK = {
   },
   {
    "id": "t2-31b-quelquun-doit-etre-la",
-   "n": 60,
-   "label": "Chapitre 60",
+   "n": 62,
+   "label": "Chapitre 62",
    "title": "Quelqu'un doit être là",
    "blocks": [
     {
@@ -24935,8 +25692,8 @@ window.BOOK = {
   },
   {
    "id": "t2-32-le-depart",
-   "n": 61,
-   "label": "Chapitre 61",
+   "n": 63,
+   "label": "Chapitre 63",
    "title": "Le départ",
    "blocks": [
     {
@@ -31854,7 +32611,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle s'installa chez lui en avril 2047, avec un sac de toile et une valise de cahiers. Elle avait quitté la chambre de Claire, au-dessus du cabinet, avec une gêne un peu raide, sous le regard d'Étienne qui avait dit : « Je comprends. » Il avait ajouté, en regardant ailleurs : « Il y a de la place en haut. » Il n'y avait pas de place. Il y avait deux pièces mansardées, une cuisine minuscule, un poêle qui fumait. Ils y vécurent sept ans."
+     "s": "Elle s'installa chez lui en avril 2047, avec un sac de toile et une valise de cahiers. Elle avait quitté la chambre de Claire, au-dessus du cabinet, avec une gêne un peu raide, sous le regard d'Étienne qui avait dit : « Je comprends. » Il avait ajouté, en regardant ailleurs : « Il y a de la place en haut. » Il n'y avait pas de place. Il y avait deux pièces mansardées, une cuisine minuscule, un poêle qui fumait. Ils y vécurent quatre ans."
     },
     {
      "t": "p",
