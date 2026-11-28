@@ -43937,7 +43937,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne savait pas de quoi. Elle sut, sans qu'on le lui dise, qu'elle aurait peur longtemps. Qu'elle fuirait. Qu'elle partirait dans une autre ville, qu'elle changerait de nom, qu'elle tiendrait dans ses bras une petite fille qu'elle n'avait pas demandée. Qu'elle l'aimerait pourtant. Qu'elle lui apprendrait à compter, à voix basse, jusqu'à cinquante-neuf."
+     "s": "Elle ne savait pas de quoi. Elle sut, sans qu'on le lui dise, qu'elle aurait peur longtemps. Qu'elle fuirait. Qu'elle partirait dans une autre ville, qu'elle n'y reviendrait jamais, qu'elle tiendrait dans ses bras une petite fille qu'elle n'avait pas demandée. Qu'elle l'aimerait pourtant. Qu'elle lui apprendrait à compter, à voix basse, jusqu'à cinquante-neuf."
     },
     {
      "t": "p",
