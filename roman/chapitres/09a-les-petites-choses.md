@@ -38,11 +38,11 @@ Sophia n'aimait pas les pommes. Elle les trouvait farineuses, ou acides, et elle
 
 Elle s'arrêta au milieu de la place, le cabas à la main.
 
-Elle ne les avait pas achetées pour elle. Elle le savait avec une netteté qui lui fit froid dans le dos. Elle les avait achetées pour quelqu'un qui en mangerait une, cette nuit, debout dans sa cuisine, à trois heures du matin, avec une faim d'animal, et qui laisserait le trognon sur le rebord de l'évier, très exactement au milieu.
+Elle ne les avait pas achetées pour elle. Elle le savait avec une netteté qui lui fit froid dans le dos. Elle les avait achetées pour quelqu'un qui en mangerait une, cette nuit, debout dans sa cuisine, à trois heures du matin, avec une faim d'animal, et qui la mangerait tout entière, le trognon et les pépins compris, comme si rien d'une pomme ne devait se perdre.
 
 Elle rentra. Elle posa les pommes dans la coupe. Elle n'écrivit rien.
 
-Le lendemain matin, il y avait un trognon sur le rebord de l'évier, très exactement au milieu, et dans le carnet une seule ligne :
+Le lendemain matin, une pomme manquait dans la coupe. Il n'y avait pas de trognon dans la poubelle, pas un pépin sur la table. Il n'y avait rien. Et dans le carnet, une seule ligne :
 
 *Merci pour les pommes. Je ne savais pas que tu savais.*
 
@@ -52,7 +52,7 @@ Le lendemain matin, il y avait un trognon sur le rebord de l'évier, très exact
 
 Ils se disputèrent pour les fioles.
 
-Elle en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru en 2009 jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée.
+Elle en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru, l'été de ses douze ans, jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée.
 
 Le premier samedi d'octobre, elle les trouva rangées par couleur.
 

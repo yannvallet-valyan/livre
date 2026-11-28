@@ -60,7 +60,7 @@ Il fit un pas vers elle. Il baissa la voix.
 
 — Et vous ?
 
-Il ne répondit pas tout de suite. Il regarda le lac, la vase, le clocher noir qui perçait au milieu de l'eau.
+Il ne répondit pas tout de suite. Il regarda le lac, la vase, le clocher noir qui perçait au milieu de la vase.
 
 — Moi aussi, dit-il. Je retrouverai le sommeil. Il y a des nuits où je me réveille dans le laboratoire, debout, en blouse, avec une lampe à la main. Je ne sais pas ce que j'y fais. Je veux que ça s'arrête.
 

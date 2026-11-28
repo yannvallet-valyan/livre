@@ -62,7 +62,7 @@ Walther posa la lampe qu'il tenait. Il resta un moment les mains à plat sur ses
 
 À six heures, on éteignit tout, et on ralluma tout.
 
-C'était le rite. Les trois cents habitants du refuge se tenaient dans la grande salle, debout, serrés, dans le noir absolu, celui qu'on ne connaît qu'à cent mètres sous la roche. Les enfants retenaient leur souffle. Les vieux toussaient. Un nourrisson pleurait quelque part, et sa mère le berçait en chantonnant. Puis Agathe, qui avait l'honneur cette année, frotta une allumette.
+C'était le rite. Les cent soixante habitants du refuge se tenaient dans la grande salle, debout, serrés, dans le noir absolu, celui qu'on ne connaît qu'à cent mètres sous la roche. Les enfants retenaient leur souffle. Les vieux toussaient. Un nourrisson pleurait quelque part, et sa mère le berçait en chantonnant. Puis Agathe, qui avait l'honneur cette année, frotta une allumette.
 
 La flamme monta. Elle passa d'une mèche à l'autre, d'une main à l'autre, le long des tables, des murs, des galeries, jusqu'aux lustres qu'on hissa sur leurs chaînes. En une minute, la grande salle fut pleine de lumière. Une lumière jaune, vivante, qui tremblait, qui faisait danser les ombres sur la voûte et révélait des choses qu'on ne voyait jamais : les dessins au charbon des premiers réfugiés, sur les parois, des arbres, des oiseaux, un soleil ; une fissure qui courait au plafond comme une rivière ; les visages, surtout, tous les visages à la fois.
 
@@ -96,7 +96,7 @@ Walther ne bougea pas. Il regarda la tranche de pêche dans la main minuscule, p
 
 L'enfant insista. Il secoua la main. *Pa.* Walther se pencha. Il prit la tranche entre ses lèvres, du bout des dents, une moitié seulement, et laissa l'autre moitié dans la paume du petit. Kerr la mangea, satisfait.
 
-Personne ne dit rien. Trois cents personnes, dans la lumière des cent quarante lampes, parlaient, riaient, se passaient le vin de pommes. Ruben fut sans doute le seul à voir. Iris, elle, ne regardait plus personne : elle avait le front contre la tempe de son fils, les yeux fermés.
+Personne ne dit rien. Cent soixante personnes, dans la lumière des cent quarante lampes, parlaient, riaient, se passaient le vin de pommes. Ruben fut sans doute le seul à voir. Iris, elle, ne regardait plus personne : elle avait le front contre la tempe de son fils, les yeux fermés.
 
 ---
 

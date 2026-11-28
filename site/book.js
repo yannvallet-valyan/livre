@@ -789,7 +789,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "À la dernière ligne écrite, il y avait : *Iris VARENNE, née en 2130 au refuge, de Élise Varenne et de* — et un blanc. Il y avait eu un nom, à cet endroit. Élise l'avait écrit au crayon, sept ans plus tôt, comme tout ce qu'on écrivait au refuge, en attendant d'avoir de l'encre. Le crayon s'était effacé sous les doigts, à force de tourner les pages. Quand elle s'en était aperçue, elle ne savait plus quel nom il y avait eu là."
+     "s": "À la dernière ligne écrite, il y avait : *Iris VARENNE, née en 2130 au refuge, d'Élise Varenne et de* — et un blanc. Il y avait eu un nom, à cet endroit. Élise l'avait écrit au crayon, sept ans plus tôt, comme tout ce qu'on écrivait au refuge, en attendant d'avoir de l'encre. Le crayon s'était effacé sous les doigts, à force de tourner les pages. Quand elle s'en était aperçue, elle ne savait plus quel nom il y avait eu là."
     },
     {
      "t": "p",
@@ -872,7 +872,7 @@ window.BOOK = {
      "s": "Le froid vint avant tout le reste."
     }
    ],
-   "words": 1454
+   "words": 1453
   },
   {
    "id": "04-interlude-oriane",
@@ -1065,7 +1065,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Sur la place de l'église, un tilleul énorme, nu, tendait ses branches au-dessus d'un monument aux morts. Une enseigne au néon rose, *Chez Corinne*, était restée allumée au-dessus d'un salon de coiffure, et le C clignotait, s'éteignait, se rallumait, avec un petit grésillement d'insecte. Derrière la vitrine, trois fauteuils vides tournés vers trois miroirs. Élise s'attarda devant. Dans le refuge, on se coupait les cheveux soi-même, aux ciseaux de cuisine, et l'idée qu'on ait pu payer quelqu'un pour vous coiffer, assis devant un miroir, lui parut d'un luxe presque obscène."
+     "s": "Sur la place de l'église, un tilleul énorme, déjà jaunissant, tendait ses branches au-dessus d'un monument aux morts. Une enseigne au néon rose, *Chez Corinne*, était restée allumée au-dessus d'un salon de coiffure, et le C clignotait, s'éteignait, se rallumait, avec un petit grésillement d'insecte. Derrière la vitrine, trois fauteuils vides tournés vers trois miroirs. Élise s'attarda devant. Dans le refuge, on se coupait les cheveux soi-même, aux ciseaux de cuisine, et l'idée qu'on ait pu payer quelqu'un pour vous coiffer, assis devant un miroir, lui parut d'un luxe presque obscène."
     },
     {
      "t": "p",
@@ -1217,7 +1217,7 @@ window.BOOK = {
      "s": "Elle se surprit à compter, et s'arrêta à onze."
     }
    ],
-   "words": 1981
+   "words": 1982
   },
   {
    "id": "06-sophia-le-jour",
@@ -2200,7 +2200,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne les avait pas achetées pour elle. Elle le savait avec une netteté qui lui fit froid dans le dos. Elle les avait achetées pour quelqu'un qui en mangerait une, cette nuit, debout dans sa cuisine, à trois heures du matin, avec une faim d'animal, et qui laisserait le trognon sur le rebord de l'évier, très exactement au milieu."
+     "s": "Elle ne les avait pas achetées pour elle. Elle le savait avec une netteté qui lui fit froid dans le dos. Elle les avait achetées pour quelqu'un qui en mangerait une, cette nuit, debout dans sa cuisine, à trois heures du matin, avec une faim d'animal, et qui la mangerait tout entière, le trognon et les pépins compris, comme si rien d'une pomme ne devait se perdre."
     },
     {
      "t": "p",
@@ -2208,7 +2208,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le lendemain matin, il y avait un trognon sur le rebord de l'évier, très exactement au milieu, et dans le carnet une seule ligne :"
+     "s": "Le lendemain matin, une pomme manquait dans la coupe. Il n'y avait pas de trognon dans la poubelle, pas un pépin sur la table. Il n'y avait rien. Et dans le carnet, une seule ligne :"
     },
     {
      "t": "p",
@@ -2227,7 +2227,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru en 2009 jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée."
+     "s": "Elle en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru, l'été de ses douze ans, jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée."
     },
     {
      "t": "p",
@@ -2352,7 +2352,7 @@ window.BOOK = {
      "s": "*Bonne journée. Tu chantes faux.*"
     }
    ],
-   "words": 1305
+   "words": 1326
   },
   {
    "id": "10-interlude-helene",
@@ -2561,7 +2561,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était son seul plaisir, et son seul vice. Il avait sur la table une petite boîte de bois à compartiments, des plumes de coq, de la soie, des fils de cuivre, des hameçons minuscules, et un étau de précision que lui avait offert Hélène pour leurs un an de mariage. Il montait des mouches de pêche qu'il n'utilisait jamais. Il y en avait des centaines, rangées par couleur dans des boîtes de fer, sous le lit. Il ne pêchait plus depuis 1991. Il ne savait pas très bien pourquoi il continuait. Au fond de la boîte, sous les plumes de coq, il y avait eu longtemps une boîte d'allumettes vide, avec dedans une aiguille rouge qu'il avait trouvée dans la poche de sa salopette, en octobre 1980, et qu'il n'avait jamais jetée. Elle avait disparu il y a trois ans. Il ne l'avait pas cherchée. Il aimait la patience du geste, la façon dont un petit tas de plumes et de fil devenait, sous ses doigts, quelque chose qui avait l'air vivant."
+     "s": "C'était son seul plaisir, et son seul vice. Il avait sur la table une petite boîte de bois à compartiments, des plumes de coq, de la soie, des fils de cuivre, des hameçons minuscules, et un étau de précision que lui avait offert Hélène pour leur premier anniversaire de mariage. Il montait des mouches de pêche qu'il n'utilisait jamais. Il y en avait des centaines, rangées par couleur dans des boîtes de fer, sous le lit. Il ne pêchait plus depuis 1991. Il ne savait pas très bien pourquoi il continuait. Au fond de la boîte, sous les plumes de coq, il y avait eu longtemps une boîte d'allumettes vide, avec dedans une aiguille rouge qu'il avait trouvée dans la poche de sa salopette, en octobre 1980, et qu'il n'avait jamais jetée. Elle avait disparu il y a trois ans. Il ne l'avait pas cherchée. Il aimait la patience du geste, la façon dont un petit tas de plumes et de fil devenait, sous ses doigts, quelque chose qui avait l'air vivant."
     },
     {
      "t": "p",
@@ -2827,7 +2827,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Et pourtant, la question avait réveillé quelque chose. Pas un souvenir : une forme. Le lit en trop contre le mur du dortoir. La chemise trop grande dans l'armoire, aux manches retroussées deux fois. Le blanc, dans le registre rouge, à côté du nom d'Iris, *de Élise Varenne et de*, là où un nom écrit au crayon s'était effacé, un nom qu'elle n'arrivait plus à retrouver."
+     "s": "Et pourtant, la question avait réveillé quelque chose. Pas un souvenir : une forme. Le lit en trop contre le mur du dortoir. La chemise trop grande dans l'armoire, aux manches retroussées deux fois. Le blanc, dans le registre rouge, à côté du nom d'Iris, *d'Élise Varenne et de*, là où un nom écrit au crayon s'était effacé, un nom qu'elle n'arrivait plus à retrouver."
     },
     {
      "t": "p",
@@ -2980,7 +2980,7 @@ window.BOOK = {
      "s": "Élise la regarda s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia."
     }
    ],
-   "words": 2156
+   "words": 2155
   },
   {
    "id": "13-le-laboratoire",
@@ -3898,7 +3898,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ouvrit le cahier d'écolier à la dernière page écrite. Il lut, de la main d'Élise : *Iris VARENNE, née en 2130 au refuge, de Élise Varenne et de* — et le blanc. Il lut, en dessous, d'une écriture plus récente, plus serrée : *Élise VARENNE. Partie le 15 septembre 2137.* Et rien après."
+     "s": "Il ouvrit le cahier d'écolier à la dernière page écrite. Il lut, de la main d'Élise : *Iris VARENNE, née en 2130 au refuge, d'Élise Varenne et de* — et le blanc. Il lut, en dessous, d'une écriture plus récente, plus serrée : *Élise VARENNE. Partie le 15 septembre 2137.* Et rien après."
     },
     {
      "t": "p",
@@ -3929,7 +3929,7 @@ window.BOOK = {
      "s": "Il le fit chaque soir, pendant des années."
     }
    ],
-   "words": 886
+   "words": 885
   },
   {
    "id": "17-la-galerie",
@@ -4466,7 +4466,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Élise sentit le froid lui monter le long du dos. Elle ne savait pas pourquoi cette phrase lui faisait si peur. Elle n'avait jamais entendu parler de Rose Roch. Elle ne savait pas qu'une vieille femme l'avait entendue soixante-huit ans plus tôt, au pied du même mur, de la même voix."
+     "s": "Élise sentit le froid lui monter le long du dos. Elle ne savait pas pourquoi cette phrase lui faisait si peur. Elle n'avait jamais entendu parler de Rose Roch. Elle ne savait pas qu'une jeune femme l'avait entendue soixante-huit ans plus tôt, au pied du même mur, de la même voix."
     },
     {
      "t": "p",
@@ -5799,7 +5799,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Puis elle prit son téléphone, et elle appela Étienne, et elle lui dit qu'elle avait oublié son écharpe au café, et qu'elle voulait qu'il la lui rende lui-même, ce soir, chez elle, et qu'il fasse des lentilles, parce qu'elle avait la recette, et qu'elle voulait savoir si c'était bon."
+     "s": "Puis elle prit son téléphone, et elle appela Étienne, et elle lui dit qu'elle avait oublié son écharpe au café, ce qui n'était plus vrai depuis deux jours, et qu'elle voulait qu'il la lui rende lui-même, ce soir, chez elle, et qu'il fasse des lentilles, parce qu'elle avait la recette, et qu'elle voulait savoir si c'était bon."
     },
     {
      "t": "p",
@@ -5818,7 +5818,7 @@ window.BOOK = {
      "s": "Ils ne la respectèrent jamais."
     }
    ],
-   "words": 1484
+   "words": 1492
   },
   {
    "id": "25-la-toussaint",
@@ -9025,7 +9025,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "La dernière semaine, il fit les lentilles tous les soirs."
+     "s": "Les derniers jours, il fit les lentilles tous les jours."
     },
     {
      "t": "p",
@@ -9037,7 +9037,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il posait le bol sur la table du réfectoire, à sa place, au bout du troisième banc, à six heures moins dix, avant qu'elle arrive. Il ne mettait pas de mot. Il n'en mettait plus depuis trois ans. Elle trouvait le bol, le regardait, regardait autour d'elle. Elle le mangeait. Elle grimaçait, à la première cuillerée. Elle finissait toujours."
+     "s": "Il posait le bol sur la table du réfectoire, à sa place, au bout du troisième banc, à midi moins dix, avant qu'elle arrive. Il ne mettait pas de mot. Il n'en mettait plus depuis trois ans. Elle trouvait le bol, le regardait, regardait autour d'elle. Elle le mangeait. Elle grimaçait, à la première cuillerée. Elle finissait toujours."
     },
     {
      "t": "p",
@@ -9048,11 +9048,31 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le mardi, le Conseil la choisit."
+     "s": "Le Conseil l'avait convoqué le premier."
     },
     {
      "t": "p",
-     "s": "Il l'apprit par Ruben, dans le couloir, à voix basse. Il ne dit rien. Il retourna à la salle des cartes. Il s'assit devant la grande carte de 2026, celle qu'il avait recopiée lui-même, à la main, d'après les archives : la vallée de Vallorce, le lac, le barrage, le village de Vallorce-le-Haut avec sa place et sa fontaine. Il posa le doigt sur une petite maison, rue des Fontaines, où avait vécu une femme du nom de Sophia Varenne."
+     "s": "On lui avait proposé de partir : il y avait un hôte, dans la vallée, un médecin, de sa propre lignée, à quelques rues d'une femme du nom de Sophia Varenne. Il avait écouté. Il avait regardé les mains d'Oriane, posées sur la table, très blanches, très calmes. Il avait dit non."
+    },
+    {
+     "t": "p",
+     "s": "— Pourquoi ? avait dit un homme du Conseil."
+    },
+    {
+     "t": "p",
+     "s": "— Parce qu'on n'a pas le droit de toucher au passé de ceux qui nous ont faits. On risque de défaire ce qu'on aime le plus."
+    },
+    {
+     "t": "p",
+     "s": "Il n'avait pas dit le reste : qu'il y avait une enfant, ici, qui allait peut-être perdre sa mère, et qu'elle n'avait pas besoin de perdre aussi un homme qu'elle ne connaissait pas. Personne ne discuta. Oriane nota quelque chose dans la marge d'un dossier. Il eut le sentiment, en sortant, qu'elle avait noté sa réponse comme on note une cote provisoire."
+    },
+    {
+     "t": "p",
+     "s": "Trois jours plus tard, le Conseil choisit Élise."
+    },
+    {
+     "t": "p",
+     "s": "Il l'apprit par Ruben, dans le couloir, à voix basse. Il ne dit rien. Il retourna à la salle des Cartes. Il s'assit devant la grande carte de 2026, celle qu'il avait recopiée lui-même, à la main, d'après les archives : la vallée de Vallorce, le lac, le barrage, le village de Vallorce-le-Haut avec sa place et sa fontaine. Il posa le doigt sur une petite maison, rue des Fontaines."
     },
     {
      "t": "p",
@@ -9060,26 +9080,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le Conseil le convoqua le mercredi. On lui proposa de partir aussi : il y avait un hôte, dans la même vallée, un médecin, de sa propre lignée, à quelques rues. Il écouta. Il regarda les mains d'Oriane, posées sur la table, très blanches, très calmes. Il dit non."
-    },
-    {
-     "t": "p",
-     "s": "— Pourquoi ? dit un homme du Conseil."
-    },
-    {
-     "t": "p",
-     "s": "— Parce qu'il y a une enfant, ici, qui va perdre sa mère. Elle n'a pas besoin de perdre aussi un homme qu'elle ne connaît pas."
-    },
-    {
-     "t": "p",
-     "s": "Personne ne discuta. Oriane nota quelque chose dans la marge d'un dossier. Il eut le sentiment, en sortant, qu'elle avait noté sa réponse comme on note une cote provisoire."
+     "s": "On la prépara pendant neuf jours. Il fit les lentilles les neuf jours."
     },
     {
      "t": "hr"
     },
     {
      "t": "p",
-     "s": "Le jeudi, il alla au dortoir des enfants."
+     "s": "Un après-midi de la deuxième semaine, il alla au dortoir des enfants."
     },
     {
      "t": "p",
@@ -9138,7 +9146,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le vendredi soir, il ne posa pas le bol."
+     "s": "Le dernier soir, il ne fit pas de lentilles."
     },
     {
      "t": "p",
@@ -9315,7 +9323,7 @@ window.BOOK = {
      "s": "Il le regarda. Il l'effaça du pouce, avant qu'elle ne se réveille, et descendit à la réserve en gardant, sur le bout du doigt, la poussière blanche de son propre nom."
     }
    ],
-   "words": 1440
+   "words": 1491
   },
   {
    "id": "37-trois-portes",
@@ -10369,7 +10377,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne répondit pas tout de suite. Il regarda le lac, la vase, le clocher noir qui perçait au milieu de l'eau."
+     "s": "Il ne répondit pas tout de suite. Il regarda le lac, la vase, le clocher noir qui perçait au milieu de la vase."
     },
     {
      "t": "p",
@@ -10627,7 +10635,7 @@ window.BOOK = {
      "s": "À vingt-neuf, elle dormait."
     }
    ],
-   "words": 2154
+   "words": 2155
   },
   {
    "id": "41-interlude-iris",
@@ -10675,7 +10683,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il était petit. Il ne pouvait pas sortir : Corinne fermait la porte de la chambre à clé depuis l'été, depuis la nuit où on l'avait retrouvé endormi au bord du lac, en pyjama, sans savoir comment il y était arrivé. Il ne pouvait pas parler, ou plutôt il pouvait, mais avec une voix d'enfant de neuf ans, et personne n'écoute un enfant de neuf ans qui dit qu'il vient de 2164. Il avait des mains minuscules qui se fatiguaient vite. Il avait sommeil. Il avait faim la nuit, et rien à manger dans la chambre, sauf une boîte de biscuits cachée sous le lit, qu'elle n'osait pas finir pour ne pas qu'on le punisse."
+     "s": "Il était petit. Il ne pouvait pas sortir : Corinne fermait la porte de la chambre à clé depuis l'été, depuis la nuit où on l'avait retrouvé endormi au bord du lac, en pyjama, sans savoir comment il y était arrivé. Il ne pouvait pas parler, ou plutôt il pouvait, mais avec une voix d'enfant de neuf ans, et personne n'écoute un enfant de neuf ans qui dit qu'il vient de 2164. Il avait des mains minuscules qui se fatiguaient vite. Il avait sommeil. Il avait faim la nuit, et rien à manger dans la chambre, sauf une boîte de biscuits cachée sous le lit, qu'elle n'osait pas finir, de peur qu'on le punisse."
     },
     {
      "t": "p",
@@ -10799,7 +10807,7 @@ window.BOOK = {
      "s": "*Il fait jour. Il n'a plus peur.*"
     }
    ],
-   "words": 1596
+   "words": 1595
   },
   {
    "id": "42-la-derniere-nuit",
@@ -19206,7 +19214,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il occupait le rez-de-chaussée d'une maison de la place de l'église, avec une salle d'attente aux chaises dépareillées, un bureau encombré de dossiers, une salle de soins dont les placards de verre brillaient comme des vitrines de pharmacie. Le sol était de lino vert. La fenêtre donnait sur la place. Au-dessus de la porte, une clochette de cuivre annonçait les patients, d'un son que le médecin disait ne plus entendre depuis quarante ans et qui, pourtant, le faisait lever la tête à chaque fois."
+     "s": "Il occupait le premier étage d'une maison de pierre aux volets verts, sur la place de l'église, au-dessus de la pharmacie, avec une salle d'attente aux chaises dépareillées, un bureau encombré de dossiers, une salle de soins dont les placards de verre brillaient comme des vitrines de pharmacie. Le sol était de lino vert. La fenêtre donnait sur la place. Au-dessus de la porte, une clochette de cuivre annonçait les patients, d'un son que le médecin disait ne plus entendre depuis quarante ans et qui, pourtant, le faisait lever la tête à chaque fois."
     },
     {
      "t": "p",
@@ -19383,7 +19391,7 @@ window.BOOK = {
      "s": "Il ne lui dit pas qu'il avait attendu ce baiser pendant cent ans."
     }
    ],
-   "words": 1249,
+   "words": 1259,
    "tome": 2
   },
   {
@@ -30430,7 +30438,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était le rite. Les trois cents habitants du refuge se tenaient dans la grande salle, debout, serrés, dans le noir absolu, celui qu'on ne connaît qu'à cent mètres sous la roche. Les enfants retenaient leur souffle. Les vieux toussaient. Un nourrisson pleurait quelque part, et sa mère le berçait en chantonnant. Puis Agathe, qui avait l'honneur cette année, frotta une allumette."
+     "s": "C'était le rite. Les cent soixante habitants du refuge se tenaient dans la grande salle, debout, serrés, dans le noir absolu, celui qu'on ne connaît qu'à cent mètres sous la roche. Les enfants retenaient leur souffle. Les vieux toussaient. Un nourrisson pleurait quelque part, et sa mère le berçait en chantonnant. Puis Agathe, qui avait l'honneur cette année, frotta une allumette."
     },
     {
      "t": "p",
@@ -30497,7 +30505,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Personne ne dit rien. Trois cents personnes, dans la lumière des cent quarante lampes, parlaient, riaient, se passaient le vin de pommes. Ruben fut sans doute le seul à voir. Iris, elle, ne regardait plus personne : elle avait le front contre la tempe de son fils, les yeux fermés."
+     "s": "Personne ne dit rien. Cent soixante personnes, dans la lumière des cent quarante lampes, parlaient, riaient, se passaient le vin de pommes. Ruben fut sans doute le seul à voir. Iris, elle, ne regardait plus personne : elle avait le front contre la tempe de son fils, les yeux fermés."
     },
     {
      "t": "hr"
@@ -31766,7 +31774,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Tour 47. J + 50. S.V. : badge retiré. Elle ne m'a pas détesté. J'ai laissé B.K. parler quatre minutes. Faute.*"
+     "s": "*Tour 47. J + 52. S.V. : badge retiré. Elle ne m'a pas détesté. J'ai laissé B.K. parler quatre minutes. Faute.*"
     },
     {
      "t": "p",
@@ -41609,7 +41617,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. L'eau du lac s'était retirée à deux cents mètres du mur : la vidange avait laissé, au pied du barrage, une bande de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*"
+     "s": "Cette nuit-là, du 10 au 11 novembre 2026, il se tenait sur la grève, au pied du barrage, dans le corps du directeur, un anorak qui ne lui appartenait pas, des gants fourrés, un petit boîtier à écran vert. Le lac ne tenait plus qu'en une flaque noire, contre le mur : partout ailleurs, la vidange avait laissé une plaine de boue grise, craquelée, où la lune posait des plaques de fer. Il faisait un froid sec. Il avait à ses pieds, noté de sa fine écriture, le programme de la nuit : *00 h : lecture des mesures. 02 h : variable N. 04 h 15 : variable É. Ne pas intervenir.*"
     },
     {
      "t": "p",
@@ -41746,7 +41754,7 @@ window.BOOK = {
      "s": "Au matin, la grève était grise, immobile, désertée. Il ne restait, au pied du barrage, qu'un dessin à la craie, que le soleil effaça."
     }
    ],
-   "words": 985,
+   "words": 984,
    "tome": 3
   },
   {
@@ -42803,7 +42811,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Non, dit Kerr. Ce sont les vôtres. Vous êtes Élise, archiviste de 2137, Lucide, née en 2103. Et vous, Noé, historien, né en 2101, qui avez refusé la mission, et qui l'avez suivie. Vous êtes arrivés le 17 septembre, dans les corps de Sophia et d'Étienne, par le cristal. Vous avez pris la voiture jusqu'à la galerie. Vous avez cherché une brèche. Vous ne l'avez pas encore trouvée."
+     "s": "— Non, dit Kerr. Ce sont les vôtres. Vous êtes Élise, archiviste de 2137, Lucide, née en 2103. Et vous, Noé, historien, né en 2101, qui avez refusé la mission, et qui l'avez suivie. Vous êtes arrivée le 15 septembre, sur la grève, dans le corps de Sophia. Vous, Noé, vous étiez là depuis le début du mois, dans celui d'Étienne : vous êtes parti deux jours après elle, et le courant ne respecte pas l'ordre des départs. Vous avez pris la voiture jusqu'à la galerie. Vous avez cherché une brèche. Vous ne l'avez pas encore trouvée."
     },
     {
      "t": "p",
@@ -42953,7 +42961,7 @@ window.BOOK = {
      "s": "Il baissa la tête. Il resta ainsi, un instant, immobile. Quand il la releva, ses yeux n'avaient plus la même couleur."
     }
    ],
-   "words": 1171,
+   "words": 1199,
    "tome": 3
   },
   {
@@ -43735,7 +43743,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il se leva. Il fit un pas vers elle, puis s'arrêta, à un mètre, ainsi qu'on s'arrête au bord d'une rivière. C'était la règle. Ils l'avaient posée, un soir de septembre, devant un lavoir, dans une ivresse de précaution : *un mètre*. Pas plus près. Pas plus loin. La distance exacte qui permettait de se regarder sans se brûler. Ils ne l'avaient jamais franchie. Ils avaient tenu toutes les autres, jusqu'à cette nuit."
+     "s": "Il se leva. Il fit un pas vers elle, puis s'arrêta, à un mètre, ainsi qu'on s'arrête au bord d'une rivière. C'était la règle. Ils l'avaient posée sans la dire, une nuit d'octobre, sur le parapet du barrage, dans une ivresse de précaution : *un mètre*. Pas plus près. Pas plus loin. La distance exacte qui permettait de se regarder sans se brûler. Ils ne l'avaient jamais franchie. Ils avaient tenu toutes les autres, jusqu'à cette nuit."
     },
     {
      "t": "p",
@@ -43763,7 +43771,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— J'ai compris dans le lavoir. Quand tu as dit ton nom."
+     "s": "— J'ai compris tout à l'heure. Quand il a dit ton nom."
     },
     {
      "t": "p",
@@ -43964,7 +43972,7 @@ window.BOOK = {
      "s": "Au rez-de-chaussée, dans la cuisine, les lentilles refroidissaient, trop salées, dans la casserole oubliée."
     }
    ],
-   "words": 943,
+   "words": 947,
    "tome": 3
   },
   {

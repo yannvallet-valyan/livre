@@ -22,7 +22,7 @@ Elle avait passé quatorze ans à comprendre pourquoi. Entre-temps, elle avait a
 
 Le corps de Mathis était un mauvais corps pour une espionne.
 
-Il était petit. Il ne pouvait pas sortir : Corinne fermait la porte de la chambre à clé depuis l'été, depuis la nuit où on l'avait retrouvé endormi au bord du lac, en pyjama, sans savoir comment il y était arrivé. Il ne pouvait pas parler, ou plutôt il pouvait, mais avec une voix d'enfant de neuf ans, et personne n'écoute un enfant de neuf ans qui dit qu'il vient de 2164. Il avait des mains minuscules qui se fatiguaient vite. Il avait sommeil. Il avait faim la nuit, et rien à manger dans la chambre, sauf une boîte de biscuits cachée sous le lit, qu'elle n'osait pas finir pour ne pas qu'on le punisse.
+Il était petit. Il ne pouvait pas sortir : Corinne fermait la porte de la chambre à clé depuis l'été, depuis la nuit où on l'avait retrouvé endormi au bord du lac, en pyjama, sans savoir comment il y était arrivé. Il ne pouvait pas parler, ou plutôt il pouvait, mais avec une voix d'enfant de neuf ans, et personne n'écoute un enfant de neuf ans qui dit qu'il vient de 2164. Il avait des mains minuscules qui se fatiguaient vite. Il avait sommeil. Il avait faim la nuit, et rien à manger dans la chambre, sauf une boîte de biscuits cachée sous le lit, qu'elle n'osait pas finir, de peur qu'on le punisse.
 
 Mais il avait une fenêtre. Et il avait un mur.
 

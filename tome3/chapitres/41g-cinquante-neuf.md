@@ -8,7 +8,7 @@ Elle regarda Noé.
 
 Elle le regarda longuement, de l'autre côté de la cuisine, dans la lumière grise de l'aube. Elle ne parla pas. Elle n'en avait pas besoin. Il comprit qu'elle lui posait la question.
 
-Il se leva. Il fit un pas vers elle, puis s'arrêta, à un mètre, ainsi qu'on s'arrête au bord d'une rivière. C'était la règle. Ils l'avaient posée, un soir de septembre, devant un lavoir, dans une ivresse de précaution : *un mètre*. Pas plus près. Pas plus loin. La distance exacte qui permettait de se regarder sans se brûler. Ils ne l'avaient jamais franchie. Ils avaient tenu toutes les autres, jusqu'à cette nuit.
+Il se leva. Il fit un pas vers elle, puis s'arrêta, à un mètre, ainsi qu'on s'arrête au bord d'une rivière. C'était la règle. Ils l'avaient posée sans la dire, une nuit d'octobre, sur le parapet du barrage, dans une ivresse de précaution : *un mètre*. Pas plus près. Pas plus loin. La distance exacte qui permettait de se regarder sans se brûler. Ils ne l'avaient jamais franchie. Ils avaient tenu toutes les autres, jusqu'à cette nuit.
 
 Ils se tenaient là, face à face, à une longueur de bras, l'un devant l'autre.
 
@@ -22,7 +22,7 @@ Ils se tenaient là, face à face, à une longueur de bras, l'un devant l'autre.
 
 — Tu me le dis comme si tu avais déjà compris.
 
-— J'ai compris dans le lavoir. Quand tu as dit ton nom.
+— J'ai compris tout à l'heure. Quand il a dit ton nom.
 
 — Je n'ai pas été courageux.
 

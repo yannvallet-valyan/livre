@@ -76,7 +76,7 @@ Il regarda le bac numéro sept, les aiguilles rouges qui s'étaient redressées 
 
 — Le temps qu'il reste, dit-il.
 
-Élise sentit le froid lui monter le long du dos. Elle ne savait pas pourquoi cette phrase lui faisait si peur. Elle n'avait jamais entendu parler de Rose Roch. Elle ne savait pas qu'une vieille femme l'avait entendue soixante-huit ans plus tôt, au pied du même mur, de la même voix.
+Élise sentit le froid lui monter le long du dos. Elle ne savait pas pourquoi cette phrase lui faisait si peur. Elle n'avait jamais entendu parler de Rose Roch. Elle ne savait pas qu'une jeune femme l'avait entendue soixante-huit ans plus tôt, au pied du même mur, de la même voix.
 
 — C'est vous, dit-elle. La lampe sur la marche.
 

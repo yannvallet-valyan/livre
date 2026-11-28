@@ -2,35 +2,39 @@
 
 *(premier jet)*
 
-La dernière semaine, il fit les lentilles tous les soirs.
+Les derniers jours, il fit les lentilles tous les jours.
 
 Il n'en avait pas le droit. Les rations de légumineuses étaient comptées, au refuge, à la cuillère près, et inscrites dans un registre que tenait Ruben. Noé les prenait sur sa propre part. Il mangeait du pain sec le midi, de la soupe d'orge le soir, et il gardait ses lentilles dans une boîte en fer, sous son lit du dortoir D, jusqu'à en avoir assez pour un bol. Puis il les faisait cuire sur le réchaud de la salle des cartes, à l'heure où personne n'y venait, avec un oignon qu'il avait échangé contre deux heures de garde, un peu de cumin qu'il gardait dans une capsule, et du sel.
 
 Trop de sel. Il le savait. Il en mettait toujours trop. Elle le lui avait dit le premier soir, huit ans plus tôt, dans cette même salle, en grimaçant : *Tu sales comme quelqu'un qui a peur qu'on oublie le goût.* Il avait ri. Il n'avait jamais corrigé.
 
-Il posait le bol sur la table du réfectoire, à sa place, au bout du troisième banc, à six heures moins dix, avant qu'elle arrive. Il ne mettait pas de mot. Il n'en mettait plus depuis trois ans. Elle trouvait le bol, le regardait, regardait autour d'elle. Elle le mangeait. Elle grimaçait, à la première cuillerée. Elle finissait toujours.
+Il posait le bol sur la table du réfectoire, à sa place, au bout du troisième banc, à midi moins dix, avant qu'elle arrive. Il ne mettait pas de mot. Il n'en mettait plus depuis trois ans. Elle trouvait le bol, le regardait, regardait autour d'elle. Elle le mangeait. Elle grimaçait, à la première cuillerée. Elle finissait toujours.
 
 Il la regardait de l'autre bout de la salle, derrière un registre ouvert, sans le lire.
 
 ---
 
-Le mardi, le Conseil la choisit.
+Le Conseil l'avait convoqué le premier.
 
-Il l'apprit par Ruben, dans le couloir, à voix basse. Il ne dit rien. Il retourna à la salle des cartes. Il s'assit devant la grande carte de 2026, celle qu'il avait recopiée lui-même, à la main, d'après les archives : la vallée de Vallorce, le lac, le barrage, le village de Vallorce-le-Haut avec sa place et sa fontaine. Il posa le doigt sur une petite maison, rue des Fontaines, où avait vécu une femme du nom de Sophia Varenne.
+On lui avait proposé de partir : il y avait un hôte, dans la vallée, un médecin, de sa propre lignée, à quelques rues d'une femme du nom de Sophia Varenne. Il avait écouté. Il avait regardé les mains d'Oriane, posées sur la table, très blanches, très calmes. Il avait dit non.
+
+— Pourquoi ? avait dit un homme du Conseil.
+
+— Parce qu'on n'a pas le droit de toucher au passé de ceux qui nous ont faits. On risque de défaire ce qu'on aime le plus.
+
+Il n'avait pas dit le reste : qu'il y avait une enfant, ici, qui allait peut-être perdre sa mère, et qu'elle n'avait pas besoin de perdre aussi un homme qu'elle ne connaissait pas. Personne ne discuta. Oriane nota quelque chose dans la marge d'un dossier. Il eut le sentiment, en sortant, qu'elle avait noté sa réponse comme on note une cote provisoire.
+
+Trois jours plus tard, le Conseil choisit Élise.
+
+Il l'apprit par Ruben, dans le couloir, à voix basse. Il ne dit rien. Il retourna à la salle des Cartes. Il s'assit devant la grande carte de 2026, celle qu'il avait recopiée lui-même, à la main, d'après les archives : la vallée de Vallorce, le lac, le barrage, le village de Vallorce-le-Haut avec sa place et sa fontaine. Il posa le doigt sur une petite maison, rue des Fontaines.
 
 Il pensa : *ils l'envoient dans une ancêtre.* Il pensa : *elle ne reviendra pas.* Il pensa, et c'était la pensée la plus basse qu'il eût jamais eue, et il ne s'en débarrassa jamais tout à fait : *là-bas, au moins, elle ne saura pas qu'elle m'a oublié.*
 
-Le Conseil le convoqua le mercredi. On lui proposa de partir aussi : il y avait un hôte, dans la même vallée, un médecin, de sa propre lignée, à quelques rues. Il écouta. Il regarda les mains d'Oriane, posées sur la table, très blanches, très calmes. Il dit non.
-
-— Pourquoi ? dit un homme du Conseil.
-
-— Parce qu'il y a une enfant, ici, qui va perdre sa mère. Elle n'a pas besoin de perdre aussi un homme qu'elle ne connaît pas.
-
-Personne ne discuta. Oriane nota quelque chose dans la marge d'un dossier. Il eut le sentiment, en sortant, qu'elle avait noté sa réponse comme on note une cote provisoire.
+On la prépara pendant neuf jours. Il fit les lentilles les neuf jours.
 
 ---
 
-Le jeudi, il alla au dortoir des enfants.
+Un après-midi de la deuxième semaine, il alla au dortoir des enfants.
 
 Il y allait souvent, à l'heure du goûter, sous prétexte de rapporter des livres. Les éducatrices le laissaient faire. Iris était assise par terre, comme toujours, entre deux lits, avec son ardoise. Elle dessinait une maison, un soleil, une silhouette. Il s'accroupit à côté d'elle, à distance, sans la toucher.
 
@@ -60,7 +64,7 @@ Il sortit très vite.
 
 ---
 
-Le vendredi soir, il ne posa pas le bol.
+Le dernier soir, il ne fit pas de lentilles.
 
 Il resta dans le couloir, devant la porte du dortoir des enfants, à l'heure où les éducatrices éteignaient les lampes. Il savait qu'elle viendrait. C'était la veille du départ. Elle vint. Elle passa à un mètre de lui, dans la pénombre, sans le voir, ou en le voyant comme on voit un meuble. Elle entra. Il resta derrière la porte entrouverte.
 

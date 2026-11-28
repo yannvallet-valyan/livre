@@ -112,7 +112,7 @@ Il se le dit sans honte. C'était la seule chose qu'il avait apprise en quarante
 
 Il ouvrit le cahier noir. Il écrivit, sans trembler :
 
-*Tour 47. J + 50. S.V. : badge retiré. Elle ne m'a pas détesté. J'ai laissé B.K. parler quatre minutes. Faute.*
+*Tour 47. J + 52. S.V. : badge retiré. Elle ne m'a pas détesté. J'ai laissé B.K. parler quatre minutes. Faute.*
 
 Il s'arrêta. Il ajouta :
 
