@@ -40,9 +40,9 @@
   function toc() {
     const t1 = BOOK.chapters.filter((c) => !c.tome), t2 = BOOK.chapters.filter((c) => c.tome === 2), t3 = BOOK.chapters.filter((c) => c.tome === 3);
     const total = t1.reduce((a, c) => a + c.words, 0);
-    let h = '<p class="chapter">Roman</p><h1 tabindex="-1">La Rouille</h1>' +
+    let h = '<p class="chapter">Trilogie</p><h1 tabindex="-1">La Rouille</h1>' +
       '<p class="lede"><em>En 2137, l\'humanité oublie. Élise Varenne part pour 2026, dans le corps de son arrière-arrière-grand-mère. Elle va découvrir que la Rouille n\'a pas d\'origine. Elle a seulement un cycle.</em></p>' +
-      '<p class="meta">' + t1.filter((c) => c.n).length + " chapitres · ~" + total.toLocaleString("fr-FR") + " mots · ~" + pages(total) + ' pages · premier jet</p>';
+      '<p class="meta">Tome 1 · ' + t1.filter((c) => c.n).length + " chapitres · ~" + total.toLocaleString("fr-FR") + " mots · ~" + pages(total) + ' pages · premier jet</p>';
     const info2 = (BOOK.tomes && BOOK.tomes[2]) || null;
     h += '<div class="covers">' +
       '<a href="la-rouille.epub" download="la-rouille.epub" title="Télécharger le tome 1 (EPUB)"><img src="cover-mini.jpg" width="360" height="540" alt="Couverture du tome 1 : La Rouille" loading="lazy"><span>Tome 1</span></a>' +
@@ -50,6 +50,7 @@
       (t3.length ? '<a href="lhomme-du-jour.epub" download="lhomme-du-jour.epub" title="Télécharger le tome 3 (EPUB)"><img src="cover-tome3-mini.jpg" width="360" height="540" alt="Couverture du tome 3 : L\'Homme du jour" loading="lazy"><span>Tome 3</span></a>' : '') +
       '</div>';
     h += '<div class="dl"><a href="la-rouille.epub" download="la-rouille.epub">Tome 1 : La Rouille <small>EPUB · Kindle, Kobo, Apple Livres</small></a>' +
+      '<p class="meta"><a href="#tome-1" data-goto="tome-1">Lire le tome 1 en ligne ↓</a></p>' +
       (t2.length ? '<a href="la-dame-du-lac.epub" download="la-dame-du-lac.epub">Tome 2 : La Dame du lac <small>EPUB · premier jet, mis à jour au fil de l\'écriture</small></a>' +
         '<p class="meta"><a href="#tome-2" data-goto="tome-2">Lire le tome 2 en ligne ↓</a></p>' : '') +
       (t3.length ? '<a href="lhomme-du-jour.epub" download="lhomme-du-jour.epub">Tome 3 : L\'Homme du jour <small>EPUB · premier jet, en cours de relecture</small></a>' +
@@ -92,8 +93,7 @@
         list(t3);
     }
     root.innerHTML = '<article class="scene enter">' + h + "</article>";
-    const g = root.querySelector("[data-goto]");
-    if (g) g.addEventListener("click", (e) => { e.preventDefault(); const t = document.getElementById(g.dataset.goto); if (t) t.scrollIntoView({ behavior: "smooth" }); });
+    root.querySelectorAll("[data-goto]").forEach((g) => g.addEventListener("click", (e) => { e.preventDefault(); const t = document.getElementById(g.dataset.goto); if (t) t.scrollIntoView({ behavior: "smooth" }); }));
     const rs = root.querySelector("[data-resume]");
     if (rs) rs.addEventListener("click", () => { resumeId = rs.dataset.resume; });
   }
@@ -116,17 +116,11 @@
 
   function route() {
     const m = location.hash.match(/^#livre(?:\/([\w-]+))?/);
-    const book = !!m, chrono = location.hash === "#chrono";
-    const view = book ? "livre" : chrono ? "chrono" : "story";
-    document.body.dataset.view = view;
-    $("tab-story").setAttribute("aria-current", view === "story" ? "page" : "false");
-    $("tab-book").setAttribute("aria-current", view === "livre" ? "page" : "false");
-    $("tab-chrono").setAttribute("aria-current", view === "chrono" ? "page" : "false");
-    document.title = book ? "La Rouille — Le livre" : chrono ? "La Rouille — Chronologie" : "La Rouille";
-    if (chrono) { window.scrollTo(0, 0); return; }
-    if (!book) return;
+    document.body.dataset.view = "livre";
     current = null;
-    m[1] ? chapter(m[1]) : toc();
+    (m && m[1]) ? chapter(m[1]) : toc();
+    const c = current && BOOK.chapters.find((x) => x.id === current);
+    document.title = c ? c.title + " — La Rouille" : "La Rouille — Yann Vallet";
     const t = root.querySelector("h1"); if (t) t.focus({ preventScroll: true });
     const target = current && resumeId === current ? (prog.pos[current] || 0) : 0;
     resumeId = null;

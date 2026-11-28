@@ -2,7 +2,7 @@
 /* Vérifie le graphe de l'histoire interactive.
    Usage : node scripts/check-story.js */
 const path = require("path");
-const STORY = require(path.join(__dirname, "..", "site", "story.js"));
+const STORY = require(path.join(__dirname, "..", "interactif", "story.js"));
 
 const errors = [], warnings = [];
 const scenes = STORY.scenes;

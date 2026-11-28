@@ -14,15 +14,15 @@ roman/
   notes/            Questions ouvertes, incohérences à résoudre, idées en vrac
   fiches/           Fiches personnages, lieux et objets : biographies et brief d'illustration
 tome2/              Bible de travail du tome 2 (pitch, personnages, 1958, amorces posées dans le tome 1)
-site/               Le livre interactif (HTML/CSS/JS purs, aucune dépendance)
-  story.js          Toute l'histoire interactive : scènes, choix, variables
-  engine.js         Le moteur (sauvegarde, carnet, retour arrière, effet « Rouille »)
+site/               Le site public : les trois livres à lire en ligne + EPUB (HTML/CSS/JS purs)
+  book.js           Généré : texte des trois tomes ; book-ui.js : lecteur et sommaire
+interactif/         Version interactive mise de côté en V3.85 (story.js, engine.js, chrono.js ; non publiée)
 scripts/
   build-book.js     Génère site/book.js (le livre linéaire) à partir de roman/chapitres/*.md
   build-epub.py     Génère site/la-rouille.epub (liseuses, Kindle) à partir de roman/chapitres/*.md
   cover.html        Ancienne source de la couverture (remplacée par couvertures/)
+  check-story.js    Vérifie le graphe de l'histoire interactive (interactif/story.js)
 couvertures/        Couvertures des trois tomes (PNG 1024×1536) ; JPEG dans site/cover*.jpg
-  check-story.js    Vérifie le graphe de l'histoire (liens cassés, impasses, scènes orphelines)
 ```
 
 ## Écrire le roman
@@ -32,12 +32,11 @@ couvertures/        Couvertures des trois tomes (PNG 1024×1536) ; JPEG dans sit
 - Avant d'écrire, relire `roman/bible/themes-et-style.md` (voix, temps, règles de ton).
 - Ce qui reste flou ou contradictoire va dans `roman/notes/questions-ouvertes.md`.
 
-## Le site : trois onglets
+## Le site : les livres
 
-- **Roman interactif** : l'histoire à choix (`site/story.js`).
-- **Le livre** : lecture linéaire, sommaire + chapitres, générés depuis `roman/chapitres/`.
-  Après avoir écrit ou modifié un chapitre : `node scripts/build-book.js` (Vercel le lance aussi à chaque déploiement).
-- **Chronologie** : schéma temporel des voyages et des lignées (`site/chrono.js`), dévoilé acte par acte pour éviter de gâcher la lecture.
+Depuis V3.85, le site ne contient que les trois tomes : couvertures, téléchargement EPUB, sommaire et lecture en ligne (position de lecture mémorisée dans le navigateur).
+Après avoir écrit ou modifié un chapitre : `node scripts/build-book.js` (Vercel le lance aussi à chaque déploiement).
+La version interactive et la chronologie illustrée sont rangées dans `interactif/` (voir son README pour les remettre).
 
 ## Version téléchargeable (EPUB / Kindle)
 
