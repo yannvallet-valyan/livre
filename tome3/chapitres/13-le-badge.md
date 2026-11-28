@@ -1,4 +1,4 @@
-# Chapitre 18 — Le badge
+# Chapitre 19 — Le badge
 
 *(premier jet)*
 

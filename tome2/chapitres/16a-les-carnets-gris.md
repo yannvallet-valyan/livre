@@ -1,4 +1,4 @@
-# Chapitre 32 — Les carnets gris
+# Chapitre 33 — Les carnets gris
 
 *(premier jet)*
 

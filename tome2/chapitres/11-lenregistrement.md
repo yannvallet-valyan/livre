@@ -1,4 +1,4 @@
-# Chapitre 24 — L'enregistrement
+# Chapitre 25 — L'enregistrement
 
 *(premier jet)*
 

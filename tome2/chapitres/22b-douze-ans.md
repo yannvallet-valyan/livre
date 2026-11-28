@@ -1,4 +1,4 @@
-# Chapitre 46 — Ce que savent les autres
+# Chapitre 47 — Ce que savent les autres
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 31 — Le garçon qui ne dort pas
+# Chapitre 32 — Le garçon qui ne dort pas
 
 *(premier jet)*
 

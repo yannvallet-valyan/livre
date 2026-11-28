@@ -1,4 +1,4 @@
-# Chapitre 47 — Le sel
+# Chapitre 48 — Le sel
 
 *(premier jet)*
 

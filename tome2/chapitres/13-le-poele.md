@@ -1,4 +1,4 @@
-# Chapitre 26 — Le poêle
+# Chapitre 27 — Le poêle
 
 *(premier jet)*
 

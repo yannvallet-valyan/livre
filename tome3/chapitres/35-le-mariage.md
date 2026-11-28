@@ -1,4 +1,4 @@
-# Chapitre 46 — Le mariage
+# Chapitre 47 — Le mariage
 
 *(premier jet)*
 

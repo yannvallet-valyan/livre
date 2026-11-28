@@ -1,4 +1,4 @@
-# Chapitre 23 — La lettre jamais postée
+# Chapitre 24 — La lettre jamais postée
 
 *(premier jet)*
 

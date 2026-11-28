@@ -1,4 +1,4 @@
-# Chapitre 23 — Le marché
+# Chapitre 24 — Le marché
 
 *(premier jet)*
 

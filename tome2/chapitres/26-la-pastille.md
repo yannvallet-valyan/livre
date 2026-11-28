@@ -1,4 +1,4 @@
-# Chapitre 54 — La pastille
+# Chapitre 55 — La pastille
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 16 — Face à face
+# Chapitre 17 — Face à face
 
 *(premier jet)*
 

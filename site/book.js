@@ -13020,9 +13020,287 @@ window.BOOK = {
    "tome": 2
   },
   {
-   "id": "t2-03b-rose-un-jour-de-juin",
+   "id": "t2-03a-le-dernier-mai",
    "n": 5,
    "label": "Chapitre 5",
+   "title": "Le dernier mai",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "Le dernier dimanche de mai 1958, Rose fit le pain comme les autres dimanches, et ne pensa pas une seule fois qu'elle était seule dans son corps."
+    },
+    {
+     "t": "p",
+     "s": "Elle se leva à quatre heures, avant le coq, avant l'enfant. Elle alluma le poêle avec les sarments de la veille. Elle sortit la pâte du pétrin, où elle avait levé toute la nuit sous un linge, et la retourna sur la table de noyer, d'un coup de reins, comme sa mère le lui avait appris. Elle la travailla en silence. Elle avait les avant-bras blancs jusqu'au coude. Elle aimait cette heure-là : la maison qui dormait, le feu qui prenait, ses propres mains qui savaient sans qu'elle leur demande."
+    },
+    {
+     "t": "p",
+     "s": "Jean rentra à cinq heures et demie, du chantier, avec la nuit sur les épaules."
+    },
+    {
+     "t": "p",
+     "s": "Il ne dit rien. Il ne disait jamais rien en rentrant. Il pendit son béret au clou, ôta ses bottes sur le seuil, les posa dehors, côte à côte, la pointe vers la rue. Il vint à la table. Il posa ses deux mains à plat sur la pâte, à côté de celles de Rose, sans la pétrir, juste pour la sentir."
+    },
+    {
+     "t": "p",
+     "s": "— Elle est chaude, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Elle est vivante."
+    },
+    {
+     "t": "p",
+     "s": "— C'est pareil."
+    },
+    {
+     "t": "p",
+     "s": "Il garda les mains là une minute. Elles étaient grises de ciment, crevassées, avec un ongle noir au pouce gauche qu'il s'était écrasé sous une poutre en avril. Rose ne les chassa pas. C'était leur habitude, depuis sept ans : il réchauffait ses mains de la nuit dans le pain du jour. Elle n'avait jamais trouvé cela sale. Elle trouvait cela juste."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Ils déjeunèrent à sept heures, quand Anselme se réveilla."
+    },
+    {
+     "t": "p",
+     "s": "L'enfant avait deux ans. Il descendait l'escalier tout seul, à reculons, une marche après l'autre, avec un sérieux de notaire, en tenant son coin de couverture. Il s'assit sur le banc. Il regarda son père. Il dit : « Pa. » Jean lui coupa une tartine de pain chaud, la beurra, la plia en deux. L'enfant la prit à deux mains."
+    },
+    {
+     "t": "p",
+     "s": "Il y avait des oignons dans la soupe. Rose en mit dans son assiette comme tous les jours, et les mangea comme tous les jours, en les avalant sans les mâcher, parce qu'elle les détestait et qu'on ne laisse rien dans une assiette. Jean la regarda faire. Il dit, pour la première fois en sept ans :"
+    },
+    {
+     "t": "p",
+     "s": "— Tu n'aimes pas ça."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'arrêta, la cuillère en l'air."
+    },
+    {
+     "t": "p",
+     "s": "— Qui t'a dit ça ?"
+    },
+    {
+     "t": "p",
+     "s": "— Personne. Tu fais une tête."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne fais pas de tête."
+    },
+    {
+     "t": "p",
+     "s": "— Tu fais la tête de ma mère quand le curé chantait."
+    },
+    {
+     "t": "p",
+     "s": "Elle rit. C'était rare. Elle rit si fort qu'Anselme, surpris, lâcha sa tartine dans la soupe et se mit à rire aussi, sans savoir de quoi, la bouche pleine. Jean les regarda tous les deux, sa femme et son fils, de l'autre côté de la table, avec cet air qu'il avait parfois, de quelqu'un qui compte ce qu'il a."
+    },
+    {
+     "t": "p",
+     "s": "Il ne mit plus jamais d'oignons dans sa part à elle. Il les retirait lui-même, à la louche, avant de la servir. Elle ne le remercia pas. Elle ne le remercia jamais. Elle s'en souvint toute sa vie."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "À dix heures, ils allèrent à la messe."
+    },
+    {
+     "t": "p",
+     "s": "L'église était pleine. Elle l'était chaque dimanche, ce printemps-là, comme si le village voulait remplir ses bancs tant qu'il en avait. Le curé parla de l'arche, des eaux qui montent, de la colombe qui revient avec un rameau dans le bec. Il ne parla pas du barrage. Personne ne parlait du barrage à l'église. On en parlait sur le parvis, après, à voix basse, en se serrant la main."
+    },
+    {
+     "t": "p",
+     "s": "— Vous avez signé ? demanda Odette Girard."
+    },
+    {
+     "t": "p",
+     "s": "Elle était sur la marche du bas, son panier au bras, avec cette façon de vous regarder de travers qui lui venait, disait-on, de trop de nuits à surveiller son four."
+    },
+    {
+     "t": "p",
+     "s": "— Non, dit Rose."
+    },
+    {
+     "t": "p",
+     "s": "— Tout le monde a signé."
+    },
+    {
+     "t": "p",
+     "s": "— Pas moi."
+    },
+    {
+     "t": "p",
+     "s": "— Ils vous paieront moins, après. C'est écrit dans la lettre."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais lire, dit Rose."
+    },
+    {
+     "t": "p",
+     "s": "Jean lui toucha le coude. Elle descendit les marches. Elle ne se retourna pas. Elle sentait le regard d'Odette entre ses omoplates comme une main froide."
+    },
+    {
+     "t": "p",
+     "s": "— Tu aurais pu lui répondre gentiment, dit Jean, sur le chemin."
+    },
+    {
+     "t": "p",
+     "s": "— Je lui ai répondu."
+    },
+    {
+     "t": "p",
+     "s": "— Gentiment."
+    },
+    {
+     "t": "p",
+     "s": "— Elle ne mérite pas gentiment. Elle a signé la première. Elle a signé avant que le maire ait fini de lire."
+    },
+    {
+     "t": "p",
+     "s": "Il ne dit rien. Il marchait à côté d'elle, Anselme sur les épaules, les mains autour des chevilles de l'enfant. Il dit enfin :"
+    },
+    {
+     "t": "p",
+     "s": "— Moi aussi, je vais signer."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'arrêta au milieu du chemin."
+    },
+    {
+     "t": "p",
+     "s": "— Quand ?"
+    },
+    {
+     "t": "p",
+     "s": "— Demain. Ils embauchent au chantier ceux qui signent. Les autres, ils les renvoient à la fin du mois."
+    },
+    {
+     "t": "p",
+     "s": "— Alors tu signes pour garder ta place sur le barrage qui va noyer ta maison."
+    },
+    {
+     "t": "p",
+     "s": "— Je signe pour qu'Anselme mange, dit Jean."
+    },
+    {
+     "t": "p",
+     "s": "Elle le regarda. Il ne baissa pas les yeux. Il avait cette patience des hommes de la forêt, qui savent qu'un arbre tombe quand il doit tomber et qu'on peut seulement choisir de quel côté."
+    },
+    {
+     "t": "p",
+     "s": "— Moi, je ne signerai pas, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais."
+    },
+    {
+     "t": "p",
+     "s": "— Même si tu signes."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais, dit Jean. C'est pour ça que je peux."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne comprit pas tout de suite. Elle comprit plus tard, à la maison, en remettant le missel sur l'étagère : il signait parce qu'elle refusait. Il prenait la honte pour qu'elle garde la fierté. Il avait fait le compte, comme pour le bois, et il avait trouvé que cela tenait."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "L'après-midi, pendant que Jean dormait, elle ouvrit le coffret."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne l'ouvrait presque jamais. C'était une petite boîte de fer-blanc, peinte de fleurs passées, qui avait contenu des biscuits de Noël et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, nouée d'un fil rouge. Un bonnet de laine, de la taille d'une pomme. Un papier de la mairie, plié en quatre, qu'elle ne dépliait pas."
+    },
+    {
+     "t": "p",
+     "s": "Paul aurait eu cinq ans en juin."
+    },
+    {
+     "t": "p",
+     "s": "Elle prit la mèche entre ses doigts. Elle la tint contre la lumière de la fenêtre. Elle ne pleura pas. Elle ne pleurait plus pour Paul depuis longtemps ; elle avait décidé, un matin, qu'on ne pleure pas devant le pain, et la maison était toujours pleine de pain. Elle le regarda simplement, ce fil de soleil qui restait d'un enfant, et elle pensa, pour la première fois, à l'eau."
+    },
+    {
+     "t": "p",
+     "s": "*Ils vont la noyer aussi.* La chambre où il était né. Le berceau qu'on avait descendu au grenier. Le cimetière du Bas, où il dormait dans un coin, sous une petite croix que Jean avait taillée lui-même. On avait dit qu'on déplacerait les tombes. On n'avait pas dit lesquelles."
+    },
+    {
+     "t": "p",
+     "s": "Elle remit la mèche dans la boîte. Elle referma le couvercle. Elle resta un moment, la boîte sur les genoux, à écouter Jean ronfler dans la pièce voisine et Anselme parler tout seul dans la cour, à une poule."
+    },
+    {
+     "t": "p",
+     "s": "Elle se dit, à voix basse, très distinctement :"
+    },
+    {
+     "t": "p",
+     "s": "— Je ne partirai pas."
+    },
+    {
+     "t": "p",
+     "s": "Elle ne savait pas à qui elle le disait. La maison ne répondit pas."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Le soir, Jean repartit au chantier. Il l'embrassa sur le front, sur le seuil, comme chaque soir, en remettant ses bottes. Il dit :"
+    },
+    {
+     "t": "p",
+     "s": "— Ferme bien."
+    },
+    {
+     "t": "p",
+     "s": "— Je ferme toujours."
+    },
+    {
+     "t": "p",
+     "s": "— Ferme mieux."
+    },
+    {
+     "t": "p",
+     "s": "Elle ferma. Elle coucha l'enfant. Elle lui chanta ce qu'elle savait de chanson, c'est-à-dire peu, un air de sa grand-mère qui n'avait pas de paroles. Elle lava les bols. Elle mit la pâte du lendemain à lever sous le linge."
+    },
+    {
+     "t": "p",
+     "s": "Avant de monter, elle s'arrêta devant le calendrier des postes, accroché au clou près du poêle. Il était encore ouvert à mai, sur une image de saint Pierre et ses clés. Elle détacha la page, la plia, la garda pour allumer le feu."
+    },
+    {
+     "t": "p",
+     "s": "Juin apparut. Une Vierge en bleu, les mains jointes, les yeux levés vers quelque chose qu'on ne voyait pas."
+    },
+    {
+     "t": "p",
+     "s": "Rose la regarda un moment. Elle trouva qu'elle avait l'air d'attendre quelqu'un."
+    },
+    {
+     "t": "p",
+     "s": "Elle souffla la lampe et monta se coucher, seule dans son lit, seule dans sa tête, pour l'une des dernières fois de sa vie."
+    }
+   ],
+   "words": 1386,
+   "tome": 2
+  },
+  {
+   "id": "t2-03b-rose-un-jour-de-juin",
+   "n": 6,
+   "label": "Chapitre 6",
    "title": "Rose, un jour de juin",
    "blocks": [
     {
@@ -13231,8 +13509,8 @@ window.BOOK = {
   },
   {
    "id": "t2-03c-le-maire",
-   "n": 6,
-   "label": "Chapitre 6",
+   "n": 7,
+   "label": "Chapitre 7",
    "title": "La réunion",
    "blocks": [
     {
@@ -13493,8 +13771,8 @@ window.BOOK = {
   },
   {
    "id": "t2-04-lyon",
-   "n": 7,
-   "label": "Chapitre 7",
+   "n": 8,
+   "label": "Chapitre 8",
    "title": "Lyon",
    "blocks": [
     {
@@ -13691,8 +13969,8 @@ window.BOOK = {
   },
   {
    "id": "t2-04b-le-quatorze-juillet",
-   "n": 8,
-   "label": "Chapitre 8",
+   "n": 9,
+   "label": "Chapitre 9",
    "title": "Le quatorze juillet",
    "blocks": [
     {
@@ -13893,8 +14171,8 @@ window.BOOK = {
   },
   {
    "id": "t2-04c-odette-le-bal",
-   "n": 9,
-   "label": "Chapitre 9",
+   "n": 10,
+   "label": "Chapitre 10",
    "title": "Odette, le bal",
    "blocks": [
     {
@@ -14032,8 +14310,8 @@ window.BOOK = {
   },
   {
    "id": "t2-05-les-deux-voix",
-   "n": 10,
-   "label": "Chapitre 10",
+   "n": 11,
+   "label": "Chapitre 11",
    "title": "Les deux voix",
    "blocks": [
     {
@@ -14180,8 +14458,8 @@ window.BOOK = {
   },
   {
    "id": "t2-05b-le-lavoir",
-   "n": 11,
-   "label": "Chapitre 11",
+   "n": 12,
+   "label": "Chapitre 12",
    "title": "Le lavoir",
    "blocks": [
     {
@@ -14391,8 +14669,8 @@ window.BOOK = {
   },
   {
    "id": "t2-05c-les-lettres",
-   "n": 12,
-   "label": "Chapitre 12",
+   "n": 13,
+   "label": "Chapitre 13",
    "title": "Les lettres",
    "blocks": [
     {
@@ -14483,8 +14761,8 @@ window.BOOK = {
   },
   {
    "id": "t2-06-vas-y",
-   "n": 13,
-   "label": "Chapitre 13",
+   "n": 14,
+   "label": "Chapitre 14",
    "title": "Vas-y",
    "blocks": [
     {
@@ -14591,8 +14869,8 @@ window.BOOK = {
   },
   {
    "id": "t2-07-le-somnambule",
-   "n": 14,
-   "label": "Chapitre 14",
+   "n": 15,
+   "label": "Chapitre 15",
    "title": "Le somnambule",
    "blocks": [
     {
@@ -14752,8 +15030,8 @@ window.BOOK = {
   },
   {
    "id": "t2-08-lingenieur-du-soir",
-   "n": 15,
-   "label": "Chapitre 15",
+   "n": 16,
+   "label": "Chapitre 16",
    "title": "L'ingénieur du soir",
    "blocks": [
     {
@@ -14923,8 +15201,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09-la-craie",
-   "n": 16,
-   "label": "Chapitre 16",
+   "n": 17,
+   "label": "Chapitre 17",
    "title": "La craie",
    "blocks": [
     {
@@ -15113,8 +15391,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09a-sophia-la-nuit",
-   "n": 17,
-   "label": "Chapitre 17",
+   "n": 18,
+   "label": "Chapitre 18",
    "title": "Sophia, la nuit",
    "blocks": [
     {
@@ -15252,8 +15530,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09b-helene",
-   "n": 18,
-   "label": "Chapitre 18",
+   "n": 19,
+   "label": "Chapitre 19",
    "title": "Le quai",
    "blocks": [
     {
@@ -15480,8 +15758,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09c-le-toit",
-   "n": 19,
-   "label": "Chapitre 19",
+   "n": 20,
+   "label": "Chapitre 20",
    "title": "Le toit",
    "blocks": [
     {
@@ -15772,8 +16050,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09y-la-mort-dhelene",
-   "n": 20,
-   "label": "Chapitre 20",
+   "n": 21,
+   "label": "Chapitre 21",
    "title": "La mort d'Hélène",
    "blocks": [
     {
@@ -15999,8 +16277,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09z-la-nuit-davant",
-   "n": 21,
-   "label": "Chapitre 21",
+   "n": 22,
+   "label": "Chapitre 22",
    "title": "La nuit d'avant",
    "blocks": [
     {
@@ -16119,8 +16397,8 @@ window.BOOK = {
   },
   {
    "id": "t2-10-la-pompe",
-   "n": 22,
-   "label": "Chapitre 22",
+   "n": 23,
+   "label": "Chapitre 23",
    "title": "La pompe",
    "blocks": [
     {
@@ -16290,8 +16568,8 @@ window.BOOK = {
   },
   {
    "id": "t2-10b-le-marche",
-   "n": 23,
-   "label": "Chapitre 23",
+   "n": 24,
+   "label": "Chapitre 24",
    "title": "Le marché",
    "blocks": [
     {
@@ -16597,8 +16875,8 @@ window.BOOK = {
   },
   {
    "id": "t2-11-lenregistrement",
-   "n": 24,
-   "label": "Chapitre 24",
+   "n": 25,
+   "label": "Chapitre 25",
    "title": "L'enregistrement",
    "blocks": [
     {
@@ -16775,8 +17053,8 @@ window.BOOK = {
   },
   {
    "id": "t2-12-la-voisine",
-   "n": 25,
-   "label": "Chapitre 25",
+   "n": 26,
+   "label": "Chapitre 26",
    "title": "La voisine",
    "blocks": [
     {
@@ -17001,8 +17279,8 @@ window.BOOK = {
   },
   {
    "id": "t2-13-le-poele",
-   "n": 26,
-   "label": "Chapitre 26",
+   "n": 27,
+   "label": "Chapitre 27",
    "title": "Le poêle",
    "blocks": [
     {
@@ -17158,8 +17436,8 @@ window.BOOK = {
   },
   {
    "id": "t2-13b-la-lettre-de-walther",
-   "n": 27,
-   "label": "Chapitre 27",
+   "n": 28,
+   "label": "Chapitre 28",
    "title": "La lettre de Walther",
    "blocks": [
     {
@@ -17308,8 +17586,8 @@ window.BOOK = {
   },
   {
    "id": "t2-13c-le-notaire",
-   "n": 28,
-   "label": "Chapitre 28",
+   "n": 29,
+   "label": "Chapitre 29",
    "title": "Le notaire",
    "blocks": [
     {
@@ -17524,8 +17802,8 @@ window.BOOK = {
   },
   {
    "id": "t2-14-la-lettre",
-   "n": 29,
-   "label": "Chapitre 29",
+   "n": 30,
+   "label": "Chapitre 30",
    "title": "La lettre",
    "blocks": [
     {
@@ -17687,8 +17965,8 @@ window.BOOK = {
   },
   {
    "id": "t2-15-laube",
-   "n": 30,
-   "label": "Chapitre 30",
+   "n": 31,
+   "label": "Chapitre 31",
    "title": "L'aube",
    "blocks": [
     {
@@ -17867,8 +18145,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16-le-garcon-qui-ne-dort-pas",
-   "n": 31,
-   "label": "Chapitre 31",
+   "n": 32,
+   "label": "Chapitre 32",
    "title": "Le garçon qui ne dort pas",
    "blocks": [
     {
@@ -18053,8 +18331,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16a-les-carnets-gris",
-   "n": 32,
-   "label": "Chapitre 32",
+   "n": 33,
+   "label": "Chapitre 33",
    "title": "Les carnets gris",
    "blocks": [
     {
@@ -18359,8 +18637,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16b-les-kerr",
-   "n": 33,
-   "label": "Chapitre 33",
+   "n": 34,
+   "label": "Chapitre 34",
    "title": "Le dîner des Kerr",
    "blocks": [
     {
@@ -18594,8 +18872,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16c-le-deuxieme-hiver",
-   "n": 34,
-   "label": "Chapitre 34",
+   "n": 35,
+   "label": "Chapitre 35",
    "title": "Le deuxième hiver",
    "blocks": [
     {
@@ -18786,8 +19064,8 @@ window.BOOK = {
   },
   {
    "id": "t2-17-la-prefecture",
-   "n": 35,
-   "label": "Chapitre 35",
+   "n": 36,
+   "label": "Chapitre 36",
    "title": "La préfecture",
    "blocks": [
     {
@@ -18986,8 +19264,8 @@ window.BOOK = {
   },
   {
    "id": "t2-18-la-riviere",
-   "n": 36,
-   "label": "Chapitre 36",
+   "n": 37,
+   "label": "Chapitre 37",
    "title": "La rivière",
    "blocks": [
     {
@@ -19185,8 +19463,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19-le-grain-de-beaute",
-   "n": 37,
-   "label": "Chapitre 37",
+   "n": 38,
+   "label": "Chapitre 38",
    "title": "Le grain de beauté",
    "blocks": [
     {
@@ -19434,8 +19712,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19a-etienne",
-   "n": 38,
-   "label": "Chapitre 38",
+   "n": 39,
+   "label": "Chapitre 39",
    "title": "Étienne",
    "blocks": [
     {
@@ -19562,8 +19840,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19b-les-annees-douces",
-   "n": 39,
-   "label": "Chapitre 39",
+   "n": 40,
+   "label": "Chapitre 40",
    "title": "Les années douces",
    "blocks": [
     {
@@ -19825,8 +20103,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19c-une-journee-de-cabinet",
-   "n": 40,
-   "label": "Chapitre 40",
+   "n": 41,
+   "label": "Chapitre 41",
    "title": "Une journée de cabinet",
    "blocks": [
     {
@@ -20032,8 +20310,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19d-le-gigot",
-   "n": 41,
-   "label": "Chapitre 41",
+   "n": 42,
+   "label": "Chapitre 42",
    "title": "Le gigot",
    "blocks": [
     {
@@ -20248,8 +20526,8 @@ window.BOOK = {
   },
   {
    "id": "t2-20-ce-que-rose-sait",
-   "n": 42,
-   "label": "Chapitre 42",
+   "n": 43,
+   "label": "Chapitre 43",
    "title": "Ce que Rose sait",
    "blocks": [
     {
@@ -20711,8 +20989,8 @@ window.BOOK = {
   },
   {
    "id": "t2-21-jean",
-   "n": 43,
-   "label": "Chapitre 43",
+   "n": 44,
+   "label": "Chapitre 44",
    "title": "Jean",
    "blocks": [
     {
@@ -20902,8 +21180,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22-le-crayon",
-   "n": 44,
-   "label": "Chapitre 44",
+   "n": 45,
+   "label": "Chapitre 45",
    "title": "Le crayon",
    "blocks": [
     {
@@ -21109,8 +21387,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22a-tu-pars-quand",
-   "n": 45,
-   "label": "Chapitre 45",
+   "n": 46,
+   "label": "Chapitre 46",
    "title": "Tu pars quand ?",
    "blocks": [
     {
@@ -21471,8 +21749,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22b-douze-ans",
-   "n": 46,
-   "label": "Chapitre 46",
+   "n": 47,
+   "label": "Chapitre 47",
    "title": "Ce que savent les autres",
    "blocks": [
     {
@@ -21895,8 +22173,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22c-le-sel",
-   "n": 47,
-   "label": "Chapitre 47",
+   "n": 48,
+   "label": "Chapitre 48",
    "title": "Le sel",
    "blocks": [
     {
@@ -22290,8 +22568,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22d-nager",
-   "n": 48,
-   "label": "Chapitre 48",
+   "n": 49,
+   "label": "Chapitre 49",
    "title": "Nager",
    "blocks": [
     {
@@ -22624,8 +22902,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22z-la-toussaint",
-   "n": 49,
-   "label": "Chapitre 49",
+   "n": 50,
+   "label": "Chapitre 50",
    "title": "La Toussaint",
    "blocks": [
     {
@@ -22760,8 +23038,8 @@ window.BOOK = {
   },
   {
    "id": "t2-23-le-cure",
-   "n": 50,
-   "label": "Chapitre 50",
+   "n": 51,
+   "label": "Chapitre 51",
    "title": "Le curé",
    "blocks": [
     {
@@ -22931,8 +23209,8 @@ window.BOOK = {
   },
   {
    "id": "t2-24-programme-pilote",
-   "n": 51,
-   "label": "Chapitre 51",
+   "n": 52,
+   "label": "Chapitre 52",
    "title": "Programme pilote",
    "blocks": [
     {
@@ -23221,8 +23499,8 @@ window.BOOK = {
   },
   {
    "id": "t2-24c-bastien-et-theo",
-   "n": 52,
-   "label": "Chapitre 52",
+   "n": 53,
+   "label": "Chapitre 53",
    "title": "Bastien et Théo",
    "blocks": [
     {
@@ -23457,8 +23735,8 @@ window.BOOK = {
   },
   {
    "id": "t2-25-les-cercueils",
-   "n": 53,
-   "label": "Chapitre 53",
+   "n": 54,
+   "label": "Chapitre 54",
    "title": "Les cercueils",
    "blocks": [
     {
@@ -23834,8 +24112,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26-la-pastille",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 55,
+   "label": "Chapitre 55",
    "title": "La pastille",
    "blocks": [
     {
@@ -24117,8 +24395,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26b-lise-la-nuit",
-   "n": 55,
-   "label": "Chapitre 55",
+   "n": 56,
+   "label": "Chapitre 56",
    "title": "Lise, la nuit",
    "blocks": [
     {
@@ -24425,8 +24703,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26z-les-camions",
-   "n": 56,
-   "label": "Chapitre 56",
+   "n": 57,
+   "label": "Chapitre 57",
    "title": "Les camions",
    "blocks": [
     {
@@ -24629,8 +24907,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26zz-rose-et-jean",
-   "n": 57,
-   "label": "Chapitre 57",
+   "n": 58,
+   "label": "Chapitre 58",
    "title": "Rose et Jean",
    "blocks": [
     {
@@ -24833,8 +25111,8 @@ window.BOOK = {
   },
   {
    "id": "t2-27-la-table-pour-cinq",
-   "n": 58,
-   "label": "Chapitre 58",
+   "n": 59,
+   "label": "Chapitre 59",
    "title": "La table pour cinq",
    "blocks": [
     {
@@ -25071,8 +25349,8 @@ window.BOOK = {
   },
   {
    "id": "t2-28-la-derniere-nuit-de-sacha",
-   "n": 59,
-   "label": "Chapitre 59",
+   "n": 60,
+   "label": "Chapitre 60",
    "title": "La dernière nuit de Sacha",
    "blocks": [
     {
@@ -25492,8 +25770,8 @@ window.BOOK = {
   },
   {
    "id": "t2-29-lhomme-en-blanc",
-   "n": 60,
-   "label": "Chapitre 60",
+   "n": 61,
+   "label": "Chapitre 61",
    "title": "L'homme en blanc",
    "blocks": [
     {
@@ -25742,8 +26020,8 @@ window.BOOK = {
   },
   {
    "id": "t2-29b-la-premiere-mesure",
-   "n": 61,
-   "label": "Chapitre 61",
+   "n": 62,
+   "label": "Chapitre 62",
    "title": "La première mesure",
    "blocks": [
     {
@@ -25893,8 +26171,8 @@ window.BOOK = {
   },
   {
    "id": "t2-30-la-cache",
-   "n": 62,
-   "label": "Chapitre 62",
+   "n": 63,
+   "label": "Chapitre 63",
    "title": "La cache",
    "blocks": [
     {
@@ -26138,8 +26416,8 @@ window.BOOK = {
   },
   {
    "id": "t2-31-la-vanne",
-   "n": 63,
-   "label": "Chapitre 63",
+   "n": 64,
+   "label": "Chapitre 64",
    "title": "La vanne",
    "blocks": [
     {
@@ -26362,8 +26640,8 @@ window.BOOK = {
   },
   {
    "id": "t2-31b-quelquun-doit-etre-la",
-   "n": 64,
-   "label": "Chapitre 64",
+   "n": 65,
+   "label": "Chapitre 65",
    "title": "Quelqu'un doit être là",
    "blocks": [
     {
@@ -26564,8 +26842,8 @@ window.BOOK = {
   },
   {
    "id": "t2-32-le-depart",
-   "n": 65,
-   "label": "Chapitre 65",
+   "n": 66,
+   "label": "Chapitre 66",
    "title": "Le départ",
    "blocks": [
     {
@@ -29703,9 +29981,318 @@ window.BOOK = {
    "tome": 3
   },
   {
-   "id": "t3-11b-le-cahier-partage",
+   "id": "t3-11a-la-fete-des-lumieres",
    "n": 15,
    "label": "Chapitre 15",
+   "title": "La fête des Lumières",
+   "blocks": [
+    {
+     "t": "p",
+     "s": "*Le refuge, 21 décembre 2158.*"
+    },
+    {
+     "t": "p",
+     "s": "Une nuit par an, au refuge, on allumait toutes les lampes."
+    },
+    {
+     "t": "p",
+     "s": "C'était la plus longue nuit de l'année, celle du solstice, et personne ne savait plus qui avait décidé cela, ni pourquoi. Les registres disaient seulement, à la date du 21 décembre 2096, d'une écriture ancienne : *Ce soir, on ne compte pas l'huile.* On ne l'avait plus comptée depuis, ce soir-là. Le reste de l'année, on vivait à trois lampes par galerie, une par dortoir, et l'on apprenait aux enfants à se déplacer dans le noir en touchant les murs. Le 21 décembre, on sortait des réserves les cent quarante lampes à huile, les lampes-tempête, les deux lustres de fer de la grande salle, et on les allumait toutes, d'un coup, à six heures du soir, pendant que le groupe électrogène tournait à plein pour les ampoules."
+    },
+    {
+     "t": "p",
+     "s": "On appelait cela la fête des Lumières. Les enfants l'attendaient onze mois."
+    },
+    {
+     "t": "p",
+     "s": "Ruben, cette année-là, l'attendit aussi. Il savait que ce serait la dernière."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Il passa l'après-midi à remplir les lampes."
+    },
+    {
+     "t": "p",
+     "s": "C'était son travail depuis vingt ans, et il ne l'aurait laissé à personne. Il s'installait dans la réserve, sur un tabouret, devant les bidons, avec un entonnoir de cuivre et un chiffon, et il remplissait les réservoirs un à un, en vérifiant les mèches, en les taillant aux ciseaux. Il toussait. Il toussait de plus en plus, depuis l'automne, d'une toux sèche qui lui laissait au fond de la gorge un goût de fer. Il crachait dans son mouchoir et le repliait aussitôt."
+    },
+    {
+     "t": "p",
+     "s": "Vers trois heures, l'homme du jour vint l'aider."
+    },
+    {
+     "t": "p",
+     "s": "Il ne demanda pas. Il s'assit sur le second tabouret, prit une lampe, la retourna, dévissa le bec. Il avait des gestes d'atelier, précis, sans hâte. Il dit seulement :"
+    },
+    {
+     "t": "p",
+     "s": "— Celle-ci fuit. Le joint est sec."
+    },
+    {
+     "t": "p",
+     "s": "— Elles fuient toutes, dit Ruben. Elles ont soixante ans."
+    },
+    {
+     "t": "p",
+     "s": "— Alors on change les joints."
+    },
+    {
+     "t": "p",
+     "s": "— On n'a pas de joints."
+    },
+    {
+     "t": "p",
+     "s": "— On en fera, dit Walther. Avec du cuir de botte. J'en ai vu faire en 1944, à Bâle, dans une usine qui n'avait plus rien."
+    },
+    {
+     "t": "p",
+     "s": "Ruben le regarda. Il ne s'habituait pas. Cela faisait cinq ans que ce corps, qu'il avait vu vide pendant quatre ans, avec la bouche ouverte et les mains sur les genoux, se levait le matin pour réparer des pompes, parlait avec un accent de Zurich et disait « pardon » aux tabourets. Il savait qui était cet homme. Il ne l'avait jamais dit. Il savait aussi, depuis l'été 2155, à quelle heure cet homme et Iris se retrouvaient dans la salle des pompes, et pourquoi elle rentrait avec de la graisse sur les poignets."
+    },
+    {
+     "t": "p",
+     "s": "Ils remplirent quarante lampes en silence. À la quarantième, Walther dit, sans lever les yeux :"
+    },
+    {
+     "t": "p",
+     "s": "— Vous toussez du sang."
+    },
+    {
+     "t": "p",
+     "s": "Ruben ne répondit pas."
+    },
+    {
+     "t": "p",
+     "s": "— Qui est le médecin, ici ? demanda Walther."
+    },
+    {
+     "t": "p",
+     "s": "— Il n'y a plus de docteur depuis 2149."
+    },
+    {
+     "t": "p",
+     "s": "— Alors qui vous soigne ?"
+    },
+    {
+     "t": "p",
+     "s": "— Personne, dit Ruben. Ça n'empêche pas de remplir les lampes."
+    },
+    {
+     "t": "p",
+     "s": "Walther posa la lampe qu'il tenait. Il resta un moment les mains à plat sur ses genoux, comme le corps le faisait autrefois, quand il était vide. Puis il reprit l'entonnoir."
+    },
+    {
+     "t": "p",
+     "s": "— Je n'en parlerai pas à Iris, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Merci."
+    },
+    {
+     "t": "p",
+     "s": "— Elle le sait déjà, vous savez."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais, dit Ruben. Mais tant que personne ne le dit, elle peut faire semblant. On a tous besoin de faire semblant, ici. C'est notre fête."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "À six heures, on éteignit tout, et on ralluma tout."
+    },
+    {
+     "t": "p",
+     "s": "C'était le rite. Les trois cents habitants du refuge se tenaient dans la grande salle, debout, serrés, dans le noir absolu, celui qu'on ne connaît qu'à cent mètres sous la roche. Les enfants retenaient leur souffle. Les vieux toussaient. Un nourrisson pleurait quelque part, et sa mère le berçait en chantonnant. Puis Agathe, qui avait l'honneur cette année, frotta une allumette."
+    },
+    {
+     "t": "p",
+     "s": "La flamme monta. Elle passa d'une mèche à l'autre, d'une main à l'autre, le long des tables, des murs, des galeries, jusqu'aux lustres qu'on hissa sur leurs chaînes. En une minute, la grande salle fut pleine de lumière. Une lumière jaune, vivante, qui tremblait, qui faisait danser les ombres sur la voûte et révélait des choses qu'on ne voyait jamais : les dessins au charbon des premiers réfugiés, sur les parois, des arbres, des oiseaux, un soleil ; une fissure qui courait au plafond comme une rivière ; les visages, surtout, tous les visages à la fois."
+    },
+    {
+     "t": "p",
+     "s": "Les enfants crièrent. Ils criaient tous les ans. Ruben, adossé au mur du fond, les regarda crier et sentit ses yeux le piquer, d'une manière qui n'avait rien à voir avec la fumée."
+    },
+    {
+     "t": "p",
+     "s": "Il chercha Iris des yeux. Il la trouva près de la grande table, avec l'enfant dans les bras. Kerr avait deux ans et demi. Il regardait les lustres, la bouche ouverte, les poings serrés sous le menton, avec une stupeur absolue, comme si on venait de lui montrer l'intérieur du monde."
+    },
+    {
+     "t": "p",
+     "s": "À côté d'elle, un peu en retrait, l'homme du jour regardait l'enfant regarder."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "On mangea à sept heures."
+    },
+    {
+     "t": "p",
+     "s": "Il y eut du pain de lentilles, des champignons des caves, une soupe d'orge où l'on avait mis, exceptionnellement, du lard. Il y eut le vin de pommes qu'on gardait depuis l'automne. Et il y eut, au milieu de la grande table, posée sur un plat de faïence comme une relique, la conserve."
+    },
+    {
+     "t": "p",
+     "s": "Une seule. Une boîte de pêches au sirop, de quatre cents grammes, rapportée de la surface en 2141 par une équipe de récupération, avec cinquante autres, dans les ruines d'un supermarché de Chambéry. On en ouvrait une par an. Il en restait sept."
+    },
+    {
+     "t": "p",
+     "s": "Ruben l'ouvrit. C'était aussi son travail. Il le fit avec l'ouvre-boîte de fer, lentement, en faisant le tour du couvercle, pendant que toute la salle se taisait pour écouter le petit bruit du métal. Il souleva le couvercle. L'odeur monta : sucrée, lourde, une odeur d'été que personne de moins de vingt ans n'avait jamais connue autrement."
+    },
+    {
+     "t": "p",
+     "s": "Il y avait onze demi-pêches. On les coupait en tranches fines. On en donnait une à chaque enfant de moins de dix ans, d'abord, puis aux vieux, puis aux rouillés, et s'il en restait, on tirait au sort."
+    },
+    {
+     "t": "p",
+     "s": "Les enfants passèrent un à un devant lui, la main tendue. Il posait la tranche dans les paumes ouvertes. Certains la mangeaient tout de suite, d'une bouchée, et pleuraient de l'avoir déjà finie. D'autres la gardaient, la regardaient, la léchaient du bout de la langue, en faisaient durer le sucre une demi-heure. Un petit roux, Tanguy, la fit tomber par terre, la ramassa, la mangea quand même, avec un grand rire."
+    },
+    {
+     "t": "p",
+     "s": "Iris approcha avec Kerr. Ruben posa la tranche dans la petite main. L'enfant la regarda. Il ne la mangea pas. Il se tourna, dans les bras de sa mère, vers l'homme qui se tenait derrière elle, et la lui tendit."
+    },
+    {
+     "t": "p",
+     "s": "— Pa, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "Walther ne bougea pas. Il regarda la tranche de pêche dans la main minuscule, poisseuse, tendue vers lui. Il regarda Iris. Il regarda Ruben, qui baissa les yeux sur la boîte."
+    },
+    {
+     "t": "p",
+     "s": "— Elle est à toi, dit Walther, très doucement. Mange."
+    },
+    {
+     "t": "p",
+     "s": "L'enfant insista. Il secoua la main. *Pa.* Walther se pencha. Il prit la tranche entre ses lèvres, du bout des dents, une moitié seulement, et laissa l'autre moitié dans la paume du petit. Kerr la mangea, satisfait."
+    },
+    {
+     "t": "p",
+     "s": "Personne ne dit rien. Trois cents personnes, dans la lumière des cent quarante lampes, parlaient, riaient, se passaient le vin de pommes. Ruben fut sans doute le seul à voir. Iris, elle, ne regardait plus personne : elle avait le front contre la tempe de son fils, les yeux fermés."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "Vers neuf heures, le visage changea."
+    },
+    {
+     "t": "p",
+     "s": "Ruben le vit parce qu'il le guettait. L'homme du jour s'était assis au bout du banc, près du mur, un peu à l'écart de la fête. Il tenait un verre. Il le reposa. Ses épaules se redressèrent, d'un mouvement imperceptible, comme celles de quelqu'un qu'on appelle. Ses mains glissèrent sur la table, se croisèrent, puis se posèrent à plat, l'une à côté de l'autre, très exactement parallèles au bord."
+    },
+    {
+     "t": "p",
+     "s": "Sacha leva les yeux sur la fête."
+    },
+    {
+     "t": "p",
+     "s": "Il cligna, dans la lumière. Il n'y était pas habitué. Il regarda les lustres, les lampes, les visages. Il regarda Iris, au milieu de la salle, qui dansait maintenant avec l'enfant dans les bras, une ronde lente, au son d'un harmonica, avec d'autres femmes. Il la regarda longtemps."
+    },
+    {
+     "t": "p",
+     "s": "Ruben traversa la salle. Il s'assit à côté de lui."
+    },
+    {
+     "t": "p",
+     "s": "— Tu es venu, dit-il."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne viens jamais."
+    },
+    {
+     "t": "p",
+     "s": "— Je sais. Tu es venu quand même."
+    },
+    {
+     "t": "p",
+     "s": "Sacha ne répondit pas. Il regardait toujours Iris. Il avait, sur le visage de Tobie, une expression que Ruben n'avait vue qu'une fois, des années plus tôt, chez un homme qui regardait par la fenêtre d'une maison qui n'était plus la sienne."
+    },
+    {
+     "t": "p",
+     "s": "— Il y avait de la pêche ? dit Sacha."
+    },
+    {
+     "t": "p",
+     "s": "— Il n'en reste plus."
+    },
+    {
+     "t": "p",
+     "s": "— Je m'en doutais."
+    },
+    {
+     "t": "p",
+     "s": "— Le petit en a donné une moitié, dit Ruben. À toi."
+    },
+    {
+     "t": "p",
+     "s": "Il ne savait pas pourquoi il avait dit cela. Il le regretta aussitôt. Il le dit quand même, et il vit Sacha tourner lentement la tête vers lui, et passer la langue, sans y penser, sur sa lèvre inférieure, où il restait peut-être, à peine, un goût de sucre qui ne venait pas de lui."
+    },
+    {
+     "t": "p",
+     "s": "— À moi, répéta Sacha."
+    },
+    {
+     "t": "p",
+     "s": "— Oui."
+    },
+    {
+     "t": "p",
+     "s": "Il baissa les yeux sur ses mains. Ruben vit ses doigts se serrer l'un contre l'autre, et un tremblement passer dans le corps de Tobie, un tremblement qui n'était pas de froid."
+    },
+    {
+     "t": "p",
+     "s": "Ruben aurait pu dire la vérité, à cet instant. Il avait les carnets dans le tiroir du bas, sous les bougies, et dans l'un d'eux une page sans numéro. Il ouvrit la bouche. Il toussa. Il toussa longtemps, plié en deux, le mouchoir contre la bouche, et quand il eut fini, Sacha avait les yeux fermés et souriait, d'un sourire qui ne demandait rien à personne."
+    },
+    {
+     "t": "p",
+     "s": "*Pas ce soir,* pensa Ruben. *C'est la fête.*"
+    },
+    {
+     "t": "p",
+     "s": "Il replia le mouchoir."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "s": "À minuit, on éteignit les lampes une à une, en commençant par les galeries, en finissant par les lustres. C'était le rite aussi. On ne les soufflait pas : on baissait les mèches, très lentement, jusqu'à ce que la flamme se couche d'elle-même. Les enfants s'endormaient sur les bancs, dans les bras, sous les tables."
+    },
+    {
+     "t": "p",
+     "s": "Quand il ne resta plus qu'une lampe, celle de la grande table, Ruben la prit et fit le tour de la salle, pour vérifier que personne n'était resté seul dans le noir."
+    },
+    {
+     "t": "p",
+     "s": "Il trouva, au bout du dernier banc, une vieille rouillée, Mireille, qui n'avait plus dit un mot depuis 2150. On l'avait oubliée là. Elle avait les yeux ouverts sur l'endroit où avaient été les lustres. Elle tenait, dans sa main ouverte posée sur ses genoux, une tranche de pêche que quelqu'un lui avait donnée et qu'elle n'avait pas su porter à sa bouche."
+    },
+    {
+     "t": "p",
+     "s": "Ruben s'assit à côté d'elle. Il posa la lampe sur le banc. Il prit la tranche, doucement, et la lui mit entre les lèvres."
+    },
+    {
+     "t": "p",
+     "s": "Elle mâcha. Elle avala. Elle ne dit rien."
+    },
+    {
+     "t": "p",
+     "s": "Il resta assis à côté d'elle jusqu'à ce que la lampe, faute d'huile, s'éteigne toute seule. Il ne l'avait pas remplie. C'était la seule qu'il eût oubliée."
+    }
+   ],
+   "words": 1894,
+   "tome": 3
+  },
+  {
+   "id": "t3-11b-le-cahier-partage",
+   "n": 16,
+   "label": "Chapitre 16",
    "title": "Le cahier partagé",
    "blocks": [
     {
@@ -30030,8 +30617,8 @@ window.BOOK = {
   },
   {
    "id": "t3-11c-face-a-face",
-   "n": 16,
-   "label": "Chapitre 16",
+   "n": 17,
+   "label": "Chapitre 17",
    "title": "Face à face",
    "blocks": [
     {
@@ -30325,8 +30912,8 @@ window.BOOK = {
   },
   {
    "id": "t3-12-la-naissance",
-   "n": 17,
-   "label": "Chapitre 17",
+   "n": 18,
+   "label": "Chapitre 18",
    "title": "La naissance",
    "blocks": [
     {
@@ -30632,8 +31219,8 @@ window.BOOK = {
   },
   {
    "id": "t3-13-le-badge",
-   "n": 18,
-   "label": "Chapitre 18",
+   "n": 19,
+   "label": "Chapitre 19",
    "title": "Le badge",
    "blocks": [
     {
@@ -30887,8 +31474,8 @@ window.BOOK = {
   },
   {
    "id": "t3-14-odette",
-   "n": 19,
-   "label": "Chapitre 19",
+   "n": 20,
+   "label": "Chapitre 20",
    "title": "Odette",
    "blocks": [
     {
@@ -31306,8 +31893,8 @@ window.BOOK = {
   },
   {
    "id": "t3-15-le-fils",
-   "n": 20,
-   "label": "Chapitre 20",
+   "n": 21,
+   "label": "Chapitre 21",
    "title": "Le fils",
    "blocks": [
     {
@@ -31489,8 +32076,8 @@ window.BOOK = {
   },
   {
    "id": "t3-15b-vingt-ans-dans-bastien",
-   "n": 21,
-   "label": "Chapitre 21",
+   "n": 22,
+   "label": "Chapitre 22",
    "title": "Vingt ans dans Bastien",
    "blocks": [
     {
@@ -31639,8 +32226,8 @@ window.BOOK = {
   },
   {
    "id": "t3-15c-deux-ecritures",
-   "n": 22,
-   "label": "Chapitre 22",
+   "n": 23,
+   "label": "Chapitre 23",
    "title": "Deux écritures",
    "blocks": [
     {
@@ -31828,8 +32415,8 @@ window.BOOK = {
   },
   {
    "id": "t3-15d-la-lettre-jamais-postee",
-   "n": 23,
-   "label": "Chapitre 23",
+   "n": 24,
+   "label": "Chapitre 24",
    "title": "La lettre jamais postée",
    "blocks": [
     {
@@ -32114,8 +32701,8 @@ window.BOOK = {
   },
   {
    "id": "t3-16-theo",
-   "n": 24,
-   "label": "Chapitre 24",
+   "n": 25,
+   "label": "Chapitre 25",
    "title": "Théo",
    "blocks": [
     {
@@ -32330,8 +32917,8 @@ window.BOOK = {
   },
   {
    "id": "t3-17-le-caillou-blanc",
-   "n": 25,
-   "label": "Chapitre 25",
+   "n": 26,
+   "label": "Chapitre 26",
    "title": "Le caillou blanc",
    "blocks": [
     {
@@ -32574,8 +33161,8 @@ window.BOOK = {
   },
   {
    "id": "t3-18-etienne-pense",
-   "n": 26,
-   "label": "Chapitre 26",
+   "n": 27,
+   "label": "Chapitre 27",
    "title": "Ce qu'Étienne pense",
    "blocks": [
     {
@@ -32798,8 +33385,8 @@ window.BOOK = {
   },
   {
    "id": "t3-19-noel-2046",
-   "n": 27,
-   "label": "Chapitre 27",
+   "n": 28,
+   "label": "Chapitre 28",
    "title": "Noël, 2046",
    "blocks": [
     {
@@ -33074,8 +33661,8 @@ window.BOOK = {
   },
   {
    "id": "t3-20-dix-huit-ans",
-   "n": 28,
-   "label": "Chapitre 28",
+   "n": 29,
+   "label": "Chapitre 29",
    "title": "Dix-huit ans",
    "blocks": [
     {
@@ -33342,8 +33929,8 @@ window.BOOK = {
   },
   {
    "id": "t3-20b-le-premier-baiser",
-   "n": 29,
-   "label": "Chapitre 29",
+   "n": 30,
+   "label": "Chapitre 30",
    "title": "Le premier baiser",
    "blocks": [
     {
@@ -33530,8 +34117,8 @@ window.BOOK = {
   },
   {
    "id": "t3-21-quatre-ans",
-   "n": 30,
-   "label": "Chapitre 30",
+   "n": 31,
+   "label": "Chapitre 31",
    "title": "Quatre ans",
    "blocks": [
     {
@@ -33745,8 +34332,8 @@ window.BOOK = {
   },
   {
    "id": "t3-22-la-maison-denhaut",
-   "n": 31,
-   "label": "Chapitre 31",
+   "n": 32,
+   "label": "Chapitre 32",
    "title": "La maison d'en haut",
    "blocks": [
     {
@@ -33960,8 +34547,8 @@ window.BOOK = {
   },
   {
    "id": "t3-23-le-monsieur-au-crayon",
-   "n": 32,
-   "label": "Chapitre 32",
+   "n": 33,
+   "label": "Chapitre 33",
    "title": "Le monsieur au crayon",
    "blocks": [
     {
@@ -34268,8 +34855,8 @@ window.BOOK = {
   },
   {
    "id": "t3-24-trois-heures-du-matin",
-   "n": 33,
-   "label": "Chapitre 33",
+   "n": 34,
+   "label": "Chapitre 34",
    "title": "Trois heures du matin",
    "blocks": [
     {
@@ -34483,8 +35070,8 @@ window.BOOK = {
   },
   {
    "id": "t3-24b-sacha-sept-ans",
-   "n": 34,
-   "label": "Chapitre 34",
+   "n": 35,
+   "label": "Chapitre 35",
    "title": "Sacha, sept ans",
    "blocks": [
     {
@@ -34675,8 +35262,8 @@ window.BOOK = {
   },
   {
    "id": "t3-25-ce-que-dit-mathis",
-   "n": 35,
-   "label": "Chapitre 35",
+   "n": 36,
+   "label": "Chapitre 36",
    "title": "Ce que dit Mathis",
    "blocks": [
     {
@@ -34967,8 +35554,8 @@ window.BOOK = {
   },
   {
    "id": "t3-26-la-boite-blanche",
-   "n": 36,
-   "label": "Chapitre 36",
+   "n": 37,
+   "label": "Chapitre 37",
    "title": "La boîte blanche",
    "blocks": [
     {
@@ -35215,8 +35802,8 @@ window.BOOK = {
   },
   {
    "id": "t3-26b-sacha-quatorze-ans",
-   "n": 37,
-   "label": "Chapitre 37",
+   "n": 38,
+   "label": "Chapitre 38",
    "title": "Sacha, quatorze ans",
    "blocks": [
     {
@@ -35436,8 +36023,8 @@ window.BOOK = {
   },
   {
    "id": "t3-27-le-dernier-soir",
-   "n": 38,
-   "label": "Chapitre 38",
+   "n": 39,
+   "label": "Chapitre 39",
    "title": "Le dernier soir",
    "blocks": [
     {
@@ -35796,8 +36383,8 @@ window.BOOK = {
   },
   {
    "id": "t3-28-la-nuit-de-decembre",
-   "n": 39,
-   "label": "Chapitre 39",
+   "n": 40,
+   "label": "Chapitre 40",
    "title": "La nuit de décembre",
    "blocks": [
     {
@@ -35975,8 +36562,8 @@ window.BOOK = {
   },
   {
    "id": "t3-29-le-lac",
-   "n": 40,
-   "label": "Chapitre 40",
+   "n": 41,
+   "label": "Chapitre 41",
    "title": "Le lac",
    "blocks": [
     {
@@ -36163,8 +36750,8 @@ window.BOOK = {
   },
   {
    "id": "t3-30-celui-du-jour",
-   "n": 41,
-   "label": "Chapitre 41",
+   "n": 42,
+   "label": "Chapitre 42",
    "title": "Celui du jour",
    "blocks": [
     {
@@ -36388,8 +36975,8 @@ window.BOOK = {
   },
   {
    "id": "t3-31-le-registre-dagathe",
-   "n": 42,
-   "label": "Chapitre 42",
+   "n": 43,
+   "label": "Chapitre 43",
    "title": "Le registre d'Agathe",
    "blocks": [
     {
@@ -36689,8 +37276,8 @@ window.BOOK = {
   },
   {
    "id": "t3-32-tanguy",
-   "n": 43,
-   "label": "Chapitre 43",
+   "n": 44,
+   "label": "Chapitre 44",
    "title": "Tanguy",
    "blocks": [
     {
@@ -36972,8 +37559,8 @@ window.BOOK = {
   },
   {
    "id": "t3-33-les-carnets",
-   "n": 44,
-   "label": "Chapitre 44",
+   "n": 45,
+   "label": "Chapitre 45",
    "title": "Les carnets",
    "blocks": [
     {
@@ -37267,8 +37854,8 @@ window.BOOK = {
   },
   {
    "id": "t3-34-ce-que-tanguy-ne-sait-pas",
-   "n": 45,
-   "label": "Chapitre 45",
+   "n": 46,
+   "label": "Chapitre 46",
    "title": "Ce que Tanguy ne sait pas",
    "blocks": [
     {
@@ -37567,8 +38154,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35-le-mariage",
-   "n": 46,
-   "label": "Chapitre 46",
+   "n": 47,
+   "label": "Chapitre 47",
    "title": "Le mariage",
    "blocks": [
     {
@@ -37795,8 +38382,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35b-agathe",
-   "n": 47,
-   "label": "Chapitre 47",
+   "n": 48,
+   "label": "Chapitre 48",
    "title": "Agathe",
    "blocks": [
     {
@@ -38075,8 +38662,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35c-la-salle-des-pompes",
-   "n": 48,
-   "label": "Chapitre 48",
+   "n": 49,
+   "label": "Chapitre 49",
    "title": "La salle des pompes",
    "blocks": [
     {
@@ -38395,8 +38982,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36-la-derniere-nuit-avec-tanguy",
-   "n": 49,
-   "label": "Chapitre 49",
+   "n": 50,
+   "label": "Chapitre 50",
    "title": "La dernière nuit avec Tanguy",
    "blocks": [
     {
@@ -38679,8 +39266,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36a-le-depart",
-   "n": 50,
-   "label": "Chapitre 50",
+   "n": 51,
+   "label": "Chapitre 51",
    "title": "Le départ",
    "blocks": [
     {
@@ -38955,8 +39542,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36b-les-lettres-diris",
-   "n": 51,
-   "label": "Chapitre 51",
+   "n": 52,
+   "label": "Chapitre 52",
    "title": "Les lettres d'Iris",
    "blocks": [
     {
@@ -39177,8 +39764,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36c-walther-reste",
-   "n": 52,
-   "label": "Chapitre 52",
+   "n": 53,
+   "label": "Chapitre 53",
    "title": "Walther reste",
    "blocks": [
     {
@@ -39404,8 +39991,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36d-le-caillou-de-lison",
-   "n": 53,
-   "label": "Chapitre 53",
+   "n": 54,
+   "label": "Chapitre 54",
    "title": "Le caillou de Lison",
    "blocks": [
     {
@@ -39696,8 +40283,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36f-tanguy-vieux",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 55,
+   "label": "Chapitre 55",
    "title": "Tanguy, vieux",
    "blocks": [
     {
@@ -39969,8 +40556,8 @@ window.BOOK = {
   },
   {
    "id": "t3-37c-le-cafe",
-   "n": 55,
-   "label": "Chapitre 55",
+   "n": 56,
+   "label": "Chapitre 56",
    "title": "Le café",
    "blocks": [
     {
@@ -40148,8 +40735,8 @@ window.BOOK = {
   },
   {
    "id": "t3-37d-hugo",
-   "n": 56,
-   "label": "Chapitre 56",
+   "n": 57,
+   "label": "Chapitre 57",
    "title": "Hugo",
    "blocks": [
     {
@@ -40328,8 +40915,8 @@ window.BOOK = {
   },
   {
    "id": "t3-38-je-nintervens-pas",
-   "n": 57,
-   "label": "Chapitre 57",
+   "n": 58,
+   "label": "Chapitre 58",
    "title": "Je n'interviens pas",
    "blocks": [
     {
@@ -40484,8 +41071,8 @@ window.BOOK = {
   },
   {
    "id": "t3-39-le-douzieme-bac",
-   "n": 58,
-   "label": "Chapitre 58",
+   "n": 59,
+   "label": "Chapitre 59",
    "title": "Le douzième bac",
    "blocks": [
     {
@@ -40616,8 +41203,8 @@ window.BOOK = {
   },
   {
    "id": "t3-40-neuf-heures-quarante",
-   "n": 59,
-   "label": "Chapitre 59",
+   "n": 60,
+   "label": "Chapitre 60",
    "title": "Neuf heures quarante",
    "blocks": [
     {
@@ -40899,8 +41486,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41-pas-encore",
-   "n": 60,
-   "label": "Chapitre 60",
+   "n": 61,
+   "label": "Chapitre 61",
    "title": "Pas encore",
    "blocks": [
     {
@@ -41128,8 +41715,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41a-et-lui",
-   "n": 61,
-   "label": "Chapitre 61",
+   "n": 62,
+   "label": "Chapitre 62",
    "title": "Et lui",
    "blocks": [
     {
@@ -41299,8 +41886,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41b-la-fenetre",
-   "n": 62,
-   "label": "Chapitre 62",
+   "n": 63,
+   "label": "Chapitre 63",
    "title": "La fenêtre",
    "blocks": [
     {
@@ -41415,8 +42002,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41c-je-sais-qui-vous-etes",
-   "n": 63,
-   "label": "Chapitre 63",
+   "n": 64,
+   "label": "Chapitre 64",
    "title": "Je sais qui vous êtes",
    "blocks": [
     {
@@ -41691,8 +42278,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41d-grand-pere",
-   "n": 64,
-   "label": "Chapitre 64",
+   "n": 65,
+   "label": "Chapitre 65",
    "title": "Grand-père",
    "blocks": [
     {
@@ -41932,8 +42519,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41e-tout-dire",
-   "n": 65,
-   "label": "Chapitre 65",
+   "n": 66,
+   "label": "Chapitre 66",
    "title": "Tout dire",
    "blocks": [
     {
@@ -42201,8 +42788,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41f-je-ne-vous-demande-rien",
-   "n": 66,
-   "label": "Chapitre 66",
+   "n": 67,
+   "label": "Chapitre 67",
    "title": "Je ne vous demande rien",
    "blocks": [
     {
@@ -42450,8 +43037,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41g-cinquante-neuf",
-   "n": 67,
-   "label": "Chapitre 67",
+   "n": 68,
+   "label": "Chapitre 68",
    "title": "Cinquante-neuf",
    "blocks": [
     {
@@ -42702,8 +43289,8 @@ window.BOOK = {
   },
   {
    "id": "t3-42-tour-48",
-   "n": 68,
-   "label": "Chapitre 68",
+   "n": 69,
+   "label": "Chapitre 69",
    "title": "Tour 48",
    "blocks": [
     {
