@@ -8,9 +8,9 @@ Il ne l'avait pas décidé. C'était venu d'une manière sourde, par petites tou
 
 Il se rappelait mal, ce matin-là, les années d'avant. Il avait vécu seul, vingt ans durant, dans cette grande maison de la place, au milieu de ses livres, de ses dossiers, de ses patients. Il avait élevé un fils, qu'il voyait deux fois l'an. Il avait enterré une femme. Il avait soigné, par métier, par habitude, par une sorte de pudeur de la tendresse, tout un village. On l'appelait le docteur. On ne l'appelait pas autrement. Il en avait eu de la fierté, puis de l'ennui, puis rien.
 
-Puis une jeune femme était arrivée, un matin de décembre, avec une lettre.
+Puis une jeune femme était arrivée, un soir de décembre, sous la neige, avec une lettre.
 
-Il l'avait lue sur le seuil, devant elle. *Pardon de ne pas t'avoir attendu. Je ne sais pas ce qui s'est passé. Ne me cherche pas.* Il avait reconnu d'emblée cette écriture bleue, penchée, qu'il aurait reconnue entre mille. Il avait senti, dans ses jambes, un vertige. Il avait regardé la jeune femme. Il avait vu un front trop grand, des sourcils droits, une façon d'être debout, sans bouger, comme quelqu'un qui retient une marée. Il avait vu, au coin de la paupière, un grain de beauté.
+Il l'avait lue dans la salle d'attente, devant elle. *Pardon de ne pas t'avoir attendu. Je ne sais pas ce qui s'est passé. Ne me cherche pas.* Il avait reconnu d'emblée cette écriture bleue, penchée, qu'il aurait reconnue entre mille. Il avait senti, dans ses jambes, un vertige. Il avait regardé la jeune femme. Il avait vu un front trop grand, des sourcils droits, une façon d'être debout, sans bouger, comme quelqu'un qui retient une marée. Il avait vu, au coin de la paupière, un grain de beauté.
 
 Il n'avait pas fait le calcul. Il s'était interdit de le faire. Quelque part au fond de lui, un meuble avait bougé dans une pièce qu'on croyait vide, et il avait détourné les yeux, avec ce vieux réflexe des hommes de science de ne pas regarder une hypothèse qui fait trop mal.
 

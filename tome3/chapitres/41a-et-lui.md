@@ -18,7 +18,7 @@ Il resta debout devant, très longtemps.
 
 ---
 
-Il avait lu son histoire. Il l'avait lue, d'abord, dans un registre rouge, à dix ans, sous la voix d'une vieille femme. Il l'avait relue, dans un autre registre, à dix-huit. Il savait qu'elle avait mis la table pour cinq. Il savait qu'elle comptait jusqu'à cinquante-neuf, qu'elle chantait en fermant les yeux. Il savait qu'un jour, en octobre 1958, elle avait embrassé un enfant à qui elle venait de sauver la vie, et que l'enfant avait grandi, et qu'il serait gardien du barrage.
+Il avait lu son histoire. Il l'avait lue, d'abord, dans un registre rouge, à dix ans, sous la voix d'une vieille femme. Il l'avait relue, dans un autre registre, à dix-huit. Il savait qu'elle avait mis la table pour cinq. Il savait qu'elle comptait jusqu'à cinquante-neuf, qu'elle chantait en fermant les yeux. Il savait qu'un jour, en octobre 1958, elle avait embrassé l'homme qui venait de sauver la vie de son enfant, et que l'enfant avait grandi, et qu'il serait gardien du barrage.
 
 Il savait qu'elle avait aimé un homme.
 
@@ -44,7 +44,7 @@ C'était vrai. L'épitaphe disait ce qu'elle avait gardé : une cuisine, un toit
 
 Il s'agenouilla. Il se pencha, sous la dernière ligne, sur la partie lisse de la pierre. Il écrivit.
 
-Ses doigts tremblaient. La craie crissait, glissait, se brisait presque. Les lettres vinrent de travers, inégales, tordues, comme celles d'un enfant, ou d'un très vieillard. Il pleurait, et le brouillard les lui mettait sur la joue. Il écrivit tout d'un coup, d'un seul souffle, deux mots, qu'il n'avait pas prévus :
+Ses doigts tremblaient. La craie crissait, glissait, se brisait presque. Les lettres vinrent de travers, inégales, tordues, comme celles d'un enfant, ou d'un très vieil homme. Il pleurait, et le brouillard les lui mettait sur la joue. Il écrivit tout d'un coup, d'un seul souffle, deux mots, qu'il n'avait pas prévus :
 
 *Et lui.*
 

@@ -72,13 +72,13 @@ C'était leur place. Ils y avaient passé des centaines d'heures, à manger du p
 
 Il sortit de sa poche un petit objet enveloppé de toile. Walther le prit. Il le déplia. C'était une clé à molette minuscule, de la taille d'un doigt, toute usée, grise, que Walther reconnut aussitôt. Il la tourna entre ses doigts. Il dit, la voix altérée :
 
-— Je l'ai trouvée sur la pompe, l'autre mois.
+— Je l'ai cherchée partout, l'autre mois.
 
-— Je l'y avais mise.
+— Je l'avais prise.
 
-— Tu l'avais laissée pour…
+— Tu l'avais prise pour…
 
-— Pour que tu saches que je suis passé.
+— Pour te la rendre. Pour que tu saches que je suis passé.
 
 Walther ferma le poing. Il serra la clé, très fort, contre sa paume. Il resta ainsi, tête baissée, sans parler. Kerr le regarda. Il comprit qu'il n'avait jamais vu cet homme pleurer. Il le voyait maintenant. Il ne faisait pas de bruit. Il pleurait avec les épaules, avec les mains, avec cette retenue des gens qui ont passé leur vie à ne pas déranger.
 
@@ -152,7 +152,7 @@ Walther se leva le premier. Il remit la clé dans sa poche. Il reprit son tourne
 
 — Parfait.
 
-Il lui tapota l'épaule, ainsi qu'on le fait à un apprenti. Il remonta l'escalier, de son pas lourd, en sifflotant faux une chanson de 1958. Kerr le regarda s'éloigner. Il resta seul, au milieu des pompes. Il prit la clé de douze. Il s'accroupit devant la quatrième.
+Il lui tapota l'épaule, ainsi qu'on le fait à un apprenti. Il remonta l'escalier, de son pas lourd, en fredonnant faux une chanson de 1958. Kerr le regarda s'éloigner. Il resta seul, au milieu des pompes. Il prit la clé de douze. Il s'accroupit devant la quatrième.
 
 Il serra le joint, à la demi-clé, avec un soin infini.
 

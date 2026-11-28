@@ -4,13 +4,13 @@
 
 *Le refuge, juin 2229.*
 
-Tanguy mourut à soixante-treize ans, un matin de juin 2229, sur un banc, devant une maison au toit rouge, avec un arrière-petit-fils sur les genoux.
+Tanguy mourut à soixante-douze ans, un matin de juin 2229, sur un banc, devant une maison au toit rouge, avec un arrière-petit-fils sur les genoux.
 
 Il avait vieilli à la façon dont on s'attendait qu'il vieillisse : en riant. Il avait gardé le visage rond, les taches de rousseur, que le temps avait multipliées jusqu'à en faire une carte. Ses cheveux étaient devenus d'un blanc de lait. Il avait perdu quelques dents, un peu d'équilibre, la plupart de ses souvenirs. Il avait gardé le reste : la voix, trop forte ; les bras, trop larges ; ce besoin de toucher les gens quand il leur parlait.
 
 On disait de lui, au refuge, qu'il avait « un trou ». Quelque part, dans les années de sa jeunesse, il manquait un morceau. Il ne savait pas lequel. Il parlait de sa mère, de ses noces, de la naissance de Lison. Il parlait d'un jardin, d'un pommier, d'une niche dans une galerie, avec une lampe et un jeu de dames sans pions. Il disait : « J'avais un ami. » On lui demandait : « Comment il s'appelait ? » Il répondait : « Je ne sais pas. Je ne sais plus. » Il souriait, un peu tristement, comme quelqu'un qui cherche ses lunettes sur son nez.
 
-Il gardait dans sa poche, depuis cinquante ans, un caillou blanc, qu'il n'avait jamais pu jeter.
+Lison avait gardé le caillou blanc. Elle le prêtait, chaque été, à l'un des petits, quand on les montait voir leur arrière-grand-père, avec mille recommandations.
 
 ---
 
@@ -40,9 +40,9 @@ Tanguy ferma les yeux. Il sourit.
 
 — Oui, dit Tanguy.
 
-— Alors pourquoi tu as le caillou ?
+— Alors pourquoi Mamie a le caillou ?
 
-Il rouvrit les yeux. Il regarda l'enfant, ses petites mains, son front têtu. Il sortit de sa poche le galet blanc, poli, usé. Il le posa dans la paume du petit, qui le regarda avec un respect extrême.
+Il rouvrit les yeux. Il regarda l'enfant, ses petites mains, son front têtu. Il prit le galet blanc, poli, usé, que le petit serrait dans son poing depuis le matin. Il le tint un moment, puis le reposa dans sa paume. L'enfant le regarda avec un respect extrême.
 
 — Parce que je ne l'ai pas oublié tout à fait, dit-il.
 

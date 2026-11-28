@@ -140,4 +140,4 @@ Il ne sut pas pourquoi il avait dit cela. Elle non plus. Elle hocha la tête, co
 
 Il redescendit l'escalier. Il sortit sur la place, sans manteau, dans la neige. Devant la porte du cabinet, il s'arrêta. Il sortit de sa poche l'enveloppe, qu'il avait oublié de lui rendre. Il la regarda sous la lampe. Il la remit dans sa poche, contre sa poitrine.
 
-Il la garda vingt ans, dans le tiroir de son bureau, sous les ordonnances, avec les choses dont il ne savait pas pourquoi il les gardait.
+Il la lui rendit le lendemain matin, posée sans un mot sur la table du petit déjeuner. Il en avait recopié les trois lignes, dans la nuit, au dos d'une ordonnance, qu'il garda vingt ans dans le tiroir de son bureau, avec les choses dont il ne savait pas pourquoi il les gardait.

@@ -60,7 +60,7 @@ Hugo réfléchit. Il tira de sa poche un morceau de craie, qu'il fit rouler entr
 
 — Un homme ?
 
-— Un ami de mon père. Il n'a pas voulu me dire pourquoi il était là. Après, je me suis demandé s'il n'y en avait pas un autre, derrière. Quelqu'un qui regardait.
+— Mon père. Mais il n'avait pas sa voix. Il n'a pas voulu me dire pourquoi il était là. Après, je me suis demandé s'il n'y en avait pas un autre, derrière. Quelqu'un qui regardait.
 
 — Tu l'as vu ?
 

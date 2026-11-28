@@ -130,4 +130,4 @@ Il resta debout dans la grande pièce, devant l'évier, longtemps, les mains dan
 
 Il comprit qu'il venait de recevoir ce qu'il avait redouté le plus : qu'on lui accorde ce qu'il n'avait pas mérité.
 
-Elle l'embrassa trois semaines plus tard, sur le chemin de halage, un soir de neige. Elle fit le premier pas. Il n'avait pas osé le faire. Il le lui dit, bien plus tard, dans un autre siècle, devant une table de cuisine : qu'il avait compté chaque jour de ces trois semaines, et que c'était le seul calcul de sa vie qu'il n'avait pas été sûr de gagner.
+Elle l'embrassa trois semaines plus tard, sur le chemin de halage, un soir de neige. Elle fit le premier pas. Il n'avait pas osé le faire. Il l'écrivit, bien plus tard, dans un autre siècle, sur une table de cuisine : qu'il avait compté chaque jour de ces trois semaines, et que c'était le seul calcul de sa vie qu'il n'avait pas été sûr de gagner.

@@ -48,7 +48,7 @@ Odette passa. Elle ne dit rien. Elle portait un panier de pains. Elle le posa su
 
 — Tu pars quand ? demanda Rose.
 
-— Je pars vendredi, à l'aube, après la vanne. Mon mari a trouvé une place à Chambéry.
+— Je pars vendredi, avant l'aube. Mon mari a trouvé une place à Chambéry.
 
 — À la scierie ?
 

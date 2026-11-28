@@ -112,7 +112,7 @@ Elle se redressa. Elle porta la main à son ventre. Elle y sentit une chose trè
 
 Elle eut peur.
 
-Elle ne savait pas de quoi. Elle sut, sans qu'on le lui dise, qu'elle aurait peur longtemps. Qu'elle fuirait. Qu'elle partirait dans une autre ville, qu'elle changerait de nom, qu'elle tiendrait dans ses bras une petite fille qu'elle n'avait pas demandée. Qu'elle l'aimerait pourtant. Qu'elle lui apprendrait à compter, à voix basse, jusqu'à cinquante-neuf.
+Elle ne savait pas de quoi. Elle sut, sans qu'on le lui dise, qu'elle aurait peur longtemps. Qu'elle fuirait. Qu'elle partirait dans une autre ville, qu'elle n'y reviendrait jamais, qu'elle tiendrait dans ses bras une petite fille qu'elle n'avait pas demandée. Qu'elle l'aimerait pourtant. Qu'elle lui apprendrait à compter, à voix basse, jusqu'à cinquante-neuf.
 
 Il ouvrit les yeux au même instant, avec la même stupeur. Ils se regardèrent une seconde, comme deux inconnus dans un train.
 

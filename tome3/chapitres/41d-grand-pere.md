@@ -24,7 +24,7 @@ Quand il reprit la parole, c'était un ton plus bas, plus égal, presque neutre.
 
 — Ce n'est pas un nom.
 
-— Non, dit-il. C'est un masque. Mon vrai nom, je ne l'ai dit à personne depuis soixante ans.
+— Non, dit-il. C'est un masque. Mon vrai nom, je ne l'ai dit qu'à deux hommes, dans un refuge, il y a très longtemps.
 
 Il y eut un silence. Il regardait Noé. Il le regardait avec une espèce de timidité très ancienne, de hâte contenue, de peur. Noé, immobile, la main toujours posée sur l'épaule d'Élise, le regardait aussi. Il avait pâli. Il dit, lentement :
 

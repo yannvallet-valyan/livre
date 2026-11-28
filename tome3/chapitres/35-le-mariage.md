@@ -6,7 +6,7 @@
 
 Le 14 mai 2177, il fit beau, pour la première fois depuis longtemps.
 
-Les gens du refuge avaient déroulé des nappes sur de grandes tables, dans la cour intérieure, sous les tilleuls. On avait sorti la vaisselle des grands jours, des assiettes en faïence fêlées, des verres dépareillés. Il y avait du pain frais, deux jambons, un fromage de la vallée, une tarte aux groseilles que Lucie avait refusé de laisser faire par une autre. On avait cueilli des pivoines, qui sentaient fort, dans des seaux.
+Les gens du refuge avaient déroulé des nappes sur de grandes tables, dans la cour des citernes, à la surface, sous les tilleuls. On avait sorti la vaisselle des grands jours, des assiettes en faïence fêlées, des verres dépareillés. Il y avait du pain frais, deux jambons, un fromage de la vallée, une tarte aux groseilles que Lucie avait refusé de laisser faire par une autre. On avait cueilli des pivoines, qui sentaient fort, dans des seaux.
 
 Kerr arriva le premier. Il portait une veste bleue, trop courte aux poignets, qu'on avait trouvée dans une malle. Il tenait la bague dans la paume, enveloppée d'un mouchoir. Il s'assit sur un banc. Il regarda la cour se remplir, lentement, de visages qu'il connaissait.
 

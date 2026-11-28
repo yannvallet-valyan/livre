@@ -46,7 +46,7 @@ Il n'avait pas d'adresse. Il savait seulement que le tampon de la poste portait 
 
 *Kerr est parti le 10 mai. Il a laissé un caillou à Tanguy. Il n'a rien laissé à personne d'autre. Il m'a seulement dit, deux jours avant, dans la salle des pompes, une phrase que je ne comprends toujours pas : « Si je pouvais choisir, je te choisirais aussi. » Je ne sais pas ce qu'il voulait dire. Je crois qu'il me répondait.*
 
-*Je ne t'ai pas encore dit une chose. Il m'a appelé « papa », un jour de décembre 2162, devant une pompe. Il avait six ans. Il l'a dit sans y penser, ainsi qu'on dit « merci ». Il l'a redit le 8 mai, exprès, une seule fois, et cette fois je n'ai pas fait semblant de ne pas l'entendre ; je n'ai pas répondu non plus. La première fois, j'ai fait semblant de ne pas avoir entendu. J'ai passé trois nuits à m'en vouloir. J'avais peur que tu l'apprennes et que tu me reproches de l'avoir laissé faire.*
+*Je ne t'ai pas encore dit une chose. Il m'a appelé « papa », un jour de décembre 2162, devant une pompe. Il avait six ans. Il l'a dit sans y penser, ainsi qu'on dit « merci ». Je lui ai dit qu'il pouvait m'appeler comme il voulait, et je suis allé me cacher derrière la machine. J'ai passé trois nuits à m'en vouloir. Il l'a redit le 8 mai, exprès, une seule fois ; je ne lui ai pas répondu, et je ne l'oublierai pas. J'avais peur que tu l'apprennes et que tu me reproches de l'avoir laissé faire.*
 
 *Tu ne me le reprocheras pas. Je le sais, maintenant. Tu aurais fait pareil.*
 
