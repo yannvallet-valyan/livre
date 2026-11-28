@@ -1,4 +1,4 @@
-# Chapitre 54 — La table pour cinq
+# Chapitre 59 — La table pour cinq
 
 *(premier jet)*
 

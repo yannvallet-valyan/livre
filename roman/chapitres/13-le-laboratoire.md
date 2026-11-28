@@ -1,4 +1,4 @@
-# Chapitre 11 — Le laboratoire
+# Chapitre 12 — Le laboratoire
 
 *(premier jet)*
 

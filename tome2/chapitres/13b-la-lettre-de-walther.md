@@ -1,4 +1,4 @@
-# Chapitre 27 — La lettre de Walther
+# Chapitre 28 — La lettre de Walther
 
 *(premier jet)*
 

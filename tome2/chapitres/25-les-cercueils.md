@@ -1,4 +1,4 @@
-# Chapitre 49 — Les cercueils
+# Chapitre 54 — Les cercueils
 
 *(premier jet)*
 

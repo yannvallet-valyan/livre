@@ -1,4 +1,4 @@
-# Chapitre 25 — Le financeur
+# Chapitre 26 — Le financeur
 
 *(premier jet)*
 

@@ -1,4 +1,4 @@
-# Chapitre 12 — L'homme aux étoiles
+# Chapitre 13 — L'homme aux étoiles
 
 *(premier jet)*
 

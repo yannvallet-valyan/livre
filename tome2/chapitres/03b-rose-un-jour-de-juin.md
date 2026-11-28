@@ -1,4 +1,4 @@
-# Chapitre 5 — Rose, un jour de juin
+# Chapitre 6 — Rose, un jour de juin
 
 *(premier jet)*
 

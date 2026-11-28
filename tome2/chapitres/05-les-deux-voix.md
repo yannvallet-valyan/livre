@@ -1,4 +1,4 @@
-# Chapitre 10 — Les deux voix
+# Chapitre 11 — Les deux voix
 
 *(premier jet)*
 

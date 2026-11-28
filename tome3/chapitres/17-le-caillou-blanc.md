@@ -1,4 +1,4 @@
-# Chapitre 24 — Le caillou blanc
+# Chapitre 26 — Le caillou blanc
 
 *(premier jet)*
 

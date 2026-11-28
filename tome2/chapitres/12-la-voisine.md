@@ -1,4 +1,4 @@
-# Chapitre 25 — La voisine
+# Chapitre 26 — La voisine
 
 *(premier jet)*
 

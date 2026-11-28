@@ -1,4 +1,4 @@
-# Chapitre 38 — La nuit de décembre
+# Chapitre 40 — La nuit de décembre
 
 *(premier jet)*
 

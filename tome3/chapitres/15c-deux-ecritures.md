@@ -1,4 +1,4 @@
-# Chapitre 21 — Deux écritures
+# Chapitre 23 — Deux écritures
 
 *(premier jet)*
 

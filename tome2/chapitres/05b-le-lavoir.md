@@ -1,4 +1,4 @@
-# Chapitre 11 — Le lavoir
+# Chapitre 12 — Le lavoir
 
 *(premier jet)*
 

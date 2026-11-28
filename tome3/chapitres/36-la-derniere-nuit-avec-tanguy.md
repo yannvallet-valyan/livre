@@ -1,4 +1,4 @@
-# Chapitre 48 — La dernière nuit avec Tanguy
+# Chapitre 50 — La dernière nuit avec Tanguy
 
 *(premier jet)*
 

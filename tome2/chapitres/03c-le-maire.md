@@ -1,4 +1,4 @@
-# Chapitre 6 — La réunion
+# Chapitre 7 — La réunion
 
 *(premier jet)*
 

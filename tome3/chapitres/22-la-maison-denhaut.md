@@ -1,4 +1,4 @@
-# Chapitre 30 — La maison d'en haut
+# Chapitre 32 — La maison d'en haut
 
 *(premier jet)*
 
@@ -8,7 +8,7 @@ Il apprit, cette année-là, ce que c'est que de vivre avec quelqu'un.
 
 Il ne l'avait jamais su. Dans les dortoirs du refuge, les gens se croisent ; dans le corps de Bastien, il habitait seul. Il y avait eu des repas, des conversations, des silences. Il n'y avait pas eu cela : une paire de chaussures posée sous la table, un peigne oublié sur le bord du lavabo, une main qui cherche votre épaule dans le noir. Il apprit à partager un lit trop étroit. Il apprit à ne pas parler le matin. Il apprit qu'on peut avoir, pour une personne, deux sentiments à la fois : l'envie qu'elle reste et la certitude qu'elle devra partir.
 
-Elle s'installa chez lui en avril 2047, avec un sac de toile et une valise de cahiers. Elle avait quitté la chambre de Claire, au-dessus du cabinet, avec une gêne un peu raide, sous le regard d'Étienne qui avait dit : « Je comprends. » Il avait ajouté, en regardant ailleurs : « Il y a de la place en haut. » Il n'y avait pas de place. Il y avait deux pièces mansardées, une cuisine minuscule, un poêle qui fumait. Ils y vécurent sept ans.
+Elle s'installa chez lui en avril 2047, avec un sac de toile et une valise de cahiers. Elle avait quitté la chambre de Claire, au-dessus du cabinet, avec une gêne un peu raide, sous le regard d'Étienne qui avait dit : « Je comprends. » Il avait ajouté, en regardant ailleurs : « Il y a de la place en haut. » Il n'y avait pas de place. Il y avait deux pièces mansardées, une cuisine minuscule, un poêle qui fumait. Ils y vécurent quatre ans.
 
 Il se souvint de ces années à la façon dont on se souvient d'un cadeau qu'on n'a pas mérité et qu'on a gardé quand même.
 

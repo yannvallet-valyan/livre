@@ -1,4 +1,4 @@
-# Chapitre 23 — Corinne
+# Chapitre 24 — Corinne
 
 *(premier jet)*
 

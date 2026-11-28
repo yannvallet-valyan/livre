@@ -1,4 +1,4 @@
-# Chapitre 45 — Le mariage
+# Chapitre 47 — Le mariage
 
 *(premier jet)*
 

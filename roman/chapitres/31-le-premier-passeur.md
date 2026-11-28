@@ -1,4 +1,4 @@
-# Chapitre 27 — Le premier Passeur
+# Chapitre 28 — Le premier Passeur
 
 *(premier jet)*
 
