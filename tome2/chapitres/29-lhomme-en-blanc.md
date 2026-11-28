@@ -1,4 +1,4 @@
-# Chapitre 61 — L'homme en blanc
+# Chapitre 55 — L'homme en blanc
 
 *(premier jet)*
 

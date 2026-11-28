@@ -1,4 +1,4 @@
-# Chapitre 66 — Grand-père
+# Chapitre 60 — Grand-père
 
 *(premier jet)*
 

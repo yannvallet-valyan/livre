@@ -1,4 +1,4 @@
-# Chapitre 28 — Ce qu'Étienne pense
+# Interlude — Ce qu'Étienne pense
 
 *(premier jet)*
 

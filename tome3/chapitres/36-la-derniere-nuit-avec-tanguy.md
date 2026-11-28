@@ -1,4 +1,4 @@
-# Chapitre 51 — La dernière nuit avec Tanguy
+# Chapitre 47 — La dernière nuit avec Tanguy
 
 *(premier jet)*
 

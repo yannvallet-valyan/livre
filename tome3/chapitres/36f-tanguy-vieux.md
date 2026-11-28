@@ -1,4 +1,4 @@
-# Chapitre 56 — Tanguy, vieux
+# Chapitre 52 — Tanguy, vieux
 
 *(premier jet)*
 

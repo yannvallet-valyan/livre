@@ -1,4 +1,4 @@
-# Chapitre 38 — La boîte blanche
+# Chapitre 34 — La boîte blanche
 
 *(premier jet)*
 

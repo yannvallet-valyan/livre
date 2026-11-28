@@ -1,4 +1,4 @@
-# Chapitre 43 — Ce que Rose sait
+# Chapitre 38 — Ce que Rose sait
 
 *(premier jet)*
 

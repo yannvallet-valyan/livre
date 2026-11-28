@@ -13031,8 +13031,8 @@ window.BOOK = {
   },
   {
    "id": "t2-02-ce-quelle-ne-se-rappelait-pas",
-   "n": 3,
-   "label": "Chapitre 3",
+   "n": null,
+   "label": "Interlude",
    "title": "Ce qu'elle ne se rappelait pas",
    "blocks": [
     {
@@ -13169,8 +13169,8 @@ window.BOOK = {
   },
   {
    "id": "t2-03-la-main-de-jean",
-   "n": 4,
-   "label": "Chapitre 4",
+   "n": 3,
+   "label": "Chapitre 3",
    "title": "La main de Jean",
    "blocks": [
     {
@@ -13353,8 +13353,8 @@ window.BOOK = {
   },
   {
    "id": "t2-03a-le-dernier-mai",
-   "n": 5,
-   "label": "Chapitre 5",
+   "n": 4,
+   "label": "Chapitre 4",
    "title": "Le dernier mai",
    "blocks": [
     {
@@ -13631,8 +13631,8 @@ window.BOOK = {
   },
   {
    "id": "t2-03b-rose-un-jour-de-juin",
-   "n": 6,
-   "label": "Chapitre 6",
+   "n": 5,
+   "label": "Chapitre 5",
    "title": "Rose, un jour de juin",
    "blocks": [
     {
@@ -13841,8 +13841,8 @@ window.BOOK = {
   },
   {
    "id": "t2-03c-le-maire",
-   "n": 7,
-   "label": "Chapitre 7",
+   "n": 6,
+   "label": "Chapitre 6",
    "title": "La réunion",
    "blocks": [
     {
@@ -14103,8 +14103,8 @@ window.BOOK = {
   },
   {
    "id": "t2-04-lyon",
-   "n": 8,
-   "label": "Chapitre 8",
+   "n": 7,
+   "label": "Chapitre 7",
    "title": "Lyon",
    "blocks": [
     {
@@ -14301,8 +14301,8 @@ window.BOOK = {
   },
   {
    "id": "t2-04b-le-quatorze-juillet",
-   "n": 9,
-   "label": "Chapitre 9",
+   "n": 8,
+   "label": "Chapitre 8",
    "title": "Le quatorze juillet",
    "blocks": [
     {
@@ -14503,8 +14503,8 @@ window.BOOK = {
   },
   {
    "id": "t2-04c-odette-le-bal",
-   "n": 10,
-   "label": "Chapitre 10",
+   "n": 9,
+   "label": "Chapitre 9",
    "title": "Odette, le bal",
    "blocks": [
     {
@@ -14642,8 +14642,8 @@ window.BOOK = {
   },
   {
    "id": "t2-05-les-deux-voix",
-   "n": 11,
-   "label": "Chapitre 11",
+   "n": 10,
+   "label": "Chapitre 10",
    "title": "Les deux voix",
    "blocks": [
     {
@@ -14790,8 +14790,8 @@ window.BOOK = {
   },
   {
    "id": "t2-05b-le-lavoir",
-   "n": 12,
-   "label": "Chapitre 12",
+   "n": 11,
+   "label": "Chapitre 11",
    "title": "Le lavoir",
    "blocks": [
     {
@@ -15001,8 +15001,8 @@ window.BOOK = {
   },
   {
    "id": "t2-05c-les-lettres",
-   "n": 13,
-   "label": "Chapitre 13",
+   "n": 12,
+   "label": "Chapitre 12",
    "title": "Les lettres",
    "blocks": [
     {
@@ -15093,8 +15093,8 @@ window.BOOK = {
   },
   {
    "id": "t2-06-vas-y",
-   "n": 14,
-   "label": "Chapitre 14",
+   "n": 13,
+   "label": "Chapitre 13",
    "title": "Vas-y",
    "blocks": [
     {
@@ -15201,8 +15201,8 @@ window.BOOK = {
   },
   {
    "id": "t2-07-le-somnambule",
-   "n": 15,
-   "label": "Chapitre 15",
+   "n": 14,
+   "label": "Chapitre 14",
    "title": "Le somnambule",
    "blocks": [
     {
@@ -15362,8 +15362,8 @@ window.BOOK = {
   },
   {
    "id": "t2-08-lingenieur-du-soir",
-   "n": 16,
-   "label": "Chapitre 16",
+   "n": 15,
+   "label": "Chapitre 15",
    "title": "L'ingénieur du soir",
    "blocks": [
     {
@@ -15533,8 +15533,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09-la-craie",
-   "n": 17,
-   "label": "Chapitre 17",
+   "n": 16,
+   "label": "Chapitre 16",
    "title": "La craie",
    "blocks": [
     {
@@ -15723,8 +15723,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09a-sophia-la-nuit",
-   "n": 18,
-   "label": "Chapitre 18",
+   "n": null,
+   "label": "Interlude",
    "title": "Sophia, la nuit",
    "blocks": [
     {
@@ -15862,8 +15862,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09b-helene",
-   "n": 19,
-   "label": "Chapitre 19",
+   "n": 17,
+   "label": "Chapitre 17",
    "title": "Le quai",
    "blocks": [
     {
@@ -16090,8 +16090,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09c-le-toit",
-   "n": 20,
-   "label": "Chapitre 20",
+   "n": 18,
+   "label": "Chapitre 18",
    "title": "Le toit",
    "blocks": [
     {
@@ -16382,8 +16382,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09y-la-mort-dhelene",
-   "n": 21,
-   "label": "Chapitre 21",
+   "n": 19,
+   "label": "Chapitre 19",
    "title": "La mort d'Hélène",
    "blocks": [
     {
@@ -16609,8 +16609,8 @@ window.BOOK = {
   },
   {
    "id": "t2-09z-la-nuit-davant",
-   "n": 22,
-   "label": "Chapitre 22",
+   "n": 20,
+   "label": "Chapitre 20",
    "title": "La nuit d'avant",
    "blocks": [
     {
@@ -16729,8 +16729,8 @@ window.BOOK = {
   },
   {
    "id": "t2-10-la-pompe",
-   "n": 23,
-   "label": "Chapitre 23",
+   "n": 21,
+   "label": "Chapitre 21",
    "title": "La pompe",
    "blocks": [
     {
@@ -16900,8 +16900,8 @@ window.BOOK = {
   },
   {
    "id": "t2-10b-le-marche",
-   "n": 24,
-   "label": "Chapitre 24",
+   "n": 22,
+   "label": "Chapitre 22",
    "title": "Le marché",
    "blocks": [
     {
@@ -17207,8 +17207,8 @@ window.BOOK = {
   },
   {
    "id": "t2-11-lenregistrement",
-   "n": 25,
-   "label": "Chapitre 25",
+   "n": null,
+   "label": "Interlude",
    "title": "L'enregistrement",
    "blocks": [
     {
@@ -17385,8 +17385,8 @@ window.BOOK = {
   },
   {
    "id": "t2-12-la-voisine",
-   "n": 26,
-   "label": "Chapitre 26",
+   "n": 23,
+   "label": "Chapitre 23",
    "title": "La voisine",
    "blocks": [
     {
@@ -17611,8 +17611,8 @@ window.BOOK = {
   },
   {
    "id": "t2-13-le-poele",
-   "n": 27,
-   "label": "Chapitre 27",
+   "n": 24,
+   "label": "Chapitre 24",
    "title": "Le poêle",
    "blocks": [
     {
@@ -17768,8 +17768,8 @@ window.BOOK = {
   },
   {
    "id": "t2-13b-la-lettre-de-walther",
-   "n": 28,
-   "label": "Chapitre 28",
+   "n": null,
+   "label": "Interlude",
    "title": "La lettre de Walther",
    "blocks": [
     {
@@ -17918,8 +17918,8 @@ window.BOOK = {
   },
   {
    "id": "t2-13c-le-notaire",
-   "n": 29,
-   "label": "Chapitre 29",
+   "n": 25,
+   "label": "Chapitre 25",
    "title": "Le notaire",
    "blocks": [
     {
@@ -18134,8 +18134,8 @@ window.BOOK = {
   },
   {
    "id": "t2-14-la-lettre",
-   "n": 30,
-   "label": "Chapitre 30",
+   "n": 26,
+   "label": "Chapitre 26",
    "title": "La lettre",
    "blocks": [
     {
@@ -18297,8 +18297,8 @@ window.BOOK = {
   },
   {
    "id": "t2-15-laube",
-   "n": 31,
-   "label": "Chapitre 31",
+   "n": 27,
+   "label": "Chapitre 27",
    "title": "L'aube",
    "blocks": [
     {
@@ -18477,8 +18477,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16-le-garcon-qui-ne-dort-pas",
-   "n": 32,
-   "label": "Chapitre 32",
+   "n": 28,
+   "label": "Chapitre 28",
    "title": "Le garçon qui ne dort pas",
    "blocks": [
     {
@@ -18647,8 +18647,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16a-les-carnets-gris",
-   "n": 33,
-   "label": "Chapitre 33",
+   "n": 29,
+   "label": "Chapitre 29",
    "title": "Les carnets gris",
    "blocks": [
     {
@@ -18953,8 +18953,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16b-les-kerr",
-   "n": 34,
-   "label": "Chapitre 34",
+   "n": 30,
+   "label": "Chapitre 30",
    "title": "Le dîner des Kerr",
    "blocks": [
     {
@@ -19188,8 +19188,8 @@ window.BOOK = {
   },
   {
    "id": "t2-16c-le-deuxieme-hiver",
-   "n": 35,
-   "label": "Chapitre 35",
+   "n": 31,
+   "label": "Chapitre 31",
    "title": "Le deuxième hiver",
    "blocks": [
     {
@@ -19380,8 +19380,8 @@ window.BOOK = {
   },
   {
    "id": "t2-17-la-prefecture",
-   "n": 36,
-   "label": "Chapitre 36",
+   "n": 32,
+   "label": "Chapitre 32",
    "title": "La préfecture",
    "blocks": [
     {
@@ -19580,8 +19580,8 @@ window.BOOK = {
   },
   {
    "id": "t2-18-la-riviere",
-   "n": 37,
-   "label": "Chapitre 37",
+   "n": 33,
+   "label": "Chapitre 33",
    "title": "La rivière",
    "blocks": [
     {
@@ -19779,8 +19779,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19-le-grain-de-beaute",
-   "n": 38,
-   "label": "Chapitre 38",
+   "n": 34,
+   "label": "Chapitre 34",
    "title": "Le grain de beauté",
    "blocks": [
     {
@@ -20028,8 +20028,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19a-etienne",
-   "n": 39,
-   "label": "Chapitre 39",
+   "n": null,
+   "label": "Interlude",
    "title": "Étienne",
    "blocks": [
     {
@@ -20156,8 +20156,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19b-les-annees-douces",
-   "n": 40,
-   "label": "Chapitre 40",
+   "n": 35,
+   "label": "Chapitre 35",
    "title": "Les années douces",
    "blocks": [
     {
@@ -20419,8 +20419,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19c-une-journee-de-cabinet",
-   "n": 41,
-   "label": "Chapitre 41",
+   "n": 36,
+   "label": "Chapitre 36",
    "title": "Une journée de cabinet",
    "blocks": [
     {
@@ -20626,8 +20626,8 @@ window.BOOK = {
   },
   {
    "id": "t2-19d-le-gigot",
-   "n": 42,
-   "label": "Chapitre 42",
+   "n": 37,
+   "label": "Chapitre 37",
    "title": "Le gigot",
    "blocks": [
     {
@@ -20842,8 +20842,8 @@ window.BOOK = {
   },
   {
    "id": "t2-20-ce-que-rose-sait",
-   "n": 43,
-   "label": "Chapitre 43",
+   "n": 38,
+   "label": "Chapitre 38",
    "title": "Ce que Rose sait",
    "blocks": [
     {
@@ -21305,8 +21305,8 @@ window.BOOK = {
   },
   {
    "id": "t2-21-jean",
-   "n": 44,
-   "label": "Chapitre 44",
+   "n": 39,
+   "label": "Chapitre 39",
    "title": "Jean",
    "blocks": [
     {
@@ -21496,8 +21496,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22-le-crayon",
-   "n": 45,
-   "label": "Chapitre 45",
+   "n": 40,
+   "label": "Chapitre 40",
    "title": "Le crayon",
    "blocks": [
     {
@@ -21703,8 +21703,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22a-tu-pars-quand",
-   "n": 46,
-   "label": "Chapitre 46",
+   "n": 41,
+   "label": "Chapitre 41",
    "title": "Tu pars quand ?",
    "blocks": [
     {
@@ -22065,8 +22065,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22b-douze-ans",
-   "n": 47,
-   "label": "Chapitre 47",
+   "n": 42,
+   "label": "Chapitre 42",
    "title": "Ce que savent les autres",
    "blocks": [
     {
@@ -22489,8 +22489,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22c-le-sel",
-   "n": 48,
-   "label": "Chapitre 48",
+   "n": 43,
+   "label": "Chapitre 43",
    "title": "Le sel",
    "blocks": [
     {
@@ -22884,8 +22884,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22d-nager",
-   "n": 49,
-   "label": "Chapitre 49",
+   "n": 44,
+   "label": "Chapitre 44",
    "title": "Nager",
    "blocks": [
     {
@@ -23218,8 +23218,8 @@ window.BOOK = {
   },
   {
    "id": "t2-22z-la-toussaint",
-   "n": 50,
-   "label": "Chapitre 50",
+   "n": 45,
+   "label": "Chapitre 45",
    "title": "La Toussaint",
    "blocks": [
     {
@@ -23354,8 +23354,8 @@ window.BOOK = {
   },
   {
    "id": "t2-23-le-cure",
-   "n": 51,
-   "label": "Chapitre 51",
+   "n": 46,
+   "label": "Chapitre 46",
    "title": "Le curé",
    "blocks": [
     {
@@ -23525,8 +23525,8 @@ window.BOOK = {
   },
   {
    "id": "t2-24-programme-pilote",
-   "n": 52,
-   "label": "Chapitre 52",
+   "n": 47,
+   "label": "Chapitre 47",
    "title": "Programme pilote",
    "blocks": [
     {
@@ -23815,8 +23815,8 @@ window.BOOK = {
   },
   {
    "id": "t2-24c-bastien-et-theo",
-   "n": 53,
-   "label": "Chapitre 53",
+   "n": null,
+   "label": "Interlude",
    "title": "Bastien et Théo",
    "blocks": [
     {
@@ -24051,8 +24051,8 @@ window.BOOK = {
   },
   {
    "id": "t2-25-les-cercueils",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 48,
+   "label": "Chapitre 48",
    "title": "Les cercueils",
    "blocks": [
     {
@@ -24428,8 +24428,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26-la-pastille",
-   "n": 55,
-   "label": "Chapitre 55",
+   "n": 49,
+   "label": "Chapitre 49",
    "title": "La pastille",
    "blocks": [
     {
@@ -24711,8 +24711,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26b-lise-la-nuit",
-   "n": 56,
-   "label": "Chapitre 56",
+   "n": 50,
+   "label": "Chapitre 50",
    "title": "Lise, la nuit",
    "blocks": [
     {
@@ -25019,8 +25019,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26z-les-camions",
-   "n": 57,
-   "label": "Chapitre 57",
+   "n": 51,
+   "label": "Chapitre 51",
    "title": "Les camions",
    "blocks": [
     {
@@ -25223,8 +25223,8 @@ window.BOOK = {
   },
   {
    "id": "t2-26zz-rose-et-jean",
-   "n": 58,
-   "label": "Chapitre 58",
+   "n": 52,
+   "label": "Chapitre 52",
    "title": "Rose et Jean",
    "blocks": [
     {
@@ -25427,8 +25427,8 @@ window.BOOK = {
   },
   {
    "id": "t2-27-la-table-pour-cinq",
-   "n": 59,
-   "label": "Chapitre 59",
+   "n": 53,
+   "label": "Chapitre 53",
    "title": "La table pour cinq",
    "blocks": [
     {
@@ -25669,8 +25669,8 @@ window.BOOK = {
   },
   {
    "id": "t2-28-la-derniere-nuit-de-sacha",
-   "n": 60,
-   "label": "Chapitre 60",
+   "n": 54,
+   "label": "Chapitre 54",
    "title": "La dernière nuit de Sacha",
    "blocks": [
     {
@@ -26090,8 +26090,8 @@ window.BOOK = {
   },
   {
    "id": "t2-29-lhomme-en-blanc",
-   "n": 61,
-   "label": "Chapitre 61",
+   "n": 55,
+   "label": "Chapitre 55",
    "title": "L'homme en blanc",
    "blocks": [
     {
@@ -26340,8 +26340,8 @@ window.BOOK = {
   },
   {
    "id": "t2-29b-la-premiere-mesure",
-   "n": 62,
-   "label": "Chapitre 62",
+   "n": null,
+   "label": "Interlude",
    "title": "La première mesure",
    "blocks": [
     {
@@ -26491,8 +26491,8 @@ window.BOOK = {
   },
   {
    "id": "t2-30-la-cache",
-   "n": 63,
-   "label": "Chapitre 63",
+   "n": 56,
+   "label": "Chapitre 56",
    "title": "La cache",
    "blocks": [
     {
@@ -26736,8 +26736,8 @@ window.BOOK = {
   },
   {
    "id": "t2-31-la-vanne",
-   "n": 64,
-   "label": "Chapitre 64",
+   "n": 57,
+   "label": "Chapitre 57",
    "title": "La vanne",
    "blocks": [
     {
@@ -26960,8 +26960,8 @@ window.BOOK = {
   },
   {
    "id": "t2-31b-quelquun-doit-etre-la",
-   "n": 65,
-   "label": "Chapitre 65",
+   "n": 58,
+   "label": "Chapitre 58",
    "title": "Quelqu'un doit être là",
    "blocks": [
     {
@@ -27162,8 +27162,8 @@ window.BOOK = {
   },
   {
    "id": "t2-32-le-depart",
-   "n": 66,
-   "label": "Chapitre 66",
+   "n": 59,
+   "label": "Chapitre 59",
    "title": "Le départ",
    "blocks": [
     {
@@ -32727,8 +32727,8 @@ window.BOOK = {
   },
   {
    "id": "t3-15d-la-lettre-jamais-postee",
-   "n": 24,
-   "label": "Chapitre 24",
+   "n": null,
+   "label": "Interlude",
    "title": "La lettre jamais postée",
    "blocks": [
     {
@@ -33013,8 +33013,8 @@ window.BOOK = {
   },
   {
    "id": "t3-15e-lheure-de-bastien",
-   "n": 25,
-   "label": "Chapitre 25",
+   "n": null,
+   "label": "Interlude",
    "title": "L'heure de Bastien",
    "blocks": [
     {
@@ -33369,8 +33369,8 @@ window.BOOK = {
   },
   {
    "id": "t3-16-theo",
-   "n": 26,
-   "label": "Chapitre 26",
+   "n": 24,
+   "label": "Chapitre 24",
    "title": "Théo",
    "blocks": [
     {
@@ -33585,8 +33585,8 @@ window.BOOK = {
   },
   {
    "id": "t3-17-le-caillou-blanc",
-   "n": 27,
-   "label": "Chapitre 27",
+   "n": 25,
+   "label": "Chapitre 25",
    "title": "Le caillou blanc",
    "blocks": [
     {
@@ -33829,8 +33829,8 @@ window.BOOK = {
   },
   {
    "id": "t3-18-etienne-pense",
-   "n": 28,
-   "label": "Chapitre 28",
+   "n": null,
+   "label": "Interlude",
    "title": "Ce qu'Étienne pense",
    "blocks": [
     {
@@ -34053,8 +34053,8 @@ window.BOOK = {
   },
   {
    "id": "t3-19-noel-2046",
-   "n": 29,
-   "label": "Chapitre 29",
+   "n": 26,
+   "label": "Chapitre 26",
    "title": "Noël, 2046",
    "blocks": [
     {
@@ -34329,8 +34329,8 @@ window.BOOK = {
   },
   {
    "id": "t3-20-dix-huit-ans",
-   "n": 30,
-   "label": "Chapitre 30",
+   "n": 27,
+   "label": "Chapitre 27",
    "title": "Dix-huit ans",
    "blocks": [
     {
@@ -34597,8 +34597,8 @@ window.BOOK = {
   },
   {
    "id": "t3-20b-le-premier-baiser",
-   "n": 31,
-   "label": "Chapitre 31",
+   "n": 28,
+   "label": "Chapitre 28",
    "title": "Le premier baiser",
    "blocks": [
     {
@@ -34745,9 +34745,9 @@ window.BOOK = {
   },
   {
    "id": "t3-21-quatre-ans",
-   "n": 32,
-   "label": "Chapitre 32",
-   "title": "Quatre ans",
+   "n": null,
+   "label": "Interlude",
+   "title": "Agathe",
    "blocks": [
     {
      "t": "p",
@@ -34960,8 +34960,8 @@ window.BOOK = {
   },
   {
    "id": "t3-22-la-maison-denhaut",
-   "n": 33,
-   "label": "Chapitre 33",
+   "n": 29,
+   "label": "Chapitre 29",
    "title": "La maison d'en haut",
    "blocks": [
     {
@@ -35175,8 +35175,8 @@ window.BOOK = {
   },
   {
    "id": "t3-23-le-monsieur-au-crayon",
-   "n": 34,
-   "label": "Chapitre 34",
+   "n": 30,
+   "label": "Chapitre 30",
    "title": "Le monsieur au crayon",
    "blocks": [
     {
@@ -35483,8 +35483,8 @@ window.BOOK = {
   },
   {
    "id": "t3-24-trois-heures-du-matin",
-   "n": 35,
-   "label": "Chapitre 35",
+   "n": 31,
+   "label": "Chapitre 31",
    "title": "Trois heures du matin",
    "blocks": [
     {
@@ -35698,8 +35698,8 @@ window.BOOK = {
   },
   {
    "id": "t3-24b-sacha-sept-ans",
-   "n": 36,
-   "label": "Chapitre 36",
+   "n": 32,
+   "label": "Chapitre 32",
    "title": "Sacha, sept ans",
    "blocks": [
     {
@@ -35890,8 +35890,8 @@ window.BOOK = {
   },
   {
    "id": "t3-25-ce-que-dit-mathis",
-   "n": 37,
-   "label": "Chapitre 37",
+   "n": 33,
+   "label": "Chapitre 33",
    "title": "Ce que dit Mathis",
    "blocks": [
     {
@@ -36182,8 +36182,8 @@ window.BOOK = {
   },
   {
    "id": "t3-26-la-boite-blanche",
-   "n": 38,
-   "label": "Chapitre 38",
+   "n": 34,
+   "label": "Chapitre 34",
    "title": "La boîte blanche",
    "blocks": [
     {
@@ -36430,8 +36430,8 @@ window.BOOK = {
   },
   {
    "id": "t3-26b-sacha-quatorze-ans",
-   "n": 39,
-   "label": "Chapitre 39",
+   "n": 35,
+   "label": "Chapitre 35",
    "title": "Sacha, quatorze ans",
    "blocks": [
     {
@@ -36651,8 +36651,8 @@ window.BOOK = {
   },
   {
    "id": "t3-27-le-dernier-soir",
-   "n": 40,
-   "label": "Chapitre 40",
+   "n": 36,
+   "label": "Chapitre 36",
    "title": "Le dernier soir",
    "blocks": [
     {
@@ -37011,8 +37011,8 @@ window.BOOK = {
   },
   {
    "id": "t3-28-la-nuit-de-decembre",
-   "n": 41,
-   "label": "Chapitre 41",
+   "n": 37,
+   "label": "Chapitre 37",
    "title": "La nuit de décembre",
    "blocks": [
     {
@@ -37186,8 +37186,8 @@ window.BOOK = {
   },
   {
    "id": "t3-29-le-lac",
-   "n": 42,
-   "label": "Chapitre 42",
+   "n": 38,
+   "label": "Chapitre 38",
    "title": "Le lac",
    "blocks": [
     {
@@ -37374,8 +37374,8 @@ window.BOOK = {
   },
   {
    "id": "t3-30-celui-du-jour",
-   "n": 43,
-   "label": "Chapitre 43",
+   "n": 39,
+   "label": "Chapitre 39",
    "title": "Celui du jour",
    "blocks": [
     {
@@ -37599,8 +37599,8 @@ window.BOOK = {
   },
   {
    "id": "t3-31-le-registre-dagathe",
-   "n": 44,
-   "label": "Chapitre 44",
+   "n": 40,
+   "label": "Chapitre 40",
    "title": "Le registre d'Agathe",
    "blocks": [
     {
@@ -37900,8 +37900,8 @@ window.BOOK = {
   },
   {
    "id": "t3-32-tanguy",
-   "n": 45,
-   "label": "Chapitre 45",
+   "n": 41,
+   "label": "Chapitre 41",
    "title": "Tanguy",
    "blocks": [
     {
@@ -38183,8 +38183,8 @@ window.BOOK = {
   },
   {
    "id": "t3-33-les-carnets",
-   "n": 46,
-   "label": "Chapitre 46",
+   "n": 42,
+   "label": "Chapitre 42",
    "title": "Les carnets",
    "blocks": [
     {
@@ -38478,8 +38478,8 @@ window.BOOK = {
   },
   {
    "id": "t3-34-ce-que-tanguy-ne-sait-pas",
-   "n": 47,
-   "label": "Chapitre 47",
+   "n": 43,
+   "label": "Chapitre 43",
    "title": "Ce que Tanguy ne sait pas",
    "blocks": [
     {
@@ -38778,8 +38778,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35-le-mariage",
-   "n": 48,
-   "label": "Chapitre 48",
+   "n": 44,
+   "label": "Chapitre 44",
    "title": "Le mariage",
    "blocks": [
     {
@@ -39006,8 +39006,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35b-agathe",
-   "n": 49,
-   "label": "Chapitre 49",
+   "n": 45,
+   "label": "Chapitre 45",
    "title": "Agathe",
    "blocks": [
     {
@@ -39286,8 +39286,8 @@ window.BOOK = {
   },
   {
    "id": "t3-35c-la-salle-des-pompes",
-   "n": 50,
-   "label": "Chapitre 50",
+   "n": 46,
+   "label": "Chapitre 46",
    "title": "La salle des pompes",
    "blocks": [
     {
@@ -39606,8 +39606,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36-la-derniere-nuit-avec-tanguy",
-   "n": 51,
-   "label": "Chapitre 51",
+   "n": 47,
+   "label": "Chapitre 47",
    "title": "La dernière nuit avec Tanguy",
    "blocks": [
     {
@@ -39890,8 +39890,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36a-le-depart",
-   "n": 52,
-   "label": "Chapitre 52",
+   "n": 48,
+   "label": "Chapitre 48",
    "title": "Le départ",
    "blocks": [
     {
@@ -40166,8 +40166,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36b-les-lettres-diris",
-   "n": 53,
-   "label": "Chapitre 53",
+   "n": 49,
+   "label": "Chapitre 49",
    "title": "Les lettres d'Iris",
    "blocks": [
     {
@@ -40388,8 +40388,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36c-walther-reste",
-   "n": 54,
-   "label": "Chapitre 54",
+   "n": 50,
+   "label": "Chapitre 50",
    "title": "Walther reste",
    "blocks": [
     {
@@ -40615,8 +40615,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36d-le-caillou-de-lison",
-   "n": 55,
-   "label": "Chapitre 55",
+   "n": 51,
+   "label": "Chapitre 51",
    "title": "Le caillou de Lison",
    "blocks": [
     {
@@ -40907,8 +40907,8 @@ window.BOOK = {
   },
   {
    "id": "t3-36f-tanguy-vieux",
-   "n": 56,
-   "label": "Chapitre 56",
+   "n": 52,
+   "label": "Chapitre 52",
    "title": "Tanguy, vieux",
    "blocks": [
     {
@@ -41180,8 +41180,8 @@ window.BOOK = {
   },
   {
    "id": "t3-37c-le-cafe",
-   "n": 57,
-   "label": "Chapitre 57",
+   "n": null,
+   "label": "Interlude",
    "title": "Le café",
    "blocks": [
     {
@@ -41359,8 +41359,8 @@ window.BOOK = {
   },
   {
    "id": "t3-37d-hugo",
-   "n": 58,
-   "label": "Chapitre 58",
+   "n": null,
+   "label": "Interlude",
    "title": "Hugo",
    "blocks": [
     {
@@ -41539,8 +41539,8 @@ window.BOOK = {
   },
   {
    "id": "t3-38-je-nintervens-pas",
-   "n": 59,
-   "label": "Chapitre 59",
+   "n": 53,
+   "label": "Chapitre 53",
    "title": "Je n'interviens pas",
    "blocks": [
     {
@@ -41695,8 +41695,8 @@ window.BOOK = {
   },
   {
    "id": "t3-39-le-douzieme-bac",
-   "n": 60,
-   "label": "Chapitre 60",
+   "n": 54,
+   "label": "Chapitre 54",
    "title": "Le douzième bac",
    "blocks": [
     {
@@ -41827,8 +41827,8 @@ window.BOOK = {
   },
   {
    "id": "t3-40-neuf-heures-quarante",
-   "n": 61,
-   "label": "Chapitre 61",
+   "n": 55,
+   "label": "Chapitre 55",
    "title": "Neuf heures quarante",
    "blocks": [
     {
@@ -42110,8 +42110,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41-pas-encore",
-   "n": 62,
-   "label": "Chapitre 62",
+   "n": 56,
+   "label": "Chapitre 56",
    "title": "Pas encore",
    "blocks": [
     {
@@ -42339,8 +42339,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41a-et-lui",
-   "n": 63,
-   "label": "Chapitre 63",
+   "n": 57,
+   "label": "Chapitre 57",
    "title": "Et lui",
    "blocks": [
     {
@@ -42510,8 +42510,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41b-la-fenetre",
-   "n": 64,
-   "label": "Chapitre 64",
+   "n": 58,
+   "label": "Chapitre 58",
    "title": "La fenêtre",
    "blocks": [
     {
@@ -42626,8 +42626,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41c-je-sais-qui-vous-etes",
-   "n": 65,
-   "label": "Chapitre 65",
+   "n": 59,
+   "label": "Chapitre 59",
    "title": "Je sais qui vous êtes",
    "blocks": [
     {
@@ -42902,8 +42902,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41d-grand-pere",
-   "n": 66,
-   "label": "Chapitre 66",
+   "n": 60,
+   "label": "Chapitre 60",
    "title": "Grand-père",
    "blocks": [
     {
@@ -43143,8 +43143,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41e-tout-dire",
-   "n": 67,
-   "label": "Chapitre 67",
+   "n": 61,
+   "label": "Chapitre 61",
    "title": "Tout dire",
    "blocks": [
     {
@@ -43412,8 +43412,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41f-je-ne-vous-demande-rien",
-   "n": 68,
-   "label": "Chapitre 68",
+   "n": 62,
+   "label": "Chapitre 62",
    "title": "Je ne vous demande rien",
    "blocks": [
     {
@@ -43661,8 +43661,8 @@ window.BOOK = {
   },
   {
    "id": "t3-41g-cinquante-neuf",
-   "n": 69,
-   "label": "Chapitre 69",
+   "n": 63,
+   "label": "Chapitre 63",
    "title": "Cinquante-neuf",
    "blocks": [
     {
@@ -43913,8 +43913,8 @@ window.BOOK = {
   },
   {
    "id": "t3-42-tour-48",
-   "n": 70,
-   "label": "Chapitre 70",
+   "n": null,
+   "label": "Coda",
    "title": "Tour 48",
    "blocks": [
     {

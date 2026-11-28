@@ -1,4 +1,4 @@
-# Chapitre 29 — Le notaire
+# Chapitre 25 — Le notaire
 
 *(premier jet)*
 

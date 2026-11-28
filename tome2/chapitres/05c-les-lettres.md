@@ -1,4 +1,4 @@
-# Chapitre 13 — Les lettres
+# Chapitre 12 — Les lettres
 
 *(premier jet)*
 

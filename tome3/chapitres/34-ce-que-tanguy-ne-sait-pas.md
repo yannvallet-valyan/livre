@@ -1,4 +1,4 @@
-# Chapitre 47 — Ce que Tanguy ne sait pas
+# Chapitre 43 — Ce que Tanguy ne sait pas
 
 *(premier jet)*
 

@@ -79,7 +79,7 @@
     if (t2.length) {
       const info = (BOOK.tomes && BOOK.tomes[2]) || { title: "Tome 2", subtitle: "" };
       const w2 = t2.reduce((a, c) => a + c.words, 0);
-      h += '<h2 class="part" id="tome-2">Tome 2 : ' + esc(info.title) + '</h2><p class="meta">' + esc(info.subtitle) + " · " + t2.length + " chapitres · ~" + w2.toLocaleString("fr-FR") + " mots · ~" + pages(w2) + " pages</p>" +
+      h += '<h2 class="part" id="tome-2">Tome 2 : ' + esc(info.title) + '</h2><p class="meta">' + esc(info.subtitle) + " · " + t2.filter((c) => c.n).length + " chapitres · ~" + w2.toLocaleString("fr-FR") + " mots · ~" + pages(w2) + " pages</p>" +
         '<p class="lede"><em>⚠ Contient les révélations du tome 1.</em></p>' +
         '<p class="meta"><a href="la-dame-du-lac.epub" download="la-dame-du-lac.epub">⇩ Télécharger le tome 2 (EPUB)</a></p>' +
         list(t2);
@@ -87,7 +87,7 @@
     if (t3.length) {
       const info = (BOOK.tomes && BOOK.tomes[3]) || { title: "Tome 3", subtitle: "" };
       const w3 = t3.reduce((a, c) => a + c.words, 0);
-      h += '<h2 class="part" id="tome-3">Tome 3 : ' + esc(info.title) + '</h2><p class="meta">' + esc(info.subtitle) + " · " + t3.length + " chapitres · ~" + w3.toLocaleString("fr-FR") + " mots · ~" + pages(w3) + " pages</p>" +
+      h += '<h2 class="part" id="tome-3">Tome 3 : ' + esc(info.title) + '</h2><p class="meta">' + esc(info.subtitle) + " · " + t3.filter((c) => c.n).length + " chapitres · ~" + w3.toLocaleString("fr-FR") + " mots · ~" + pages(w3) + " pages</p>" +
         '<p class="lede"><em>⚠ Contient les révélations des tomes 1 et 2. Les chapitres ne suivent pas l\'ordre chronologique : c\'est voulu.</em></p>' +
         '<p class="meta"><a href="lhomme-du-jour.epub" download="lhomme-du-jour.epub">⇩ Télécharger le tome 3 (EPUB)</a></p>' +
         list(t3);

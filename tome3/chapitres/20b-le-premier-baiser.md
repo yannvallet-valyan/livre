@@ -1,4 +1,4 @@
-# Chapitre 31 — Le premier baiser
+# Chapitre 28 — Le premier baiser
 
 *(premier jet)*
 

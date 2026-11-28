@@ -1,4 +1,4 @@
-# Chapitre 25 — L'heure de Bastien
+# Interlude — L'heure de Bastien
 
 *(premier jet)*
 

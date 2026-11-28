@@ -1,4 +1,4 @@
-# Chapitre 28 — La lettre de Walther
+# Interlude — La lettre de Walther
 
 *(premier jet)*
 

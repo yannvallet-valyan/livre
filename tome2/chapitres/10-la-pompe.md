@@ -1,4 +1,4 @@
-# Chapitre 23 — La pompe
+# Chapitre 21 — La pompe
 
 *(premier jet)*
 

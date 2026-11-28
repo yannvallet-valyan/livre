@@ -1,4 +1,4 @@
-# Chapitre 39 — Étienne
+# Interlude — Étienne
 
 *(premier jet)*
 
