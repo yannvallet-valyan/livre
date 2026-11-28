@@ -28,7 +28,7 @@ Elle l'avait remarqué au printemps 2160, un soir, pendant le coucher. Il était
 
 — Non, avait dit l'enfant, très sérieusement. Soixante, ça n'existe pas encore.
 
-Agathe avait senti un frisson lui monter dans le dos. Elle avait pensé à Iris, vingt ans plus tôt, dans le même dortoir, sur le même lit, qui disait la même chose. Elle avait pensé que les enfants de cette lignée portaient leur arrêt dans la bouche, comme un caillou. Elle n'avait rien répondu. Elle avait bordé la couverture.
+Agathe avait senti un frisson lui monter dans le dos. Elle avait pensé à Iris, dix-sept ans plus tôt, sa première année au dortoir, sur le même lit, qui disait la même chose. Elle avait pensé que les enfants de cette lignée portaient leur arrêt dans la bouche, comme un caillou. Elle n'avait rien répondu. Elle avait bordé la couverture.
 
 C'était un enfant étrange. Il ne jouait pas avec les autres : il les regardait jouer, assis par terre, le menton sur les genoux, avec cette gravité de vieux moine. Il avait une façon de se tenir, les pieds l'un contre l'autre, qui faisait rire les grands. Il disait « pardon » aux portes, aux chaises, aux chats du refuge. Il disait « merci » à tout le monde, même à ceux qui ne lui avaient rien donné. Les autres se moquaient. Il ne se défendait pas. Il disait : « Je sais. »
 

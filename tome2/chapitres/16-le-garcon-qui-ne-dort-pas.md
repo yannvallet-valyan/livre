@@ -4,15 +4,7 @@
 
 Vallorce, en 2046, avait une digue de quatre cents mètres, un lac plein à ras bord et une population de trois cent quarante habitants, dont la moitié travaillait pour un laboratoire qu'on n'appelait jamais par son nom.
 
-Iris y arriva avec une valise et une lettre. Elle ne trouva pas le médecin de la lettre. Elle trouva un homme de soixante-six ans, aux mains lentes, au sourcil gauche barré d'une cicatrice, qui lut l'enveloppe devant sa porte, sur le seuil de son cabinet de la place de l'église, et qui resta immobile, la page entre les doigts, sans rien dire. Puis il l'invita à entrer. Il lui prépara un chocolat chaud. Il lui demanda son nom.
-
-— Iris.
-
-— Iris comment ?
-
-— Varenne.
-
-Il hocha la tête. Il y avait dans son regard une tendresse de vieillard, de celles qu'on réserve aux enfants qu'on n'a pas eus. Il dit : « Elle écrivait bien, votre mère. » Il dit : « Vous resterez ici. J'ai besoin d'une infirmière. » Il ne lui demanda rien d'autre. Elle le crut. Elle eut tort de le croire aussi vite, ou raison.
+Iris y arriva avec une valise et une lettre. Elle ne trouva pas le médecin de la lettre. Elle trouva, un soir de neige, un homme de soixante-cinq ans, aux mains lentes, au sourcil gauche barré d'une cicatrice, qui la fit entrer dans la salle d'attente de son cabinet de la place de l'église, lui prépara un chocolat chaud, puis lut l'enveloppe et resta immobile, la page entre les doigts, sans rien dire. Il ne lui demanda pas son nom. Elle le lui dit le soir, sur le seuil de la chambre, et il répondit : « Je sais. » Il y avait dans son regard une tendresse de vieillard, de celles qu'on réserve aux enfants qu'on n'a pas eus. Il dit : « Elle écrivait bien, votre mère. » Il dit : « Vous resterez ici. J'ai besoin d'une infirmière. » Il ne lui demanda rien d'autre. Elle le crut. Elle eut tort de le croire aussi vite, ou raison.
 
 ---
 

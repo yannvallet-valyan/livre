@@ -138,4 +138,4 @@ Tanguy le regarda. Il essuya son visage d'un revers de manche.
 
 Il mentait. Il le savait. Il le regarda, avec ses taches de rousseur, ses cheveux de flamme, ses épaules secouées de sanglots, et il se promit une chose qu'il savait ne pas pouvoir tenir : qu'il serait, pour lui, pendant tout le temps qu'il lui restait, un ami sans secret.
 
-Il tint dix ans. C'était déjà beaucoup.
+Il tint huit ans. C'était déjà beaucoup.

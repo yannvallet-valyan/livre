@@ -42,7 +42,7 @@ La première parla.
 
 — Quelqu'un qui est passé avant toi.
 
-La plus jeune ne répondit pas. Elle regarda le cristal. Elle dit, très bas :
+L'autre ne répondit pas. Elle regarda le cristal. Elle dit, très bas :
 
 — Il y a un nom.
 

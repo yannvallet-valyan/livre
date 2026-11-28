@@ -26,7 +26,7 @@ Elle chantait pour son fils, le soir. Elle chantait deux couplets. Elle ne savai
 
 Il y eut, entre-temps, des jours.
 
-Le premier hiver, au Haut, le poêle fuma. L'appartement était mal isolé, humide, trop petit pour leurs meubles ; on y vécut serrés, vingt-deux ans, sans jamais dire que c'était provisoire. Jean travailla à la scierie de Chambéry, puis dans une carrière, puis dans le bâtiment. Il rentrait tard, le dimanche, avec les mains qui saignaient. Il ne se plaignait pas. Il ne s'est jamais plaint. Il tenait ce qu'on lui avait appris : qu'un homme ne se plaint pas, qu'il se tait, qu'il fait.
+Le premier hiver, au Haut, le poêle fuma. L'appartement était mal isolé, humide, trop petit pour leurs meubles ; on y vécut serrés, toute une vie, sans jamais dire que c'était provisoire. Jean travailla à la scierie de Chambéry, puis dans une carrière, puis dans le bâtiment. Il rentrait tard, le dimanche, avec les mains qui saignaient. Il ne se plaignait pas. Il ne s'est jamais plaint. Il tenait ce qu'on lui avait appris : qu'un homme ne se plaint pas, qu'il se tait, qu'il fait.
 
 Rose eut un second enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean. Elle ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus.
 

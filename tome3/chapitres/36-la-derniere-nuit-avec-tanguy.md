@@ -120,11 +120,11 @@ Il avait compris cela, tout à coup, en le disant. Il avait parlé sans réfléc
 
 ---
 
-Il resta jusqu'à l'aube.
+Il resta presque jusqu'au matin.
 
-Ils ne dormirent pas. Ils parlèrent, comme autrefois dans la niche de la galerie sud. Ils se rappelèrent le pot de pâte volé, les dames sans pions, la tour d'aération, le ciel. Ils rirent. Ils pleurèrent. Ils burent trois bouteilles. Tanguy s'endormit sur le banc, vers cinq heures, la tête sur l'épaule de Kerr, la bouche ouverte.
+Ils ne dormirent pas. Ils parlèrent, comme autrefois dans la niche de la galerie sud. Ils se rappelèrent le pot de pâte volé, les dames sans pions, la tour d'aération, le ciel. Ils rirent. Ils pleurèrent. Ils burent trois bouteilles. Tanguy s'endormit sur le banc, vers deux heures, la tête sur l'épaule de Kerr, la bouche ouverte.
 
-Kerr ne bougea pas. Il regarda le ciel pâlir. Il compta les étoiles qui disparaissaient, une à une. Il compta jusqu'à cinquante-neuf. Il s'arrêta.
+Kerr ne bougea pas. Il regarda le ciel tourner au-dessus des pommiers. Il compta les étoiles, une à une. Il compta jusqu'à cinquante-neuf. Il s'arrêta.
 
 Il dégagea doucement son épaule. Il posa la tête de Tanguy sur un coussin. Il le couvrit d'un plaid. Il se pencha. Il lui murmura à l'oreille, si bas que lui-même n'entendit pas :
 

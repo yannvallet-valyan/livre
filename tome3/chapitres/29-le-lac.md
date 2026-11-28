@@ -60,7 +60,7 @@ Il sortit. Il referma la porte avec douceur, à la façon dont on referme la por
 
 Il marcha jusqu'au lac.
 
-Il y arriva vers quatre heures. La lune s'était couchée. Il faisait un froid sec, immobile. L'eau, devant lui, était noire, lisse, d'une immobilité d'huile. Il y avait, à gauche, le ponton de bois, où un enfant de cinq ans, dans un maillot rayé, avait tendu un jour un caillou blanc à un photographe. Il y avait, à droite, la crête, les sapins, le ciel à peine plus clair que la nuit. Il y avait, au loin, très haut, le barrage, qui dressait sa paume.
+Il y arriva vers quatre heures. La lune, à son dernier quartier, était haute au-dessus de la crête. Il faisait un froid sec, immobile. L'eau, devant lui, était noire, lisse, d'une immobilité d'huile. Il y avait, à gauche, le ponton de bois, où un enfant de cinq ans, dans un maillot rayé, avait tendu un jour un caillou blanc à un photographe. Il y avait, à droite, la crête, les sapins, le ciel à peine plus clair que la nuit. Il y avait, au loin, très haut, le barrage, qui dressait sa paume.
 
 Il s'assit sur le muret. Il regarda l'eau pendant très longtemps.
 

@@ -32,7 +32,7 @@ Il ne demanda pas. Il s'assit sur le second tabouret, prit une lampe, la retourn
 
 — On en fera, dit Walther. Avec du cuir de botte. J'en ai vu faire en 1944, à Bâle, dans une usine qui n'avait plus rien.
 
-Ruben le regarda. Il ne s'habituait pas. Cela faisait cinq ans que ce corps, qu'il avait vu vide pendant quatre ans, avec la bouche ouverte et les mains sur les genoux, se levait le matin pour réparer des pompes, parlait avec un accent de Zurich et disait « pardon » aux tabourets. Il savait qui était cet homme. Il ne l'avait jamais dit. Il savait aussi, depuis l'été 2155, à quelle heure cet homme et Iris se retrouvaient dans la salle des pompes, et pourquoi elle rentrait avec de la graisse sur les poignets.
+Ruben le regarda. Il ne s'habituait pas. Cela faisait cinq ans que ce corps, qu'il avait vu vide pendant cinq ans, avec la bouche ouverte et les mains sur les genoux, se levait le matin pour réparer des pompes, parlait avec un accent de Zurich et disait « pardon » aux tabourets. Il savait qui était cet homme. Il ne l'avait jamais dit. Il savait aussi, depuis l'été 2155, à quelle heure cet homme et Iris se retrouvaient dans la salle des pompes, et pourquoi elle rentrait avec de la graisse sur les poignets.
 
 Ils remplirent quarante lampes en silence. À la quarantième, Walther dit, sans lever les yeux :
 
@@ -78,7 +78,7 @@ On mangea à sept heures.
 
 Il y eut du pain de lentilles, des champignons des caves, une soupe d'orge où l'on avait mis, exceptionnellement, du lard. Il y eut le vin de pommes qu'on gardait depuis l'automne. Et il y eut, au milieu de la grande table, posée sur un plat de faïence comme une relique, la conserve.
 
-Une seule. Une boîte de pêches au sirop, de quatre cents grammes, rapportée de la surface en 2141 par une équipe de récupération, avec cinquante autres, dans les ruines d'un supermarché de Chambéry. On en ouvrait une par an. Il en restait sept.
+Une seule. Une boîte de pêches au sirop, de quatre cents grammes, rapportée de la surface en 2141 par une équipe de récupération, avec vingt-trois autres, dans les ruines d'un supermarché de Chambéry. On en ouvrait une par an. Il en restait sept.
 
 Ruben l'ouvrit. C'était aussi son travail. Il le fit avec l'ouvre-boîte de fer, lentement, en faisant le tour du couvercle, pendant que toute la salle se taisait pour écouter le petit bruit du métal. Il souleva le couvercle. L'odeur monta : sucrée, lourde, une odeur d'été que personne de moins de vingt ans n'avait jamais connue autrement.
 

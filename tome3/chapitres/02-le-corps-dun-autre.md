@@ -10,7 +10,7 @@ C'est la première chose que Kerr comprit, avant la lumière, avant l'odeur de m
 
 *Compte.*
 
-Il avait appris cela dans les carnets de K.. Il compta. À vingt, la poussée faiblit. À quarante, elle ne fut plus qu'une plainte. À soixante, elle se tut, ou plutôt elle se retira, avec la dignité de quelqu'un qui cède et qui s'en souviendra.
+Il avait appris cela dans les carnets de K. Il compta. À vingt, la poussée faiblit. À quarante, elle ne fut plus qu'une plainte. À soixante, elle se tut, ou plutôt elle se retira, avec la dignité de quelqu'un qui cède et qui s'en souviendra.
 
 Il ouvrit les yeux.
 

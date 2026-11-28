@@ -66,7 +66,7 @@ Il ferma le cahier. Il le posa sur la table de nuit. Il resta longtemps immobile
 
 ---
 
-Il sentit la toux monter, vers minuit. Il la laissa venir. Elle le secoua longtemps, avec cette brutalité sèche des fins d'hiver, et quand elle s'arrêta, il tenait sa main contre sa bouche, et elle était rouge.
+Il sentit la toux monter, vers minuit. Il la laissa venir. Elle le secoua longtemps, avec cette brutalité sèche des débuts d'hiver, et quand elle s'arrêta, il tenait sa main contre sa bouche, et elle était rouge.
 
 Il ne s'en effraya pas. Il se pencha sur le lit. Il posa la main sur la petite poitrine, à plat, le pouce immobile, le geste qu'on lui avait appris un jour, sur un autre enfant, dans une autre pièce. L'enfant soupira. Il avait chaud.
 

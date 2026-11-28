@@ -18,7 +18,7 @@ Elle ne l'entendit pas. Elle criait.
 
 Étienne était calme.
 
-C'était une chose qui l'étonnait toujours, chez ce vieil homme : sa manière de se rendre invisible au moment où l'on avait le plus besoin de lui. Il se tenait au pied du lit, en pull de laine, les manches retroussées. Il avait des mains longues, tachées, qu'il avait lavées pendant dix minutes à la brosse. Il parlait d'une voix posée, presque indifférente, qui n'avait rien d'une indifférence. Il disait : « Respire. » Il disait : « Compte, si ça t'aide. » Il disait : « Là. Tu vois, là. Tu fais très bien. »
+C'était une chose qui l'étonnait toujours, chez ce vieil homme : sa manière de se rendre invisible au moment où l'on avait le plus besoin de lui. Il se tenait au pied du lit, la robe de chambre jetée sur un fauteuil, en pull de laine, les manches retroussées. Il avait des mains longues, tachées, qu'il avait lavées pendant dix minutes à la brosse. Il parlait d'une voix posée, presque indifférente, qui n'avait rien d'une indifférence. Il disait : « Respire. » Il disait : « Compte, si ça t'aide. » Il disait : « Là. Tu vois, là. Tu fais très bien. »
 
 Il avait allumé le poêle, bouilli des linges, ouvert une bouteille thermos, préparé trois serviettes, une paire de ciseaux, une pince, un petit bac de fer. Il avait fait cela comme il faisait tout : sans un mot, avec précision. Il avait regardé Théo, à minuit, et dit : « Vous ne bougerez pas. » Théo avait dit : « Non. » Étienne avait dit : « Vous la tiendrez. » Théo avait dit : « Oui. » Étienne avait ajouté : « Et vous ne vous évanouirez pas. » Théo avait répondu, avec un petit sourire : « Je ne m'évanouis jamais. » Étienne avait dit : « Tout le monde dit ça. »
 

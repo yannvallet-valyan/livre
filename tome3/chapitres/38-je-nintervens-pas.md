@@ -18,7 +18,7 @@ Il savait ce qui se passait dans la cabine.
 
 Une femme y était montée, vers trois heures, au lieu de rentrer chez elle. Elle avait attendu un homme qui n'était pas venu. Elle avait dit à voix haute, dans le noir, la phrase qu'on dit à la fin des attentes : « Tant pis. » Elle avait allumé la lampe. Elle avait regardé les murs, couverts de dessins qu'elle n'avait pas faits : une maison, un soleil, un bonhomme aux cheveux courts, tracés par un autre qu'elle, chaque nuit, depuis quarante-six ans.
 
-Et il y avait, en même temps, dans le même corps — celui d'un gardien de barrage, Anselme —, une autre femme. Elle ne dormait pas, elle. C'était la seule à veiller : la plus ancienne. Elle avait trente-quatre ans, les cheveux longs, un nom que le garçon du jour ne connaissait pas. Elle avait peur depuis si longtemps qu'elle n'en parlait plus. Elle s'était assise sur le lit, les mains sur les genoux, et elle avait regardé la femme entrer.
+Et il y avait, en même temps, dans le même corps — celui d'un gardien de barrage, Anselme —, une autre femme. Elle ne dormait pas, elle. C'était la seule à veiller : la plus ancienne. Elle avait trente-huit ans, les cheveux longs, un nom que le garçon du jour ne connaissait pas. Elle avait peur depuis si longtemps qu'elle n'en parlait plus. Elle s'était assise sur le lit, les mains sur les genoux, et elle avait regardé la femme entrer.
 
 K. ne voyait rien. Il n'avait pas besoin de voir. Il avait les mesures. Le champ montait, sur son écran, par à-coups : deux présences dans un seul lieu, deux courbes qui se frôlaient, se croisaient, se mêlaient. *C'est la rencontre.*
 

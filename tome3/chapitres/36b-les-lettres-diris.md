@@ -62,7 +62,7 @@ Elle ne l'était pas. Elle ne savait pas ce qu'elle était.
 
 *J'ai eu, hier, un accès de fièvre. J'ai cru que je mourais. Je ne voulais pas. Je me suis dit : « Pas avant de lui avoir dit la vérité. » Je me suis dit : « Pas avant de lui avoir dit qui est son père. » Et puis j'ai réfléchi : ce n'est pas à moi de le faire. C'est à lui. C'est à celui qui se tait depuis que tu es né.*
 
-*Je veux que tu saches une chose, au cas où je n'aurais pas le temps de te la dire. Tu as été désiré. Tu as été attendu. Tu as été choisi, par une femme qui n'avait pas le droit de choisir, et qui l'a fait, librement, un soir de novembre, en disant à un homme qu'elle l'aimait.*
+*Je veux que tu saches une chose, au cas où je n'aurais pas le temps de te la dire. Tu as été désiré. Tu as été attendu. Tu as été choisi, par une femme qui n'avait pas le droit de choisir, et qui l'a fait, librement, un après-midi de novembre, en disant à un homme qu'elle l'aimait.*
 
 *C'est le plus beau jour de ma vie. C'est aussi celui qui m'a coûté le plus cher.*
 
@@ -74,7 +74,7 @@ Elle ne l'était pas. Elle ne savait pas ce qu'elle était.
 
 Elle écrivit la dernière lettre le 3 mai 2180.
 
-C'était le jour de ses vingt-quatre ans à lui. Elle avait cinquante ans, et deux époques dans les os. Elle se sentait très vieille. Elle se tenait dans une chambre mansardée, devant une table bancale, sous une ampoule nue. Elle avait posé devant elle une feuille de papier à lettres, qu'elle avait payée trop cher.
+C'était le jour de ses vingt-quatre ans à lui. Elle allait avoir cinquante ans, et elle avait deux époques dans les os. Elle se sentait très vieille. Elle se tenait dans une chambre mansardée, devant une table bancale, sous une ampoule nue. Elle avait posé devant elle une feuille de papier à lettres, qu'elle avait payée trop cher.
 
 Elle prit la plume. Elle écrivit :
 

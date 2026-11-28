@@ -6,7 +6,7 @@
 
 À vingt ans, Kerr savait presque tout, et cela ne lui servait à rien.
 
-Il savait que le refuge tiendrait encore six ans. Il savait que l'éclat de Rouille, scellé dans la crypte, ne s'ouvrirait qu'en 2180, sous la main d'un homme qu'il connaissait par cœur sans l'avoir jamais rencontré. Il savait la date de la mort d'Agathe, et la maladie qui l'emporterait, et le mot qu'elle prononcerait en dernier. Il savait ce que chacun mangerait au dîner du dimanche suivant, parce que les carnets l'avaient noté, en 2060, dans la marge d'une page sans importance.
+Il savait que le refuge tiendrait encore six ans. Il savait que l'éclat de Rouille, scellé dans la crypte, ne s'ouvrirait qu'en 2180, sous la main d'un homme qu'il connaissait par cœur sans l'avoir jamais rencontré. Il savait la date de la mort d'Agathe, et la maladie qui l'emporterait, et le mot qu'elle prononcerait en dernier. Il savait ce que chacun mangerait au dîner du dimanche suivant, parce que les carnets l'avaient noté, vers 2150, dans la marge d'une page sans importance.
 
 Il ne savait pas comment vivre avec cela.
 

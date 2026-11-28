@@ -98,7 +98,7 @@ Elle ne savait pas comment le sauver. Elle savait seulement qu'on ne le sauvait 
 
 Elle vit son visage s'ouvrir, comme celui d'un enfant qui reçoit un cadeau. Elle détourna les yeux.
 
-Elle ne le supporta pas longtemps. L'autre avait cessé, pourtant. Elle l'avait vu. Elle ne l'avait pas crue. On ne cesse pas d'aimer son fils parce qu'une étrangère le demande, et elle avait vu, une nuit encore, une silhouette rôder près de la pompe. Elle alla donc dénoncer Rose, en septembre, au gendarme, avec cette phrase qu'elle avait préparée : « Elle marche la nuit. Elle est somnambule. » Elle avait cru la protéger. Elle avait cru qu'enfermée dans une maison de repos, loin du lac, l'autre ne ferait plus de mal. Elle vit, le soir, un homme qu'elle connaissait emmené par un gendarme, les menottes aux poignets, et comprit qu'elle avait tout raté.
+Elle ne le supporta pas longtemps. L'autre avait cessé, pourtant. Elle l'avait vu. Elle ne l'avait pas crue. On ne cesse pas d'aimer son fils parce qu'une étrangère le demande, et elle avait vu, une nuit encore, une silhouette rôder près de la pompe. Elle alla donc dénoncer Rose, en septembre, au gendarme, avec cette phrase qu'elle avait préparée : « Elle marche la nuit. Elle est somnambule. » Elle avait cru la protéger. Elle avait cru qu'enfermée dans une maison de repos, loin du lac, l'autre ne ferait plus de mal. Elle vit, quelques jours plus tard, un matin, un homme qu'elle connaissait emmené par un gendarme, les menottes aux poignets, et comprit qu'elle avait tout raté.
 
 Jean. Elle ne l'avait pas prévu. Elle ne prévoyait jamais ce qui comptait.
 
