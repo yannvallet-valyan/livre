@@ -56,7 +56,7 @@ Iris ne bougeait pas. Elle serrait son cornet, dont la glace fondait sur ses doi
 
 — Et puis, une nuit, dit Hélène, il s'est tourné vers moi. Il m'a regardée. Il m'a dit : « Madame, pardon. Je crois que je me suis trompée de lit. » Avec la voix d'une autre. Je n'ai jamais pu le chasser de mes oreilles. Je suis partie le lendemain. J'avais une petite fille de deux ans. Je l'ai prise sous le bras. J'ai pris le train.
 
-— Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1986. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même.
+— Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1986. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. C'était au début de mai, la semaine où l'on parlait partout de la catastrophe de Tchernobyl, en Ukraine, du réacteur qui avait explosé dans la nuit du 26 avril et du nuage dont la télévision disait qu'il s'était arrêté à la frontière. Elle avait la radio allumée, sur le buffet. Elle ne l'écoutait pas : elle regardait le lac, par la fenêtre, comme si c'était de là que venait la nouvelle. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même.
 
 Elle posa son cornet sur le banc, à côté d'elle, sans l'avoir entamé. Elle se mit à essuyer ses doigts, un à un, avec un mouchoir de batiste brodé d'un H.
 

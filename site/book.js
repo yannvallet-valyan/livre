@@ -5203,6 +5203,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Une seule ligne ne parlait pas de 2026. Elle était dans le cahier 7, à la date du 25 avril 1986, d'une écriture plus rapide, presque tremblée, en travers d'une colonne de débits : *23 h 23. Quelque chose a crié, très loin, à l'est. Pas ici. Une autre maison.* Sophia ne s'y arrêta pas. Elle avait les chiffres à comprendre."
+    },
+    {
+     "t": "p",
      "s": "Puis, dans le cahier numéro 9, en juin 1988, cinq mois avant sa naissance, une ligne seule, au milieu d'une page de relevés de crue :"
     },
     {
@@ -5287,7 +5291,7 @@ window.BOOK = {
      "s": "*Il m'a appelée Élise.*"
     }
    ],
-   "words": 965
+   "words": 1026
   },
   {
    "id": "23-tu-reviens-toujours",
@@ -16014,7 +16018,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1986. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même."
+     "s": "— Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1986. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. C'était au début de mai, la semaine où l'on parlait partout de la catastrophe de Tchernobyl, en Ukraine, du réacteur qui avait explosé dans la nuit du 26 avril et du nuage dont la télévision disait qu'il s'était arrêté à la frontière. Elle avait la radio allumée, sur le buffet. Elle ne l'écoutait pas : elle regardait le lac, par la fenêtre, comme si c'était de là que venait la nouvelle. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même."
     },
     {
      "t": "p",
@@ -16124,7 +16128,7 @@ window.BOOK = {
      "s": "Hélène resta là jusqu'au matin, la main à plat sur ce petit front brûlant, à regarder dormir une enfant qui ressemblait à son grand-père."
     }
    ],
-   "words": 1269,
+   "words": 1340,
    "tome": 2
   },
   {
@@ -44291,6 +44295,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Si c'est une pierre tombée du ciel, elle a pu tomber en plusieurs morceaux. Les archives du refuge parlent d'une autre veine, à l'est, dans les marais de la rivière Pripiat, en Ukraine, qu'une équipe aurait voulu faire chanter, en secret, avec la force d'une centrale toute proche. On sait ce qu'il est resté de cette centrale, après la catastrophe de Tchernobyl, la nuit du 26 avril 1986 : une ville vide, Pripiat, et une forêt de pins devenue en quelques jours couleur de rouille. Les causes de l'accident sont connues, et je ne prétends pas les remplacer. Je me demande seulement si, cette nuit-là, il n'y avait pas aussi, au fond d'un laboratoire, quelque chose qui écoutait les dormeurs. Je ne sais pas si c'est le même cristal. Je crains que oui."
+    },
+    {
+     "t": "p",
      "s": "Je me permets une hypothèse plus singulière. Et si le cristal n'était pas un objet qui possède une propriété temporelle, mais la partie visible d'une propriété de l'univers que nous ne savons pas encore observer ? Nous l'étudions comme un matériau, avec ses densités, ses cassures, ses couleurs. Nous commettons peut-être une erreur de catégorie, comme un homme qui voudrait comprendre la musique en pesant le violon."
     },
     {
@@ -44368,7 +44376,7 @@ window.BOOK = {
      "s": "*Elle est revenue ce soir. Elle a lu le cahier pendant que je cherchais une couverture. Elle a écrit au bas de la dernière page, au crayon : « Tu as oublié le pain. » Je ne sais pas ce qu'elle veut dire. Je crois qu'elle a raison.*"
     }
    ],
-   "words": 3623,
+   "words": 3756,
    "tome": 3
   }
  ]

@@ -49,6 +49,8 @@ Elle tourna les pages. Il y en avait d'autres, dans d'autres cahiers. Toujours d
 
 *Iris.* *Noé.* *Oriane.* *Ruben.*
 
+Une seule ligne ne parlait pas de 2026. Elle était dans le cahier 7, à la date du 25 avril 1986, d'une écriture plus rapide, presque tremblée, en travers d'une colonne de débits : *23 h 23. Quelque chose a crié, très loin, à l'est. Pas ici. Une autre maison.* Sophia ne s'y arrêta pas. Elle avait les chiffres à comprendre.
+
 Puis, dans le cahier numéro 9, en juin 1988, cinq mois avant sa naissance, une ligne seule, au milieu d'une page de relevés de crue :
 
 *Elle s'appellera Sophia. Elle reviendra à trente-sept ans. Elle louera la maison sans savoir. Il ne faudra pas l'empêcher.*
