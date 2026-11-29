@@ -127,3 +127,5 @@
 | `41f-je-ne-vous-demande-rien.md` | 856 | Chapitre 65 — Je ne vous demande rien | Même nuit. |
 | `41g-cinquante-neuf.md` | 932 | Chapitre 66 — Cinquante-neuf | Même nuit, à l'aube. |
 | `42-tour-48.md` | 212 | Chapitre 67 — Tour 48 | Cahier noir, page 1. |
+
+> V3.99 : chaque tome se termine par `99-note-de-lauteur.md` (Note de l'auteur, transparence sur l'IA), après l'annexe ou l'épilogue.
