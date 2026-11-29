@@ -14,7 +14,7 @@ Elle frappa à la porte de la rue des Fontaines vers dix heures. Iris ouvrit. El
 
 — Tu as conduit ?
 
-— Non. J'ai marché. Depuis la gare.
+— Non. La navette ne monte plus après dix heures. J'ai marché. Depuis la gare.
 
 — Il y a douze kilomètres.
 

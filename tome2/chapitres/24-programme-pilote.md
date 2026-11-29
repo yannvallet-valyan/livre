@@ -20,7 +20,7 @@ Elle rit. Sacha, treize ans, assis au fond de la pièce avec un livre de géogra
 
 Elle expliqua, en buvant son thé. C'était un programme pilote. Léthé, après des années de recherche, avait mis au point un complément de sommeil pour les enfants : une petite pastille, à prendre le soir, qui calmait l'agitation nocturne, régularisait les rythmes, effaçait les mauvais rêves.
 
-— Rien de dangereux. Des extraits naturels. C'est testé sur trois mille enfants.
+— Rien de dangereux. Des extraits naturels. C'est testé sur trois mille enfants. Il y en a dans toutes les pharmacies de Lyon. Tout le monde en a pris, un soir ou un autre.
 
 — Pourquoi tu me parles de ça ? demanda Iris.
 
@@ -98,7 +98,7 @@ C'était la seule chose qu'il n'avait pas appris à gérer, après tant d'année
 
 Il avait trente-quatre ans, ce soir de septembre 2063, et le visage d'un autre.
 
-La cabane était un cabanon de jardin, que le docteur Marle avait fait construire en 2049, en planches de mélèze, avec un toit de tôle et une fenêtre sans rideau. Il y avait là une table, une chaise, un lit de camp, un poêle à bois. Il y avait des étagères, sur lesquelles s'alignaient, dans un ordre rigoureux, cinquante-quatre cahiers noirs. Il y avait une lampe à pétrole, dont il changeait chaque soir la mèche. Il y avait, accroché au mur, un calendrier sur lequel il n'avait pas barré une seule date.
+La cabane était un cabanon de jardin, que le docteur Marle avait fait construire en 2049, en planches de mélèze, avec un toit de tôle et une fenêtre sans rideau. Il y avait là une table, une chaise, un lit de camp, un poêle à bois. Il y avait des étagères, sur lesquelles s'alignaient, dans un ordre rigoureux, cinquante-quatre cahiers noirs. Il y avait une lampe à pétrole, dont il changeait chaque soir la mèche ; il aurait pu avoir l'électricité, comme la maison, mais il avait grandi dans un endroit où l'on comptait l'huile, et la lumière qui ne coûte rien l'empêchait de penser. Il y avait, accroché au mur, un calendrier sur lequel il n'avait pas barré une seule date.
 
 Il ouvrit le cahier du jour. Il prit le crayon. Il le tint entre le pouce et le majeur.
 

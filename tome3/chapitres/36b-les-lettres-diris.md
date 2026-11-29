@@ -28,7 +28,7 @@ Elle ne l'était pas. Elle ne savait pas ce qu'elle était.
 
 *Aujourd'hui, tu as neuf ans. Je ne sais pas si tu as eu un gâteau. J'espère que Walther t'en a fait un. Il fait très mal les gâteaux. Il met trop de sucre. Ne lui dis pas que je te l'ai dit.*
 
-*J'ai trouvé du travail à Maurville. C'est une petite ville de rien, avec une place, une église et un lavoir. Je lave le linge des autres. Cela me fait du bien d'avoir les mains dans l'eau. Je n'ai pas à penser.*
+*J'ai trouvé du travail à Maurville. C'est à trois cents kilomètres de toute eau qui ait connu la Rouille : ici, personne ne marche la nuit. Les gens oublient comme partout, mais lentement, à la vitesse de l'âge, et ils ont collé des étiquettes sur les portes, les tiroirs, les bocaux, pour s'aider. Il y a encore un train, deux fois par semaine, et une poste qui marche quand le facteur se souvient du chemin. C'est une petite ville de rien, avec une place, une église et un lavoir. Je lave le linge des autres. Cela me fait du bien d'avoir les mains dans l'eau. Je n'ai pas à penser.*
 
 *Je pense quand même. Je pense à toi tous les jours. Je pense à ta façon de poser ta cuillère. À ton rire, quand il est vrai. À la fois où tu as dit : « Maman, tu pars ? » et où je n'ai pas su te répondre.*
 

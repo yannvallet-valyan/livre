@@ -92,7 +92,9 @@ Il y eut un été, plus tard, où ils allèrent ensemble au sommet de l'ancienne
 
 On n'y montait pas. Une échelle de fer, rongée par la rouille, grimpait le long d'un puits de pierre, sur quarante mètres, jusqu'à une trappe qui s'ouvrait dans le ciel. Ils y montèrent, un soir de juin, malgré l'interdiction, en se tenant l'un derrière l'autre. Ils sortirent sur une plate-forme de béton, battue par le vent, d'où l'on voyait, par-dessus la crête, un grand paysage de nuit : des montagnes noires, un ciel immense, une rivière d'étoiles.
 
-Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'aux corvées de jour, en rang, par la porte des citernes, et l'on rentrait avant que le soleil passe la crête.
+Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'aux corvées de jour, en rang, par la porte des citernes, et l'on rentrait avant que le soleil passe la crête. C'était la première règle qu'on apprenait, avant les lettres : la nuit, là-haut, les rouillés de la ville marchaient. Ils sortaient de leurs maisons en dormant, des centaines, pieds nus, les yeux ouverts, et descendaient vers la rivière, vers l'eau qui leur avait pris la tête, sans se parler, comme des gens qui vont à la messe. Ils ne faisaient de mal à personne. Ils emmenaient seulement ceux qui les suivaient. On fermait la porte des citernes au crépuscule, à double barre, et c'était Walther, depuis des années, qui vérifiait la barre.
+
+Sur la plate-forme, très loin en bas, entre les toits morts, ils virent bouger des formes pâles, lentement, toutes dans le même sens. Tanguy serra la main de Kerr. Ils ne regardèrent plus que le ciel.
 
 Ils restèrent assis, au bord du vide, les jambes pendantes, sans parler. Kerr avait les yeux pleins de larmes. Il ne comprenait pas pourquoi. Il dit enfin, dans un souffle :
 

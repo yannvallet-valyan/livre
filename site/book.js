@@ -13214,6 +13214,33 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "La fièvre d'Anselme monta la troisième nuit."
+    },
+    {
+     "t": "p",
+     "s": "Elle le trouva rouge, sec, les yeux brillants, la joue gauche gonflée comme un fruit. Elle sut tout de suite ce que c'était, avec la netteté de son métier : une dent, un abcès, une infection qui cherchait sa route. Elle sut aussi ce qu'il fallait. Un antibiotique, cinq jours, une boîte blanche qu'on achète en bas de chez soi. Elle avait vu cent enfants guérir de cela en une semaine, à Lyon, sans que personne ait peur."
+    },
+    {
+     "t": "p",
+     "s": "Elle chercha dans la maison. Il y avait du tilleul, du vinaigre, de l'alcool de prune, une bouteille d'huile camphrée, un sachet de farine de lin, une image de sainte Apolline épinglée près du lit. Le médecin était au chef-lieu, à quatorze kilomètres, et l'on ne le dérangeait pas pour une joue. Il faudrait une ordonnance, le pharmacien, de l'argent, et surtout le jour, qui n'était pas à elle."
+    },
+    {
+     "t": "p",
+     "s": "Elle fit ce qu'on pouvait faire en 1958 avec deux mains. Elle tiédit de l'eau, mouilla un linge de vinaigre, le posa sur le front, fit chauffer la farine de lin pour un cataplasme, compta la respiration de l'enfant jusqu'à l'aube. Elle se sentit plus ignorante qu'une femme qui n'avait jamais ouvert un livre : elle savait le nom de ce qui le guérirait, et ce nom ne servait à rien."
+    },
+    {
+     "t": "p",
+     "s": "Elle écrivit sur le mur : *Anselme a de la fièvre. La joue. Il faut le médecin.*"
+    },
+    {
+     "t": "p",
+     "s": "Le soir, sous la phrase, Rose avait écrit : *La Marie des Combes est venue.* Et dans l'assiette, sur le poêle, il y avait une soupe de poireaux que personne n'avait demandée, un pot de miel, et un mot au crayon, tout de travers : *Pour le petit. On rendra le pot.* La fièvre tomba le quatrième jour, à cause du cataplasme, ou de la soupe, ou de rien. Iris ne sut jamais. Elle pensa longtemps au pot de miel. À Lyon, en trente-huit ans, personne n'avait jamais déposé de soupe devant sa porte sans qu'elle l'ait demandée."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
      "s": "La nuit, elle sortait, parfois, pour voir."
     },
     {
@@ -13356,7 +13383,7 @@ window.BOOK = {
      "s": "Elle resta immobile jusqu'à l'aube, les doigts d'un autre dans les siens, à regarder la bougie se consumer, en pensant à la femme qui allait se réveiller dans ce lit, dans cette maison, avec le goût de cette nuit dans la bouche. Elle pensa qu'elle devait quelque chose à cette femme. Elle ne savait pas quoi. Elle sut seulement, à la dernière seconde, avant que le sommeil la reprenne, qu'elle le paierait."
     }
    ],
-   "words": 1361,
+   "words": 1701,
    "tome": 2
   },
   {
@@ -17291,7 +17318,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Antoine Marchand avait quarante-six ans, des lunettes sans monture et une carrière de technicien-ingénieur dans un laboratoire de Vallorce dont il parlait à peine. Léthé. Il avait la prudence de ceux qui travaillent pour des gens qui ne souhaitent pas être cités. Il écouta. À mi-chemin, il posa son verre. À la fin, il remit l'enregistrement du début."
+     "s": "Antoine Marchand avait quarante-six ans, des lunettes sans monture et une carrière de technicien-ingénieur dans un laboratoire de Vallorce dont il parlait à peine. Léthé. Tout le monde connaissait le nom : on le voyait sur les quais du métro, en lettres douces, au-dessus d'un visage endormi, *Léthé Doux, le sommeil qui répare*, et dans toutes les pharmacies, au comptoir, à côté des pastilles pour la gorge. Il avait la prudence de ceux qui travaillent pour des gens qui ne souhaitent pas être cités. Il écouta. À mi-chemin, il posa son verre. À la fin, il remit l'enregistrement du début."
     },
     {
      "t": "p",
@@ -17392,7 +17419,7 @@ window.BOOK = {
      "s": "Il resta là vingt-quatre ans."
     }
    ],
-   "words": 1047,
+   "words": 1089,
    "tome": 2
   },
   {
@@ -18187,7 +18214,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait appris la maladie en octobre 2042, dans le bureau d'un cancérologue qui avait un nœud papillon et un tic à l'œil. Il avait parlé de protocoles, de stades, de survie à cinq ans. Sophia avait écouté, les mains croisées, avec cette attention qu'elle mettait aux relevés de lacs. Elle avait demandé : « Combien ? » Il avait donné un chiffre. Elle l'avait noté dans la marge de son agenda, sans commentaire."
+     "s": "Elle avait appris la maladie en octobre 2042. Ce n'était pas elle qui l'avait trouvée : c'était la montre de suivi que la mutuelle imposait depuis deux ans, et qui avait signalé, trois semaines de suite, une fièvre de nuit trop régulière, puis envoyé le relevé à son médecin avant de le lui montrer. Elle avait détesté cela : qu'une machine sache avant elle, et le dise à un autre. Elle avait entendu le reste dans le bureau d'un cancérologue qui avait un nœud papillon et un tic à l'œil. Il avait parlé de protocoles, de stades, de survie à cinq ans. Sophia avait écouté, les mains croisées, avec cette attention qu'elle mettait aux relevés de lacs. Elle avait demandé : « Combien ? » Il avait donné un chiffre. Elle l'avait noté dans la marge de son agenda, sans commentaire."
     },
     {
      "t": "p",
@@ -18304,7 +18331,7 @@ window.BOOK = {
      "s": "Le chant qu'elle attendait n'était plus là. Elle l'entendit quand même."
     }
    ],
-   "words": 1098,
+   "words": 1165,
    "tome": 2
   },
   {
@@ -18514,7 +18541,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle se levait à six heures. Elle descendait à la cuisine. Étienne était déjà là, en robe de chambre, devant une cafetière italienne qu'il astiquait comme un trophée. Il lui servait du chocolat chaud, qu'il faisait lui-même, avec du vrai chocolat noir râpé dans du lait entier. Ils mangeaient sans parler. Il lisait le journal, en le tenant très loin des yeux, avec des grognements qui voulaient dire *tiens* ou *encore*. Elle regardait par la fenêtre le lac gelé, la brume, le chemin de halage. Elle se disait qu'elle avait trouvé un endroit où l'on pouvait ne pas dire."
+     "s": "Elle se levait à six heures. Elle descendait à la cuisine. Étienne était déjà là, en robe de chambre, devant une cafetière italienne qu'il astiquait comme un trophée. Il lui servait du chocolat chaud, qu'il faisait lui-même, avec du vrai chocolat noir râpé dans du lait entier. Ils mangeaient sans parler. Il lisait le journal, qu'il faisait imprimer chaque nuit par la vieille machine du cabinet parce qu'il refusait de lire sur une montre, en le tenant très loin des yeux, avec des grognements qui voulaient dire *tiens* ou *encore*. Elle regardait par la fenêtre le lac gelé, la brume, le chemin de halage. Elle se disait qu'elle avait trouvé un endroit où l'on pouvait ne pas dire."
     },
     {
      "t": "p",
@@ -18654,7 +18681,7 @@ window.BOOK = {
      "s": "Elle n'aurait pas su dire qu'il l'avait attendue depuis un siècle."
     }
    ],
-   "words": 1116,
+   "words": 1135,
    "tome": 2
   },
   {
@@ -19875,7 +19902,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle dit : « Je suis fatiguée. » Il répondit : « Oui. » Il alla chercher dans l'armoire un test, qu'il posa devant elle, sans un mot. Elle le regarda. Elle le prit. Il lui fallut un quart d'heure pour accepter ce qu'elle savait déjà. Elle ne pleura pas. Elle resta assise sur le bord de la table d'examen, les mains sur le ventre, avec une expression d'étonnement très grande, un peu enfantine."
+     "s": "Elle dit : « Je suis fatiguée. » Il répondit : « Oui. » Elle avait ôté sa montre de suivi depuis une semaine, parce qu'elle vibrait tous les matins pour lui signaler une température qu'elle ne voulait pas lire. Il alla chercher dans l'armoire un test, qu'il posa devant elle, sans un mot. Elle le regarda. Elle le prit. Il lui fallut un quart d'heure pour accepter ce qu'elle savait déjà. Elle ne pleura pas. Elle resta assise sur le bord de la table d'examen, les mains sur le ventre, avec une expression d'étonnement très grande, un peu enfantine."
     },
     {
      "t": "p",
@@ -20035,7 +20062,7 @@ window.BOOK = {
      "s": "Il ne mentait pas. Il ne disait pas tout."
     }
    ],
-   "words": 1515,
+   "words": 1541,
    "tome": 2
   },
   {
@@ -23578,7 +23605,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Rien de dangereux. Des extraits naturels. C'est testé sur trois mille enfants."
+     "s": "— Rien de dangereux. Des extraits naturels. C'est testé sur trois mille enfants. Il y en a dans toutes les pharmacies de Lyon. Tout le monde en a pris, un soir ou un autre."
     },
     {
      "t": "p",
@@ -23732,7 +23759,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La cabane était un cabanon de jardin, que le docteur Marle avait fait construire en 2049, en planches de mélèze, avec un toit de tôle et une fenêtre sans rideau. Il y avait là une table, une chaise, un lit de camp, un poêle à bois. Il y avait des étagères, sur lesquelles s'alignaient, dans un ordre rigoureux, cinquante-quatre cahiers noirs. Il y avait une lampe à pétrole, dont il changeait chaque soir la mèche. Il y avait, accroché au mur, un calendrier sur lequel il n'avait pas barré une seule date."
+     "s": "La cabane était un cabanon de jardin, que le docteur Marle avait fait construire en 2049, en planches de mélèze, avec un toit de tôle et une fenêtre sans rideau. Il y avait là une table, une chaise, un lit de camp, un poêle à bois. Il y avait des étagères, sur lesquelles s'alignaient, dans un ordre rigoureux, cinquante-quatre cahiers noirs. Il y avait une lampe à pétrole, dont il changeait chaque soir la mèche ; il aurait pu avoir l'électricité, comme la maison, mais il avait grandi dans un endroit où l'on comptait l'huile, et la lumière qui ne coûte rien l'empêchait de penser. Il y avait, accroché au mur, un calendrier sur lequel il n'avait pas barré une seule date."
     },
     {
      "t": "p",
@@ -23822,7 +23849,7 @@ window.BOOK = {
      "s": "*Je le ferai.*"
     }
    ],
-   "words": 1509,
+   "words": 1560,
    "tome": 2
   },
   {
@@ -24753,7 +24780,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Non. J'ai marché. Depuis la gare."
+     "s": "— Non. La navette ne monte plus après dix heures. J'ai marché. Depuis la gare."
     },
     {
      "t": "p",
@@ -25026,7 +25053,7 @@ window.BOOK = {
      "s": "Elle ne revit plus jamais Lise."
     }
    ],
-   "words": 1007,
+   "words": 1015,
    "tome": 2
   },
   {
@@ -27883,6 +27910,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Le premier matin, le téléphone de Bastien refusa de s'ouvrir devant lui ; il le regarda reconnaître son visage comme un chien reconnaît son maître, et il eut peur, une seconde, d'avoir été démasqué par un objet. Il ne savait pas conduire. Il prit un taxi jusqu'au laboratoire, puis se rappela qu'on paie sans billets, avec une carte, et resta les mains vides devant le chauffeur, comme un enfant. Au refuge, on comptait l'eau au litre et la lumière à l'heure. Ici, l'eau coulait sans qu'on la regarde, et toutes les lampes du couloir s'allumaient pour un seul homme. Il éteignit derrière lui, porte après porte, jusqu'à ce qu'une secrétaire lui demande, inquiète, s'il se sentait bien."
+    },
+    {
+     "t": "p",
      "s": "Il apprit les gestes de Bastien en trois jours. Sa poignée de main, le sourire de publicité, la politesse un peu trop parfaite, comme un manteau qu'on ne boutonne pas. On ne se faisait pas aimer en étant sincère : on se faisait respecter en étant poli. Il garda cela."
     },
     {
@@ -27918,7 +27949,7 @@ window.BOOK = {
      "s": "Puis il rentra se coucher, dans le lit de camp qu'il avait fait dresser derrière le rideau, à côté du bac numéro sept, et il garda les yeux ouverts, à écouter à l'intérieur de sa tête un homme qui ne dormait pas non plus."
     }
    ],
-   "words": 767,
+   "words": 884,
    "tome": 3
   },
   {
@@ -36456,7 +36487,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne le dirait à personne. Il avait quatorze ans, en février 2064, et il savait depuis longtemps que ce qu'on voulait lui cacher était précisément ce qu'il devait connaître. La directrice avait fait une annonce, le lundi, dans la cour : un complément, pour le sommeil, offert par un laboratoire, distribué le soir à l'infirmerie, à qui voulait. Tout le monde en prenait. L'infirmière tendait une petite boîte blanche, avec un logo en forme de feuille, et une pastille ronde, qu'on mettait sous la langue. Il avait reconnu la boîte. Il l'avait déjà vue une fois, posée sur une table de salon, entre deux tasses de thé."
+     "s": "Il ne le dirait à personne. Il avait quatorze ans, en février 2064, et il savait depuis longtemps que ce qu'on voulait lui cacher était précisément ce qu'il devait connaître. La directrice avait fait une annonce, le lundi, dans la cour : un complément, pour le sommeil, offert par un laboratoire, distribué le soir à l'infirmerie, à qui voulait. Tout le monde en prenait. On les appelait « les douces », comme on dit les vitamines ; les parents des autres les achetaient déjà en pharmacie, et personne, dans la file, ne trouvait étrange qu'on donne aux enfants quelque chose pour mieux oublier leurs rêves. L'infirmière tendait une petite boîte blanche, avec un logo en forme de feuille, et une pastille ronde, qu'on mettait sous la langue. Il avait reconnu la boîte. Il l'avait déjà vue une fois, posée sur une table de salon, entre deux tasses de thé."
     },
     {
      "t": "p",
@@ -36658,7 +36689,7 @@ window.BOOK = {
      "s": "Un jeudi de mars, à six heures dix, elle le trouverait assis sur son lit, les yeux ouverts, en train de compter, et il lui dirait qu'il ne retrouvait plus le prénom de Bastien."
     }
    ],
-   "words": 1063,
+   "words": 1104,
    "tome": 3
   },
   {
@@ -38095,7 +38126,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'aux corvées de jour, en rang, par la porte des citernes, et l'on rentrait avant que le soleil passe la crête."
+     "s": "Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'aux corvées de jour, en rang, par la porte des citernes, et l'on rentrait avant que le soleil passe la crête. C'était la première règle qu'on apprenait, avant les lettres : la nuit, là-haut, les rouillés de la ville marchaient. Ils sortaient de leurs maisons en dormant, des centaines, pieds nus, les yeux ouverts, et descendaient vers la rivière, vers l'eau qui leur avait pris la tête, sans se parler, comme des gens qui vont à la messe. Ils ne faisaient de mal à personne. Ils emmenaient seulement ceux qui les suivaient. On fermait la porte des citernes au crépuscule, à double barre, et c'était Walther, depuis des années, qui vérifiait la barre."
+    },
+    {
+     "t": "p",
+     "s": "Sur la plate-forme, très loin en bas, entre les toits morts, ils virent bouger des formes pâles, lentement, toutes dans le même sens. Tanguy serra la main de Kerr. Ils ne regardèrent plus que le ciel."
     },
     {
      "t": "p",
@@ -38190,7 +38225,7 @@ window.BOOK = {
      "s": "Il tint huit ans. C'était déjà beaucoup."
     }
    ],
-   "words": 1311,
+   "words": 1439,
    "tome": 3
   },
   {
@@ -38551,7 +38586,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était un soir de novembre 2176. Ils sortirent par la porte des citernes, qu'on ne surveillait plus depuis la mort du vieux Gaspard. L'air sentait la terre mouillée. Il pleuvait dru, une pluie fine et froide qui perlait aux cheveux. Tanguy tendit les bras, la bouche ouverte, et fit un tour sur lui-même, comme un enfant."
+     "s": "C'était un soir de novembre 2176. Ils sortirent par la porte des citernes, avant que Walther ne pose la seconde barre. Personne ne surveillait plus le crépuscule depuis la mort du vieux Gaspard, et les marcheurs ne sortaient qu'au cœur de la nuit. L'air sentait la terre mouillée. Il pleuvait dru, une pluie fine et froide qui perlait aux cheveux. Tanguy tendit les bras, la bouche ouverte, et fit un tour sur lui-même, comme un enfant."
     },
     {
      "t": "p",
@@ -38571,7 +38606,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils s'arrêtèrent au bord de l'étang."
+     "s": "Ils s'arrêtèrent au bord de l'étang, dans le haut du vallon, loin de la rivière où descendaient les marcheurs."
     },
     {
      "t": "p",
@@ -38785,7 +38820,7 @@ window.BOOK = {
      "s": "Il s'en souviendrait. Il s'en souvenait déjà."
     }
    ],
-   "words": 1005,
+   "words": 1038,
    "tome": 3
   },
   {
@@ -39636,7 +39671,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Kerr passa chez eux à neuf heures du soir."
+     "s": "Kerr passa chez eux à neuf heures du soir. Ils habitaient une des quatre maisons qu'on avait relevées dans la cour des citernes, derrière le mur, là où la barre de la porte protégeait aussi les jardins."
     },
     {
      "t": "p",
@@ -39897,7 +39932,7 @@ window.BOOK = {
      "s": "Il le garda toute sa vie."
     }
    ],
-   "words": 1052,
+   "words": 1080,
    "tome": 3
   },
   {
@@ -40235,7 +40270,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*J'ai trouvé du travail à Maurville. C'est une petite ville de rien, avec une place, une église et un lavoir. Je lave le linge des autres. Cela me fait du bien d'avoir les mains dans l'eau. Je n'ai pas à penser.*"
+     "s": "*J'ai trouvé du travail à Maurville. C'est à trois cents kilomètres de toute eau qui ait connu la Rouille : ici, personne ne marche la nuit. Les gens oublient comme partout, mais lentement, à la vitesse de l'âge, et ils ont collé des étiquettes sur les portes, les tiroirs, les bocaux, pour s'aider. Il y a encore un train, deux fois par semaine, et une poste qui marche quand le facteur se souvient du chemin. C'est une petite ville de rien, avec une place, une église et un lavoir. Je lave le linge des autres. Cela me fait du bien d'avoir les mains dans l'eau. Je n'ai pas à penser.*"
     },
     {
      "t": "p",
@@ -40395,7 +40430,7 @@ window.BOOK = {
      "s": "Elle marcha jusqu'à la poste."
     }
    ],
-   "words": 1266,
+   "words": 1335,
    "tome": 3
   },
   {

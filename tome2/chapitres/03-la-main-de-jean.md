@@ -18,6 +18,20 @@ Rose savait. Sans savoir. Ainsi se faisait la maison : deux femmes dans un corps
 
 ---
 
+La fièvre d'Anselme monta la troisième nuit.
+
+Elle le trouva rouge, sec, les yeux brillants, la joue gauche gonflée comme un fruit. Elle sut tout de suite ce que c'était, avec la netteté de son métier : une dent, un abcès, une infection qui cherchait sa route. Elle sut aussi ce qu'il fallait. Un antibiotique, cinq jours, une boîte blanche qu'on achète en bas de chez soi. Elle avait vu cent enfants guérir de cela en une semaine, à Lyon, sans que personne ait peur.
+
+Elle chercha dans la maison. Il y avait du tilleul, du vinaigre, de l'alcool de prune, une bouteille d'huile camphrée, un sachet de farine de lin, une image de sainte Apolline épinglée près du lit. Le médecin était au chef-lieu, à quatorze kilomètres, et l'on ne le dérangeait pas pour une joue. Il faudrait une ordonnance, le pharmacien, de l'argent, et surtout le jour, qui n'était pas à elle.
+
+Elle fit ce qu'on pouvait faire en 1958 avec deux mains. Elle tiédit de l'eau, mouilla un linge de vinaigre, le posa sur le front, fit chauffer la farine de lin pour un cataplasme, compta la respiration de l'enfant jusqu'à l'aube. Elle se sentit plus ignorante qu'une femme qui n'avait jamais ouvert un livre : elle savait le nom de ce qui le guérirait, et ce nom ne servait à rien.
+
+Elle écrivit sur le mur : *Anselme a de la fièvre. La joue. Il faut le médecin.*
+
+Le soir, sous la phrase, Rose avait écrit : *La Marie des Combes est venue.* Et dans l'assiette, sur le poêle, il y avait une soupe de poireaux que personne n'avait demandée, un pot de miel, et un mot au crayon, tout de travers : *Pour le petit. On rendra le pot.* La fièvre tomba le quatrième jour, à cause du cataplasme, ou de la soupe, ou de rien. Iris ne sut jamais. Elle pensa longtemps au pot de miel. À Lyon, en trente-huit ans, personne n'avait jamais déposé de soupe devant sa porte sans qu'elle l'ait demandée.
+
+---
+
 La nuit, elle sortait, parfois, pour voir.
 
 Elle ne s'éloignait pas. Elle restait sur le seuil, dans le châle de laine, et regardait le hameau. Vingt-trois maisons serrées autour d'une église, de part et d'autre d'une rue de pierre, avec des volets clos, des fumiers sous les fenêtres, des chiens attachés. Une lampe brûlait chez la boulangère, Odette Girard, qui commençait ses fournées à deux heures. Un homme rentrait d'un bal, à pas incertains, en chantant la moitié d'un refrain. Plus haut, dans le noir, brillaient les lanternes du chantier, par grappes, comme des lucioles de fer.

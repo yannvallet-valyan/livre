@@ -66,3 +66,9 @@ Principe : un voyageur garde ses souvenirs, son éducation, ses réflexes ; il *
 ## 6. Remarques sur l'analyse reçue
 - Élise n'est pas une enfant : elle a 34 ans en 2137 (c'est sa fille Iris qui a 7 ans).
 - La scène du « marché » d'Odette est dans T3 `14` (« Laissez le lac venir »), pas dans un chapitre de ce nom.
+
+## 7. Réalisé en V3.90 (choix artistiques laissés à l'IA)
+- **Futur proche** : T2 `11` (affiches Léthé Doux, pharmacies, 2040), `14` (la montre de suivi détecte la maladie de Sophia et prévient le médecin avant elle), `16` (Étienne imprime son journal), `19` (Iris a ôté sa montre qui vibrait chaque matin), `24` (lampe à pétrole : habitude du refuge ; « Il y en a dans toutes les pharmacies de Lyon »), `26b` (la navette ne monte plus après 22 h) ; T3 `26b` (« les douces », achetées aussi en pharmacie par les parents).
+- **Kerr en 2026** (T3 `02`) : le téléphone qui le reconnaît, il ne sait pas conduire, il oublie qu'on paie sans billets, il éteint les lampes derrière lui.
+- **Surface et refuge** (T3 `32`, `34`, `36`, `36b`) : voir `canon.md` (V3.90).
+- **1958** (T2 `03`) : la fièvre d'Anselme (abcès) ; Iris sait qu'il faudrait un antibiotique et n'a que vinaigre, farine de lin et sainte Apolline ; la Marie des Combes dépose une soupe et du miel sans qu'on demande (« On rendra le pot ») : ce que son époque a perdu.

@@ -8,7 +8,7 @@ Il leur restait une nuit, et personne ne le savait que lui.
 
 C'était le 9 mai 2180. Il avait vingt-quatre ans. Tanguy en avait vingt-trois ; il portait, depuis trois ans, une alliance en laiton qu'il tournait sans cesse autour de son doigt. Il avait une fille de dix-huit mois, qui s'appelait Lison, qui marchait déjà, qui disait « Ker » pour appeler son parrain. Il avait grossi encore. Il avait un petit ventre, un début de calvitie. Il était heureux. Cela se voyait de loin.
 
-Kerr passa chez eux à neuf heures du soir.
+Kerr passa chez eux à neuf heures du soir. Ils habitaient une des quatre maisons qu'on avait relevées dans la cour des citernes, derrière le mur, là où la barre de la porte protégeait aussi les jardins.
 
 Il frappa deux coups, comme toujours. Lucie vint ouvrir, un linge à la main. Elle avait les cheveux relevés, l'air fatigué des mères. Elle sourit. Elle dit : « Entre. Il est sur la terrasse. Je mettais l'enfant au lit. »
 
