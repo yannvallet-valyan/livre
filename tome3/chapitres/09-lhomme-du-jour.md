@@ -54,6 +54,8 @@ Elle ne s'attendait pas à la question. Personne ne la posait jamais, au refuge,
 
 Il ne dit pas comment. Mais, chaque matin, pendant des années, avant de prendre son service, l'homme du jour descendit jusqu'à la citerne du bas et y resta une minute, debout, à écouter l'eau sonner. Il ne sifflait pas. Il ne savait pas siffler. Il restait là, simplement, pour quelqu'un qui n'y était plus, dans un corps qui ne lui appartenait pas et qu'il rendait, chaque soir, à un autre locataire.
 
+Il ne se plaignit jamais de vivre sous terre. Il avait connu les galeries du chantier, en 1958, et il disait qu'un ingénieur passe la moitié de sa vie dans le noir à vérifier que la lumière tiendra. Il ne montait pas aux corvées de surface ; son service était en bas, aux pompes. Mais une fois par an, le jour le plus long, il demandait à Ruben la clef de la porte des citernes, en plein midi, quand les corvées sont rentrées, et il montait. Il ne s'éloignait pas. Il s'asseyait sur la dernière marche, la porte ouverte derrière lui, et il regardait le ciel une minute, pas davantage, en comptant, comme on compte pour rentrer. Il revenait les yeux rouges. Il disait que c'était la lumière. Les enfants qui l'avaient vu remonter racontaient qu'il avait eu le temps de dire, à voix basse, en allemand, une seule phrase, et qu'elle ressemblait à une prière. C'était le nom des nuages.
+
 ---
 
 Elle aurait dû appeler Ruben. Elle ne l'appela pas.
