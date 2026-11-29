@@ -16,6 +16,10 @@ Elle se mit à pleurer, sans bruit, penchée sur le plan de travail, les mains d
 
 Elle pleura sur un nom qu'elle n'avait pas encore osé dire.
 
+Puis elle leva la tête vers la lucarne. Le jour s'était levé pendant qu'elle pétrissait, et un rayon était entré dans le fournil, de biais, par la lucarne au-dessus du pétrin. Il tombait sur la farine. Il la faisait briller, chaque grain séparé, comme une poussière d'or qu'on aurait renversée là sans y penser. Elle sentit sa chaleur sur ses avant-bras nus. Elle n'avait jamais rien senti de pareil. Au refuge, la lumière n'avait pas de température : elle sortait d'une ampoule ou d'une mèche, on la comptait, on l'éteignait. Celle-ci venait de cent cinquante millions de kilomètres, elle le savait par un manuel, et elle se posait sur ses bras comme une main.
+
+Elle avait dessiné des soleils toute son enfance, dans la marge des registres, ronds, jaunes, avec des rayons comme des cils. Elle n'en avait jamais vu un. Elle sortit dans la cour, les mains blanches, et le regarda en face, au-dessus des toits, jusqu'à ne plus rien voir, comme une enfant à qui l'on a interdit de le faire et qui ne l'a jamais su.
+
 ---
 
 Elle l'avait vu pour la première fois le quatrième jour.

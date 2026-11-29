@@ -51,6 +51,12 @@ Elle referma le carnet.
 
 Elle prit son manteau, celui de Sophia, et sortit.
 
+Il neigeait.
+
+Elle s'arrêta sur le seuil, la main encore sur la poignée. Elle ne l'avait pas entendue venir : la neige ne fait pas de bruit, aucun livre ne le disait. Elle tombait droit, sans vent, dans la lumière du réverbère, et chaque flocon semblait hésiter avant de toucher les pavés, où il fondait aussitôt. Elle tendit la main. Un flocon se posa sur son gant, entier, et elle le vit : six branches, chacune avec ses aiguilles, exactement comme la planche du manuel de sciences, page quarante et quelque, qu'on montrait aux enfants pour leur expliquer l'eau. Elle avait cru, petite, que le dessinateur l'avait inventée. Il avait oublié de dire qu'elle durait moins d'une seconde. Elle leva le visage. La neige lui tomba sur les paupières, sur la bouche ; elle la goûta. Cela n'avait aucun goût, seulement le froid, et une sorte de propreté.
+
+Elle pensa : *personne, au refuge, ne me croirait*. Puis elle pensa que personne, au refuge, ne la croirait jamais pour rien de ce qu'elle voyait ici, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue.
+
 ---
 
 L'escalier de fer sonnait sous ses pas. Elle n'essaya pas de faire moins de bruit. En haut, la porte de la cabine était entrouverte, et de la lumière filtrait par l'interstice.

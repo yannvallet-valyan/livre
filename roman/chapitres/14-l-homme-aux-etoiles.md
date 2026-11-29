@@ -42,6 +42,16 @@ Ils ne s'étaient jamais donné rendez-vous. Elle sortait vers une heure, après
 
 Ils parlaient de 2137 comme on parle d'un pays natal dont on a honte et qu'on aime quand même. Il décrivait la gare souterraine, les quais transformés en dortoirs, les rails où l'on faisait pousser des pommes de terre dans des caisses. Elle décrivait la salle des Périodiques, les recettes, Matthias Oller qui épluchait des légumes invisibles. Ils comparaient leurs mots perdus : lui ne savait plus dire *nostalgie*, elle avait perdu *aubépine*, et ils passèrent une nuit entière à se les rendre l'un à l'autre, avec l'aide du dictionnaire de Sophia qu'Élise avait emporté dans sa poche.
 
+Une nuit, il lui montra la pente d'en face, qu'on ne voyait pas : une masse plus noire que le ciel.
+
+— Ce sont des mélèzes, dit-il. En ce moment, ils sont jaunes. Tout le versant est jaune, paraît-il, d'un jaune qui brûle. Je l'ai lu. Il y avait aux archives un livre de photographies, *Les Alpes en automne*, et j'ai cru que l'imprimeur avait forcé la couleur. Ils ne l'ont pas forcée. Mon hôte le sait. Il passe devant tous les jours.
+
+— Et toi ?
+
+— Moi, je ne les verrai pas. On ne vit que la nuit.
+
+Il dit cela sans tristesse, comme on donne l'heure. Elle regarda longtemps la masse noire, en essayant de la voir jaune, et n'y parvint pas.
+
 Il lui apprit à reconnaître les chouettes à leur cri. Elle lui apprit à compter jusqu'à soixante pour revenir dans son corps quand l'esprit s'éloignait. Il dit qu'il connaissait la méthode, qu'il l'avait apprise lui aussi. Il dit cela avec un drôle de sourire.
 
 Un soir, elle lui parla d'Iris.

@@ -3329,6 +3329,26 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Une nuit, il lui montra la pente d'en face, qu'on ne voyait pas : une masse plus noire que le ciel."
+    },
+    {
+     "t": "p",
+     "s": "— Ce sont des mélèzes, dit-il. En ce moment, ils sont jaunes. Tout le versant est jaune, paraît-il, d'un jaune qui brûle. Je l'ai lu. Il y avait aux archives un livre de photographies, *Les Alpes en automne*, et j'ai cru que l'imprimeur avait forcé la couleur. Ils ne l'ont pas forcée. Mon hôte le sait. Il passe devant tous les jours."
+    },
+    {
+     "t": "p",
+     "s": "— Et toi ?"
+    },
+    {
+     "t": "p",
+     "s": "— Moi, je ne les verrai pas. On ne vit que la nuit."
+    },
+    {
+     "t": "p",
+     "s": "Il dit cela sans tristesse, comme on donne l'heure. Elle regarda longtemps la masse noire, en essayant de la voir jaune, et n'y parvint pas."
+    },
+    {
+     "t": "p",
      "s": "Il lui apprit à reconnaître les chouettes à leur cri. Elle lui apprit à compter jusqu'à soixante pour revenir dans son corps quand l'esprit s'éloignait. Il dit qu'il connaissait la méthode, qu'il l'avait apprise lui aussi. Il dit cela avec un drôle de sourire."
     },
     {
@@ -3522,7 +3542,7 @@ window.BOOK = {
      "s": "Elle eut honte, et elle sortit quand même."
     }
    ],
-   "words": 1278
+   "words": 1403
   },
   {
    "id": "15-les-lentilles",
@@ -5403,6 +5423,18 @@ window.BOOK = {
      "s": "Elle prit son manteau, celui de Sophia, et sortit."
     },
     {
+     "t": "p",
+     "s": "Il neigeait."
+    },
+    {
+     "t": "p",
+     "s": "Elle s'arrêta sur le seuil, la main encore sur la poignée. Elle ne l'avait pas entendue venir : la neige ne fait pas de bruit, aucun livre ne le disait. Elle tombait droit, sans vent, dans la lumière du réverbère, et chaque flocon semblait hésiter avant de toucher les pavés, où il fondait aussitôt. Elle tendit la main. Un flocon se posa sur son gant, entier, et elle le vit : six branches, chacune avec ses aiguilles, exactement comme la planche du manuel de sciences, page quarante et quelque, qu'on montrait aux enfants pour leur expliquer l'eau. Elle avait cru, petite, que le dessinateur l'avait inventée. Il avait oublié de dire qu'elle durait moins d'une seconde. Elle leva le visage. La neige lui tomba sur les paupières, sur la bouche ; elle la goûta. Cela n'avait aucun goût, seulement le froid, et une sorte de propreté."
+    },
+    {
+     "t": "p",
+     "s": "Elle pensa : *personne, au refuge, ne me croirait*. Puis elle pensa que personne, au refuge, ne la croirait jamais pour rien de ce qu'elle voyait ici, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue."
+    },
+    {
      "t": "hr"
     },
     {
@@ -5570,7 +5602,7 @@ window.BOOK = {
      "s": "— C'est pour ça qu'il arrive toujours trop tard."
     }
    ],
-   "words": 1309
+   "words": 1502
   },
   {
    "id": "24-quatre",
@@ -9553,6 +9585,14 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Elle n'était pas rentrée tout de suite, cette nuit-là. Elle avait laissé passer l'heure. Elle était restée sur le parapet, les mains sous les cuisses, et elle avait regardé le ciel changer au-dessus de la crête, à l'est. Ce n'était pas encore de la lumière. C'était une couleur qu'elle ne connaissait que par les mots, *l'aube*, *le point du jour*, et les mots s'étaient trompés : ce n'était ni blanc ni rose, c'était une couleur de peau sous laquelle passe du sang. Un oiseau avait chanté dans les aulnes, en bas, une seule phrase, recommencée. Elle ne savait pas son nom. Au refuge, les oiseaux étaient des planches en couleurs dans un vieux livre de la salle des Périodiques, rangés par familles, avec leurs œufs dessinés à côté, et aucun d'eux n'avait jamais fait de bruit. La crête s'était allumée par le haut, un fil d'or sur la pierre, puis la neige des sommets, au loin, comme une chose qu'on rallume. Il avait fallu partir. Elle était rentrée en courant, s'était couchée tout habillée dans le lit de Sophia, le visage tourné vers la fenêtre, et elle avait compté, lentement, plus lentement qu'il ne fallait. À cinquante-neuf, la lumière touchait le bord de la crête, et elle s'était endormie une seconde avant."
+    },
+    {
+     "t": "p",
+     "s": "Elle n'avait jamais vu le soleil. Elle en avait vu la promesse. Elle comprenait, maintenant, les soleils d'Iris, ronds, jaunes, avec leurs rayons qui débordaient de la feuille : on ne dessine pas ainsi une chose qu'on a vue. On la dessine ainsi quand on l'a lue, et qu'on la veut si fort qu'elle ne tient pas dans la page."
+    },
+    {
+     "t": "p",
      "s": "Il était déjà sur le parapet quand elle arriva, à sa place, la tête renversée vers le ciel. Il ne se retourna pas. Elle s'assit à un mètre de lui."
     },
     {
@@ -9676,7 +9716,7 @@ window.BOOK = {
      "s": "— Personne, dit-il. C'est ça, rester. Je reste aussi, Élise. Je ne rentrerai pas dans un monde où tu n'es pas."
     }
    ],
-   "words": 2115
+   "words": 2387
   },
   {
    "id": "38-ce-que-je-ne-pouvais-pas-te-dire",
@@ -27934,6 +27974,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Le soir, la navette du laboratoire le ramena par la route de la vallée, et il colla son front à la vitre. Il y avait des forêts. Pas des taches d'arbres entre deux ruines, comme sur les photographies des archives : des forêts entières, d'un seul tenant, qui montaient jusqu'aux crêtes et redescendaient de l'autre côté sans que rien les interrompe. Les bouleaux étaient blancs. Personne ne les regardait. Dans la navette, les gens lisaient leur téléphone, la tête penchée, et dehors le monde entier passait, intact, en pleine lumière, comme un livre ouvert que personne ne lit. Il eut envie de leur dire. Il ne sut pas quoi."
+    },
+    {
+     "t": "p",
      "s": "Il apprit les gestes de Bastien en trois jours. Sa poignée de main, le sourire de publicité, la politesse un peu trop parfaite, comme un manteau qu'on ne boutonne pas. On ne se faisait pas aimer en étant sincère : on se faisait respecter en étant poli. Il garda cela."
     },
     {
@@ -27969,7 +28013,7 @@ window.BOOK = {
      "s": "Puis il rentra se coucher, dans le lit de camp qu'il avait fait dresser derrière le rideau, à côté du bac numéro sept, et il garda les yeux ouverts, à écouter à l'intérieur de sa tête un homme qui ne dormait pas non plus."
     }
    ],
-   "words": 884,
+   "words": 993,
    "tome": 3
   },
   {
@@ -31886,6 +31930,14 @@ window.BOOK = {
      "s": "Elle pleura sur un nom qu'elle n'avait pas encore osé dire."
     },
     {
+     "t": "p",
+     "s": "Puis elle leva la tête vers la lucarne. Le jour s'était levé pendant qu'elle pétrissait, et un rayon était entré dans le fournil, de biais, par la lucarne au-dessus du pétrin. Il tombait sur la farine. Il la faisait briller, chaque grain séparé, comme une poussière d'or qu'on aurait renversée là sans y penser. Elle sentit sa chaleur sur ses avant-bras nus. Elle n'avait jamais rien senti de pareil. Au refuge, la lumière n'avait pas de température : elle sortait d'une ampoule ou d'une mèche, on la comptait, on l'éteignait. Celle-ci venait de cent cinquante millions de kilomètres, elle le savait par un manuel, et elle se posait sur ses bras comme une main."
+    },
+    {
+     "t": "p",
+     "s": "Elle avait dessiné des soleils toute son enfance, dans la marge des registres, ronds, jaunes, avec des rayons comme des cils. Elle n'en avait jamais vu un. Elle sortit dans la cour, les mains blanches, et le regarda en face, au-dessus des toits, jusqu'à ne plus rien voir, comme une enfant à qui l'on a interdit de le faire et qui ne l'a jamais su."
+    },
+    {
      "t": "hr"
     },
     {
@@ -32267,7 +32319,7 @@ window.BOOK = {
      "s": "Il ne le dit pas. C'était la première fois qu'il ne disait pas ce qu'il pensait."
     }
    ],
-   "words": 2320,
+   "words": 2499,
    "tome": 3
   },
   {

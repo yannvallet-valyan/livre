@@ -72,3 +72,6 @@ Principe : un voyageur garde ses souvenirs, son éducation, ses réflexes ; il *
 - **Kerr en 2026** (T3 `02`) : le téléphone qui le reconnaît, il ne sait pas conduire, il oublie qu'on paie sans billets, il éteint les lampes derrière lui.
 - **Surface et refuge** (T3 `32`, `34`, `36`, `36b`) : voir `canon.md` (V3.90).
 - **1958** (T2 `03`) : la fièvre d'Anselme (abcès) ; Iris sait qu'il faudrait un antibiotique et n'a que vinaigre, farine de lin et sainte Apolline ; la Marie des Combes dépose une soupe et du miel sans qu'on demande (« On rendra le pot ») : ce que son époque a perdu.
+
+## 8. La beauté du monde (V3.97)
+Les voyageurs du refuge ne connaissent la nature que par les planches et les photographies des archives. Règle : **Élise et Noé ne voient jamais le soleil** (ils ne vivent que la nuit : aube au plus, T1 `37`) ; Iris du présent le voit pour la première fois dans Odette (T3 `14`) ; Kerr voit le jour en 2026 (T3 `02`). Motifs : le livre contre la chose (le flocon de la planche, les mélèzes « forcés » par l'imprimeur, les oiseaux muets du vieux livre) ; les soleils dessinés par Iris enfant, repris par Élise (« on la dessine ainsi quand on l'a lue »). Ne pas multiplier : un émerveillement par personnage, sans spectacle.
