@@ -8,7 +8,7 @@ Il ne dormait pas. Il se réveilla comme on remonte d'une plongée trop longue, 
 
 Il regarda sa montre. Il regarda le ciel, qui blanchissait à l'est, derrière la crête. Il comprit en un instant qu'il avait perdu une nuit.
 
-Ce n'était pas la première. Il y en avait eu d'autres, les dernières semaines : des heures qui manquaient, des fatigues de marcheur, des chiffres qu'il n'avait pas calculés. Il en avait parlé à Margrit dans une lettre qu'il n'avait jamais postée. Il avait dit : le surmenage. Il savait que ce n'était pas vrai. Il savait depuis longtemps que quelqu'un habitait ses nuits, avec une politesse infinie, comme un locataire qui aurait peur de déranger. Il n'avait jamais osé lui demander son nom.
+Ce n'était pas la première. Il y en avait eu d'autres, les dernières semaines : des heures qui manquaient, des fatigues de marcheur, des chiffres qu'il n'avait pas calculés. Il en avait parlé à Margrit dans une lettre qu'il n'avait jamais postée. Il avait dit : le surmenage. Il avait cherché, en ingénieur, une cause qu'on mesure : l'oxyde de carbone des moteurs dans la baraque, une fièvre, ce somnambulisme dont parlait le dossier de la voisine. Il avait noté ses heures de coucher et de réveil dans un carnet, en colonnes, comme on relève un piézomètre, et il avait ouvert les fenêtres la nuit. Les trous ne suivaient aucune courbe. Il savait que ce n'était pas le surmenage. Il savait depuis longtemps que quelqu'un habitait ses nuits, avec une politesse infinie, comme un locataire qui aurait peur de déranger. Il n'avait jamais osé lui demander son nom.
 
 Il ouvrit le cahier noir. La dernière page était pleine d'une écriture qu'il n'avait pas, fine, droite, sans une rature. Il lut :
 

@@ -12921,7 +12921,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle n'en avait pas le droit. Elle le savait. Elle le fit quand même, avec la méthodicité d'une archiviste, dans l'ordre où l'on visite une maison inconnue : la cuisine d'abord, puis la chambre, puis la cave. Elle ouvrit le buffet. Elle trouva des assiettes dépareillées, une boîte de sucre, un bocal de haricots, un pot de saindoux, une huche à pain où dormait un demi-pain dur, couvert d'un linge propre. Elle trouva, dans le tiroir du haut, un livre de comptes à couverture de toile cirée : l'écriture de Rose, ronde, appliquée, de celles qu'on apprend à l'école des sœurs. *Beurre : 120 f. Pain : 40 f. Pour Jean, chaussures : 1 800 f (à crédit, M. Gauthier).* Les chiffres s'alignaient en colonnes, sans une rature. Au bas de la dernière page, Rose avait écrit en petits caractères : *On y arrivera.*"
+     "s": "Elle n'en avait pas le droit. Elle le savait. Elle le fit quand même, avec la méthode d'une infirmière qui fait l'inventaire d'une chambre de malade, dans l'ordre où l'on visite une maison inconnue : la cuisine d'abord, puis la chambre, puis la cave. Elle ouvrit le buffet. Elle trouva des assiettes dépareillées, une boîte de sucre, un bocal de haricots, un pot de saindoux, une huche à pain où dormait un demi-pain dur, couvert d'un linge propre. Elle trouva, dans le tiroir du haut, un livre de comptes à couverture de toile cirée : l'écriture de Rose, ronde, appliquée, de celles qu'on apprend à l'école des sœurs. *Beurre : 120 f. Pain : 40 f. Pour Jean, chaussures : 1 800 f (à crédit, M. Gauthier).* Les chiffres s'alignaient en colonnes, sans une rature. Au bas de la dernière page, Rose avait écrit en petits caractères : *On y arrivera.*"
     },
     {
      "t": "p",
@@ -13034,7 +13034,7 @@ window.BOOK = {
      "s": "Elle posa le charbon. Elle regarda le mur. Elle sentit le cœur battre dans sa poitrine, très fort."
     }
    ],
-   "words": 1486,
+   "words": 1493,
    "tome": 2
   },
   {
@@ -15027,7 +15027,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle les porta elle-même, à pied, au bureau de poste du chef-lieu, quatorze kilomètres aller et autant au retour, par des chemins de crête, au milieu de la nuit. Elle les glissa dans la boîte, une à une, avec une tendresse de gamine qui jette une bouteille à la mer. Elle rentra à l'aube, les pieds en sang, et se jeta sur le lit sans se laver. Quand Rose se réveilla, elle ne fit aucune remarque. Elle regarda les chaussures pleines de boue, posées sous la fenêtre. Elle les nettoya."
+     "s": "Elle se relisait comme on fouille un suspect. Elle barra *gérer*, *impact*, *stressée*, *écosystème* : des mots qui n'existaient pas encore, ou qui ne voulaient pas dire la même chose. Elle barra *sédiments contaminés* et écrivit *une terre malade*. Elle barra *données* et écrivit *ce que j'ai vu*. Chaque rature lui coûtait un argument. À la fin, il ne restait plus que des phrases de paysanne, et elle comprit qu'on ne la croirait pas davantage, mais qu'au moins on ne la prendrait pas pour une espionne."
+    },
+    {
+     "t": "p",
+     "s": "Elle les porta elle-même, à pied, au bureau de poste du chef-lieu, quatorze kilomètres aller et autant au retour, par des chemins de crête, au milieu de la nuit. Elle avait compté dans la boîte à sucre de Rose de quoi payer les timbres, vingt francs la lettre, en pièces jaunes et en piécettes d'aluminium si légères qu'elle les crut fausses, et elle avait vu, sur le carnet de dépenses que Rose tenait au crayon derrière la porte, la ligne qu'il faudrait expliquer : *Timbres, 220 F.* Elle les glissa dans la boîte, une à une, avec une tendresse de gamine qui jette une bouteille à la mer. Elle rentra à l'aube, les pieds en sang, et se jeta sur le lit sans se laver. Quand Rose se réveilla, elle ne fit aucune remarque. Elle regarda les chaussures pleines de boue, posées sous la fenêtre. Elle les nettoya."
     },
     {
      "t": "hr"
@@ -15096,7 +15100,7 @@ window.BOOK = {
      "s": "Elle regarda la clé à molette, qui dormait dans le tiroir aux couteaux. Elle ne savait pas encore à quoi elle servirait."
     }
    ],
-   "words": 722,
+   "words": 866,
    "tome": 2
   },
   {
@@ -21331,7 +21335,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La deuxième, qu'elle n'était pas seule. Il y avait quelqu'un avec Rose. Il ne savait pas dire qui, ni quoi. Il savait qu'elle parlait la nuit dans une langue qu'il n'avait jamais entendue, qu'elle se levait à trois heures, qu'elle revenait avec de la glaise aux chevilles, et qu'au matin, à son réveil, elle le regardait avec ses yeux de toujours, qui ne se rappelaient rien. Il y avait, dans sa femme, une autre femme. Il ne l'avait jamais vue. Il l'avait entendue chanter."
+     "s": "La deuxième, qu'elle n'était pas seule. Il avait mis des mois à se l'avouer. Il avait d'abord cru à la fatigue, puis à une fièvre qui ne montait pas, puis à des soucis qu'elle lui cachait, de l'argent, la maison, peut-être un autre homme. Il avait pensé à la maladie de sa mère, qui parlait la nuit au curé. Il avait failli faire venir le médecin du chef-lieu, et ne l'avait pas fait, à cause du mot qu'on prononce après le médecin : l'asile. Il ne restait, quand il eut tout essayé, que ce qu'il ne savait pas nommer. Il y avait quelqu'un avec Rose. Il ne savait pas dire qui, ni quoi. Il savait qu'elle parlait la nuit dans une langue qu'il n'avait jamais entendue, qu'elle se levait à trois heures, qu'elle revenait avec de la glaise aux chevilles, et qu'au matin, à son réveil, elle le regardait avec ses yeux de toujours, qui ne se rappelaient rien. Il y avait, dans sa femme, une autre femme. Il ne l'avait jamais vue. Il l'avait entendue chanter."
     },
     {
      "t": "p",
@@ -21499,7 +21503,7 @@ window.BOOK = {
      "s": "Quelqu'un, au fond d'elle, murmura le dernier mot avec eux."
     }
    ],
-   "words": 1102,
+   "words": 1195,
    "tome": 2
   },
   {
@@ -26986,7 +26990,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce n'était pas la première. Il y en avait eu d'autres, les dernières semaines : des heures qui manquaient, des fatigues de marcheur, des chiffres qu'il n'avait pas calculés. Il en avait parlé à Margrit dans une lettre qu'il n'avait jamais postée. Il avait dit : le surmenage. Il savait que ce n'était pas vrai. Il savait depuis longtemps que quelqu'un habitait ses nuits, avec une politesse infinie, comme un locataire qui aurait peur de déranger. Il n'avait jamais osé lui demander son nom."
+     "s": "Ce n'était pas la première. Il y en avait eu d'autres, les dernières semaines : des heures qui manquaient, des fatigues de marcheur, des chiffres qu'il n'avait pas calculés. Il en avait parlé à Margrit dans une lettre qu'il n'avait jamais postée. Il avait dit : le surmenage. Il avait cherché, en ingénieur, une cause qu'on mesure : l'oxyde de carbone des moteurs dans la baraque, une fièvre, ce somnambulisme dont parlait le dossier de la voisine. Il avait noté ses heures de coucher et de réveil dans un carnet, en colonnes, comme on relève un piézomètre, et il avait ouvert les fenêtres la nuit. Les trous ne suivaient aucune courbe. Il savait que ce n'était pas le surmenage. Il savait depuis longtemps que quelqu'un habitait ses nuits, avec une politesse infinie, comme un locataire qui aurait peur de déranger. Il n'avait jamais osé lui demander son nom."
     },
     {
      "t": "p",
@@ -27165,7 +27169,7 @@ window.BOOK = {
      "s": "Il y avait quelqu'un."
     }
    ],
-   "words": 1613,
+   "words": 1677,
    "tome": 2
   },
   {
