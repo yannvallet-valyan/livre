@@ -66,7 +66,9 @@ Il se fit pourtant un ami, au printemps. C'était un garçon boiteux, que les au
 
 Ils construisirent une cabane, au bord du lac, dans un saule creux. Ils y apportaient des cailloux, des bouts de ficelle, un vieux transistor qui ne marchait plus. Sacha y passait des après-midi entiers, couché sur le ventre, à dessiner. Léon lui tenait la lampe. Quand Iris venait les chercher, elle les trouvait assis côte à côte, les pieds dans l'eau, sans parler. Elle les regardait. Elle pensait : *il est heureux.* Elle ne se demandait pas ce que cela coûtait.
 
-Léon mourut à onze ans, d'une infection foudroyante qu'Étienne ne put pas soigner. Sacha ne pleura pas. Il se rendit à l'enterrement en blouse grise. Il déposa sur la tombe un caillou blanc. Il dit, en rentrant, à sa mère : « Je savais. » Elle crut qu'il parlait de la maladie.
+L'été 2061, la comète de Halley revint. On la voyait à l'œil nu, les soirs de juillet, très bas au-dessus du lac, avec une queue pâle comme un trait de craie. Étienne les emmena tous les deux au bout du ponton, une couverture sur les épaules. Il dit qu'il l'avait vue une fois, en 1986, à six ans, sur les épaules de son père, et qu'il ne se rappelait que le froid. Léon voulut savoir quand elle reviendrait. « Dans soixante-treize ans », dit Étienne. Léon fit le calcul sur ses doigts et annonça, ravi, qu'il aurait quatre-vingt-quatre ans. Sacha ne dit rien. Il regarda la comète jusqu'à ce qu'elle passe derrière la crête, et il tint la main de Léon sous la couverture, très fort, comme on tient quelqu'un au bord de l'eau.
+
+Léon mourut à onze ans, à l'automne, d'une infection foudroyante qu'Étienne ne put pas soigner. Sacha ne pleura pas. Il se rendit à l'enterrement en blouse grise. Il déposa sur la tombe un caillou blanc. Il dit, en rentrant, à sa mère : « Je savais. » Elle crut qu'il parlait de la maladie.
 
 ---
 
