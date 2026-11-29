@@ -12715,7 +12715,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "*La Rouille* est une trilogie que j'ai imaginée et dirigée, et que j'ai écrite avec l'aide d'une intelligence artificielle, Claude, développée par la société Anthropic."
+     "s": "*La Rouille* est une trilogie que j'ai imaginée et dirigée, et que j'ai écrite avec l'aide de plusieurs intelligences artificielles."
     },
     {
      "t": "p",
@@ -12723,11 +12723,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le monde du livre, ses personnages, son cristal, ses époques, ses règles et ses secrets sont nés de mes idées. C'est moi qui ai décidé de ce qui arrive, de qui aime qui, de ce qu'on perd et de ce qu'on garde. J'ai travaillé avec l'IA comme avec un partenaire d'écriture : je lui donnais une direction, une scène, une intuition, parfois une simple phrase, et elle m'aidait à rédiger, à reformuler, à vérifier la cohérence des dates et des faits d'un tome à l'autre. Une grande partie de la prose a été rédigée par elle, à ma demande et sous ma direction. Puis je relisais, je corrigeais, je refusais, je demandais autre chose, jusqu'à reconnaître l'histoire que j'avais en tête."
+     "s": "Le monde du livre, ses personnages, son cristal, ses époques, ses règles et ses secrets sont nés de mes idées. C'est moi qui ai décidé de ce qui arrive, de qui aime qui, de ce qu'on perd et de ce qu'on garde. J'ai travaillé avec ces IA comme avec des partenaires d'écriture : je leur donnais une direction, une scène, une intuition, parfois une simple phrase, et elles m'aidaient à rédiger, à reformuler, à vérifier la cohérence des dates et des faits d'un tome à l'autre. Une grande partie de la prose a été rédigée par elles, à ma demande et sous ma direction. Puis je relisais, je corrigeais, je refusais, je demandais autre chose, jusqu'à reconnaître l'histoire que j'avais en tête."
     },
     {
      "t": "p",
-     "s": "Ce livre n'aurait pas existé sous cette forme sans cet outil. Il n'aurait pas existé du tout sans moi."
+     "s": "Ce livre n'aurait pas existé sous cette forme sans ces outils. Il n'aurait pas existé du tout sans moi."
     },
     {
      "t": "p",
@@ -12738,7 +12738,7 @@ window.BOOK = {
      "s": "— Yann Vallet"
     }
    ],
-   "words": 190
+   "words": 186
   },
   {
    "id": "t2-01-la-glaise",
@@ -27791,7 +27791,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "*La Rouille* est une trilogie que j'ai imaginée et dirigée, et que j'ai écrite avec l'aide d'une intelligence artificielle, Claude, développée par la société Anthropic."
+     "s": "*La Rouille* est une trilogie que j'ai imaginée et dirigée, et que j'ai écrite avec l'aide de plusieurs intelligences artificielles."
     },
     {
      "t": "p",
@@ -27799,11 +27799,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le monde du livre, ses personnages, son cristal, ses époques, ses règles et ses secrets sont nés de mes idées. C'est moi qui ai décidé de ce qui arrive, de qui aime qui, de ce qu'on perd et de ce qu'on garde. J'ai travaillé avec l'IA comme avec un partenaire d'écriture : je lui donnais une direction, une scène, une intuition, parfois une simple phrase, et elle m'aidait à rédiger, à reformuler, à vérifier la cohérence des dates et des faits d'un tome à l'autre. Une grande partie de la prose a été rédigée par elle, à ma demande et sous ma direction. Puis je relisais, je corrigeais, je refusais, je demandais autre chose, jusqu'à reconnaître l'histoire que j'avais en tête."
+     "s": "Le monde du livre, ses personnages, son cristal, ses époques, ses règles et ses secrets sont nés de mes idées. C'est moi qui ai décidé de ce qui arrive, de qui aime qui, de ce qu'on perd et de ce qu'on garde. J'ai travaillé avec ces IA comme avec des partenaires d'écriture : je leur donnais une direction, une scène, une intuition, parfois une simple phrase, et elles m'aidaient à rédiger, à reformuler, à vérifier la cohérence des dates et des faits d'un tome à l'autre. Une grande partie de la prose a été rédigée par elles, à ma demande et sous ma direction. Puis je relisais, je corrigeais, je refusais, je demandais autre chose, jusqu'à reconnaître l'histoire que j'avais en tête."
     },
     {
      "t": "p",
-     "s": "Ce livre n'aurait pas existé sous cette forme sans cet outil. Il n'aurait pas existé du tout sans moi."
+     "s": "Ce livre n'aurait pas existé sous cette forme sans ces outils. Il n'aurait pas existé du tout sans moi."
     },
     {
      "t": "p",
@@ -27814,7 +27814,7 @@ window.BOOK = {
      "s": "— Yann Vallet"
     }
    ],
-   "words": 190,
+   "words": 186,
    "tome": 2
   },
   {
@@ -44530,7 +44530,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "*La Rouille* est une trilogie que j'ai imaginée et dirigée, et que j'ai écrite avec l'aide d'une intelligence artificielle, Claude, développée par la société Anthropic."
+     "s": "*La Rouille* est une trilogie que j'ai imaginée et dirigée, et que j'ai écrite avec l'aide de plusieurs intelligences artificielles."
     },
     {
      "t": "p",
@@ -44538,11 +44538,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le monde du livre, ses personnages, son cristal, ses époques, ses règles et ses secrets sont nés de mes idées. C'est moi qui ai décidé de ce qui arrive, de qui aime qui, de ce qu'on perd et de ce qu'on garde. J'ai travaillé avec l'IA comme avec un partenaire d'écriture : je lui donnais une direction, une scène, une intuition, parfois une simple phrase, et elle m'aidait à rédiger, à reformuler, à vérifier la cohérence des dates et des faits d'un tome à l'autre. Une grande partie de la prose a été rédigée par elle, à ma demande et sous ma direction. Puis je relisais, je corrigeais, je refusais, je demandais autre chose, jusqu'à reconnaître l'histoire que j'avais en tête."
+     "s": "Le monde du livre, ses personnages, son cristal, ses époques, ses règles et ses secrets sont nés de mes idées. C'est moi qui ai décidé de ce qui arrive, de qui aime qui, de ce qu'on perd et de ce qu'on garde. J'ai travaillé avec ces IA comme avec des partenaires d'écriture : je leur donnais une direction, une scène, une intuition, parfois une simple phrase, et elles m'aidaient à rédiger, à reformuler, à vérifier la cohérence des dates et des faits d'un tome à l'autre. Une grande partie de la prose a été rédigée par elles, à ma demande et sous ma direction. Puis je relisais, je corrigeais, je refusais, je demandais autre chose, jusqu'à reconnaître l'histoire que j'avais en tête."
     },
     {
      "t": "p",
-     "s": "Ce livre n'aurait pas existé sous cette forme sans cet outil. Il n'aurait pas existé du tout sans moi."
+     "s": "Ce livre n'aurait pas existé sous cette forme sans ces outils. Il n'aurait pas existé du tout sans moi."
     },
     {
      "t": "p",
@@ -44553,7 +44553,7 @@ window.BOOK = {
      "s": "— Yann Vallet"
     }
    ],
-   "words": 190,
+   "words": 186,
    "tome": 3
   }
  ]
