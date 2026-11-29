@@ -894,7 +894,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle alluma une seule lampe. Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris."
+     "s": "Elle alluma une seule lampe. Elle pensa, sans savoir pourquoi ce soir-là, au printemps de 2134 : l'équipe de récupération revenue de Genève avec un carton humide, et dans le carton une enveloppe marquée *Ce qui efface*, le manuel qui avait rendu le voyage possible. Les vieux almanachs de la bibliothèque disaient que, ce même printemps, une comète repassait au-dessus des montagnes, comme tous les soixante-quinze ans. Personne, sous la terre, ne l'avait vue. Oriane avait noté les deux choses sur la même ligne de son registre, parce qu'elle notait tout, et parce qu'il lui avait semblé que le ciel et la cave rendaient la même année ce qui devait revenir."
+    },
+    {
+     "t": "p",
+     "s": "Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris."
     },
     {
      "t": "p",
@@ -1009,7 +1013,7 @@ window.BOOK = {
      "s": "Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir pourquoi elle avait pris cette habitude, ni de qui elle la tenait."
     }
    ],
-   "words": 891
+   "words": 997
   },
   {
    "id": "05-le-corps-des-autres",
@@ -2374,7 +2378,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils s'étaient mariés l'année suivante. Il avait voulu une maison au bout du village, celle dont le plancher grinçait à gauche du radiateur."
+     "s": "Un soir de janvier 1986, il l'avait emmenée sur le couronnement du barrage, avec des jumelles empruntées au chantier, pour voir la comète de Halley. Ils avaient cherché longtemps. Ils n'avaient trouvé qu'une petite tache pâle, floue, au-dessus de la crête, qu'elle avait trouvée décevante. Lui ne l'avait plus quittée des yeux. Il avait dit : « Elle repassera en 2061. » Elle avait ri : « Tu comptes la revoir ? » Il avait répondu, très sérieusement : « Pas moi. »"
+    },
+    {
+     "t": "p",
+     "s": "Ils s'étaient mariés à l'automne. Il avait voulu une maison au bout du village, celle dont le plancher grinçait à gauche du radiateur."
     },
     {
      "t": "p",
@@ -2517,7 +2525,7 @@ window.BOOK = {
      "s": "Elle ne comprit que bien plus tard, trop tard, ce qu'elle aurait dû comprendre cette nuit-là : on ne fait jamais promettre à quelqu'un de ne pas aller quelque part sans lui avoir d'abord appris que ce lieu existe."
     }
    ],
-   "words": 960
+   "words": 1043
   },
   {
    "id": "11-anselme-le-jour",
@@ -21671,7 +21679,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Léon mourut à onze ans, d'une infection foudroyante qu'Étienne ne put pas soigner. Sacha ne pleura pas. Il se rendit à l'enterrement en blouse grise. Il déposa sur la tombe un caillou blanc. Il dit, en rentrant, à sa mère : « Je savais. » Elle crut qu'il parlait de la maladie."
+     "s": "L'été 2061, la comète de Halley revint. On la voyait à l'œil nu, les soirs de juillet, très bas au-dessus du lac, avec une queue pâle comme un trait de craie. Étienne les emmena tous les deux au bout du ponton, une couverture sur les épaules. Il dit qu'il l'avait vue une fois, en 1986, à six ans, sur les épaules de son père, et qu'il ne se rappelait que le froid. Léon voulut savoir quand elle reviendrait. « Dans soixante-treize ans », dit Étienne. Léon fit le calcul sur ses doigts et annonça, ravi, qu'il aurait quatre-vingt-quatre ans. Sacha ne dit rien. Il regarda la comète jusqu'à ce qu'elle passe derrière la crête, et il tint la main de Léon sous la couverture, très fort, comme on tient quelqu'un au bord de l'eau."
+    },
+    {
+     "t": "p",
+     "s": "Léon mourut à onze ans, à l'automne, d'une infection foudroyante qu'Étienne ne put pas soigner. Sacha ne pleura pas. Il se rendit à l'enterrement en blouse grise. Il déposa sur la tombe un caillou blanc. Il dit, en rentrant, à sa mère : « Je savais. » Elle crut qu'il parlait de la maladie."
     },
     {
      "t": "hr"
@@ -21741,7 +21753,7 @@ window.BOOK = {
      "s": "Elle n'y pensa pas. Elle n'y pensa plus jamais, jusqu'à l'hiver où il ne servirait plus à rien de se rappeler."
     }
    ],
-   "words": 1140,
+   "words": 1276,
    "tome": 2
   },
   {
@@ -27562,6 +27574,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Le 2 décembre 1959, au soir, le barrage de Malpasset céda, au-dessus de Fréjus. La radio parla d'un mur d'eau de quarante mètres, d'une ville noyée en pleine nuit, de plus de quatre cents morts. Rose écouta tout, debout, une main sur le buffet. Puis elle alla à la fenêtre et regarda le lac de Vallorce, immobile sous la lune, et le mur blanc qui le tenait. Elle pensa à l'ingénieur qui disait l'avoir calculé trois fois. Elle ne sut pas si cela la rassurait. Elle ne dormit pas de la nuit. Elle compta, et vers le matin elle s'arrêta, comme toujours, avant la fin."
+    },
+    {
+     "t": "p",
      "s": "Rose eut un second enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean. Elle ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus."
     },
     {
@@ -27687,7 +27703,7 @@ window.BOOK = {
      "s": "Ils y sont encore."
     }
    ],
-   "words": 1246,
+   "words": 1351,
    "tome": 2
   },
   {
@@ -29040,7 +29056,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière."
+     "s": "Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière, en 2134, le printemps où la comète de Halley repasserait au-dessus des Alpes sans que personne, sous la terre, lève les yeux pour la voir. Il trouva la coïncidence trop belle pour être un hasard, et trop inutile pour être autre chose."
     },
     {
      "t": "p",
@@ -29055,7 +29071,7 @@ window.BOOK = {
      "s": "Il ne sut pas si c'était Bastien ou son père."
     }
    ],
-   "words": 853,
+   "words": 895,
    "tome": 3
   },
   {

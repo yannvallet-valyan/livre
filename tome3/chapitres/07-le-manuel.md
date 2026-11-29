@@ -52,7 +52,7 @@ Il reposa le stylo. S'il n'avait pas écrit cette phrase, il n'aurait pas exist�
 
 Il glissa les feuillets dans une enveloppe. Il y inscrivit, d'une écriture fine : *Ce qui efface.* Il la déposa dans le tiroir du bureau, sous une plaquette Léthé, entre un agenda et une photographie retournée.
 
-Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière.
+Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière, en 2134, le printemps où la comète de Halley repasserait au-dessus des Alpes sans que personne, sous la terre, lève les yeux pour la voir. Il trouva la coïncidence trop belle pour être un hasard, et trop inutile pour être autre chose.
 
 Il ne devait pas y penser. Il y pensa jusqu'à ce que le lac sorte de la nuit.
 

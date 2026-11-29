@@ -6,7 +6,9 @@ Quand la porte de la réserve se fut refermée sur le corps endormi d'Élise Var
 
 Elle avait quatre-vingts ans, et les yeux les plus clairs du refuge. Elle était minuscule, droite comme une règle, avec des cheveux blancs tirés en un chignon de fer et une peau si fine qu'on voyait battre la tempe quand elle réfléchissait. On disait qu'il y avait si peu de cristal dans sa tête qu'elle était presque intacte. On le disait avec respect, et un peu de crainte. On disait aussi qu'elle ne dormait jamais. C'était presque vrai. Elle avait remarqué, il y a longtemps, que ceux qui dormaient beaucoup rouillaient plus vite.
 
-Elle alluma une seule lampe. Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris.
+Elle alluma une seule lampe. Elle pensa, sans savoir pourquoi ce soir-là, au printemps de 2134 : l'équipe de récupération revenue de Genève avec un carton humide, et dans le carton une enveloppe marquée *Ce qui efface*, le manuel qui avait rendu le voyage possible. Les vieux almanachs de la bibliothèque disaient que, ce même printemps, une comète repassait au-dessus des montagnes, comme tous les soixante-quinze ans. Personne, sous la terre, ne l'avait vue. Oriane avait noté les deux choses sur la même ligne de son registre, parce qu'elle notait tout, et parce qu'il lui avait semblé que le ciel et la cave rendaient la même année ce qui devait revenir.
+
+Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris.
 
 Il y avait dedans une cinquième feuille.
 
