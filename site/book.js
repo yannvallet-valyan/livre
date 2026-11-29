@@ -14774,6 +14774,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Et elle avait appris le ciel. La première fois qu'elle était sortie dans la cour, une nuit sans lune, pour vider le seau, elle avait cru à un orage qui montait : il y avait une traînée pâle d'un bout à l'autre de la vallée, comme une fumée qui ne bougeait pas. Elle avait mis une longue minute à comprendre. À Lyon, en 2066, on voyait quatre étoiles, peut-être six, au-dessus des toits orange de la ville, et l'application du téléphone dessinait les autres par-dessus, avec leurs noms. Ici, il n'y avait pas de noms. Il n'y avait aucune lumière, ni dans le village, ni sur la route, ni au fond de la vallée, seulement ce fleuve laiteux qui passait au-dessus du clocher, et sous lui un silence si entier qu'elle entendait le sang battre dans les oreilles de Rose. Elle avait reposé le seau. Elle était restée la tête renversée jusqu'à avoir froid aux pieds. Elle avait pensé que tous les gens qui avaient vécu avant elle avaient eu cela, chaque nuit, pour rien, et que personne ne lui avait dit qu'on le leur avait pris."
+    },
+    {
+     "t": "p",
      "s": "Elle n'aimait pas l'aimer. Elle se disait : *ce n'est pas la mienne.* Elle se le répétait, le soir, en posant la main sur le mur chaud du poêle, avec une obstination de gamine."
     },
     {
@@ -14872,7 +14876,7 @@ window.BOOK = {
      "s": "Elle resta ainsi jusqu'à l'aube, le front contre la chaux, les doigts à plat sur le mur, à ne pas dormir, à se demander qui, sur cette terre, pouvait connaître un air qu'elle croyait n'appartenir qu'à elle."
     }
    ],
-   "words": 1071,
+   "words": 1258,
    "tome": 2
   },
   {
@@ -29367,6 +29371,10 @@ window.BOOK = {
      "s": "Il ne dit pas comment. Mais, chaque matin, pendant des années, avant de prendre son service, l'homme du jour descendit jusqu'à la citerne du bas et y resta une minute, debout, à écouter l'eau sonner. Il ne sifflait pas. Il ne savait pas siffler. Il restait là, simplement, pour quelqu'un qui n'y était plus, dans un corps qui ne lui appartenait pas et qu'il rendait, chaque soir, à un autre locataire."
     },
     {
+     "t": "p",
+     "s": "Il ne se plaignit jamais de vivre sous terre. Il avait connu les galeries du chantier, en 1958, et il disait qu'un ingénieur passe la moitié de sa vie dans le noir à vérifier que la lumière tiendra. Il ne montait pas aux corvées de surface ; son service était en bas, aux pompes. Mais une fois par an, le jour le plus long, il demandait à Ruben la clef de la porte des citernes, en plein midi, quand les corvées sont rentrées, et il montait. Il ne s'éloignait pas. Il s'asseyait sur la dernière marche, la porte ouverte derrière lui, et il regardait le ciel une minute, pas davantage, en comptant, comme on compte pour rentrer. Il revenait les yeux rouges. Il disait que c'était la lumière. Les enfants qui l'avaient vu remonter racontaient qu'il avait eu le temps de dire, à voix basse, en allemand, une seule phrase, et qu'elle ressemblait à une prière. C'était le nom des nuages."
+    },
+    {
      "t": "hr"
     },
     {
@@ -29518,7 +29526,7 @@ window.BOOK = {
      "s": "Elle en garda beaucoup d'autres."
     }
    ],
-   "words": 1291,
+   "words": 1452,
    "tome": 3
   },
   {
