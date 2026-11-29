@@ -20,7 +20,7 @@ Elle ne délirait pas. Elle disait cela comme une comptable constate un trou dan
 
 ---
 
-Elle avait appris la maladie en octobre 2042, dans le bureau d'un cancérologue qui avait un nœud papillon et un tic à l'œil. Il avait parlé de protocoles, de stades, de survie à cinq ans. Sophia avait écouté, les mains croisées, avec cette attention qu'elle mettait aux relevés de lacs. Elle avait demandé : « Combien ? » Il avait donné un chiffre. Elle l'avait noté dans la marge de son agenda, sans commentaire.
+Elle avait appris la maladie en octobre 2042. Ce n'était pas elle qui l'avait trouvée : c'était la montre de suivi que la mutuelle imposait depuis deux ans, et qui avait signalé, trois semaines de suite, une fièvre de nuit trop régulière, puis envoyé le relevé à son médecin avant de le lui montrer. Elle avait détesté cela : qu'une machine sache avant elle, et le dise à un autre. Elle avait entendu le reste dans le bureau d'un cancérologue qui avait un nœud papillon et un tic à l'œil. Il avait parlé de protocoles, de stades, de survie à cinq ans. Sophia avait écouté, les mains croisées, avec cette attention qu'elle mettait aux relevés de lacs. Elle avait demandé : « Combien ? » Il avait donné un chiffre. Elle l'avait noté dans la marge de son agenda, sans commentaire.
 
 Elle n'en avait rien dit à sa fille. Elle avait continué de travailler, de rentrer tard, de faire les courses le samedi. Elle avait seulement cessé de manger certains aliments, de monter l'escalier à pied, de s'asseoir au bord du lit. Iris, qui avait quinze ans et vivait dans son propre brouillard, ne s'était aperçue de rien. Elle s'en était voulu pour le reste de sa vie.
 

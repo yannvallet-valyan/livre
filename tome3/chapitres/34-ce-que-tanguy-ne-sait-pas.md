@@ -30,7 +30,7 @@ Il n'y avait que Tanguy pour le faire sortir de là.
 
 — Justement.
 
-C'était un soir de novembre 2176. Ils sortirent par la porte des citernes, qu'on ne surveillait plus depuis la mort du vieux Gaspard. L'air sentait la terre mouillée. Il pleuvait dru, une pluie fine et froide qui perlait aux cheveux. Tanguy tendit les bras, la bouche ouverte, et fit un tour sur lui-même, comme un enfant.
+C'était un soir de novembre 2176. Ils sortirent par la porte des citernes, avant que Walther ne pose la seconde barre. Personne ne surveillait plus le crépuscule depuis la mort du vieux Gaspard, et les marcheurs ne sortaient qu'au cœur de la nuit. L'air sentait la terre mouillée. Il pleuvait dru, une pluie fine et froide qui perlait aux cheveux. Tanguy tendit les bras, la bouche ouverte, et fit un tour sur lui-même, comme un enfant.
 
 — Tu vois ? C'est bon, non ?
 
@@ -40,7 +40,7 @@ C'était un soir de novembre 2176. Ils sortirent par la porte des citernes, qu'o
 
 Il éclata de rire. Il avait grossi. Il avait pris les épaules d'un homme, la voix d'un homme, le même visage rond, les mêmes taches. Il portait un manteau de laine qui sentait le chien. Il attrapa Kerr par la manche, il l'entraîna sur le sentier, dans la nuit. Ils couraient. Kerr s'entendit rire, ce qu'il ne faisait presque jamais. Il glissa, il tomba, il se releva couvert de boue. Tanguy l'aida. Il lui nettoya la joue d'un geste maladroit, du pouce.
 
-Ils s'arrêtèrent au bord de l'étang.
+Ils s'arrêtèrent au bord de l'étang, dans le haut du vallon, loin de la rivière où descendaient les marcheurs.
 
 — Je dois te dire quelque chose, dit Tanguy.
 

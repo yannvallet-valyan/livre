@@ -44,6 +44,8 @@ C'était faux. Il ne savait pas encore à quel point.
 
 ---
 
+Le premier matin, le téléphone de Bastien refusa de s'ouvrir devant lui ; il le regarda reconnaître son visage comme un chien reconnaît son maître, et il eut peur, une seconde, d'avoir été démasqué par un objet. Il ne savait pas conduire. Il prit un taxi jusqu'au laboratoire, puis se rappela qu'on paie sans billets, avec une carte, et resta les mains vides devant le chauffeur, comme un enfant. Au refuge, on comptait l'eau au litre et la lumière à l'heure. Ici, l'eau coulait sans qu'on la regarde, et toutes les lampes du couloir s'allumaient pour un seul homme. Il éteignit derrière lui, porte après porte, jusqu'à ce qu'une secrétaire lui demande, inquiète, s'il se sentait bien.
+
 Il apprit les gestes de Bastien en trois jours. Sa poignée de main, le sourire de publicité, la politesse un peu trop parfaite, comme un manteau qu'on ne boutonne pas. On ne se faisait pas aimer en étant sincère : on se faisait respecter en étant poli. Il garda cela.
 
 Il lut tout ce qu'il y avait à lire. Les rapports de culture, le plan des bacs, le cahier des volontaires. Il alla voir, une nuit, la salle du fond. Il regarda les aiguilles rouges, dans la vase, qui s'étaient inclinées vers lui, toutes ensemble, comme des herbes sous le vent.

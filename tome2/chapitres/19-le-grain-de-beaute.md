@@ -42,7 +42,7 @@ Elle fut enceinte tout l'été 2049 sans le dire à personne.
 
 Elle le comprit à la fin de juin, un matin de chaleur, en se penchant sur un patient. Elle eut un vertige. Elle s'appuya à la table. Étienne la regarda, par-dessus ses lunettes. Il ne dit rien. Il lui apporta un verre d'eau. Il lui dit, avec cette douceur de vieux médecin qui sait lire les visages : « Assieds-toi. »
 
-Elle dit : « Je suis fatiguée. » Il répondit : « Oui. » Il alla chercher dans l'armoire un test, qu'il posa devant elle, sans un mot. Elle le regarda. Elle le prit. Il lui fallut un quart d'heure pour accepter ce qu'elle savait déjà. Elle ne pleura pas. Elle resta assise sur le bord de la table d'examen, les mains sur le ventre, avec une expression d'étonnement très grande, un peu enfantine.
+Elle dit : « Je suis fatiguée. » Il répondit : « Oui. » Elle avait ôté sa montre de suivi depuis une semaine, parce qu'elle vibrait tous les matins pour lui signaler une température qu'elle ne voulait pas lire. Il alla chercher dans l'armoire un test, qu'il posa devant elle, sans un mot. Elle le regarda. Elle le prit. Il lui fallut un quart d'heure pour accepter ce qu'elle savait déjà. Elle ne pleura pas. Elle resta assise sur le bord de la table d'examen, les mains sur le ventre, avec une expression d'étonnement très grande, un peu enfantine.
 
 — Tu veux le garder ? demanda Étienne.
 
