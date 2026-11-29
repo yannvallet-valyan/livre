@@ -894,7 +894,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle alluma une seule lampe. Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris."
+     "s": "Elle alluma une seule lampe. Elle pensa, sans savoir pourquoi ce soir-là, au printemps de 2134 : l'équipe de récupération revenue de Genève avec un carton humide, et dans le carton une enveloppe marquée *Ce qui efface*, le manuel qui avait rendu le voyage possible. Les vieux almanachs de la bibliothèque disaient que, ce même printemps, une comète repassait au-dessus des montagnes, comme tous les soixante-quinze ans. Personne, sous la terre, ne l'avait vue. Oriane avait noté les deux choses sur la même ligne de son registre, parce qu'elle notait tout, et parce qu'il lui avait semblé que le ciel et la cave rendaient la même année ce qui devait revenir."
+    },
+    {
+     "t": "p",
+     "s": "Elle ouvrit le tiroir de la grande table, celui dont elle seule avait la clé, et en sortit une chemise cartonnée, plus mince que le dossier gris."
     },
     {
      "t": "p",
@@ -1009,7 +1013,7 @@ window.BOOK = {
      "s": "Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir pourquoi elle avait pris cette habitude, ni de qui elle la tenait."
     }
    ],
-   "words": 891
+   "words": 997
   },
   {
    "id": "05-le-corps-des-autres",
@@ -29052,7 +29056,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière."
+     "s": "Il savait que l'enveloppe serait retrouvée. Il savait que la Fondation la ferait copier, puis archiver, puis disparaître dans un carton, à Genève. Il savait que, cent huit ans plus tard, quelqu'un la sortirait d'une cave, dans un refuge souterrain, et la tiendrait à la lumière, en 2134, le printemps où la comète de Halley repasserait au-dessus des Alpes sans que personne, sous la terre, lève les yeux pour la voir. Il trouva la coïncidence trop belle pour être un hasard, et trop inutile pour être autre chose."
     },
     {
      "t": "p",
@@ -29067,7 +29071,7 @@ window.BOOK = {
      "s": "Il ne sut pas si c'était Bastien ou son père."
     }
    ],
-   "words": 853,
+   "words": 895,
    "tome": 3
   },
   {
