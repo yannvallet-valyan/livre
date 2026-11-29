@@ -96,6 +96,8 @@ Ils n'avaient jamais vu le ciel de nuit. Les enfants du refuge ne sortaient qu'a
 
 Sur la plate-forme, très loin en bas, entre les toits morts, ils virent bouger des formes pâles, lentement, toutes dans le même sens. Tanguy serra la main de Kerr. Ils ne regardèrent plus que le ciel.
 
+Une étoile bougeait. Elle avançait seule, sans clignoter, d'un bord à l'autre de la nuit, plus lente qu'un oiseau et plus droite. Ils la suivirent jusqu'à ce qu'elle s'éteigne d'un coup, au-dessus des Alpes, comme une lampe qu'on souffle. Agathe, le lendemain, ne les gronda pas. Elle dit seulement : « La station. Ils sont comme nous, là-haut. Ils se souviennent. » Kerr voulut demander qui. Elle avait déjà tourné le dos.
+
 Ils restèrent assis, au bord du vide, les jambes pendantes, sans parler. Kerr avait les yeux pleins de larmes. Il ne comprenait pas pourquoi. Il dit enfin, dans un souffle :
 
 — C'est donc ça.

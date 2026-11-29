@@ -74,7 +74,7 @@ Elle chercha, derrière le visage d'Étienne, l'homme qu'elle avait aimé, et il
 
 Il lui raconta tout. Cette fois, il n'y avait pas de mensonges, et elle le sut à sa voix, qui ne cherchait plus rien.
 
-Ils s'étaient rencontrés dans la bibliothèque, onze ans plus tôt. Il était historien, ou ce qui en tenait lieu : il recopiait les archives de la fin du siècle, les traités, les cartes de la Guerre du Partage. Elle cataloguait les journaux intimes dans la salle d'à côté. Elle lisait plus vite que lui, ce qui l'agaçait, puis ce qui l'émerveillait. Elle comptait quand elle avait peur. Ils avaient vécu ensemble huit ans. Iris était née dans le dortoir B, une nuit de coupure de lampes. Il l'avait tenue le premier, parce qu'Élise s'était évanouie.
+Ils s'étaient rencontrés dans la bibliothèque, onze ans plus tôt. Il était historien, ou ce qui en tenait lieu : il recopiait les archives de la fin du siècle, les traités, les cartes de la Guerre du Partage, et un dossier mince que personne ne lui demandait, sur des hommes qu'on avait envoyés étudier le cristal là-haut, avant l'oubli, et qui n'étaient jamais redescendus. Elle cataloguait les journaux intimes dans la salle d'à côté. Elle lisait plus vite que lui, ce qui l'agaçait, puis ce qui l'émerveillait. Elle comptait quand elle avait peur. Ils avaient vécu ensemble huit ans. Iris était née dans le dortoir B, une nuit de coupure de lampes. Il l'avait tenue le premier, parce qu'Élise s'était évanouie.
 
 Puis la Rouille avait pris son visage, dans la tête d'Élise. Il l'avait raconté, sur le barrage, comme si c'était l'histoire d'un autre. C'était la sienne.
 

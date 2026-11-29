@@ -3796,7 +3796,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ruben resta sur le seuil, sa boîte à outils à la main. Il ne savait pas parler aux enfants. Il savait parler aux machines, aux lampes, au générateur, à la vieille machine du voyage qui ronronnait au troisième sous-sol quand on lui demandait l'impossible. Les enfants, c'était autre chose : ils posaient des questions."
+     "s": "Ruben resta sur le seuil, sa boîte à outils à la main. Il ne savait pas parler aux enfants. Il savait parler aux machines, aux lampes, au générateur, à la vieille machine du voyage qui ronronnait au troisième sous-sol quand on lui demandait l'impossible, et à une radio d'avant la guerre qui ne captait rien de toute l'année, sauf la nuit du solstice d'hiver, où une voix très lointaine, venue d'en haut, lisait des chiffres, puis disait des noms, puis se taisait. Les enfants l'appelaient l'étoile qui parle. Ruben recopiait les chiffres dans un cahier. Il ne savait pas ce qu'ils mesuraient. Les enfants, c'était autre chose : ils posaient des questions."
     },
     {
      "t": "p",
@@ -3933,7 +3933,7 @@ window.BOOK = {
      "s": "Il le fit chaque soir, pendant des années."
     }
    ],
-   "words": 885
+   "words": 943
   },
   {
    "id": "17-la-galerie",
@@ -8093,7 +8093,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils s'étaient rencontrés dans la bibliothèque, onze ans plus tôt. Il était historien, ou ce qui en tenait lieu : il recopiait les archives de la fin du siècle, les traités, les cartes de la Guerre du Partage. Elle cataloguait les journaux intimes dans la salle d'à côté. Elle lisait plus vite que lui, ce qui l'agaçait, puis ce qui l'émerveillait. Elle comptait quand elle avait peur. Ils avaient vécu ensemble huit ans. Iris était née dans le dortoir B, une nuit de coupure de lampes. Il l'avait tenue le premier, parce qu'Élise s'était évanouie."
+     "s": "Ils s'étaient rencontrés dans la bibliothèque, onze ans plus tôt. Il était historien, ou ce qui en tenait lieu : il recopiait les archives de la fin du siècle, les traités, les cartes de la Guerre du Partage, et un dossier mince que personne ne lui demandait, sur des hommes qu'on avait envoyés étudier le cristal là-haut, avant l'oubli, et qui n'étaient jamais redescendus. Elle cataloguait les journaux intimes dans la salle d'à côté. Elle lisait plus vite que lui, ce qui l'agaçait, puis ce qui l'émerveillait. Elle comptait quand elle avait peur. Ils avaient vécu ensemble huit ans. Iris était née dans le dortoir B, une nuit de coupure de lampes. Il l'avait tenue le premier, parce qu'Élise s'était évanouie."
     },
     {
      "t": "p",
@@ -8254,7 +8254,7 @@ window.BOOK = {
      "s": "Il s'essuya de nouveau. Elle ne lui dit pas qu'il y avait en lui, la nuit, le père d'une enfant de 2137 qui avait de la craie jusqu'aux poignets. Elle le lui dirait plus tard. Pour l'instant, elle avait seulement envie de lui prendre la main, et elle le fit, au-dessus des tasses, devant Nadia, devant tout le monde, pendant beaucoup plus de deux battements de cœur."
     }
    ],
-   "words": 1961
+   "words": 1987
   },
   {
    "id": "34-hugo",
@@ -20077,7 +20077,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne l'avait pas décidé. C'était venu d'une manière sourde, par petites touches, au fil des mois, comme une odeur qui s'installe dans une pièce. Il l'avait compris un matin d'avril 2050, en descendant à la cuisine, en robe de chambre, avec le journal sous le bras. Iris était assise à la table, un nourrisson contre elle, la tête penchée. Elle chantait. Il s'était arrêté sur le seuil, la main sur la rampe. Il avait senti, dans sa poitrine, une chose qu'il n'avait pas sentie depuis la mort de Claire : l'impression d'être attendu."
+     "s": "Il ne l'avait pas décidé. C'était venu d'une manière sourde, par petites touches, au fil des mois, comme une odeur qui s'installe dans une pièce. Il l'avait compris un matin d'avril 2050, en descendant à la cuisine, en robe de chambre, avec le journal sous le bras, dont il n'avait lu que le titre : de nouveaux échantillons de Vallorce partaient pour la station internationale, là-haut, où l'on espérait les étudier loin des dormeurs. Il avait haussé les épaules. Il ne croyait pas qu'on pût mettre quoi que ce soit hors de portée des dormeurs. Iris était assise à la table, un nourrisson contre elle, la tête penchée. Elle chantait. Il s'était arrêté sur le seuil, la main sur la rampe. Il avait senti, dans sa poitrine, une chose qu'il n'avait pas sentie depuis la mort de Claire : l'impression d'être attendu."
     },
     {
      "t": "p",
@@ -20190,7 +20190,7 @@ window.BOOK = {
      "s": "Il ne savait pas. Il avait cru qu'il savait. C'est la seule chose dont il se repentit jamais."
     }
    ],
-   "words": 1021,
+   "words": 1069,
    "tome": 2
   },
   {
@@ -38134,6 +38134,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Une étoile bougeait. Elle avançait seule, sans clignoter, d'un bord à l'autre de la nuit, plus lente qu'un oiseau et plus droite. Ils la suivirent jusqu'à ce qu'elle s'éteigne d'un coup, au-dessus des Alpes, comme une lampe qu'on souffle. Agathe, le lendemain, ne les gronda pas. Elle dit seulement : « La station. Ils sont comme nous, là-haut. Ils se souviennent. » Kerr voulut demander qui. Elle avait déjà tourné le dos."
+    },
+    {
+     "t": "p",
      "s": "Ils restèrent assis, au bord du vide, les jambes pendantes, sans parler. Kerr avait les yeux pleins de larmes. Il ne comprenait pas pourquoi. Il dit enfin, dans un souffle :"
     },
     {
@@ -38225,7 +38229,7 @@ window.BOOK = {
      "s": "Il tint huit ans. C'était déjà beaucoup."
     }
    ],
-   "words": 1439,
+   "words": 1511,
    "tome": 3
   },
   {
@@ -40968,7 +40972,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait vieilli à la façon dont on s'attendait qu'il vieillisse : en riant. Il avait gardé le visage rond, les taches de rousseur, que le temps avait multipliées jusqu'à en faire une carte. Ses cheveux étaient devenus d'un blanc de lait. Il avait perdu quelques dents, un peu d'équilibre, la plupart de ses souvenirs. Il avait gardé le reste : la voix, trop forte ; les bras, trop larges ; ce besoin de toucher les gens quand il leur parlait."
+     "s": "Il avait vieilli à la façon dont on s'attendait qu'il vieillisse : en riant. Il avait gardé le visage rond, les taches de rousseur, que le temps avait multipliées jusqu'à en faire une carte. Ses cheveux étaient devenus d'un blanc de lait. Il avait perdu quelques dents, un peu d'équilibre, la plupart de ses souvenirs. Il avait gardé le reste : la voix, trop forte ; les bras, trop larges ; ce besoin de toucher les gens quand il leur parlait. Les soirs d'été, il montrait aux petits, au-dessus de la crête, une étoile qui avançait toute seule, un peu plus faible chaque année. « Ceux d'en haut, disait-il. Ils comptent, eux aussi. » Il ne savait plus qui le lui avait appris."
     },
     {
      "t": "p",
@@ -41222,7 +41226,7 @@ window.BOOK = {
      "s": "Il s'était arrêté à cinquante-neuf, avec une application d'enfant, et il attendait, patiemment, que quelqu'un dise la suite."
     }
    ],
-   "words": 929,
+   "words": 971,
    "tome": 3
   },
   {
@@ -44322,6 +44326,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Je dois mentionner, sans pouvoir l'expliquer, ce que nous recevons d'en haut. Chaque nuit de solstice, la radio du refuge capte la voix de la station, celle qu'on lança vers 2030 pour étudier le cristal loin des dormeurs, et dont l'équipage n'est jamais redescendu. Ils lisent des mesures. Ruben les recopiait ; je les recopie après lui. Elles ressemblent aux miennes, à une différence près : là-haut, le cristal ne fait rien. Il ne pousse pas vers ceux qui dorment, il ne prend aucune mémoire, il ne laisse passer personne. Ils disent qu'il est *désaccordé*. Le temps n'y coule pas tout à fait au même pas qu'au fond de notre vallée, de quelques millionièmes de seconde par jour, et cela suffirait. Si c'est vrai, le cristal n'est pas seulement une matière : c'est une matière accordée sur le temps de la Terre, comme un diapason sur sa caisse. Je crois comprendre ce qu'ils veulent dire. Je n'ose pas penser à ce qu'ils pourraient en faire. Nous ne sommes pas seuls à chercher."
+    },
+    {
+     "t": "p",
      "s": "Je dois signaler une observation que cette hypothèse n'explique pas. Certains transferts se sont faits entre des personnes qui n'étaient pas seulement parentes ou voisines, mais liées par des événements qui ne s'étaient pas encore produits. Sacha est entré dans mon corps en 1958, la nuit, pour y mesurer le barrage. Il ignorait que j'allais, deux siècles plus tard, partager avec lui un autre corps et élever l'enfant qu'il croyait le sien. J'ignorais tout cela aussi. Le lien existait avant d'exister."
     },
     {
@@ -44360,7 +44368,7 @@ window.BOOK = {
      "s": "*Elle est revenue ce soir. Elle a lu le cahier pendant que je cherchais une couverture. Elle a écrit au bas de la dernière page, au crayon : « Tu as oublié le pain. » Je ne sais pas ce qu'elle veut dire. Je crois qu'elle a raison.*"
     }
    ],
-   "words": 3451,
+   "words": 3623,
    "tome": 3
   }
  ]

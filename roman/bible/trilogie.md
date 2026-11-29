@@ -325,3 +325,13 @@ Une page du cahier noir, à une date indéterminée :
 - **Le départ de Kerr :** en 2180, à 24 ans (§6.1).
 - **Le consentement de Sophia :** « Je peux ? » « Vas-y. » (§3.1)
 - **L'Iris de la ligne B :** une histoire parallèle possible (§9 bis).
+
+## Station (fil réservé aux livres suivants, V3.93) 🔒
+Rien de ceci ne doit apparaître dans la trilogie ; seuls les indices listés dans `memoire/canon.md` (V3.93) sont posés.
+- **Nom provisoire** : *Mnémosyne* (la mémoire ; Léthé est le fleuve de l'oubli). Jamais nommée dans la trilogie (« la station »).
+- **Histoire** : station internationale en orbite basse ; échantillons de Vallorce dès ≈ 2030 (premiers oublis), puis 2050 ; douze chercheurs au départ ; derniers ravitaillements dans les années 2080 ; isolement total après la Guerre du Partage (2090). Eau et air en circuit fermé depuis le premier jour : personne à bord n'a jamais été touché par la Rouille.
+- **Population** : en 2137, troisième ou quatrième génération née en orbite, quelques dizaines de personnes ; mémoire complète (journaux de bord, enregistrements, visages des fondateurs), Terre perdue. Image inversée du refuge (Terre, mais mémoire en lambeaux).
+- **Le désaccord** : le cristal est accordé sur le temps du sol ; en orbite il est inerte (diapason hors de sa caisse). Ils connaissent sa matière, pas son effet. **Exception** : une fois par orbite (≈ 90 min), au passage au-dessus des Alpes, les aiguilles s'inclinent quelques secondes vers le bas, vers le lac.
+- **Ce qu'ils ont compris** : le cristal est lié au temps, pas seulement à la matière (seul lieu où il ne fait rien).
+- **Les tentations** : la station s'use (pièces, cultures, naissances rares) ; ils étudient l'objet qui permet de passer dans un autre corps. Pistes : (1) réaccorder un échantillon (le ralentir, le faire tourner, le ramener vers le temps du sol) ; (2) redescendre un échantillon ; (3) un membre de l'équipage qui remonte le sang vers un ancêtre resté sur Terre pendant une ouverture ; (4) que contiennent les « noms » lus à la radio après les chiffres ? (les morts de la station ? des ancêtres recherchés ?).
+- **Contact** : émission annuelle la nuit du solstice d'hiver vers le sol, sans savoir qui écoute ; ils ignorent probablement l'existence du refuge, ou en doutent.

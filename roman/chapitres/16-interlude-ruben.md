@@ -8,7 +8,7 @@ Ruben s'en aperçut le troisième jour, en passant par le dortoir B pour aller r
 
 Les éducatrices faisaient ce qu'elles pouvaient. Elles avaient trente enfants pour quatre adultes, et la moitié des enfants oubliaient chaque matin le prénom des éducatrices. Iris n'était pas un cas particulier. Iris était une enfant de plus dont les parents étaient « partis devant ».
 
-Ruben resta sur le seuil, sa boîte à outils à la main. Il ne savait pas parler aux enfants. Il savait parler aux machines, aux lampes, au générateur, à la vieille machine du voyage qui ronronnait au troisième sous-sol quand on lui demandait l'impossible. Les enfants, c'était autre chose : ils posaient des questions.
+Ruben resta sur le seuil, sa boîte à outils à la main. Il ne savait pas parler aux enfants. Il savait parler aux machines, aux lampes, au générateur, à la vieille machine du voyage qui ronronnait au troisième sous-sol quand on lui demandait l'impossible, et à une radio d'avant la guerre qui ne captait rien de toute l'année, sauf la nuit du solstice d'hiver, où une voix très lointaine, venue d'en haut, lisait des chiffres, puis disait des noms, puis se taisait. Les enfants l'appelaient l'étoile qui parle. Ruben recopiait les chiffres dans un cahier. Il ne savait pas ce qu'ils mesuraient. Les enfants, c'était autre chose : ils posaient des questions.
 
 Il entra quand même. Il s'assit par terre, à un mètre d'elle, exactement là où s'asseyait sa mère, par un instinct qu'il ne s'expliqua pas. Il posa les mains à plat sur ses cuisses.
 
