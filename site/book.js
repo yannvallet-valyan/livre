@@ -44124,7 +44124,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Dans ma jeunesse, deux Américains, Shannon et Wiener, ont proposé de traiter l'information comme une grandeur, qu'on peut mesurer indépendamment de ce qui la porte : un télégramme reste le même télégramme, qu'il passe par un fil de cuivre ou par les ondes. Je propose, pour la suite de ce cahier, de considérer la conscience de la même façon : comme une organisation dynamique de souvenirs, de perceptions, d'habitudes et de manières de se tenir, qui dépend d'un support sans se confondre tout à fait avec lui."
+     "s": "Dans ma jeunesse, un ingénieur américain, Shannon, avait montré qu'on pouvait mesurer l'information indépendamment du support matériel qui la transmet : un télégramme reste le même télégramme, qu'il passe par un fil de cuivre ou par les ondes. Wiener, de son côté, avait rapproché, sous le nom de cybernétique, la communication, la commande et la régulation, chez la machine comme chez l'animal. Je me suis demandé, ici, si la conscience ne pouvait pas être étudiée, elle aussi, comme une organisation dont le support n'est pas nécessairement unique. Je propose, pour la suite de ce cahier, de considérer la conscience de la même façon : comme une organisation dynamique de souvenirs, de perceptions, d'habitudes et de manières de se tenir, qui dépend d'un support sans se confondre tout à fait avec lui."
     },
     {
      "t": "p",
@@ -44182,7 +44182,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le premier mène au passé. *Le sang mène au passé* : on ne remonte que dans un ancêtre, et seulement quand le gisement affleure, en 1958, en 1980, à l'automne de 2026, ces années où l'eau se retire et où la glaise respire. Élise est partie dans Sophia, son aïeule. Kerr dans Bastien. Iris, la mère de Sacha, dans Rose."
+     "s": "Le premier mène au passé. *Le sang mène au passé* : on ne remonte que dans un ancêtre, et seulement quand le gisement affleure, en 1958, en 1980, à l'automne de 2026, ces années où l'eau se retire et où la glaise respire. Élise est partie dans Sophia, son aïeule. Kerr dans Bastien. Iris, la mère de Sacha, dans Rose. Notre Iris, celle du refuge, dans Odette, la boulangère de Vallorce-le-Bas, puis dans Mathis Delorme. J'ai cru longtemps qu'Odette faisait exception. J'ai retrouvé dans les registres la fillette de trois ans qu'elle portait sur la hanche en 1958 : c'est la grand-mère de Mathis. Le sang, encore. J'en ai eu froid."
     },
     {
      "t": "p",
@@ -44229,11 +44229,15 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le manuel enseigne qu'on n'habite l'hôte que lorsqu'il dort. Je sais, comme quelques-uns ici, que c'est faux, et pourquoi on l'a écrit : pour que les voyageurs n'osent pas prendre le jour. Je ne le corrigerai pas dans les copies qu'on fait apprendre aux enfants. C'est la seule fausseté que je laisse passer dans ce cahier, et je la signale pour qu'on sache que je l'ai vue."
+     "s": "Le manuel enseigne qu'on n'habite l'hôte que lorsqu'il dort. Je sais, comme quelques-uns ici, que c'est faux, et pourquoi on l'a écrit. Celui qui a rédigé le manuel (je sais qui, et je ne le nommerai pas) a voulu que les voyageurs n'osent pas prendre le jour. Elle protège encore les hôtes : un enfant qui croit qu'on ne peut habiter que les dormeurs n'ira pas voler une vie entière, il se contentera des nuits et rendra le corps au matin. Le refuge ne l'entretient pas par mensonge : il ne sait pas qu'elle est fausse, et ceux qui le savent se taisent pour la même raison que son auteur. Je ne la corrigerai pas dans les copies qu'on fait apprendre aux enfants. C'est la seule fausseté que je laisse passer dans ce cahier, et je la signale pour qu'on sache que je l'ai vue."
     },
     {
      "t": "p",
      "s": "Je soupçonne enfin que l'hôte participe au phénomène. Compter jusqu'à soixante, pour s'installer, n'est peut-être pas une formule : c'est le temps qu'il faut à deux organisations pour trouver leur accord, comme deux pendules accrochées au même mur finissent par battre ensemble. L'hôte n'est pas un réceptacle. Il est l'autre moitié de la résonance. C'est pourquoi j'appelle *consentement* ce que d'autres appellent *réussite*, et pourquoi je crois que ce mot n'est pas seulement moral."
+    },
+    {
+     "t": "p",
+     "s": "Je ne dis pas que tous ont consenti. Bastien a crié vingt ans. Tobie n'a rien pu dire. Théo a avalé un cachet par confiance. Les rouillés n'ont plus personne pour dire oui ou non. Je dis seulement que l'accord semble se faire mieux quand il est donné, et qu'il coûte, quand il est pris, à celui qui prend comme à celui qu'on prend. C'est une hypothèse de physicien et un scrupule de protestant. Je ne sais pas toujours lequel des deux parle."
     },
     {
      "t": "hr"
@@ -44310,7 +44314,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Cela expliquerait que certaines personnes se retrouvent à travers des époques qui n'auraient pas dû se toucher : une mère et une fille dans le même cristal, à neuf heures quarante ; un fils et un homme qui n'avait jamais pu dire *mon fils*, dans la même salle des pompes. Cela expliquerait que des souvenirs réapparaissent dans des corps qui ne les ont pas vécus, une berceuse, un compte qui s'arrête à cinquante-neuf, le mot *aubépine*. Cela expliquerait que le sang et la Rouille mènent au même endroit : ce sont deux formes de lien, et le cristal ne connaît que des liens."
+     "s": "Cela expliquerait que certaines personnes se retrouvent à travers des époques qui n'auraient pas dû se toucher : deux femmes du même nom, nées de la même mère à un siècle d'écart, qui ne s'étaient jamais vues, dans le même cristal, à neuf heures quarante ; un fils et un homme qui n'avait jamais pu dire *mon fils*, dans la même salle des pompes. Cela expliquerait que des souvenirs réapparaissent dans des corps qui ne les ont pas vécus, une berceuse, un compte qui s'arrête à cinquante-neuf, le mot *aubépine*. Cela expliquerait que le sang et la Rouille mènent au même endroit : ce sont deux formes de lien, et le cristal ne connaît que des liens."
     },
     {
      "t": "p",
@@ -44356,7 +44360,7 @@ window.BOOK = {
      "s": "*Elle est revenue ce soir. Elle a lu le cahier pendant que je cherchais une couverture. Elle a écrit au bas de la dernière page, au crayon : « Tu as oublié le pain. » Je ne sais pas ce qu'elle veut dire. Je crois qu'elle a raison.*"
     }
    ],
-   "words": 3181,
+   "words": 3451,
    "tome": 3
   }
  ]
