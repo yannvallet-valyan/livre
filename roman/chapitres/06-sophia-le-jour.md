@@ -66,7 +66,7 @@ Ils s'assirent face au lac. Il n'y avait pas grand-chose à dire, et ils le dire
 
 — La vallée.
 
-Sophia ne releva pas. Son père disait souvent « elle » en parlant du lac, de la vallée, du barrage, et elle avait appris à ne pas demander. Elle regarda ses mains. Elles étaient couvertes de taches de vieillesse et, sur le dos de la main droite, de petites marques de stylo, comme celles qu'on se fait en écrivant tard.
+Sophia ne releva pas. Son père disait souvent « elle » en parlant du lac, de la vallée, du barrage, et elle avait appris à ne pas demander. Elle regarda les mains de son père. Elles étaient couvertes de taches de vieillesse et, sur le dos de la main droite, de petites marques de stylo, comme celles qu'on se fait en écrivant tard.
 
 — Tu dors bien, en ce moment ? demanda-t-il.
 
@@ -96,7 +96,7 @@ Le jeudi matin, sur la table de la cuisine, il y avait une feuille de papier.
 
 Elle la vit de loin, en entrant. Elle sut avant même de la lire que ce n'était pas elle qui l'avait posée là. Elle s'en approcha à pas lents, prudents, comme d'un animal qui pourrait mordre.
 
-C'était son écriture. Les mêmes boucles, la même pente, la même façon de barrer les *t*. Mais elle était plus lente, plus appliquée, comme celle d'une enfant qui recopie un modèle. Et l'encre était noire.
+C'était son écriture. Les mêmes boucles, la même pente, la même façon de barrer les *t*. Mais le tracé était plus lent, plus appliqué, comme celui d'une enfant qui recopie un modèle. Et l'encre était noire.
 
 Sophia n'avait pas d'encre noire. Elle n'en avait jamais eu.
 

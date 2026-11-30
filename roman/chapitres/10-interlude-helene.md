@@ -36,7 +36,7 @@ Sophia naquit en novembre, un soir de brouillard, à la maternité de Grenoble. 
 
 Elle se réveilla vers trois heures. Le lit était vide à côté d'elle. Dans la chambre du bébé, une lampe était allumée. Elle se leva, s'approcha de la porte entrouverte.
 
-Anselme était assis dans le fauteuil, le bébé dans les bras. Il la berçait. Il la berçait avec une douceur qu'Hélène ne lui avait jamais vue, une façon de tenir la tête de l'enfant au creux du coude, de bouger le pied au rythme, comme quelqu'un qui l'avait fait cent fois. Et il chantait.
+Anselme était assis dans le fauteuil, le bébé dans les bras. Il berçait sa fille. Il la berçait avec une douceur qu'Hélène ne lui avait jamais vue, une façon de tenir la tête de l'enfant au creux du coude, de bouger le pied au rythme, comme quelqu'un qui l'avait fait cent fois. Et il chantait.
 
 *Dors, la rivière, dors sous le pont,*
 *la lune a mis ses bas de coton…*
@@ -71,7 +71,7 @@ Elle ne cria pas. Elle s'en étonna longtemps après.
 
 — Qui êtes-vous ?
 
-— Personne. Plus personne. Écoutez-moi. Il ne faut pas qu'elle grandisse ici. Le lac prend ceux qui dorment près de lui. Emmenez-la loin. Ne revenez pas. Ne la laissez jamais revenir.
+— Personne. Plus personne. Écoutez-moi. Il ne faut pas que la petite grandisse ici. Le lac prend ceux qui dorment près de lui. Emmenez-la loin. Ne revenez pas. Ne la laissez jamais revenir.
 
 — Et lui ? Et Anselme ?
 

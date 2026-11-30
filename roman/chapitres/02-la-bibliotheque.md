@@ -42,7 +42,7 @@ Sur l'ardoise, il y avait une maison, un toit en triangle, une porte. Un soleil 
 
 — C'est joli, dit Élise. C'est qui, devant la maison ?
 
-Iris examina son dessin. Elle fronça les sourcils, de ce froncement qui était celui d'Élise enfant, Élise le savait par une photo. Elle posa le doigt sur la silhouette.
+Iris examina son dessin. Elle fronça les sourcils, de ce froncement qui était celui d'Élise enfant, Élise le savait par une photo. Iris posa le doigt sur la silhouette.
 
 — Je sais pas, dit-elle. C'est qui ?
 

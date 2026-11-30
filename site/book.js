@@ -97,7 +97,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle était partout, dans la bouche, dans la gorge, dans les oreilles, une eau grise et lourde qui entrait et qui ne sortait pas. Elle se redressa d'un coup sur la paillasse en crachant, en toussant, les mains à la gorge. Il n'y avait pas d'eau. Il y avait l'odeur de la tôle, de la laine mouillée, de quinze hommes qui dormaient. Elle était sèche. Elle avait encore l'eau dans la poitrine."
+     "s": "Dans la bouche, dans la gorge, dans les oreilles : une eau grise et lourde, qui entrait et ne ressortait pas. La dormeuse se redressa d'un coup sur la paillasse, en crachant, en toussant, les mains à la gorge. Il n'y avait pas d'eau. Il y avait l'odeur de la tôle, de la laine mouillée, de quinze hommes qui dormaient. Ses vêtements étaient secs, et pourtant elle avait encore l'eau dans la poitrine."
     },
     {
      "t": "p",
@@ -125,7 +125,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le chercha. Il était là, comme un objet tombé derrière un meuble : elle en voyait la forme, la première lettre peut-être, mais pas le reste. Elle savait qu'elle venait de très loin. Elle savait qu'il y avait eu une galerie, une masse, une poussière rouge, de l'eau. Elle savait qu'elle avait frappé. Elle ne savait plus pourquoi."
+     "s": "Elle le chercha. Le nom était là, comme un objet tombé derrière un meuble : elle en voyait la forme, la première lettre peut-être, mais pas le reste. Elle savait qu'elle venait de très loin. Elle savait qu'il y avait eu une galerie, une masse, une poussière rouge, de l'eau. Elle savait qu'elle avait frappé. Elle ne savait plus pourquoi."
     },
     {
      "t": "p",
@@ -190,7 +190,7 @@ window.BOOK = {
      "s": "Il la garda quarante-six ans."
     }
    ],
-   "words": 1335
+   "words": 1337
   },
   {
    "id": "01-le-lac",
@@ -288,7 +288,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le sentit à cet instant précis, et ce fut la première véritable terreur de la nuit. Pas le froid, pas le noir. Au fond de ce corps qu'elle habitait comme une locataire, très loin, très bas, il y avait une présence. Une respiration lente, régulière, infiniment calme, qui ne savait pas qu'elle était regardée."
+     "s": "Élise le sentit à cet instant précis, et ce fut la première véritable terreur de la nuit. Pas le froid, pas le noir. Au fond de ce corps qu'elle habitait comme une locataire, très loin, très bas, il y avait une présence. Une respiration lente, régulière, infiniment calme, qui ne se savait pas observée."
     },
     {
      "t": "p",
@@ -296,11 +296,15 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle n'osa pas prononcer le nom."
+     "s": "Élise n'osa pas le dire à voix haute."
     },
     {
      "t": "p",
-     "s": "Elle avait appris ce nom comme on apprend une prière : sur un dossier gris, dans une pièce sans fenêtre, sous des doigts qui tremblaient. *Varenne, Sophia, hydrologue.* Une ligne dans une liste. Un nom sans visage, qu'elle avait dû garder en tête pendant des semaines pour ne pas le perdre. Et voilà qu'il avait un visage. Elle se pencha au-dessus de l'eau."
+     "s": "Ce nom, elle l'avait appris comme on apprend une prière : sur un dossier gris, dans une pièce sans fenêtre, sous des doigts qui tremblaient. *Varenne, Sophia, hydrologue.* Une ligne dans une liste, sans visage, qu'elle avait dû garder en tête pendant des semaines pour ne pas l'oublier. Cette femme avait maintenant un visage, et c'était Élise qui le portait."
+    },
+    {
+     "t": "p",
+     "s": "Elle voulut le voir. Toujours accroupie, elle avança sur les galets jusqu'au bord, posa une main dans l'eau glacée pour se retenir, et se pencha."
     },
     {
      "t": "p",
@@ -356,10 +360,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Pas pour appeler. Pas pour chasser. Elle la leva lentement, paume ouverte, comme on salue quelqu'un qu'on attendait."
+     "s": "Pas pour appeler. Pas pour chasser. Une main levée lentement, paume ouverte, comme on salue quelqu'un qu'on attendait."
     }
    ],
-   "words": 1163
+   "words": 1186
   },
   {
    "id": "02-la-bibliotheque",
@@ -449,7 +453,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Iris examina son dessin. Elle fronça les sourcils, de ce froncement qui était celui d'Élise enfant, Élise le savait par une photo. Elle posa le doigt sur la silhouette."
+     "s": "Iris examina son dessin. Elle fronça les sourcils, de ce froncement qui était celui d'Élise enfant, Élise le savait par une photo. Iris posa le doigt sur la silhouette."
     },
     {
      "t": "p",
@@ -967,7 +971,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Paul l'avait posée sur la table. Il avait dit : *Je crois qu'elle est pour vous.* Puis il avait demandé une seule chose : que sa fille, qui lisait déjà mieux que lui à quatorze ans, ne sache jamais d'où elle venait."
+     "s": "Paul l'avait posée sur la table. Il avait dit : *Je crois qu'elle est pour vous.* Puis il avait demandé une seule chose : que sa fille, qui lisait déjà mieux que lui à quatorze ans, ne sache jamais d'où venait la page."
     },
     {
      "t": "p",
@@ -990,7 +994,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Oriane le dévisagea. Elle pensa : *il l'arrêtera peut-être*. Elle pensa : *ou il la retiendra là-bas*. Elle pensa : *ou il fera en sorte que tout se passe comme c'est écrit*. Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :"
+     "s": "Oriane le dévisagea. Elle pensa : *cet homme l'arrêtera peut-être*. Elle pensa : *ou il la retiendra là-bas*. Elle pensa : *ou il fera en sorte que tout se passe comme c'est écrit*. Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :"
     },
     {
      "t": "p",
@@ -1013,7 +1017,7 @@ window.BOOK = {
      "s": "Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir pourquoi elle avait pris cette habitude, ni de qui elle la tenait."
     }
    ],
-   "words": 997
+   "words": 999
   },
   {
    "id": "05-le-corps-des-autres",
@@ -1035,7 +1039,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Puis elle se mit au travail. Elle commença par la salle de bains, où il y avait une glace, la première qu'elle voyait qui ne fût pas une flaque. La femme qui la regardait était grande, un mètre soixante-douze peut-être, avec de larges épaules d'écolière sportive et de longs cheveux châtain foncé, tirés en tresse, où trois fils blancs refusaient de se laisser teindre. Un nez trop fort, un front large, des sourcils droits, des yeux d'un brun clair, de la couleur du thé, creusés par le manque de sommeil. Des mains longues, la gauche marquée au pouce d'une cicatrice en anneau. Elle chercha en elle l'ombre de son propre visage. Elle n'en trouva pas, et dut se rappeler qu'elle n'en avait pas besoin."
+     "s": "Puis elle se mit au travail. Elle commença par la salle de bains, où il y avait une glace, la première qu'elle voyait qui ne fût pas une flaque. La femme qui la regardait était grande, un mètre soixante-douze peut-être, avec de larges épaules d'écolière sportive et de longs cheveux châtain foncé, tirés en tresse, où trois fils blancs refusaient de se laisser teindre. Un nez trop fort, un front large, des sourcils droits, des yeux d'un brun clair, de la couleur du thé, creusés par le manque de sommeil. Des mains longues, la gauche marquée au pouce d'une cicatrice en anneau. Élise chercha dans ce visage l'ombre du sien. Elle n'en trouva pas, et dut se rappeler qu'elle n'en avait pas besoin."
     },
     {
      "t": "p",
@@ -1225,7 +1229,7 @@ window.BOOK = {
      "s": "Elle se surprit à compter, et s'arrêta à onze."
     }
    ],
-   "words": 2100
+   "words": 2099
   },
   {
    "id": "06-sophia-le-jour",
@@ -1361,7 +1365,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Sophia ne releva pas. Son père disait souvent « elle » en parlant du lac, de la vallée, du barrage, et elle avait appris à ne pas demander. Elle regarda ses mains. Elles étaient couvertes de taches de vieillesse et, sur le dos de la main droite, de petites marques de stylo, comme celles qu'on se fait en écrivant tard."
+     "s": "Sophia ne releva pas. Son père disait souvent « elle » en parlant du lac, de la vallée, du barrage, et elle avait appris à ne pas demander. Elle regarda les mains de son père. Elles étaient couvertes de taches de vieillesse et, sur le dos de la main droite, de petites marques de stylo, comme celles qu'on se fait en écrivant tard."
     },
     {
      "t": "p",
@@ -1419,7 +1423,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était son écriture. Les mêmes boucles, la même pente, la même façon de barrer les *t*. Mais elle était plus lente, plus appliquée, comme celle d'une enfant qui recopie un modèle. Et l'encre était noire."
+     "s": "C'était son écriture. Les mêmes boucles, la même pente, la même façon de barrer les *t*. Mais le tracé était plus lent, plus appliqué, comme celui d'une enfant qui recopie un modèle. Et l'encre était noire."
     },
     {
      "t": "p",
@@ -1430,7 +1434,7 @@ window.BOOK = {
      "s": "*Ne t'inquiète pas. Regarde sous le plancher, à gauche du radiateur.*"
     }
    ],
-   "words": 1432
+   "words": 1436
   },
   {
    "id": "07-le-carnet",
@@ -1538,7 +1542,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Elle ne veut pas*, pensa-t-elle. *Le corps ne veut pas.*"
+     "s": "*Elle ne veut pas*, pensa Élise. *Le corps ne veut pas.*"
     },
     {
      "t": "p",
@@ -1557,7 +1561,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Pendant trois nuits, elle avait pris dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse, et elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais elle voulait écrire *à sa façon* : vite, en penchant vers l'avant, en avalant la fin des mots. Élise voulait écrire lentement. Chaque fois, il y avait une sorte de lutte silencieuse entre les deux, au bout des doigts, et l'écriture qui en sortait n'était ni celle de Sophia ni la sienne. Une troisième. Lente, appliquée, comme celle d'une enfant qui recopie un modèle."
+     "s": "Pendant trois nuits, elle avait pris dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse, et elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais cette main voulait écrire *à sa façon* : vite, en penchant vers l'avant, en avalant la fin des mots. Élise voulait écrire lentement. Chaque fois, il y avait une sorte de lutte silencieuse entre les deux, au bout des doigts, et l'écriture qui en sortait n'était ni celle de Sophia ni la sienne. Une troisième. Lente, appliquée, comme celle d'une enfant qui recopie un modèle."
     },
     {
      "t": "p",
@@ -1604,7 +1608,7 @@ window.BOOK = {
      "s": "*Il sait que je suis réveillée.*"
     }
    ],
-   "words": 1318
+   "words": 1320
   },
   {
    "id": "08-les-mots-de-la-main",
@@ -1907,7 +1911,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle la lut avec une avidité qui la surprit. Elle n'avait pas lu une écriture *vivante* depuis des années : seulement des archives, des morts, des gens qui ne sauraient jamais qu'on les lisait. Celle-ci était bleue, nerveuse, penchée vers l'avant comme quelqu'un qui marche contre le vent. Elle sentait le présent."
+     "s": "Elle la lut avec une avidité qui la surprit. Elle n'avait pas lu une écriture *vivante* depuis des années : seulement des archives, des morts, des gens qui ne sauraient jamais qu'on les lisait. Celle-ci était bleue, nerveuse, penchée vers l'avant comme quelqu'un qui marche contre le vent. Cette écriture-là sentait le présent."
     },
     {
      "t": "p",
@@ -2128,7 +2132,7 @@ window.BOOK = {
      "s": "*Je n'aime pas être seule.*"
     }
    ],
-   "words": 1562
+   "words": 1563
   },
   {
    "id": "09a-les-petites-choses",
@@ -2138,7 +2142,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "p",
-     "s": "Ce ne furent pas les grandes choses qui la convainquirent qu'elle n'était plus seule. Ce furent les petites."
+     "s": "Ce ne furent pas les grandes choses qui convainquirent Sophia qu'elle n'était plus seule. Ce furent les petites."
     },
     {
      "t": "p",
@@ -2231,11 +2235,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils se disputèrent pour les fioles."
+     "s": "Elles se disputèrent pour les fioles."
     },
     {
      "t": "p",
-     "s": "Elle en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru, l'été de ses douze ans, jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée."
+     "s": "Sophia en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru, l'été de ses douze ans, jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée."
     },
     {
      "t": "p",
@@ -2436,7 +2440,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Anselme était assis dans le fauteuil, le bébé dans les bras. Il la berçait. Il la berçait avec une douceur qu'Hélène ne lui avait jamais vue, une façon de tenir la tête de l'enfant au creux du coude, de bouger le pied au rythme, comme quelqu'un qui l'avait fait cent fois. Et il chantait."
+     "s": "Anselme était assis dans le fauteuil, le bébé dans les bras. Il berçait sa fille. Il la berçait avec une douceur qu'Hélène ne lui avait jamais vue, une façon de tenir la tête de l'enfant au creux du coude, de bouger le pied au rythme, comme quelqu'un qui l'avait fait cent fois. Et il chantait."
     },
     {
      "t": "p",
@@ -2502,7 +2506,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Personne. Plus personne. Écoutez-moi. Il ne faut pas qu'elle grandisse ici. Le lac prend ceux qui dorment près de lui. Emmenez-la loin. Ne revenez pas. Ne la laissez jamais revenir."
+     "s": "— Personne. Plus personne. Écoutez-moi. Il ne faut pas que la petite grandisse ici. Le lac prend ceux qui dorment près de lui. Emmenez-la loin. Ne revenez pas. Ne la laissez jamais revenir."
     },
     {
      "t": "p",
@@ -2525,7 +2529,7 @@ window.BOOK = {
      "s": "Elle ne comprit que bien plus tard, trop tard, ce qu'elle aurait dû comprendre cette nuit-là : on ne fait jamais promettre à quelqu'un de ne pas aller quelque part sans lui avoir d'abord appris que ce lieu existe."
     }
    ],
-   "words": 1043
+   "words": 1046
   },
   {
    "id": "11-anselme-le-jour",
@@ -2573,7 +2577,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était son seul plaisir, et son seul vice. Il avait sur la table une petite boîte de bois à compartiments, des plumes de coq, de la soie, des fils de cuivre, des hameçons minuscules, et un étau de précision que lui avait offert Hélène pour leur premier anniversaire de mariage. Il montait des mouches de pêche qu'il n'utilisait jamais. Il y en avait des centaines, rangées par couleur dans des boîtes de fer, sous le lit. Il ne pêchait plus depuis 1991. Il ne savait pas très bien pourquoi il continuait. Au fond de la boîte, sous les plumes de coq, il y avait eu longtemps une boîte d'allumettes vide, avec dedans une aiguille rouge qu'il avait trouvée dans la poche de sa salopette, en octobre 1980, et qu'il n'avait jamais jetée. Elle avait disparu il y a trois ans. Il ne l'avait pas cherchée. Il aimait la patience du geste, la façon dont un petit tas de plumes et de fil devenait, sous ses doigts, quelque chose qui avait l'air vivant."
+     "s": "C'était son seul plaisir, et son seul vice. Il avait sur la table une petite boîte de bois à compartiments, des plumes de coq, de la soie, des fils de cuivre, des hameçons minuscules, et un étau de précision que lui avait offert Hélène pour leur premier anniversaire de mariage. Il montait des mouches de pêche qu'il n'utilisait jamais. Il y en avait des centaines, rangées par couleur dans des boîtes de fer, sous le lit. Il ne pêchait plus depuis 1991. Il ne savait pas très bien pourquoi il continuait. Il aimait la patience du geste, la façon dont un petit tas de plumes et de fil devenait, sous ses doigts, quelque chose qui avait l'air vivant. Au fond de la boîte, sous les plumes de coq, il y avait eu longtemps une boîte d'allumettes vide, avec dedans une aiguille rouge qu'il avait trouvée dans la poche de sa salopette, en octobre 1980, et qu'il n'avait jamais jetée. L'aiguille avait disparu il y a trois ans. Il ne l'avait pas cherchée."
     },
     {
      "t": "p",
@@ -2592,7 +2596,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne l'espionnait pas. Il la regardait partir le matin, à sept heures moins le quart, dans sa voiture blanche, et rentrer le soir, à des heures de plus en plus tardives. Il regardait la lumière de la cuisine s'allumer, puis celle de la chambre. Il regardait la lumière de la chambre s'éteindre."
+     "s": "Il n'espionnait pas sa fille. Il la regardait partir le matin, à sept heures moins le quart, dans sa voiture blanche, et rentrer le soir, à des heures de plus en plus tardives. Il regardait la lumière de la cuisine s'allumer, puis celle de la chambre. Il regardait la lumière de la chambre s'éteindre."
     },
     {
      "t": "p",
@@ -2607,7 +2611,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il se rasait de près, mettait la chemise à carreaux qui n'était pas trouée, rangeait les mouches sous le lit, passait un coup de balai, et mettait l'eau à chauffer avant même qu'elle ait garé sa voiture. Il ne savait pas qu'elle se demandait chaque dimanche pourquoi il faisait chauffer de l'eau pour personne. Il aurait pu le lui dire. C'était simple. Hélène buvait du thé. Du thé noir, très fort, sans sucre, à toute heure du jour. Pendant cinq ans, il avait fait chauffer l'eau pour elle sans qu'elle ait à demander. Il avait continué après son départ, d'abord par habitude, puis parce que l'arrêter aurait voulu dire qu'elle ne reviendrait pas."
+     "s": "Il se rasait de près, mettait la chemise à carreaux qui n'était pas trouée, rangeait les mouches sous le lit, passait un coup de balai, et mettait l'eau à chauffer avant même que Sophia ait garé sa voiture. Il ne savait pas qu'elle se demandait chaque dimanche pourquoi il faisait chauffer de l'eau pour personne. Il aurait pu le lui dire. C'était simple. Hélène buvait du thé. Du thé noir, très fort, sans sucre, à toute heure du jour. Pendant cinq ans, il avait fait chauffer l'eau pour elle sans qu'elle ait à demander. Il avait continué après son départ, d'abord par habitude, puis parce que l'arrêter aurait voulu dire qu'elle ne reviendrait pas."
     },
     {
      "t": "p",
@@ -2672,7 +2676,7 @@ window.BOOK = {
      "s": "Il ne regarda pas le mur."
     }
    ],
-   "words": 1304
+   "words": 1306
   },
   {
    "id": "12-deux-encres",
@@ -2989,7 +2993,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Élise la regarda s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia."
+     "s": "Élise regarda l'homme s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia."
     }
    ],
    "words": 2155
@@ -3045,7 +3049,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle mena son enquête avec méthode, comme elle faisait tout. Elle dressa d'abord une liste de ce qu'elle savait. La Fondation Léthé avait financé la construction du bâtiment en six semaines, au printemps. Bastien Kerr avait été recruté avant les murs. L'étude officielle portait sur la composition des sédiments du lac et leur comportement pendant l'abaissement. Le budget était absurde pour une étude de sédiments. La salle du fond, *Culture — accès restreint*, consommait à elle seule plus d'électricité que tout le reste du bâtiment : elle l'avait lu sur le compteur. Et on avait livré douze bacs en polycarbonate."
+     "s": "Sophia mena son enquête avec méthode, comme elle faisait tout. Elle dressa d'abord une liste de ce qu'elle savait. La Fondation Léthé avait financé la construction du bâtiment en six semaines, au printemps. Bastien Kerr avait été recruté avant les murs. L'étude officielle portait sur la composition des sédiments du lac et leur comportement pendant l'abaissement. Le budget était absurde pour une étude de sédiments. La salle du fond, *Culture — accès restreint*, consommait à elle seule plus d'électricité que tout le reste du bâtiment : elle l'avait lu sur le compteur. Et on avait livré douze bacs en polycarbonate."
     },
     {
      "t": "p",
@@ -3229,7 +3233,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle faillit fermer l'historique. Puis une ligne, plus bas, l'arrêta. Elle n'apparaissait que depuis septembre, et seulement certaines nuits, à des heures où le laboratoire aurait dû être vide."
+     "s": "Elle faillit fermer l'historique. Puis une ligne, plus bas, l'arrêta. Celle-là n'apparaissait que depuis septembre, et seulement certaines nuits, à des heures où le laboratoire aurait dû être vide."
     },
     {
      "t": "p",

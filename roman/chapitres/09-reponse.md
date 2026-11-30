@@ -24,7 +24,7 @@ Elle relut, barra « encore », le réécrivit. Puis elle ferma le carnet, le re
 
 Élise lut la réponse à trois heures du matin, assise par terre, le dos contre le radiateur.
 
-Elle la lut avec une avidité qui la surprit. Elle n'avait pas lu une écriture *vivante* depuis des années : seulement des archives, des morts, des gens qui ne sauraient jamais qu'on les lisait. Celle-ci était bleue, nerveuse, penchée vers l'avant comme quelqu'un qui marche contre le vent. Elle sentait le présent.
+Elle la lut avec une avidité qui la surprit. Elle n'avait pas lu une écriture *vivante* depuis des années : seulement des archives, des morts, des gens qui ne sauraient jamais qu'on les lisait. Celle-ci était bleue, nerveuse, penchée vers l'avant comme quelqu'un qui marche contre le vent. Cette écriture-là sentait le présent.
 
 Elle répondit dans l'ordre. Elle avait compris que Sophia aimait l'ordre.
 

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-Ce ne furent pas les grandes choses qui la convainquirent qu'elle n'était plus seule. Ce furent les petites.
+Ce ne furent pas les grandes choses qui convainquirent Sophia qu'elle n'était plus seule. Ce furent les petites.
 
 Le tube de dentifrice, d'abord. Sophia le pressait par le bas, depuis l'enfance, en le roulant sur lui-même avec le pouce, parce que sa mère le faisait et qu'elle n'avait jamais pensé à faire autrement. Le dernier dimanche de septembre, elle le trouva pressé au milieu, écrasé, avec une petite taille de guêpe qu'elle regarda, la brosse à la main, debout devant le lavabo. Elle le roula. Le lendemain, il était de nouveau pincé au milieu.
 
@@ -50,9 +50,9 @@ Le lendemain matin, une pomme manquait dans la coupe. Il n'y avait pas de trogno
 
 ---
 
-Ils se disputèrent pour les fioles.
+Elles se disputèrent pour les fioles.
 
-Elle en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru, l'été de ses douze ans, jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée.
+Sophia en avait quarante-trois, alignées sur l'étagère du séjour, chacune remplie de l'eau d'un lac, étiquetée de son écriture bleue : le nom, la date, la cote. Elle les rangeait par date de prélèvement, de gauche à droite, depuis le lac de Paladru, l'été de ses douze ans, jusqu'au Léman en 2025. Elle ne laissait personne y toucher. Julien avait déplacé une fiole, une fois, pour poser une bouteille de vin, et elle ne lui avait pas parlé de la soirée.
 
 Le premier samedi d'octobre, elle les trouva rangées par couleur.
 

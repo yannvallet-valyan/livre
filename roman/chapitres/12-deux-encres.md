@@ -160,4 +160,4 @@ Elle resta une heure. Ils ne dirent presque rien. Ils regardèrent Orion se leve
 
 Il passa près d'elle pour regagner le sentier. À cet instant, la lampe de la cabine, en contrebas, l'éclaira un instant de profil : les tempes grises, et au-dessus du sourcil gauche, très fine, une cicatrice blanche.
 
-Élise la regarda s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia.
+Élise regarda l'homme s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia.

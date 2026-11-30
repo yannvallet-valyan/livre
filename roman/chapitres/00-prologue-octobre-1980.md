@@ -42,7 +42,7 @@ Il s'endormit à dix heures.
 
 D'abord il y eut l'eau.
 
-Elle était partout, dans la bouche, dans la gorge, dans les oreilles, une eau grise et lourde qui entrait et qui ne sortait pas. Elle se redressa d'un coup sur la paillasse en crachant, en toussant, les mains à la gorge. Il n'y avait pas d'eau. Il y avait l'odeur de la tôle, de la laine mouillée, de quinze hommes qui dormaient. Elle était sèche. Elle avait encore l'eau dans la poitrine.
+Dans la bouche, dans la gorge, dans les oreilles : une eau grise et lourde, qui entrait et ne ressortait pas. La dormeuse se redressa d'un coup sur la paillasse, en crachant, en toussant, les mains à la gorge. Il n'y avait pas d'eau. Il y avait l'odeur de la tôle, de la laine mouillée, de quinze hommes qui dormaient. Ses vêtements étaient secs, et pourtant elle avait encore l'eau dans la poitrine.
 
 Elle compta. Un. Deux. Elle n'y arrivait pas. Les chiffres glissaient.
 
@@ -56,7 +56,7 @@ Quelqu'un grogna dans le noir, se retourna sur sa paillasse. Elle plaqua les deu
 
 Elle ne savait plus son nom.
 
-Elle le chercha. Il était là, comme un objet tombé derrière un meuble : elle en voyait la forme, la première lettre peut-être, mais pas le reste. Elle savait qu'elle venait de très loin. Elle savait qu'il y avait eu une galerie, une masse, une poussière rouge, de l'eau. Elle savait qu'elle avait frappé. Elle ne savait plus pourquoi.
+Elle le chercha. Le nom était là, comme un objet tombé derrière un meuble : elle en voyait la forme, la première lettre peut-être, mais pas le reste. Elle savait qu'elle venait de très loin. Elle savait qu'il y avait eu une galerie, une masse, une poussière rouge, de l'eau. Elle savait qu'elle avait frappé. Elle ne savait plus pourquoi.
 
 Elle sortit pieds nus dans la nuit.
 
