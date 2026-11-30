@@ -49,7 +49,7 @@ Ce n'était pas une question. Elle n'avait jamais su son nom.
 
 Anselme hocha la tête. Il garda le silence, les yeux sur la dalle. Puis il parla, et ce fut la plus longue phrase qu'elle l'ait jamais entendu dire.
 
-— Elle est née dans la troisième maison à gauche, en bas, au fond du lac. Moi aussi. On l'a relogée ici, en 58, dans un appartement au-dessus de la boulangerie. Pendant quarante ans, elle a mis la table pour cinq. Nous n'étions que trois, puis deux. Elle disait qu'elle mettait le couvert pour la cuisine. Pour la maison, pour qu'elle sache qu'on ne l'avait pas oubliée. Les gens la prenaient pour une folle. Elle n'était pas folle. Elle attendait.
+— Elle est née dans la troisième maison à gauche, en bas, au fond du lac. Moi aussi. On l'a relogée ici, en 58, dans un appartement au-dessus de la boulangerie. Pendant quarante ans, elle a mis la table pour cinq. Nous n'étions que trois, puis deux. La nuit où l'eau est montée, elle avait laissé la table servie, en bas, dans sa cuisine. Alors elle mettait la même ici, chaque soir. Pour que la maison sache qu'on ne l'avait pas oubliée. Les gens la prenaient pour une folle. Elle n'était pas folle. Elle attendait.
 
 Il hésita.
 

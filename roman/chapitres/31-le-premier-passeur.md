@@ -26,7 +26,7 @@ Il ne répondit pas tout de suite. Il regarda les murs.
 
 Avant de commencer, il posa la main sur le mur de la cabine, à un endroit où il n'y avait pas de dessin, juste le crépi jaune écaillé.
 
-— Lui, Anselme, est né en bas, dit-il. Dans la troisième maison à gauche, au fond du lac. Sa mère, Rose, a mis la table pour une cuisine noyée pendant vingt-deux ans. Le soir de la vidange, elle a pleuré sur le parapet. Le lendemain, il a touché la veine. Et le soir, nous sommes tombées dedans.
+— Lui, Anselme, est né en bas, dit-il. Dans la troisième maison à gauche, au fond du lac. Sa mère, Rose, a mis la table pour cinq pendant vingt-deux ans, comme dans la cuisine qu'elle avait laissée sous l'eau. Le soir de la vidange, elle a pleuré sur le parapet. Le lendemain, il a touché la veine. Et le soir, nous sommes tombées dedans.
 
 Il eut un petit rire triste.
 

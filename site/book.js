@@ -39,7 +39,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle s'appelait Rose Roch. Elle avait les cheveux blancs coupés très court, presque ras, comme elle les portait depuis l'été 1958, et elle se tenait au parapet les deux mains posées à plat sur la pierre. Pendant vingt-deux ans, dans un trois-pièces de Vallorce-le-Haut qui ne serait jamais sa maison, elle avait mis la table pour cinq, alors qu'ils n'étaient plus que trois, puis plus que deux. Les voisins disaient qu'elle attendait ses morts, ceux du cimetière qu'on n'avait pas tous déplacés. Elle, elle disait qu'elle attendait sa cuisine : la vraie, celle de la troisième maison à gauche, qui dormait sous l'eau avec sa table et son poêle."
+     "s": "Elle s'appelait Rose Roch. Elle avait les cheveux blancs coupés très court, presque ras, comme elle les portait depuis l'été 1958, et elle se tenait au parapet les deux mains posées à plat sur la pierre. Pendant vingt-deux ans, dans un trois-pièces de Vallorce-le-Haut qui ne serait jamais sa maison, elle avait mis la table pour cinq, alors qu'ils n'étaient plus que trois, puis plus que deux. Les voisins disaient qu'elle attendait ses morts, ceux du cimetière qu'on n'avait pas tous déplacés. Rose disait autre chose. La nuit où l'eau était montée, en 1958, elle avait laissé sa table servie dans la maison d'en bas : cinq assiettes de soupe, sous la lampe. Depuis, chaque soir, elle mettait la même table, comme là-bas, pour le jour où le lac lui rendrait sa maison."
     },
     {
      "t": "p",
@@ -190,7 +190,7 @@ window.BOOK = {
      "s": "Il la garda quarante-six ans."
     }
    ],
-   "words": 1359
+   "words": 1383
   },
   {
    "id": "01-le-lac",
@@ -5969,7 +5969,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Elle est née dans la troisième maison à gauche, en bas, au fond du lac. Moi aussi. On l'a relogée ici, en 58, dans un appartement au-dessus de la boulangerie. Pendant quarante ans, elle a mis la table pour cinq. Nous n'étions que trois, puis deux. Elle disait qu'elle mettait le couvert pour la cuisine. Pour la maison, pour qu'elle sache qu'on ne l'avait pas oubliée. Les gens la prenaient pour une folle. Elle n'était pas folle. Elle attendait."
+     "s": "— Elle est née dans la troisième maison à gauche, en bas, au fond du lac. Moi aussi. On l'a relogée ici, en 58, dans un appartement au-dessus de la boulangerie. Pendant quarante ans, elle a mis la table pour cinq. Nous n'étions que trois, puis deux. La nuit où l'eau est montée, elle avait laissé la table servie, en bas, dans sa cuisine. Alors elle mettait la même ici, chaque soir. Pour que la maison sache qu'on ne l'avait pas oubliée. Les gens la prenaient pour une folle. Elle n'était pas folle. Elle attendait."
     },
     {
      "t": "p",
@@ -6039,7 +6039,7 @@ window.BOOK = {
      "s": "Anselme ne répondit pas. Sophia vit ses mains, le long de son corps, se poser à plat sur ses cuisses, comme pour se tenir."
     }
    ],
-   "words": 1264
+   "words": 1279
   },
   {
    "id": "26-le-veilleur",
@@ -7512,7 +7512,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Lui, Anselme, est né en bas, dit-il. Dans la troisième maison à gauche, au fond du lac. Sa mère, Rose, a mis la table pour une cuisine noyée pendant vingt-deux ans. Le soir de la vidange, elle a pleuré sur le parapet. Le lendemain, il a touché la veine. Et le soir, nous sommes tombées dedans."
+     "s": "— Lui, Anselme, est né en bas, dit-il. Dans la troisième maison à gauche, au fond du lac. Sa mère, Rose, a mis la table pour cinq pendant vingt-deux ans, comme dans la cuisine qu'elle avait laissée sous l'eau. Le soir de la vidange, elle a pleuré sur le parapet. Le lendemain, il a touché la veine. Et le soir, nous sommes tombées dedans."
     },
     {
      "t": "p",
@@ -7831,7 +7831,7 @@ window.BOOK = {
      "s": "Elle rentra dormir."
     }
    ],
-   "words": 2407
+   "words": 2414
   },
   {
    "id": "32-interlude-rose",
