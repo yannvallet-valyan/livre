@@ -104,7 +104,7 @@ Elle ne répondit pas. Les ongles de Sophia lui entraient dans les paumes. Elle 
 
 — Tu ne sais pas ?
 
-— Je ne sais pas ce que c'est, dit Noé, avec une brusquerie qui les surprit tous les deux. Je n'ai jamais été un père. Je n'ai été que le tien. Je ne sais pas ce que c'est qu'une bonne mère. Je sais que tu l'as nourrie, lavée, bercée. Je sais que tu es restée huit ans. Je sais que tu es partie quand même.
+— Je ne sais pas ce que c'est, dit Noé, avec une brusquerie qui les surprit tous les deux. Je n'ai jamais su ce qu'est un bon père. Je ne sais pas davantage ce qu'est une bonne mère. Je sais que tu l'as nourrie, lavée, bercée. Je sais que tu es restée huit ans. Je sais que tu es partie quand même.
 
 Il s'arrêta. Il avait dit la dernière phrase malgré lui. Il la regretta aussitôt.
 
@@ -134,7 +134,7 @@ Puis il raconta l'oubli. Il le raconta autrement que la première fois, sur le b
 
 — Non. Tu t'es reculée contre le mur, la couverture sous le menton, et tu as dit : *pardon, je crois que je me suis trompée de lit*. Très poliment. Comme Iris.
 
-Élise ferma les yeux.
+Élise baissa la tête.
 
 — J'ai pris mes affaires le jour même, dit Noé. Je suis allé au dortoir D, de l'autre côté. Je ne voulais pas que tu aies peur une deuxième fois. Je ne voulais pas qu'elle te voie avoir peur de moi. Je passais te voir de loin. Je te regardais lire les recettes. Je te laissais des lentilles.
 
@@ -180,9 +180,9 @@ Ils restèrent assis jusqu'à quatre heures, à un mètre l'un de l'autre. Entre
 
 — Décris-moi mon visage. Le mien. Celui de 2137. Comme tu le voyais quand je n'avais pas peur de toi.
 
-Il la regarda. Il regardait le visage de Sophia, dans la lumière jaune du lampadaire, mais elle comprit qu'il regardait à travers.
+Il la regarda. Il regardait le visage de Sophia, dans la lumière jaune de la lampe du couronnement, mais elle comprit qu'il regardait à travers.
 
-— Tu avais une ride ici, dit-il en levant la main vers son propre front, entre les sourcils. Une seule, verticale. À force de déchiffrer. Elle disparaissait quand tu dormais. Tu avais les cheveux qui se dressaient sur le haut de la tête, toujours, même mouillés. Tu les coupais toi-même avec les ciseaux de la cuisine, de travers, et tu refusais que je t'aide. Tu avais les yeux noisette, très mobiles, qui ne restaient jamais sur une chose plus d'une seconde, sauf sur moi. Tu bougeais les lèvres en comptant, sans t'en rendre compte. Tu avais de l'encre sur le majeur droit. Tu souriais rarement, et toujours d'un seul côté.
+— Tu avais une ride ici, dit-il en levant la main vers son propre front, entre les sourcils. Une seule, verticale. À force de déchiffrer. Elle disparaissait quand tu dormais. Tu avais les cheveux qui se dressaient sur le haut de la tête, toujours, même mouillés. Tu les coupais toi-même avec les ciseaux de la cuisine, de travers, et tu refusais que je t'aide. Tu avais les yeux sombres, très mobiles, qui ne restaient jamais sur une chose plus d'une seconde, sauf sur moi. Tu bougeais les lèvres en comptant, sans t'en rendre compte. Tu avais de l'encre sur le majeur droit. Tu souriais rarement, et toujours d'un seul côté.
 
 Il s'arrêta.
 

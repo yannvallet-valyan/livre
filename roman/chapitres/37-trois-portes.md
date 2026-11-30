@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-Avant d'écrire, elle monta au cimetière du haut.
+Avant d'écrire, Élise monta au cimetière du haut.
 
 Elle n'y était jamais allée. Elle trouva la tombe de Martine Pradel à la lampe frontale, à cause des fleurs jaunes qui débordaient du monticule de terre, et des pantoufles neuves en laine bleue, rangées côte à côte au pied de la croix provisoire. Elle s'accroupit. Elle lut le nom, les dates.
 
@@ -20,7 +20,7 @@ Personne ne répondit. Elle redescendit.
 
 ---
 
-Elle les écrivit dans le carnet en trois colonnes, comme un inventaire, à l'encre noire, parce que c'était ainsi qu'on l'avait formée et que c'était la seule façon qu'elle connaissait de regarder une chose trop grande.
+Elle écrivit les trois portes dans le carnet, en trois colonnes, comme un inventaire, à l'encre noire, parce que c'était ainsi qu'on l'avait formée et que c'était la seule façon qu'elle connaissait de regarder une chose trop grande.
 
 *PREMIÈRE PORTE. Briser le cristal.*
 *C'est ce que le Conseil m'a demandé. C'est ce que j'ai toujours fait. La poussière part dans l'eau. La Rouille commence, un peu plus tôt que la fois précédente. Je tombe en 1980, dans ton père. Je passe quarante-six ans à dessiner une maison avec un soleil. Une autre moi arrive, la prochaine fois, et elle fait la même chose. Iris naît, oublie mon visage, et je repars. Pour toujours.*
@@ -60,7 +60,7 @@ Elle s'arrêta. Elle relut la phrase. Elle ne la finit pas.
 
 Sophia lut la page le matin du 9 novembre, assise sur le bord de son lit, en pyjama, avec le jour qui se levait.
 
-Elle la relut. Elle se leva, marcha jusqu'à la fenêtre, regarda le barrage, revint. Elle eut d'abord de la colère. Elle ne s'y attendait pas : elle l'avait crue éteinte depuis l'automne, depuis la nuit du lac, depuis les lentilles. Elle monta d'un coup, par les doigts, par la nuque, comme un mauvais vin. *Tu t'es installée chez moi. Tu as lu mon carnet. Tu as touché mon homme avec ma main, tu as regardé mes étoiles avec mes yeux, tu m'as laissé une page en travers de la gorge.* Elle prit le stylo. Elle écrivit : *Et si je ne voulais pas ?* Elle regarda la phrase. Elle la raya.
+Elle la relut. Elle se leva, marcha jusqu'à la fenêtre, regarda le barrage, revint. Ce fut d'abord de la colère. Elle ne s'y attendait pas : elle l'avait crue éteinte depuis l'automne, depuis la nuit du lac, depuis les lentilles. La colère monta d'un coup, par les doigts, par la nuque, comme un mauvais vin. *Tu t'es installée chez moi. Tu as lu mon carnet. Tu as touché mon homme avec ma main, tu as regardé mes étoiles avec mes yeux, tu m'as laissé une page en travers de la gorge.* Elle prit le stylo. Elle écrivit : *Et si je ne voulais pas ?* Elle regarda la phrase. Elle la raya.
 
 Elle se demanda, cette fois, sans pouvoir s'en empêcher, ce qui lui appartenait encore. Elle se rappela un baiser, sur le chemin du lac : était-ce elle qui l'avait voulu, ou l'autre, qui connaissait cet homme depuis une autre vie ? Elle se rappela un matin où elle avait ri en lisant les étoiles : était-ce son rire ? Elle se demanda si elle aurait aimé Étienne sans Élise. Elle se demanda si elle aurait aimé quelqu'un, un jour, sans elle.
 
@@ -84,9 +84,9 @@ Elle ferma le carnet. Puis elle le rouvrit et ajouta, plus bas, d'une écriture 
 
 Noé ne répondit pas tout de suite. Le lendemain de la nuit où il lui avait raconté leurs huit ans, il ne vint pas sur le barrage.
 
-Élise l'attendit jusqu'à quatre heures, assise sur le parapet, à regarder Orion se coucher. Elle compta jusqu'à soixante, cent fois peut-être, et à chaque fois qu'elle arrivait à soixante, il n'était pas là. Elle rentra chez Sophia et ne dormit pas avant l'aube, ce qui revenait au même : dès que le jour se levait, de toute façon, elle disparaissait.
+Élise l'attendit jusqu'à quatre heures, assise sur le parapet, à regarder Orion se coucher. Elle compta jusqu'à soixante, cent fois peut-être, et à chaque fois qu'elle arrivait à soixante, il n'était pas là.
 
-En rentrant, elle trouva un mot glissé sous la porte. L'écriture d'Étienne, à l'encre noire. Le papier était humide de pluie.
+En rentrant, à l'aube, elle trouva un mot glissé sous la porte. L'écriture d'Étienne, à l'encre noire. Le papier était humide de pluie.
 
 *Je réfléchis. Pardonne-moi. J'ai besoin de savoir ce que je laisse.*
 
@@ -128,7 +128,7 @@ Il s'arrêta. Il tourna enfin la tête vers elle, et elle vit qu'il pleurait, co
 
 — Tu décides, dit-il, avant qu'elle ait pu répondre. Tu as toujours décidé. Tu as décidé seule de monter au Conseil, seule de dire oui à Oriane, seule de prendre l'éclat sans me prévenir. Tu as laissé la petite à un homme qui lavait les bols et tu es partie sauver le monde. Tu avais le droit d'oublier, Élise. Moi, je n'ai pas eu le droit. Je suis resté, je me suis souvenu pour deux.
 
-Il s'arrêta. Il avait dit cela d'une voix si dure qu'il ne la reconnut pas elle-même.
+Il s'arrêta. Il avait dit cela d'une voix si dure qu'il ne la reconnut pas lui-même.
 
 — Pardon, dit-il aussitôt. Je ne voulais pas.
 

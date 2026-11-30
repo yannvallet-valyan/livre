@@ -53,7 +53,7 @@ Elle prit son manteau, celui de Sophia, et sortit.
 
 Il neigeait.
 
-Elle s'arrêta sur le seuil, la main encore sur la poignée. Elle ne l'avait pas entendue venir : la neige ne fait pas de bruit, aucun livre ne le disait. Elle tombait droit, sans vent, dans la lumière du réverbère, et chaque flocon semblait hésiter avant de toucher les pavés, où il fondait aussitôt. Elle tendit la main. Un flocon se posa sur son gant, entier, et elle le vit : six branches, chacune avec ses aiguilles, exactement comme la planche du manuel de sciences, page quarante et quelque, qu'on montrait aux enfants pour leur expliquer l'eau. Elle avait cru, petite, que le dessinateur l'avait inventée. Il avait oublié de dire qu'elle durait moins d'une seconde. Elle leva le visage. La neige lui tomba sur les paupières, sur la bouche ; elle la goûta. Cela n'avait aucun goût, seulement le froid, et une sorte de propreté.
+Elle s'arrêta sur le seuil, la main encore sur la poignée. Elle ne l'avait pas entendue venir : la neige ne fait pas de bruit, aucun livre ne le disait. Elle tombait droit, sans vent, dans la lumière du réverbère, et chaque flocon semblait hésiter avant de toucher les pavés, où il fondait aussitôt. Elle tendit la main. Un flocon se posa sur son gant, entier, et elle le vit : six branches, chacune avec ses aiguilles, exactement comme la planche du manuel de sciences, page quarante et quelque, qu'on montrait aux enfants pour leur expliquer l'eau. Elle avait cru, petite, que le dessinateur avait inventé cette forme. Il avait seulement oublié de dire qu'un flocon dure moins d'une seconde. Elle leva le visage. La neige lui tomba sur les paupières, sur la bouche ; elle la goûta. Cela n'avait aucun goût, seulement le froid, et une sorte de propreté.
 
 Elle pensa : *personne, au refuge, ne me croirait*. Puis elle pensa que personne, au refuge, ne la croirait jamais pour rien de ce qu'elle voyait ici, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue.
 
@@ -63,7 +63,7 @@ L'escalier de fer sonnait sous ses pas. Elle n'essaya pas de faire moins de brui
 
 Elle allait frapper quand elle entendit la voix.
 
-Elle venait de l'intérieur, très basse, régulière, presque un murmure. Une voix de vieil homme, rauque, cassée. Elle mit plusieurs secondes à comprendre qu'elle comptait.
+Elle venait de l'intérieur, très basse, régulière, presque un murmure : une voix de vieil homme, rauque, cassée. Élise mit plusieurs secondes à comprendre que cette voix comptait.
 
 — … cinquante-six. Cinquante-sept. Cinquante-huit. Cinquante-neuf.
 
@@ -109,7 +109,7 @@ Il ne répondit pas. Il regardait la fenêtre, le lac, la vase noire.
 
 — C'est la seule qui me reste.
 
-Il se leva, avec la lenteur des corps usés. Il alla au réchaud, alluma la flamme sous la casserole d'eau, d'un geste automatique, et resta là, à la regarder chauffer.
+Il se leva, avec la lenteur des corps usés. Il alla au réchaud, alluma la flamme sous la casserole d'eau, d'un geste automatique, et resta là, à regarder l'eau chauffer.
 
 — Je ne me souviens plus très bien, dit-il. Il y a trop de choses dedans. Elles se recouvrent. Je sais certaines choses par cœur : qu'il fera froid le 14, que le lac sera à 407,20, que tu viendras au bord de l'eau la première nuit, que tu compteras jusqu'à soixante. Je sais que tu choisis le carnet. Je sais que tu regardes les étoiles. Le reste, je ne sais plus. J'ai perdu le reste en chemin.
 

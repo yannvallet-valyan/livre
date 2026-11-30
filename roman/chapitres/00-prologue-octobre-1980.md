@@ -6,13 +6,13 @@ Le lac avait disparu en douze jours.
 
 Les gens de Vallorce étaient montés le voir partir comme on monte voir un mourant. Chaque soir, après la soupe, ils s'accoudaient au parapet du barrage et regardaient l'eau descendre le long des pierres, laissant derrière elle une bande brune, puis grise, puis noire, de plus en plus large, qui sentait la vase et le poisson crevé. Les enfants comptaient les mètres. Les vieux ne disaient rien. Les plus vieux se souvenaient de ce qu'il y avait en dessous.
 
-Le douzième jour, on vit apparaître le village.
+Le douzième jour, le village reparut.
 
-L'ancien, celui qu'on avait noyé en 1958 pour construire le barrage : vingt-trois maisons, une chapelle, un lavoir, un cimetière dont on avait déplacé les morts, ou pas tous. Les murs sortirent de la boue comme des dents. On voyait les seuils, les cheminées, l'escalier d'une grange qui ne menait plus nulle part. La chapelle avait perdu son toit mais pas son clocher, et le clocher, couvert d'algues séchées, ressemblait à un doigt pointé vers le ciel.
+C'était Vallorce-le-Bas, qu'on avait noyé en 1958 pour construire le barrage : vingt-trois maisons, une chapelle, un lavoir, un cimetière dont on avait déplacé les morts, ou pas tous. Les murs sortirent de la boue comme des dents. On voyait les seuils, les cheminées, l'escalier d'une grange qui ne menait plus nulle part. La chapelle avait perdu son toit mais pas son clocher, et le clocher, couvert d'algues séchées, ressemblait à un doigt pointé vers le ciel.
 
 Une femme se mit à pleurer, sur le parapet. Elle était née dans la troisième maison à gauche.
 
-Elle s'appelait Rose Roch. Elle avait les cheveux blancs coupés très court, presque ras, comme elle les portait depuis l'été 1958, et elle se tenait au parapet les deux mains posées à plat sur la pierre. Pendant vingt-deux ans, dans un trois-pièces de Vallorce-le-Haut qui ne serait jamais sa maison, elle avait mis la table pour cinq, alors qu'ils n'étaient plus que trois, puis plus que deux. Les voisins disaient qu'elle attendait les morts du cimetière qu'on n'avait pas tous déplacés. Elle disait qu'elle attendait sa cuisine.
+Elle s'appelait Rose Roch. Elle avait les cheveux blancs coupés très court, presque ras, comme elle les portait depuis l'été 1958, et elle se tenait au parapet les deux mains posées à plat sur la pierre. Pendant vingt-deux ans, dans un trois-pièces de Vallorce-le-Haut qui ne serait jamais sa maison, elle avait mis la table pour cinq, alors qu'ils n'étaient plus que trois, puis plus que deux. Les voisins disaient qu'elle attendait ses morts, ceux du cimetière qu'on n'avait pas tous déplacés. Elle, elle disait qu'elle attendait sa cuisine : la vraie, celle de la troisième maison à gauche, qui dormait sous l'eau avec sa table et son poêle.
 
 Son fils se tenait à côté d'elle, en bottes, la pelle encore à la main. Il ne la consola pas. Il ne savait pas comment on fait. Il regardait la troisième maison à gauche, la sienne, celle où il était né et dont il ne se souvenait pas : un seuil de granit, l'encadrement d'une fenêtre, un reste d'escalier. Il pensa qu'une maison qu'on noie ne meurt pas. Elle attend, comme sa mère. Il pensa aussi, sans savoir d'où lui venait cette idée, que ce n'était pas une bonne chose de faire remonter ce qui attend.
 
@@ -26,13 +26,13 @@ Le treizième jour de la vidange, un lundi, il trouva la veine.
 
 Il creusait au pied du mur, côté gauche, là où la vase était la plus épaisse. Sa pelle racla quelque chose de dur. Il se baissa, gratta de ses mains gantées. Dans le gris, il y avait une ligne rouge, fine comme un fil, qui courait en zigzag et disparaissait dans la masse noire. Puis une autre. Puis un nœud de lignes, gros comme un poing, hérissé de petites aiguilles.
 
-On aurait dit de la rouille sur un clou. Il retira son gant, et il le toucha.
+On aurait dit de la rouille sur un clou. Il retira son gant et posa le doigt dessus.
 
 C'était tiède.
 
 Sans savoir pourquoi, il cassa du bout de l'ongle une petite aiguille rouge, pas plus longue qu'une allumette, et la glissa dans la poche de poitrine de sa salopette.
 
-Il n'en dit rien à personne. Le soir, au baraquement, il saigna du nez pendant le repas, sans raison, et les autres se moquèrent de lui. Il se coucha tôt. Il avait la tête pleine d'un bourdonnement très bas, comme si le barrage, au lieu d'être derrière lui, était entré à l'intérieur.
+Il n'en dit rien à personne. Le soir, au baraquement, il saigna du nez pendant le repas, sans raison, et les autres se moquèrent de lui. Il se coucha tôt. Il avait la tête pleine d'un bourdonnement très bas, comme si le barrage, au lieu d'être derrière lui, était entré en lui.
 
 Il s'endormit à dix heures.
 
@@ -46,7 +46,7 @@ Dans la bouche, dans la gorge, dans les oreilles : une eau grise et lourde, qui 
 
 Elle compta. Un. Deux. Elle n'y arrivait pas. Les chiffres glissaient.
 
-Elle porta la main à sa nuque pour écarter ses cheveux de son visage, le geste de toute une vie. Sa main ne rencontra rien. Une nuque rase. Des cheveux coupés court, raides, comme une brosse. Elle descendit les doigts le long de sa joue et trouva une barbe de trois jours. Elle trouva une gorge épaisse, avec une bosse au milieu. Elle trouva des épaules qui n'étaient pas les siennes.
+Elle leva la main pour repousser ses cheveux, un geste si ancien qu'elle ne savait plus d'où il lui venait. Sa main ne rencontra rien : une nuque rase, des cheveux courts et raides comme une brosse. Elle descendit les doigts le long de sa joue et trouva une barbe de trois jours. Elle trouva une gorge épaisse, avec une bosse au milieu. Elle trouva des épaules qui n'étaient pas les siennes.
 
 Elle ouvrit la bouche pour crier et ce fut une voix d'homme qui sortit, rauque, cassée, une seule syllabe.
 
@@ -66,7 +66,7 @@ Le lac n'était plus qu'une plaine de boue sous les étoiles. Au milieu, le vieu
 
 Personne ne l'attendait.
 
-Elle passa une heure assise sur une caisse, devant le baraquement, à regarder ses mains d'homme. Puis elle retourna à l'intérieur, à tâtons, trouva près de la paillasse le carnet à spirale où le garçon notait ses heures de chantier, et un crayon de menuisier.
+Elle passa une heure assise sur une caisse, devant le baraquement, à regarder ses mains d'homme. Puis elle retourna à l'intérieur, à tâtons, trouva près de la paillasse le carnet à spirale où son hôte notait ses heures de chantier, et un crayon de menuisier.
 
 Elle voulut écrire son nom. Elle écrivit *Je m'appelle É*, et la mine s'arrêta là, parce qu'il n'y avait plus rien derrière la lettre.
 

@@ -20,7 +20,7 @@ La fontaine du carrefour aussi.
 
 Elle posa la membrane de son propre robinet.
 
-D'abord, elle ne vit rien de particulier. Du calcaire, du sable fin, la poussière ordinaire des canalisations anciennes. Puis elle augmenta le grossissement, et elle les vit. Dispersés, rares, une dizaine peut-être sur toute la membrane. Des éclats minuscules, anguleux, d'un rouge sombre, presque brun, qui ne ressemblaient à aucun minéral qu'elle connaissait. Certains avaient la forme d'aiguilles. L'un d'eux, plus gros que les autres, s'ouvrait en éventail, comme une main.
+D'abord, elle ne vit rien de particulier. Du calcaire, du sable fin, la poussière ordinaire des canalisations anciennes. Puis elle augmenta le grossissement. Dispersés, rares, une dizaine peut-être sur toute la membrane. Des éclats minuscules, anguleux, d'un rouge sombre, presque brun, qui ne ressemblaient à aucun minéral qu'elle connaissait. Certains avaient la forme d'aiguilles. L'un d'eux, plus gros que les autres, s'ouvrait en éventail, comme une main.
 
 Elle resta immobile devant l'oculaire. Elle ne sentait plus ses jambes.
 

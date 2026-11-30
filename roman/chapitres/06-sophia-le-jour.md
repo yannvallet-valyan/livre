@@ -14,7 +14,7 @@ Elle regarda les trois lignes, alignées comme des mesures, et elle eut une sens
 
 Le laboratoire occupait un bâtiment bas en béton gris, collé au flanc du barrage comme une moule à un rocher. On l'avait construit en six semaines, au printemps, avec des fonds que personne dans la vallée n'arrivait à expliquer. Une plaque de laiton près de la porte disait : *Laboratoire d'études sédimentaires — avec le soutien de la Fondation Léthé.*
 
-Sophia y était entrée en juin, après quinze ans de contrats précaires dans des instituts de recherche qui fermaient les uns après les autres. Elle avait lu l'annonce sur un site d'offres d'emploi : *hydrologue, CDI, Vallorce*. Elle avait failli ne pas cliquer sur le nom du village. Puis elle avait cliqué.
+Sophia y était entrée en juin, après quinze ans de contrats précaires dans des instituts de recherche qui fermaient les uns après les autres. Elle avait lu l'annonce sur un site d'offres d'emploi : *hydrologue, CDI, Vallorce*. Elle avait hésité devant le nom du village. Puis elle avait postulé.
 
 Elle s'était dit que c'était pour le poste, et c'était vrai. On lui confiait la surveillance du niveau du lac et des débits pendant l'abaissement de la retenue. L'exploitant avait commencé à faire baisser le lac en août pour préparer des travaux d'injection : on allait boucher les fissures du vieux mur en y poussant, sous pression, un coulis de béton liquide. Les camions étaient attendus pour la mi-novembre. D'ici là, le lac descendrait d'un mètre par semaine, et elle devait mesurer ce qu'il emportait, et ce qu'il découvrait.
 
@@ -22,7 +22,7 @@ Ce qu'il découvrait, c'était de la vase. Des mètres de vase grise, accumulée
 
 Et puis il y avait les poissons. Chaque matin, en reculant, le lac en abandonnait quelques-uns sur la vase : des truites, des chevesnes, blancs, le ventre en l'air, que les corbeaux venaient ouvrir dès l'aube. Les jours sans vent, l'odeur montait jusqu'au village. Les gens fermaient leurs fenêtres. Personne n'en parlait.
 
-Elle s'était dit beaucoup de choses, ces dernières années.
+Toute sa vie, Sophia s'était raconté des raisons.
 
 Elle s'était dit, à douze ans, au bord du lac de Paladru, quand sa mère lui avait tendu une petite fiole vide « pour garder un peu de l'été », qu'elle la remplirait d'eau et la jetterait en rentrant. Elle l'avait gardée. Puis une autre, l'année suivante, au lac d'Aiguebelette. Elle en avait maintenant quarante-trois, une par lac étudié, étiquetées à l'encre bleue, alignées sur une étagère. Elle ne savait pas très bien pourquoi. Elle disait que c'étaient des témoins.
 
@@ -94,7 +94,7 @@ Elle reposa l'assiette, troublée, et alla se coucher.
 
 Le jeudi matin, sur la table de la cuisine, il y avait une feuille de papier.
 
-Elle la vit de loin, en entrant. Elle sut avant même de la lire que ce n'était pas elle qui l'avait posée là. Elle s'en approcha à pas lents, prudents, comme d'un animal qui pourrait mordre.
+Sophia la vit dès la porte. Elle sut avant même de la lire que ce n'était pas elle qui l'avait posée là. Elle s'en approcha à pas lents, prudents, comme d'un animal qui pourrait mordre.
 
 C'était son écriture. Les mêmes boucles, la même pente, la même façon de barrer les *t*. Mais le tracé était plus lent, plus appliqué, comme celui d'une enfant qui recopie un modèle. Et l'encre était noire.
 

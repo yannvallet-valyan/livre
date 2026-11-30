@@ -122,7 +122,7 @@ Seize heures et quarante secondes. *3,2.*
 
 Le chiffre se stabilisa. Un filet d'eau grise commença à suinter sous les poutres de la brèche, sur le béton, avec un petit bruit de robinet mal fermé.
 
-Ménard ne dit rien pendant de longues secondes. Il regardait l'écran. Puis il regarda Sophia, et elle vit dans ses yeux exactement ce qu'elle avait vu dans les siens à elle, devant l'écran de télémétrie, le 24 septembre, à sept heures douze : la peur de celui qui découvre qu'on lui a dit la vérité.
+Ménard ne dit rien pendant de longues secondes. Il regardait l'écran. Puis il regarda Sophia, et elle reconnut dans ses yeux exactement ce qu'elle avait ressenti elle-même devant l'écran de télémétrie, le 24 septembre, à sept heures douze : la peur de celui qui découvre qu'on lui a dit la vérité.
 
 — Sortez tout le monde, dit-il aux techniciens de Kerr, très calmement. Maintenant.
 

@@ -6,7 +6,7 @@ Sophia se réveilla dans son lit, contre le mur mitoyen, sous une couverture qui
 
 Il dormait encore. Ou plutôt, il se réveillait en même temps qu'elle : elle sentit sa respiration changer, sa main bouger dans la sienne. Leurs doigts étaient mêlés. Ils avaient dû se tenir la main toute la fin de la nuit, ou en tout cas les deux qui les habitaient l'avaient fait. Elle ne chercha pas à savoir le reste. Elle l'avait demandé.
 
-Elle ouvrit les yeux. Le soleil n'était pas encore levé, mais le ciel, par la fenêtre, au-dessus de la crête, était devenu d'un bleu très pâle, presque blanc. Il y avait du givre au coin des vitres. Sur la chaise, le manteau de Sophia était encore humide, et les bottes d'Étienne, au pied du lit, avaient de la boue grise sur les talons.
+Elle ouvrit les yeux. Le soleil n'était pas encore levé, mais le ciel, par la fenêtre, au-dessus de la crête, était devenu d'un bleu très pâle, presque blanc. Il y avait du givre au coin des vitres. Sur la chaise, son manteau était encore humide, et les bottes d'Étienne, au pied du lit, avaient de la boue grise sur les talons.
 
 Étienne ouvrit les yeux à son tour. Il regarda le ciel, puis leurs mains, puis elle.
 
@@ -30,7 +30,7 @@ Elle descendit avec Ménard. Elle n'avait pas le droit d'être là, et il ne lui
 
 La galerie était pleine d'hommes en casque et en combinaison orange, de projecteurs, de tuyaux épais comme une cuisse qui serpentaient sur le sol de béton. Le bruit était assourdissant. On avait étayé la brèche de Kerr avec un coffrage de planches, et derrière, par les trous de forage, le coulis coulait.
 
-Il était gris, épais, lisse, avec la consistance d'une crème. Sophia le regarda s'insinuer dans la vase derrière le coffrage, combler les vides, monter lentement. Elle ne voyait plus la paroi. Elle savait qu'elle était là, derrière les planches, avec ses veines rouges et son nœud de la taille d'un buste. Elle savait que le béton montait autour d'elle, centimètre par centimètre.
+Il était gris, épais, lisse, avec la consistance d'une crème. Sophia le regarda s'insinuer dans la vase derrière le coffrage, combler les vides, monter lentement. Elle ne voyait plus la paroi. Elle la savait là, derrière les planches, avec ses veines rouges et son nœud de la taille d'un buste, et le béton qui montait autour, centimètre par centimètre.
 
 À neuf heures quarante, Ménard dit : *on est au niveau 3*. C'était la hauteur du nœud central. Sophia l'avait calculé la veille, à l'encre bleue, sur le dos d'une enveloppe.
 
@@ -81,7 +81,7 @@ Elle n'avait rien promis. Elle n'avait pas eu le temps de répondre : Élise s'�
 
 Elle était hydrologue. Elle avait passé sa vie à garder un témoin de chaque eau qu'elle avait étudiée. On ne détruit pas la seule preuve d'une chose que personne ne croira jamais. On la garde. On la garde au cas où. Elle se dit tout cela très vite, et elle sut, en se le disant, qu'elle se mentait.
 
-Ce n'était pas toute la vérité, et elle le savait. Le matin même, en se réveillant, elle avait cherché dans sa tête, comme on cherche à tâtons une marche, la voix qui avait été là depuis septembre : le compte à voix basse, la présence qui s'asseyait au fond d'elle, le petit remue-ménage des nuits. Il n'y avait plus rien. Il y avait un silence immense, propre, un silence de maison vidée, et elle s'était surprise à y tendre l'oreille, comme on écoute encore, des semaines après, l'escalier d'une personne partie.
+La vérité était ailleurs. Le matin même, en se réveillant, elle avait cherché dans sa tête, comme on cherche à tâtons une marche, la voix qui avait été là depuis septembre : le compte à voix basse, la présence qui s'asseyait au fond d'elle, le petit remue-ménage des nuits. Il n'y avait plus rien. Il y avait un silence immense, propre, un silence de maison vidée, et elle s'était surprise à y tendre l'oreille, comme on écoute encore, des semaines après, l'escalier d'une personne partie.
 
 Elle avait retrouvé son corps. Elle l'avait voulu, ce corps, et elle l'avait. Elle découvrait que ce qu'elle regrettait n'était pas Élise : c'était la possibilité qu'on l'ait aimée assez pour l'habiter.
 
@@ -161,9 +161,9 @@ Puis elle retourna au tout début du carnet, à la première page, celle où Él
 
 *Les pages noires ne sont pas pour vous. Gardez-les. Ne les lisez pas.*
 
-Entre deux pages noires, elle colla la plaquette de la Fondation Léthé, avec du ruban adhésif. Comme preuve. Elle se dit que c'était comme preuve.
+Entre deux pages noires, elle colla la plaquette de la Fondation Léthé, avec du ruban adhésif. Comme preuve, se dit-elle.
 
-*Non*, pensa-t-elle. *Pas moi.*
+Puis, en refermant le carnet : *Non. Pour qu'on sache, un jour, que les pages noires n'étaient pas de moi.*
 
 ---
 
@@ -185,7 +185,7 @@ Il y eut un silence très long au bout du fil. Puis la voix d'Hélène, plus bas
 
 Elle chanta le premier, à voix basse, au téléphone. À l'autre bout, à Lyon, sa mère se mit à pleurer, et ce n'était pas de peur.
 
-Le soir même, elle raconta à Étienne ce qu'elle avait promis de lui dire. Il y avait eu en lui, la nuit, un homme qui s'appelait Noé. Le père d'une petite fille de 2137, qui avait de la craie jusqu'aux poignets. Étienne écouta jusqu'au bout sans l'interrompre. Puis il dit seulement :
+Le soir même, Sophia raconta à Étienne ce qu'elle avait promis de lui dire. Il y avait eu en lui, la nuit, un homme qui s'appelait Noé. Le père d'une petite fille de 2137, qui avait de la craie jusqu'aux poignets. Étienne écouta jusqu'au bout sans l'interrompre. Puis il dit seulement :
 
 — Il mettait trop de sel dans les lentilles.
 
@@ -233,7 +233,7 @@ Il eut un petit rire sans humour.
 
 Sophia ne dit rien. Elle posa sa main sur la sienne, large, tavelée, couverte de colle de punaise. Étienne se détourna, pour regarder par la fenêtre, avec cette pudeur des médecins qui savent qu'il ne faut pas toucher à une douleur qui n'a pas de nom.
 
-— Je ne sais pas qui c'est, dit-il.
+— Je ne sais pas qui c'était, dit Anselme.
 
 — Moi, si, dit Sophia.
 

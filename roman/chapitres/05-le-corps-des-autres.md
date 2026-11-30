@@ -8,7 +8,7 @@ Elle avait voulu descendre trop vite, comme elle descendait les marches de fer d
 
 Elle resta assise par terre, dans l'obscurité, à compter jusqu'à soixante.
 
-Puis elle se mit au travail. Elle commença par la salle de bains, où il y avait une glace, la première qu'elle voyait qui ne fût pas une flaque. La femme qui la regardait était grande, un mètre soixante-douze peut-être, avec de larges épaules d'écolière sportive et de longs cheveux châtain foncé, tirés en tresse, où trois fils blancs refusaient de se laisser teindre. Un nez trop fort, un front large, des sourcils droits, des yeux d'un brun clair, de la couleur du thé, creusés par le manque de sommeil. Des mains longues, la gauche marquée au pouce d'une cicatrice en anneau. Élise chercha dans ce visage l'ombre du sien. Elle n'en trouva pas, et dut se rappeler qu'elle n'en avait pas besoin.
+Puis elle partit à la découverte de la maison. Elle commença par la salle de bains, où il y avait une glace, la première qu'elle voyait qui ne fût pas une flaque. La femme qui la regardait était grande, un mètre soixante-douze peut-être, avec de larges épaules d'écolière sportive et de longs cheveux châtain foncé, tirés en tresse, où brillaient déjà trois fils blancs. Un nez trop fort, un front large, des sourcils droits, des yeux d'un brun clair, de la couleur du thé, creusés par le manque de sommeil. Des mains longues, la gauche marquée au pouce d'une cicatrice en anneau. Élise chercha dans ce visage l'ombre du sien. Elle n'en trouva pas, et dut se rappeler qu'elle n'en avait pas besoin.
 
 La première nuit, en remontant du lac, elle avait vu la lumière de la cabine s'éteindre, puis se rallumer, trois fois de suite, à intervalles réguliers. Elle y avait vu un défaut de courant. Le barrage était vieux.
 

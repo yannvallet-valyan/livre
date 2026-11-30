@@ -22,13 +22,13 @@ Il courut avec les jambes d'Étienne, qui n'étaient pas faites pour courir, qui
 
 Il n'y avait pas de lune. Sous les étoiles et la lampe jaune du couronnement, la vase découverte luisait comme de l'étain terni. Et au milieu de la vase, à deux cents mètres de la grève, il y avait une silhouette en tee-shirt blanc qui marchait droit vers le barrage.
 
-Elle avançait lentement, d'un pas régulier, sans hésiter, les bras le long du corps. Elle s'enfonçait jusqu'aux chevilles, puis jusqu'aux mollets. Elle ne trébuchait pas. Elle allait vers le pied du mur, là où la vase était la plus épaisse. Là où l'on avait trouvé Martine.
+Hugo avançait lentement, d'un pas régulier, sans hésiter, les bras le long du corps. Il s'enfonçait jusqu'aux chevilles, puis jusqu'aux mollets. Il ne trébuchait pas. Il allait vers le pied du mur, là où la vase était la plus épaisse. Là où l'on avait trouvé Martine.
 
 — Hugo !
 
 La silhouette ne se retourna pas.
 
-Noé s'élança dans la vase. Elle lui happa les jambes dès le premier pas, froide, lourde, aspirante comme une bouche. Il tomba. Il se releva. Il tomba de nouveau, de tout son long, le visage dans la boue, et il eut dans la bouche le goût de fer et de poisson mort, et il se releva encore. Il ne sentait plus ses pieds.
+Noé s'élança dans la vase. La vase lui happa les jambes dès le premier pas, froide, lourde, aspirante comme une bouche. Il tomba. Il se releva. Il tomba de nouveau, de tout son long, le visage dans la boue, et il eut dans la bouche le goût de fer et de poisson mort, et il se releva encore. Il ne sentait plus ses pieds.
 
 Hugo était dans l'eau, maintenant. La flaque noire qui restait du lac, au pied du barrage. Il y entrait comme on entre dans un bain. Jusqu'aux genoux. Jusqu'à la taille.
 

@@ -4,7 +4,7 @@
 
 Hélène Varenne avait épousé l'homme du jour.
 
-Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église, en robe à fleurs, avec ses cheveux noirs coupés au carré et ses yeux gris qu'on lui avait dit trop sérieux pour une fille de vingt-cinq ans : un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
+Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église. Elle avait vingt-cinq ans, une robe à fleurs, des cheveux noirs coupés au carré et des yeux gris qu'on lui disait trop sérieux pour une fille de son âge. Lui était un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
 
 Un soir de janvier 1986, il l'avait emmenée sur le couronnement du barrage, avec des jumelles empruntées au chantier, pour voir la comète de Halley. Ils avaient cherché longtemps. Ils n'avaient trouvé qu'une petite tache pâle, floue, au-dessus de la crête, qu'elle avait trouvée décevante. Lui ne l'avait plus quittée des yeux. Il avait dit : « Elle repassera en 2061. » Elle avait ri : « Tu comptes la revoir ? » Il avait répondu, très sérieusement : « Pas moi. »
 

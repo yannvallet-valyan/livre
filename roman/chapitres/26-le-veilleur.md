@@ -4,9 +4,9 @@
 
 La nuit de la Toussaint, Sophia ne dormit pas.
 
-C'était Étienne qui le lui avait demandé, en redescendant du cimetière, d'une voix qu'il essayait de rendre légère. *Tu voudrais bien me regarder dormir ? Une fois. Pour savoir. Je ne peux pas me regarder moi-même.* Elle avait dit oui avant de réfléchir. Elle s'était dit que c'était une expérience, une observation, qu'elle notait bien la jauge du barrage à sept heures douze, elle pouvait bien noter ce que devenait un homme à une heure du matin.
+C'était Étienne qui le lui avait demandé, en redescendant du cimetière, d'une voix qu'il essayait de rendre légère. *Tu voudrais bien me regarder dormir ? Une fois. Pour savoir. Je ne peux pas me regarder moi-même.* Elle avait dit oui avant de réfléchir. Elle s'était dit que c'était une expérience, une observation comme une autre : elle notait bien la jauge du barrage à sept heures douze, elle pouvait bien noter ce que devenait un homme à une heure du matin.
 
-Elle s'installa dans le fauteuil de sa chambre, une couverture sur les genoux, un thermos de café sur la table de nuit, le carnet à spirale ouvert sur l'accoudoir. Étienne se coucha à onze heures, gêné comme un adolescent, en pyjama à rayures, et lui tourna le dos. Il mit longtemps à s'endormir. Elle l'entendit compter à voix basse, sans qu'il s'en rende compte. À minuit vingt, sa respiration devint lente et lourde.
+Elle s'installa dans le fauteuil de la chambre d'Étienne, une couverture sur les genoux, un thermos de café sur la table de nuit, le carnet à spirale ouvert sur l'accoudoir. Étienne se coucha à onze heures, gêné comme un adolescent, en pyjama à rayures, et lui tourna le dos. Il mit longtemps à s'endormir. Elle l'entendit compter à voix basse, sans qu'il s'en rende compte. À minuit vingt, sa respiration devint lente et lourde.
 
 Elle nota : *00 h 20. Endormi.*
 
@@ -22,7 +22,7 @@ Sophia n'avait jamais eu aussi peur de sa vie. Elle n'aurait pas su dire de quoi
 
 — Vous ne dormez pas, dit-il.
 
-Sa voix. La voix d'Étienne, mais plus basse, plus lente, buttant sur les mots, avec un accent qui n'était d'aucun endroit.
+Sa voix. La voix d'Étienne, mais plus basse, plus lente, butant sur les mots, avec un accent qui n'était d'aucun endroit.
 
 — Non.
 
@@ -98,8 +98,7 @@ Le 2 novembre, Étienne ouvrit le tiroir de son bureau et trouva une feuille qu'
 
 Il la montra à Sophia le soir même, dans sa cuisine à lui cette fois, une cuisine de veuf trop grande et trop propre, avec un seul bol dans l'égouttoir. Il posa la feuille sur la table sans un mot et alla se planter devant la fenêtre, les bras croisés, comme il l'avait fait le jour de leur première rencontre.
 
-L'écriture était la sienne, à l'encre noire. Elle était plus nerveuse que d'habitude, comme écrite à la hâte, à la lumière d'un portable.
-
+L'écriture était la sienne, à l'encre noire, mais plus nerveuse que d'habitude, comme si la main avait écrit à la hâte, à la lumière d'un téléphone.
 
 *Rester près d'elle. Ne rien lui dire.*
 

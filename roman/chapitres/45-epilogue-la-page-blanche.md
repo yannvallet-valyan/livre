@@ -8,7 +8,7 @@ En 2137, la bibliothèque de Vallorce avait des fenêtres.
 
 Il n'y avait pas eu de guerre en 2090. On racontait, dans la famille, qu'une arrière-arrière-grand-mère avait passé les vingt dernières années de sa vie à écrire aux ministères, aux agences de l'eau et aux journaux, des lettres pleines de dates, de noms et de barrages que personne ne comprenait, et qu'un jour, quelqu'un les avait lues à temps.
 
-Elle occupait l'ancien laboratoire, au pied du barrage, qu'on avait agrandi trois fois en cent ans et qui ne ressemblait plus à rien de ce qu'il avait été : du verre, du bois clair, des rayonnages bas où les enfants pouvaient attraper les livres sans demander. Par les grandes baies, on voyait le lac, haut, plein, d'un vert presque noir sous le ciel d'avril, et le vieux mur courbe du barrage, qu'on n'utilisait plus pour l'électricité depuis longtemps mais qu'on gardait, parce qu'il faisait partie du paysage et qu'on aimait, ici, garder les choses.
+La bibliothèque occupait l'ancien laboratoire, au pied du barrage, qu'on avait agrandi trois fois en cent ans et qui ne ressemblait plus à rien de ce qu'il avait été : du verre, du bois clair, des rayonnages bas où les enfants pouvaient attraper les livres sans demander. Par les grandes baies, on voyait le lac, haut, plein, d'un vert presque noir sous le ciel d'avril, et le vieux mur courbe du barrage, qu'on n'utilisait plus pour l'électricité depuis longtemps mais qu'on gardait, parce qu'il faisait partie du paysage et qu'on aimait, ici, garder les choses.
 
 Personne ne se rappelait pourquoi on avait condamné la galerie. Il y avait une plaque, au sous-sol, devant un mur de béton plus lisse que les autres : *Galerie technique, niveau –3. Obturée le 14 novembre 2026 pour raisons de sûreté. Ne pas rouvrir.* On la montrait aux enfants pendant les visites, entre la salle des cartes et la cafétéria. Ils posaient la main sur le béton. Certains disaient qu'il était tiède. On leur répondait que c'était le chauffage.
 
@@ -50,7 +50,7 @@ Elle n'en parlait pas. Elle pensait que c'était de famille, comme le front trop
 
 ---
 
-Le carnet était dans l'armoire de famille, au fond de la salle des archives, derrière une vitre fermée à clé. La bibliothèque y gardait les objets que les vieilles familles de la vallée lui avaient confiés : une montre de gousset, un registre de baptêmes, une paire de lunettes rafistolée au scotch, léguée en 2108 par un certain Mathis Delorme, arrière-grand-père de la famille, avec une boîte de cailloux du lac et un cahier d'écolier où il avait noté, à partir de 2026, la date de chaque nuit où il s'était réveillé contre le mur, les doigts écorchés. Les dates s'arrêtaient le 14 novembre 2026. Ensuite, à des années d'intervalle, il n'avait plus noté que les nuits des autres. Une page de 2059, d'une écriture d'homme mûr, ne parlait pas de lui : *Jeanne, sept ans. Cette nuit, elle a frappé contre le mur de sa chambre. Elle s'est arrêtée à cinquante-neuf.* Une boîte de petites fioles de verre, étiquetées à l'encre bleue d'une écriture serrée, *Annecy*, *Bourget*, *Vassivière*, *Vallorce*, pleines d'une eau qui s'était évaporée depuis longtemps. Et le carnet.
+Le carnet était dans l'armoire de famille, au fond de la salle des archives, derrière une vitre fermée à clé. La bibliothèque y gardait les objets que les vieilles familles de la vallée lui avaient confiés : une montre de gousset, un registre de baptêmes, une paire de lunettes rafistolée au scotch, léguée en 2108 par un certain Mathis Delorme, l'arrière-grand-père d'Iris, avec une boîte de cailloux du lac et un cahier d'écolier où il avait noté, à partir de 2026, la date de chaque nuit où il s'était réveillé contre le mur, les doigts écorchés. Les dates s'arrêtaient le 14 novembre 2026. Ensuite, à des années d'intervalle, il n'avait plus noté que les nuits des autres. Une page de 2059, d'une écriture d'homme mûr, ne parlait pas de lui : *Jeanne, sept ans. Cette nuit, elle a frappé contre le mur de sa chambre. Elle s'est arrêtée à cinquante-neuf.* Une boîte de petites fioles de verre, étiquetées à l'encre bleue d'une écriture serrée, *Annecy*, *Bourget*, *Vassivière*, *Vallorce*, pleines d'une eau qui s'était évaporée depuis longtemps. Et le carnet.
 
 Une couverture grise, usée, ramollie par les mains. Des pages couvertes de deux encres, une bleue et une noire, dans une écriture qui était la même et qui ne l'était pas.
 
@@ -62,7 +62,7 @@ La dernière page était blanche. Personne n'avait jamais osé y écrire.
 
 ---
 
-Avant de partir, comme chaque samedi, elle descendit au sous-sol.
+Avant de partir, comme chaque samedi, Élise descendit au sous-sol.
 
 Elle n'avait pas le droit d'y aller seule. Elle y allait quand même, par l'escalier de service, celui qui sentait l'eau. En bas, au bout du couloir, entre la réserve des chaises et la chaufferie, il y avait le mur de béton plus lisse que les autres, et la plaque de cuivre. *Galerie technique, niveau –3. Obturée le 14 novembre 2026. Ne pas rouvrir.*
 

@@ -4,7 +4,7 @@
 
 Le froid vint avant tout le reste. Avant le nom, avant la peur, avant même l'idée qu'il y eût quelqu'un pour avoir froid.
 
-Il monta par la plante des pieds, une morsure nette, minérale, et Élise comprit, dans le désordre où comprendre s'apprend de nouveau, qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle ne l'avait pas décidé. Son corps se tenait là, face à l'eau, comme on laisse un manteau sur une chaise.
+Il monta par la plante des pieds, une morsure nette, minérale, et Élise comprit, dans le désordre où comprendre s'apprend de nouveau, qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle ne l'avait pas décidé. Le corps se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise.
 
 *Ne bouge pas. Compte.*
 
@@ -12,7 +12,7 @@ Elle compta. Un. Deux. On le lui avait répété dans la bibliothèque, sous les
 
 Sept. Huit.
 
-Le lac était noir, d'un noir sans reflet, et si grand qu'elle ne put d'abord lui donner de limites. Il n'y avait pas de lune. Plus loin, à droite, une paroi se dressait contre le ciel, très haute, rectiligne, d'une régularité qui n'appartenait ni à la roche ni aux arbres. Le barrage. Tout au sommet, une lampe jaune, minuscule, tenait la nuit à distance. Elle en reconnut le vrombissement avant de savoir qu'elle l'entendait : un ronronnement grave qui lui traversa les côtes, la poitrine, les dents.
+Le lac était noir, d'un noir sans reflet, et si grand qu'elle ne put d'abord lui donner de limites. Il n'y avait pas de lune. Plus loin, à droite, une paroi se dressait contre le ciel, très haute, rectiligne, d'une régularité qui n'appartenait ni à la roche ni aux arbres. Le barrage. Tout au sommet, une lampe jaune, minuscule, tenait la nuit à distance. Le mur vibrait : elle le sentit avant de l'entendre, un ronronnement grave qui lui traversa les côtes, la poitrine, les dents.
 
 Vingt et un.
 
@@ -28,7 +28,7 @@ C'étaient les pins. Elle n'avait jamais senti un arbre vivant. Elle n'avait lu 
 
 Trente. Trente et un.
 
-Il lui vint alors cette chose étrange : les mots affluaient. Ils venaient trop vite, tous ensemble, des mots dont elle avait oublié l'existence : *grève, sapin, brume, frisson, tiède*. Dans la bibliothèque, pour trouver *tiède*, elle aurait dû fermer les yeux un long moment. Ici, elle n'avait qu'à tendre la main. Le corps qui l'abritait avait une langue pleine, intacte, sans une seule lacune, et elle se sentit un instant comme une affamée dans une cuisine.
+Alors il se passa une chose étrange : les mots affluaient. Ils venaient trop vite, tous ensemble, des mots dont elle avait oublié l'existence : *grève, sapin, brume, frisson, tiède*. Dans la bibliothèque, pour trouver *tiède*, elle aurait dû fermer les yeux un long moment. Ici, elle n'avait qu'à tendre la main. Le corps qui l'abritait avait une langue pleine, intacte, sans une seule lacune, et elle se sentit un instant comme une affamée dans une cuisine.
 
 *Ce n'est pas à toi. Ne touche pas.*
 
@@ -42,7 +42,7 @@ Soixante.
 
 Le corps ne se débattit pas. Elle ne sut jamais si elle avait gagné ou si on l'avait laissée faire.
 
-Elle s'accroupit. Ses genoux craquèrent, des genoux de quelqu'un qui n'en avait jamais demandé autant, et un poids tomba contre sa nuque, un poids doux, lourd, tiède. Ses cheveux. Elle les ramena devant elle et resta sans voix. À trente-quatre ans, elle portait les siens coupés ras, aux ciseaux de cuisine, comme tout le monde : on ne pouvait plus se fier à la main qui devait les nouer. Ceux-ci étaient longs. Ils tombaient jusqu'à la taille. Quelqu'un les avait tressés, un jour, par habitude, par fatigue, sans y penser, et la tresse s'était défaite pendant le sommeil.
+Elle s'accroupit. Ses genoux craquèrent, des genoux de quelqu'un qui n'en avait jamais demandé autant, et quelque chose glissa de sa nuque sur son épaule, un poids doux, lourd, tiède. Des cheveux. Elle les ramena devant elle et resta sans voix. Au refuge, elle portait les siens coupés ras, aux ciseaux de cuisine, comme tout le monde : les cheveux longs demandaient des gestes qu'on finissait par oublier. Ceux-ci tombaient jusqu'à la taille. Quelqu'un les avait tressés la veille au soir, par habitude, sans y penser, et la tresse s'était défaite pendant le sommeil.
 
 *Quelqu'un dort, là-dessous.*
 
@@ -74,7 +74,7 @@ Elle se redressa. Il fallait rentrer. Il fallait comprendre où.
 
 Elle fit un pas vers le sentier, puis un autre, et c'est alors qu'elle vit la lumière.
 
-Elle n'était pas celle de la lampe, tout en haut. Plus bas, au flanc de la digue, une petite cabine accrochée à la paroi comme un nid. Une fenêtre éclairée, d'un jaune de chandelle. Et dans la fenêtre, une silhouette, droite, immobile, qui regardait vers le lac. Vers elle.
+Ce n'était pas la lampe du sommet. Plus bas, au flanc de la digue, une petite cabine accrochée à la paroi comme un nid. Une fenêtre éclairée, d'un jaune de chandelle. Et dans la fenêtre, une silhouette, droite, immobile, qui regardait vers le lac. Vers elle.
 
 Élise cessa de respirer.
 

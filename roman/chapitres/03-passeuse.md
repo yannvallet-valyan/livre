@@ -4,7 +4,7 @@
 
 On lui apprit les règles pendant neuf jours.
 
-Il n'y en avait que quatre, mais on les lui fit répéter jusqu'à ce qu'elles ne soient plus des phrases, plutôt des endroits où l'on peut poser le pied dans le noir.
+Il n'y en avait que quatre, mais on les lui fit répéter jusqu'à ce qu'elles ne soient plus des phrases, seulement des endroits où poser le pied dans le noir.
 
 *Tu ne remontes que dans ton propre sang.*
 
@@ -14,11 +14,11 @@ Il n'y en avait que quatre, mais on les lui fit répéter jusqu'à ce qu'elles n
 
 *Rien ne voyage avec toi. Ni objet, ni papier. Ce que tu as appris par cœur, à force de répétition, tiendra : des dates, des noms, des chiffres, des règles. Mais le courant use ce qui fait de toi quelqu'un : les visages, les voix, les gestes de ceux que tu aimes. C'est ça qu'il arrache en premier. Alors garde une ancre. Une seule. Une chose que tu tiendras si fort qu'il ne pourra pas te la prendre, et à laquelle tu reviendras chaque fois que tu ne sauras plus qui tu es.*
 
+Le technicien qui la préparait s'appelait Ruben. Il avait vingt ans, des mains très propres et des lunettes rondes réparées au fil de fer. Petit-fils de l'électricien qui avait tenu les machines du refuge pendant quarante ans, il parlait aux deux qui restaient comme à de vieilles bêtes : à voix basse, en les flattant du plat de la main. Il était le seul, au refuge, à ne jamais dire « rouillé » : il disait « parti devant ».
+
 — Et la cinquième ? demanda Élise le troisième jour.
 
-Le technicien qui la préparait s'appelait Ruben. Il avait vingt ans et des mains très propres. Il leva les yeux de ses notes.
-
-Il était le petit-fils de l'électricien qui avait tenu les machines du refuge pendant quarante ans, et il parlait aux deux qui restaient comme on parle à des vieilles bêtes : à voix basse, en les flattant du plat de la main. Il avait des lunettes rondes réparées au fil de fer. Il était le seul, au refuge, à ne jamais dire « rouillé » : il disait « parti devant ».
+Ruben leva les yeux de ses notes.
 
 — Il n'y a pas de cinquième règle.
 
@@ -58,7 +58,7 @@ Pour apprendre à arriver, il fallait apprendre à dormir. Ruben lui montra une 
 
 Il restait à choisir l'ancre.
 
-Elle n'eut pas à réfléchir. Mais elle se trouva devant un problème qu'elle n'avait pas prévu : pour tenir le visage d'Iris, il fallait le voir. Elle alla au dortoir le dernier soir, à l'heure où les éducatrices éteignaient les lampes une à une, et s'assit au pied du lit de sa fille.
+Elle savait laquelle. Mais elle se trouva devant un problème qu'elle n'avait pas prévu : pour tenir le visage d'Iris, il fallait le voir. Elle alla au dortoir le dernier soir, à l'heure où les éducatrices éteignaient les lampes une à une, et s'assit au pied du lit de sa fille.
 
 Iris ne dormait pas encore. Elle regardait le plafond, les mains croisées sur la couverture, ces mains qui gardaient toujours un peu de craie dans les plis malgré les lavages.
 
@@ -68,7 +68,7 @@ Iris réfléchit. Elle ne savait plus ce qu'était une chanson, peut-être, ou e
 
 — D'accord.
 
-Alors Élise chanta la seule qu'elle connaissait par cœur, celle que sa propre mère lui chantait. Elle était vieille, si vieille que certains mots ne voulaient plus rien dire pour personne.
+Alors Élise chanta la seule qu'elle connaissait par cœur, celle que sa propre mère lui chantait. La chanson était vieille, si vieille que certains mots ne voulaient plus rien dire pour personne.
 
 *Dors, la rivière, dors sous le pont,*
 *la lune a mis ses bas de coton,*
@@ -85,7 +85,7 @@ Puis elle se leva, et ne se retourna pas, parce qu'elle avait peur qu'un second 
 
 Le dernier matin, elle ouvrit le registre rouge.
 
-C'était un cahier d'écolier à la couverture fanée, dont son père avait recopié les premières pages d'une écriture de réparateur de lampes, carrée, sans fioritures. Des noms, des dates, des flèches. *Sophia VARENNE, née en 1988. Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé. Jeanne…* Plus bas, la main changeait : c'était celle de Paul, puis celle d'Élise, à dix ans, qui avait recopié tout le cahier pour apprendre.
+C'était un cahier d'écolier à la couverture fanée. Les premières pages étaient de la main de son père, Paul : une écriture de réparateur de lampes, carrée, sans fioritures. Des noms, des dates, des flèches. *Sophia VARENNE, née en 1988. Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé. Jeanne…* Plus bas, l'écriture changeait : c'était celle d'Élise, à dix ans, qui avait recopié les pages abîmées pour apprendre à écrire.
 
 À la dernière ligne écrite, il y avait : *Iris VARENNE, née en 2130 au refuge, d'Élise Varenne et de* — et un blanc. Il y avait eu un nom, à cet endroit. Élise l'avait écrit au crayon, sept ans plus tôt, comme tout ce qu'on écrivait au refuge, en attendant d'avoir de l'encre. Le crayon s'était effacé sous les doigts, à force de tourner les pages. Quand elle s'en était aperçue, elle ne savait plus quel nom il y avait eu là.
 
@@ -99,7 +99,7 @@ Ruben ne répondit pas tout de suite.
 
 — D'un donneur, dit-il enfin. Il ne s'en servait plus.
 
-Elle comprit, et n'insista pas. On le lui posa sur le front, entre les sourcils, fixé par une bande de tissu. Il était froid, et le froid ne se réchauffait pas.
+Elle comprit, et n'insista pas. On le lui posa sur le front, entre les sourcils, fixé par une bande de tissu. L'éclat était froid, d'un froid qui ne se réchauffait pas.
 
 — Tu comptes, dit Ruben. Tu penses à ton ancêtre. À son nom. À l'endroit. Tu n'as rien d'autre à faire. Le cristal sait le chemin.
 
