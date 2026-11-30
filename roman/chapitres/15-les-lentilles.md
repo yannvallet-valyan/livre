@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-Ce fut lui qui brisa la première règle, et ce fut pour une raison très bête : il faisait trop froid.
+Ce fut Sacha qui brisa la première règle, et ce fut pour une raison très bête : il faisait trop froid.
 
 La nuit du 16 octobre, le vent tourna au nord. Il descendit de la crête comme une lame, s'engouffra dans la vallée, gela en une heure la vase découverte et le béton du parapet. Élise arriva sur le barrage à une heure dix, emmitouflée dans la parka de Sophia, et trouva Sacha debout, les mains enfoncées sous les aisselles, qui sautillait sur place comme un enfant dans une cour de récréation.
 
@@ -12,7 +12,7 @@ La nuit du 16 octobre, le vent tourna au nord. Il descendit de la crête comme u
 
 Il hésita. Elle vit sa mâchoire se crisper, comme lorsqu'on s'apprête à dire une chose qu'on s'était interdite.
 
-— Chez lui, dit-il. La cuisine. Juste la cuisine.
+— Chez lui, dit-il. Chez Étienne. La cuisine, rien que la cuisine.
 
 ---
 
@@ -24,7 +24,7 @@ La maison d'Étienne était plus haut dans le village, au bout d'une impasse, un
 
 Elle s'assit au bout de la table, sur une chaise qui n'avait pas été tirée depuis longtemps, le dos droit, les mains à plat sur les cuisses. Elle le regarda fouiller dans les placards d'Étienne avec une précision étrange, comme quelqu'un qui connaissait déjà la maison par cœur, ce qui était aussi le cas. Il trouva une casserole, un sachet de lentilles vertes, un oignon, un pot d'épices. Il fit revenir l'oignon. Il ajouta l'eau. Il laissa frémir.
 
-Il ne parlait pas. Elle ne parlait pas non plus. Elle écoutait le petit bruit de l'eau qui frémissait, l'odeur de l'oignon, puis une autre odeur, chaude, terreuse, un peu âcre, qui monta quand il ouvrit le pot d'épices et en jeta une pincée dans la casserole.
+Il ne parlait pas. Elle ne parlait pas non plus. Elle écoutait l'eau frémir, respirait l'oignon, puis une autre odeur, chaude, terreuse, un peu âcre, qui monta quand il ouvrit le pot d'épices et en jeta une pincée dans la casserole.
 
 Du cumin.
 
@@ -80,7 +80,7 @@ Il s'arrêta.
 
 Elle resta adossée à l'évier, immobile.
 
-Elle pensa à la phrase de Ruben, *tu marches sur la branche que tu scies*. Elle pensa qu'elle l'avait toujours comprise comme une affaire de chiffres, de dates, d'incidents, de cristaux. Elle n'avait jamais pensé qu'on puisse scier la branche avec ses mains, avec ses lèvres, avec la simple envie d'être tenue contre quelqu'un, une nuit de gel.
+Elle pensa à la phrase de Ruben, *si tu changes trop le passé de ta lignée*, et à l'image qui lui était venue alors : une branche qu'on scie sous ses propres pieds. Elle l'avait toujours comprise comme une affaire de chiffres, de dates, d'incidents, de cristaux. Elle n'avait jamais pensé qu'on puisse scier la branche avec ses mains, avec ses lèvres, avec la simple envie d'être tenue contre quelqu'un, une nuit de gel.
 
 — Comment tu sais tout ça ? demanda-t-elle.
 
@@ -98,7 +98,7 @@ Il se leva. Il alla jusqu'à la porte de la cuisine, l'ouvrit sur le froid, et r
 
 Il compta sur ses doigts, ceux d'Étienne.
 
-— Pas dans les maisons. Ni la sienne, ni la sienne à elle. Plus jamais.
+— Pas dans les maisons. Ni chez lui, ni chez elle. Plus jamais.
 
 — Pas les mains, dit Élise.
 

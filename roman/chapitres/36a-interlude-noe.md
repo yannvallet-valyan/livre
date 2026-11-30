@@ -6,7 +6,7 @@ Les derniers jours, il fit les lentilles tous les jours.
 
 Il n'en avait pas le droit. Les rations de légumineuses étaient comptées, au refuge, à la cuillère près, et inscrites dans un registre que tenait Ruben. Noé les prenait sur sa propre part. Il mangeait du pain sec le midi, de la soupe d'orge le soir, et il gardait ses lentilles dans une boîte en fer, sous son lit du dortoir D, jusqu'à en avoir assez pour un bol. Puis il les faisait cuire sur le réchaud de la salle des cartes, à l'heure où personne n'y venait, avec un oignon qu'il avait échangé contre deux heures de garde, un peu de cumin qu'il gardait dans une capsule, et du sel.
 
-Trop de sel. Il le savait. Il en mettait toujours trop. Elle le lui avait dit le premier soir, huit ans plus tôt, dans cette même salle, en grimaçant : *Tu sales comme quelqu'un qui a peur qu'on oublie le goût.* Il avait ri. Il n'avait jamais corrigé.
+Trop de sel. Il le savait. Il en mettait toujours trop. Élise le lui avait dit le premier soir, huit ans plus tôt, dans cette même salle, en grimaçant : *Tu sales comme quelqu'un qui a peur qu'on oublie le goût.* Il avait ri. Il n'avait jamais corrigé.
 
 Il posait le bol sur la table du réfectoire, à sa place, au bout du troisième banc, à midi moins dix, avant qu'elle arrive. Il ne mettait pas de mot. Il n'en mettait plus depuis trois ans. Elle trouvait le bol, le regardait, regardait autour d'elle. Elle le mangeait. Elle grimaçait, à la première cuillerée. Elle finissait toujours.
 
@@ -66,7 +66,7 @@ Il sortit très vite.
 
 Le dernier soir, il ne fit pas de lentilles.
 
-Il resta dans le couloir, devant la porte du dortoir des enfants, à l'heure où les éducatrices éteignaient les lampes. Il savait qu'elle viendrait. C'était la veille du départ. Elle vint. Elle passa à un mètre de lui, dans la pénombre, sans le voir, ou en le voyant comme on voit un meuble. Elle entra. Il resta derrière la porte entrouverte.
+Il resta dans le couloir, devant la porte du dortoir des enfants, à l'heure où les éducatrices éteignaient les lampes. Il savait qu'Élise viendrait. C'était la veille du départ. Elle vint. Elle passa à un mètre de lui, dans la pénombre, sans le voir, ou en le voyant comme on voit un meuble. Elle entra. Il resta derrière la porte entrouverte.
 
 Il l'entendit chanter.
 

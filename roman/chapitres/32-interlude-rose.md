@@ -34,7 +34,7 @@ Vers trois heures, toutes les lumières s'éteignirent, sauf une.
 
 ---
 
-Elle était verte. Une petite lumière verte, très faible, comme un ver luisant, qui bougeait lentement au pied du mur, à l'endroit où le terrain plongeait, là où la vieille rivière passait autrefois, avant qu'on la dévie.
+C'était une lumière verte, petite, très faible, comme un ver luisant, qui bougeait lentement au pied du mur, à l'endroit où le terrain plongeait, là où la vieille rivière passait autrefois, avant qu'on la dévie.
 
 Rose prit son châle et sortit.
 

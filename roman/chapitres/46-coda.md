@@ -36,7 +36,7 @@ Elle avait douze ans quand la voisine du troisième avait cessé de trouver son 
 
 Elle avait aimé un homme. Elle l'aimait encore. Il était grand, voûté, il réparait les lampes du refuge et il lui laissait chaque midi, à la cantine, un bol de lentilles au cumin trop salées, sans signer, parce qu'il savait qu'elle n'aimait pas qu'on la remercie. Depuis l'hiver, certains matins, elle cherchait son prénom en le regardant. Elle le trouvait encore. Elle savait qu'un jour elle ne le trouverait plus.
 
-Elle ne lui avait pas dit qu'elle partait. Elle se disait que c'était pour le protéger. Elle savait que c'était parce qu'elle n'aurait pas eu le courage de le regarder pendant qu'il ne pleurait pas.
+Elle ne lui avait pas dit qu'elle partait. Elle se disait que c'était pour le protéger. Elle savait que c'était parce qu'elle n'aurait pas eu le courage de le regarder retenir ses larmes.
 
 ---
 
@@ -74,7 +74,7 @@ Elle se pencha au-dessus de l'eau. Le lac rendit un visage de femme, la trentain
 
 Elle se redressa. Elle chercha des yeux, au flanc du barrage, la petite cabine dont parlait le carnet.
 
-Elle était allumée. Dans la fenêtre, une silhouette se tenait droite, immobile, et regardait vers le lac. Vers elle.
+La cabine était allumée. Dans la fenêtre, une silhouette se tenait droite, immobile, et regardait vers le lac. Vers elle.
 
 Alors la silhouette leva la main. Lentement, paume ouverte, comme on salue quelqu'un qu'on attendait.
 
@@ -118,7 +118,7 @@ Se ralluma, et ne bougea plus.
 
 Elle pensa qu'elle délirait.
 
-Puis elle referma la boîte, et elle alla se coucher dans le lit d'une autre, et elle compta.
+Puis elle alla se coucher dans le lit d'une autre, et elle compta.
 
 Elle s'appelait Élise. Elle n'était jamais venue.
 

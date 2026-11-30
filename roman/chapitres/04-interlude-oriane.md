@@ -44,7 +44,7 @@ Elle savait aussi d'où venait la quatrième page, celle qu'Élise lisait toujou
 
 Elle ne l'avait dit à personne. En 2117, un an avant de rouiller, un réparateur de lampes était monté à la salle des Cartes avec une enveloppe jaunie. Il s'appelait Paul Varenne. Il tenait la page de sa mère, Jeanne, qui la tenait de la sienne, Anne, qui l'avait trouvée enfant au fond d'une boîte à chaussures, sous une vieille photo de son grand-père en bottes de pêcheur, dans l'appartement de Lyon où elle avait grandi. Personne, dans la famille, n'avait jamais su qui l'avait écrite. On la gardait comme une relique dont personne ne comprenait la langue.
 
-Paul l'avait posée sur la table. Il avait dit : *Je crois qu'elle est pour vous.* Puis il avait demandé une seule chose : que sa fille, qui lisait déjà mieux que lui à quatorze ans, ne sache jamais d'où elle venait.
+Paul l'avait posée sur la table. Il avait dit : *Je crois qu'elle est pour vous.* Puis il avait demandé une seule chose : que sa fille, qui lisait déjà mieux que lui à quatorze ans, ne sache jamais d'où venait la page.
 
 Oriane avait tenu parole. C'était, pensait-elle parfois, la seule promesse qu'elle eût jamais tenue sans calcul.
 
@@ -56,7 +56,7 @@ C'était Ruben. Il avait les yeux rouges.
 
 — L'homme, dit-il. Celui qui pleurait à la porte. Il veut partir derrière elle. Il dit qu'il a une branche qui passe par Vallorce, lui aussi. Il m'a demandé un éclat.
 
-Oriane le dévisagea. Elle pensa : *il l'arrêtera peut-être*. Elle pensa : *ou il la retiendra là-bas*. Elle pensa : *ou il fera en sorte que tout se passe comme c'est écrit*. Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :
+Oriane le dévisagea. Elle pensa : *cet homme l'arrêtera peut-être*. Elle pensa : *ou il la retiendra là-bas*. Elle pensa : *ou il fera en sorte que tout se passe comme c'est écrit*. Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :
 
 — Donne-le-lui.
 

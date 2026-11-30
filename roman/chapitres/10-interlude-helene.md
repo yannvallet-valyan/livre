@@ -4,7 +4,7 @@
 
 Hélène Varenne avait épousé l'homme du jour.
 
-Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église, en robe à fleurs, avec ses cheveux noirs coupés au carré et ses yeux gris qu'on lui avait dit trop sérieux pour une fille de vingt-cinq ans : un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
+Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église. Elle avait vingt-cinq ans, une robe à fleurs, des cheveux noirs coupés au carré et des yeux gris qu'on lui disait trop sérieux pour une fille de son âge. Lui était un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
 
 Un soir de janvier 1986, il l'avait emmenée sur le couronnement du barrage, avec des jumelles empruntées au chantier, pour voir la comète de Halley. Ils avaient cherché longtemps. Ils n'avaient trouvé qu'une petite tache pâle, floue, au-dessus de la crête, qu'elle avait trouvée décevante. Lui ne l'avait plus quittée des yeux. Il avait dit : « Elle repassera en 2061. » Elle avait ri : « Tu comptes la revoir ? » Il avait répondu, très sérieusement : « Pas moi. »
 
@@ -36,7 +36,7 @@ Sophia naquit en novembre, un soir de brouillard, à la maternité de Grenoble. 
 
 Elle se réveilla vers trois heures. Le lit était vide à côté d'elle. Dans la chambre du bébé, une lampe était allumée. Elle se leva, s'approcha de la porte entrouverte.
 
-Anselme était assis dans le fauteuil, le bébé dans les bras. Il la berçait. Il la berçait avec une douceur qu'Hélène ne lui avait jamais vue, une façon de tenir la tête de l'enfant au creux du coude, de bouger le pied au rythme, comme quelqu'un qui l'avait fait cent fois. Et il chantait.
+Anselme était assis dans le fauteuil, le bébé dans les bras. Il berçait sa fille. Il la berçait avec une douceur qu'Hélène ne lui avait jamais vue, une façon de tenir la tête de l'enfant au creux du coude, de bouger le pied au rythme, comme quelqu'un qui l'avait fait cent fois. Et il chantait.
 
 *Dors, la rivière, dors sous le pont,*
 *la lune a mis ses bas de coton…*
@@ -71,7 +71,7 @@ Elle ne cria pas. Elle s'en étonna longtemps après.
 
 — Qui êtes-vous ?
 
-— Personne. Plus personne. Écoutez-moi. Il ne faut pas qu'elle grandisse ici. Le lac prend ceux qui dorment près de lui. Emmenez-la loin. Ne revenez pas. Ne la laissez jamais revenir.
+— Personne. Plus personne. Écoutez-moi. Il ne faut pas que la petite grandisse ici. Le lac prend ceux qui dorment près de lui. Emmenez-la loin. Ne revenez pas. Ne la laissez jamais revenir.
 
 — Et lui ? Et Anselme ?
 

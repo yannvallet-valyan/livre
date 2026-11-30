@@ -56,7 +56,7 @@ Il referma la porte derrière lui.
 
 Sophia apprit plus tard, par Corinne, que la boîte à chaussures était pleine de cailloux classés par couleur. Elle apprit que la seule adulte qui l'écoutait vraiment, au village, avait été Martine Pradel, l'ancienne institutrice, morte la veille, qui lui donnait des cours de soutien le mercredi et qui lui avait dit un jour : *Les gens qui voient des choses, il faut les écrire, Mathis. Comme ça, plus tard, personne ne pourra te dire que tu les as inventées.*
 
-Le caillou resta sur la table de la cuisine, à côté du carnet. Le lendemain matin, Sophia le trouva posé sur la page noire, comme un presse-papier.
+Le caillou resta sur la table de la cuisine, à côté du carnet. Le lendemain matin, Sophia le trouva posé sur la dernière page d'Élise, comme un presse-papier.
 
 ---
 
@@ -82,7 +82,7 @@ Il haussa les épaules.
 
 Il le mit dans la boîte.
 
-Ils restèrent une heure sur la grève, dans le vent. Mathis lui montra le rocher plat où il venait s'asseoir l'été, l'endroit où l'on voyait le mieux le clocher du village noyé, la trace des chevreuils dans la vase. Il lui parla de son père, une fois, très vite, comme on se débarrasse d'une chose lourde : une carte postale de Marseille, avec un bateau dessus, et au dos *je pense à toi mon grand*, et rien depuis. Il ne la relisait pas. Il ne la jetait pas. Elle était dans la boîte, en dessous des cailloux.
+Ils restèrent une heure sur la grève, dans le vent. Mathis lui montra le rocher plat où il venait s'asseoir l'été, l'endroit où l'on voyait le mieux le clocher du village noyé, la trace des chevreuils dans la vase. Il lui parla de son père, une fois, très vite, comme on se débarrasse d'une chose lourde : une carte postale de Marseille, avec un bateau dessus, et au dos *je pense à toi mon grand*, et rien depuis. Il ne la relisait pas. Il ne la jetait pas. La carte était dans la boîte, sous les cailloux.
 
 — Tu crois qu'il pense vraiment à moi ? demanda-t-il.
 

@@ -24,7 +24,7 @@ Elle commença par le bureau de Kerr, parce qu'il était vitré et qu'elle y pas
 
 Inès, la technicienne, vingt-quatre ans, des piercings à l'oreille et une passion pour les pâtisseries ratées qu'elle apportait chaque lundi, en savait plus qu'elle ne disait. Sophia l'apprit autour d'une tarte aux pommes effondrée. *Kerr a perdu un enfant*, murmura Inès, *c'est pour ça qu'il est comme ça. Poli. Comme quelqu'un qui tient une porte fermée avec son dos.*
 
-Elle mena son enquête avec méthode, comme elle faisait tout. Elle dressa d'abord une liste de ce qu'elle savait. La Fondation Léthé avait financé la construction du bâtiment en six semaines, au printemps. Bastien Kerr avait été recruté avant les murs. L'étude officielle portait sur la composition des sédiments du lac et leur comportement pendant l'abaissement. Le budget était absurde pour une étude de sédiments. La salle du fond, *Culture — accès restreint*, consommait à elle seule plus d'électricité que tout le reste du bâtiment : elle l'avait lu sur le compteur. Et on avait livré douze bacs en polycarbonate.
+Sophia mena son enquête avec méthode, comme elle faisait tout. Elle dressa d'abord une liste de ce qu'elle savait. La Fondation Léthé avait financé la construction du bâtiment en six semaines, au printemps. Bastien Kerr avait été recruté avant les murs. L'étude officielle portait sur la composition des sédiments du lac et leur comportement pendant l'abaissement. Le budget était absurde pour une étude de sédiments. La salle du fond, *Culture — accès restreint*, consommait à elle seule plus d'électricité que tout le reste du bâtiment : elle l'avait lu sur le compteur. Et on avait livré douze bacs en polycarbonate.
 
 Elle fit ensuite une liste de ce qu'elle ne savait pas. Elle était beaucoup plus longue.
 
@@ -118,7 +118,7 @@ Et puis il y avait un autre nom, qui revenait presque toutes les nuits depuis le
 
 Son père descendait dans la galerie la nuit. Depuis des mois. À l'heure où les autres dorment.
 
-Elle faillit fermer l'historique. Puis une ligne, plus bas, l'arrêta. Elle n'apparaissait que depuis septembre, et seulement certaines nuits, à des heures où le laboratoire aurait dû être vide.
+Elle faillit fermer l'historique. Puis une ligne, plus bas, l'arrêta. Celle-là n'apparaissait que depuis septembre, et seulement certaines nuits, à des heures où le laboratoire aurait dû être vide.
 
 *KERR B. — badge direction — galerie niveau –3 — 03:40.*
 

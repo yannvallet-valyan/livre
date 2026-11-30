@@ -43,13 +43,13 @@ Ce n'étaient pas des phrases. C'étaient des chiffres.
 
 Sophia sentit son cœur cesser de battre une seconde, puis repartir trop vite.
 
-Elle connaissait ces chiffres. Le premier surtout. *412,60, le 24 septembre, à 7 h 12.* C'était la toute première prédiction d'Élise, celle qui avait tout commencé, celle que Sophia avait mise sous enveloppe scellée, celle qui l'avait fait trembler devant l'écran du laboratoire. Elle était là, dans un cahier de 1986, de la main de son père, quarante ans avant que le lac n'atteigne cette cote.
+Elle connaissait ces chiffres. Le premier surtout. *412,60, le 24 septembre, à 7 h 12.* C'était la toute première prédiction d'Élise, celle qui avait tout commencé, celle que Sophia avait mise sous enveloppe scellée, celle qui l'avait fait trembler devant l'écran du laboratoire. Et la voilà, dans un cahier de 1986, de la main de son père, quarante ans avant que le lac n'atteigne cette cote.
 
 Elle tourna les pages. Il y en avait d'autres, dans d'autres cahiers. Toujours dans les marges, toujours à l'encre noire. Des colonnes de chiffres. Des dates de 2026. Et, de loin en loin, des mots.
 
 *Iris.* *Noé.* *Oriane.* *Ruben.*
 
-Une seule ligne ne parlait pas de 2026. Elle était dans le cahier 7, à la date du 25 avril 1986, d'une écriture plus rapide, presque tremblée, en travers d'une colonne de débits : *23 h 23. Quelque chose a crié, très loin, à l'est. Pas ici. Une autre maison.* Sophia ne s'y arrêta pas. Elle avait les chiffres à comprendre.
+Une seule ligne ne parlait pas de 2026. On la trouvait dans le cahier 7, à la date du 25 avril 1986, d'une écriture plus rapide, presque tremblée, en travers d'une colonne de débits : *23 h 23. Quelque chose a crié, très loin, à l'est. Pas ici. Une autre maison.* Sophia ne s'y arrêta pas. Elle avait les chiffres à comprendre.
 
 Puis, dans le cahier numéro 9, en juin 1988, cinq mois avant sa naissance, une ligne seule, au milieu d'une page de relevés de crue :
 
@@ -81,7 +81,7 @@ La réponse vint la nuit suivante, en noir, très courte, d'une écriture qui h�
 
 Sophia relut la réponse dix fois. Elle la crut. C'est ce qui la terrifia le plus : elle la crut entièrement. Élise ne savait pas. Élise n'avait jamais été là avant. Et pourtant, depuis 1986, quelqu'un avait recopié, dans les marges des registres de son père, les chiffres qu'Élise lui donnerait en 2026, et avait choisi le prénom de Sophia avant qu'elle naisse.
 
-Elle rangea les quarante-sept cahiers dans leur carton et le poussa sous le lit, à l'endroit exact du mur mitoyen, là où, chaque nuit, elle ne le savait pas, quelqu'un frappait cinquante-neuf fois.
+Elle rangea les quarante-sept cahiers dans leur carton et le poussa sous le lit, à l'endroit exact du mur mitoyen, là où, chaque nuit, sans qu'elle le sache, quelqu'un frappait cinquante-neuf fois.
 
 Elle ne put pas dormir. Ce qui, pour une fois, voulait dire qu'Élise non plus.
 

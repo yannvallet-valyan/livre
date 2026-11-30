@@ -30,7 +30,7 @@ Il ne demanda pas comment elle le savait. Il la tint contre lui, sur la petite t
 
 La nuit suivante, il pleuvait de nouveau.
 
-Élise ne monta pas sur le barrage. Elle l'attendit au bas du sentier, à l'abri du vieux lavoir, là où l'eau de la source tombait dans un bassin de pierre moussue. Elle savait qu'il viendrait.
+Élise ne monta pas sur le barrage. Elle attendit Sacha au bas du sentier, à l'abri du vieux lavoir, là où l'eau de la source tombait dans un bassin de pierre moussue. Elle savait qu'il viendrait.
 
 Il vint. Il s'arrêta à l'entrée du lavoir, ruisselant, et la regarda. Il comprit. Elle vit qu'il comprenait.
 

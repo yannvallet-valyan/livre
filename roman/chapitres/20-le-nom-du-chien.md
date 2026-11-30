@@ -92,7 +92,7 @@ Le soleil se couchait derrière la crête, et la vase découverte, que le lac av
 
 Elle rit. Puis elle ne rit plus, parce qu'il s'était approché.
 
-Il l'embrassa. Ou bien c'est elle. Elle n'aurait pas su le dire. Elle se souvint seulement du goût de froid sur ses lèvres, du bruit du barrage tout près, et de cette pensée absurde qui lui traversa l'esprit pendant qu'elle fermait les yeux : *Ce sont nos lèvres. Les nôtres. Celles-là, on ne les prête à personne.*
+Il l'embrassa. Ou bien ce fut elle. Elle n'aurait pas su le dire. Elle se souvint seulement du goût de froid sur ses lèvres, du bruit du barrage tout près, et de cette pensée absurde qui lui traversa l'esprit pendant qu'elle fermait les yeux : *Ce sont nos lèvres. Les nôtres. Celles-là, on ne les prête à personne.*
 
 ---
 
@@ -130,7 +130,7 @@ Sophia arriva en même temps qu'Étienne. Elle vit la chemise de nuit à fleurs,
 
 Étienne s'agenouilla près du corps. Il lui prit la main pour constater ce qu'il y avait à constater, et il resta immobile un long moment. Puis il retourna la main, doucement, paume vers le ciel, pour que Sophia voie.
 
-Elle avait creusé. Les ongles étaient cassés jusqu'à la chair. Et dessous, dans les sillons de la peau, dans le pli des phalanges, il y avait une poudre rouge, très fine, couleur de clou mouillé.
+Martine avait creusé. Les ongles étaient cassés jusqu'à la chair. Et dessous, dans les sillons de la peau, dans le pli des phalanges, il y avait une poudre rouge, très fine, couleur de clou mouillé.
 
 Sur le certificat, Étienne écrivit : *noyade accidentelle au cours d'un épisode de somnambulisme*. La Fondation Léthé prit les obsèques à sa charge. Kerr envoya une couronne. Le protocole de sommeil fut suspendu deux jours, puis reprit avec une nouvelle volontaire.
 

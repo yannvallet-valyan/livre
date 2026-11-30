@@ -56,7 +56,7 @@ Il ne dit pas tout de suite autre chose. Elle le regarda chercher, dans son visa
 
 — De quoi ?
 
-— De tout. De toi, de ça. Elle est morte il y a sept ans, et je me réveille un matin avec une femme dans ma maison et une enfant dans son ventre. Il y a des gens qui attendent des années une chose pareille. Moi, je l'ai eue sans l'avoir demandée.
+— De tout. De toi, de ça. Claire est morte il y a sept ans, et je me réveille un matin avec une femme dans ma maison et une enfant dans son ventre. Il y a des gens qui attendent des années une chose pareille. Moi, je l'ai eue sans l'avoir demandée.
 
 Il se frotta le front, là où la cicatrice remontait. Il ajouta, très vite, comme on se jette dans l'eau :
 
@@ -122,9 +122,9 @@ Elle eut peur, enfin. Pas pour elle. Pour l'enfant. Elle pensa à ce qu'elle lui
 
 Et elle pensa, tout à coup, quelque chose qu'elle n'avait pas encore pensé.
 
-Anne n'était pas sa fille. Anne était son ancêtre. De cette enfant descendrait la fille de sa fille de sa fille, puis une autre, puis elle-même, un siècle plus tard, dans un refuge souterrain, une petite fille de sept ans qui disait : *C'est qui ?* Elle ne mettait pas au monde une seconde enfant. Elle mettait au monde, par un détour absurde, sa propre origine.
+Anne n'était pas sa fille. Anne était son ancêtre. De cette enfant descendraient Jeanne, puis Paul, puis elle-même, un siècle plus tard, dans un refuge souterrain, puis une petite fille de sept ans qui disait : *C'est qui ?* Elle ne mettait pas au monde une seconde enfant. Elle mettait au monde, par un détour absurde, sa propre origine.
 
-Elle porterait donc, quelques mois, sans le savoir, dans le corps d'une autre, la mère de sa mère de sa mère. Et elle serait là pour la regarder naître, avant de disparaître.
+Elle porterait donc, dans le corps d'une autre, la grand-mère de son père. Quelques jours à peine, avant de disparaître.
 
 Elle ne put pas rire. Elle ne put pas pleurer. Elle resta immobile dans le noir, à écouter respirer Sophia, qui dormait et qui ne savait pas qu'elle était, cette nuit-là, la plus belle chose que quelqu'un d'autre eût jamais portée.
 
@@ -132,7 +132,7 @@ Elle ne l'écrivit pas dans le carnet. C'était la seule chose qu'elle garda pou
 
 ---
 
-Elle mit longtemps à s'endormir, cette nuit-là, et la suivante. Elle restait allongée sur le dos, dans son lit, contre le mur mitoyen, à regarder le plafond. Elle pensait.
+Sophia mit longtemps à s'endormir, cette nuit-là, et la suivante. Elle restait allongée sur le dos, dans son lit, contre le mur mitoyen, à regarder le plafond. Elle pensait.
 
 Elle pensa aux deux voyageurs. À ce qu'Élise avait écrit d'eux, sans tout dire, par fragments, de nuit en nuit. Un homme qui lui laissait des lentilles depuis deux ans sans signer. Une femme qui avait oublié son visage et qui l'avait aimé de nouveau sans le reconnaître. Des règles d'archivistes. Un mètre entre leurs mains, gardé pendant six semaines sur un parapet gelé. Une petite fille, au bout de tout ça, à l'autre bout du temps, qu'ils avaient faite ensemble et qu'ils avaient perdue tous les deux : Iris.
 

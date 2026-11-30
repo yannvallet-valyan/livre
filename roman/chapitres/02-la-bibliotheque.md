@@ -22,11 +22,11 @@ La Rouille ne faisait pas mal. C'était ce qu'il y avait de plus cruel. Elle pre
 
 On en connaissait la cause depuis vingt ans. Quand on ouvrait le crâne des morts, on y trouvait, logés dans les replis du cerveau comme du sel dans un tissu mouillé, des milliers de minuscules cristaux couleur rouille, d'où le nom. Le cristal poussait. Il se nourrissait de ce qu'il effaçait. Personne ne savait l'arrêter. Personne ne savait d'où il venait, sauf peut-être le dossier gris qui attendait Élise à l'étage, dans la salle du Conseil.
 
-Pour rejoindre le dortoir, il fallait traverser le grand hall, celui que les anciens appelaient encore « l'accueil ». Le mur du fond, entre deux colonnes, était couvert d'écriture à la craie, du sol jusqu'à hauteur d'homme : des noms, serrés, de toutes les mains, de toutes les tailles. C'était le mur des noms. Quand quelqu'un rouillait jusqu'au cœur, un proche venait y écrire son nom, pour qu'il en reste au moins ça. On ne les effaçait jamais. Les plus anciens, en bas, avaient presque disparu sous les frottements des épaules.
+Pour monter au Conseil, il fallait traverser le grand hall, celui que les anciens appelaient encore « l'accueil ». Le mur du fond, entre deux colonnes, était couvert d'écriture à la craie, du sol jusqu'à hauteur d'homme : des noms, serrés, de toutes les mains, de toutes les tailles. C'était le mur des noms. Quand quelqu'un rouillait jusqu'au cœur, un proche venait y écrire son nom, pour qu'il en reste au moins ça. On ne les effaçait jamais. Les plus anciens, en bas, avaient presque disparu sous les frottements des épaules.
 
 Élise s'arrêta, comme chaque jour, devant deux noms côte à côte, à hauteur de sa poitrine, qu'elle avait écrits elle-même à six ans d'intervalle. *Paul Varenne. Marthe Varenne.* Elle n'y toucha pas. Elle ne priait pas : personne ne priait plus, ici. Elle se contentait de les lire, une fois, lentement.
 
-Elle n'y alla pas tout de suite. Elle passa d'abord par le dortoir des enfants.
+Elle ne monta pas tout de suite. Elle passa d'abord par le dortoir des enfants.
 
 Iris était assise par terre, entre deux lits, une craie à la main. Elle avait sept ans. Elle dessinait sur l'ardoise que les éducatrices lui laissaient, celle qu'on essuyait chaque soir. Elle avait de la craie jusqu'aux poignets, comme toujours, et un peu sur le nez.
 
@@ -42,7 +42,7 @@ Sur l'ardoise, il y avait une maison, un toit en triangle, une porte. Un soleil 
 
 — C'est joli, dit Élise. C'est qui, devant la maison ?
 
-Iris examina son dessin. Elle fronça les sourcils, de ce froncement qui était celui d'Élise enfant, Élise le savait par une photo. Elle posa le doigt sur la silhouette.
+Iris examina son dessin. Elle fronça les sourcils, de ce froncement qui était celui d'Élise enfant, Élise le savait par une photo. Iris posa le doigt sur la silhouette.
 
 — Je sais pas, dit-elle. C'est qui ?
 
@@ -76,7 +76,7 @@ Le Conseil des Lucides se réunissait dans l'ancienne salle des Cartes. Ils éta
 
 Le dossier gris était sur la table. Élise le connaissait. Tout le monde le connaissait, mais elle était la seule à l'avoir lu en entier, puisqu'elle était la seule capable de le lire en entier sans perdre le début en arrivant à la fin.
 
-Quatre feuilles. Un rapport d'ingénierie arraché à une archive électrique, imprimé avant que les machines ne meurent. *Incident, laboratoire de Vallorce, galerie technique, 14 novembre 2026. Rupture d'un échantillon minéral non identifié. Dispersion de particules dans le réservoir.* Une liste du personnel, avec, en bas, une ligne qu'Élise avait soulignée au crayon : *S. Varenne, hydrologue*. Une note médicale de janvier 2027 sur les premiers cas « d'amnésie progressive » dans la vallée.
+Quatre feuilles. Un rapport d'ingénierie tiré d'une archive électronique, imprimé avant que les machines ne meurent. *Incident, laboratoire de Vallorce, galerie technique, 14 novembre 2026. Rupture d'un échantillon minéral non identifié. Dispersion de particules dans le réservoir.* Une liste du personnel, avec, en bas, une ligne qu'Élise avait soulignée au crayon : *S. Varenne, hydrologue*. Une note médicale de janvier 2027 sur les premiers cas « d'amnésie progressive » dans la vallée.
 
 Et la quatrième, qu'Élise relisait toujours en dernier, parce qu'elle ne ressemblait à rien. Une page arrachée à un carnet, jaunie, le bord déchiré en biais. Quelques lignes à l'encre noire, d'une écriture lente, appliquée, comme celle d'une enfant qui recopie un modèle. L'humidité en avait mangé une partie. Ce qu'on pouvait encore lire disait :
 

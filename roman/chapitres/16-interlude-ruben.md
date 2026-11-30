@@ -10,7 +10,7 @@ Les éducatrices faisaient ce qu'elles pouvaient. Elles avaient trente enfants p
 
 Ruben resta sur le seuil, sa boîte à outils à la main. Il ne savait pas parler aux enfants. Il savait parler aux machines, aux lampes, au générateur, à la vieille machine du voyage qui ronronnait au troisième sous-sol quand on lui demandait l'impossible, et à une radio d'avant la guerre qui ne captait rien de toute l'année, sauf la nuit du solstice d'hiver, où une voix très lointaine, venue d'en haut, lisait des chiffres, puis disait des noms, puis se taisait. Les enfants l'appelaient l'étoile qui parle. Ruben recopiait les chiffres dans un cahier. Il ne savait pas ce qu'ils mesuraient. Les enfants, c'était autre chose : ils posaient des questions.
 
-Il entra quand même. Il s'assit par terre, à un mètre d'elle, exactement là où s'asseyait sa mère, par un instinct qu'il ne s'expliqua pas. Il posa les mains à plat sur ses cuisses.
+Il entra quand même. Il s'assit par terre, à un mètre d'elle, exactement là où s'asseyait Élise, par un instinct qu'il ne s'expliqua pas. Il posa les mains à plat sur ses cuisses.
 
 Iris leva les yeux. Elle le regarda avec cette politesse terrible qu'avaient les enfants rouillés, cette façon de vous accueillir comme un étranger gentil.
 
@@ -44,13 +44,13 @@ Il revint le lendemain. Puis le surlendemain. Il ne décida jamais de le faire :
 
 Il en eut le souffle coupé. Il ne dit rien à personne.
 
-Le soir, quand on éteignait les lampes, elle ne s'endormait pas. Elle restait les yeux ouverts dans le noir, sans bruit, et il l'entendait respirer depuis le couloir. Une éducatrice lui dit que la mère, avant de partir, comptait pour elle. Jusqu'à soixante, en tapant doucement sur le bois du lit. Que la petite s'endormait toujours avant la fin.
+Le soir, quand on éteignait les lampes, elle ne s'endormait pas. Elle restait les yeux ouverts dans le noir, sans bruit, et il l'entendait respirer depuis le couloir. Une éducatrice lui dit qu'Élise, avant de partir, comptait pour elle. Jusqu'à soixante, en tapant doucement sur le bois du lit. Que la petite s'endormait toujours avant la fin.
 
 Alors Ruben revint le soir aussi. Il s'assit au bord du lit, dans le noir, et il tapa doucement sur le bois, avec l'index, une fois par seconde.
 
 Un. Deux. Trois.
 
-Il compta comme on le lui avait appris à lui, dans un vieux manuel, pour aider les Passeurs à s'endormir. Il compta comme il l'avait appris à Élise, dans la réserve, trois semaines plus tôt. Il entendait la respiration d'Iris ralentir, s'approfondir, s'alourdir.
+Il compta selon la méthode du vieux manuel, celle qui aidait les Passeurs à s'endormir, celle qu'il avait lui-même enseignée à Élise, dans la réserve, trois semaines plus tôt. Il entendait la respiration d'Iris ralentir, s'approfondir, s'alourdir.
 
 Cinquante-sept. Cinquante-huit. Cinquante-neuf.
 

@@ -102,7 +102,7 @@ Le lendemain, il y avait une seule ligne en dessous, à l'encre bleue :
 
 ---
 
-C'est pour cela qu'elle lut avec une attention particulière la page du 4 octobre.
+C'est à cause d'Anne qu'Élise lut avec une attention particulière la page du 4 octobre.
 
 *Jauge : 410,88. Couvert, 9 °C.*
 
@@ -124,7 +124,7 @@ D'un côté, le vide : cent mètres de mur courbe, la rivière tout en bas qui b
 
 Au-dessus, le ciel. Élise s'arrêta au milieu du barrage et leva la tête.
 
-Elle ne s'y habituait pas. Elle ne s'y habituerait jamais. Le ciel de Vallorce, où la lune à son dernier quartier n'avait pas encore passé la crête, était si chargé d'étoiles qu'il en paraissait sale, comme une vitre poussiéreuse traversée par un soleil. Elle chercha Orion sur le papier découpé de Sophia, qu'elle avait glissé dans sa poche. Elle le trouva, ce chasseur aux trois étoiles alignées sur la ceinture, et elle eut envie de pleurer pour la centième fois depuis qu'elle était arrivée.
+Elle ne s'y habituait pas. Elle ne s'y habituerait jamais. Le ciel de Vallorce, où la lune à son dernier quartier n'avait pas encore passé la crête, était si chargé d'étoiles qu'il en paraissait sale, comme une farine renversée sur une nappe noire. Elle chercha Orion sur le papier découpé de Sophia, qu'elle avait glissé dans sa poche. Elle le trouva, ce chasseur aux trois étoiles alignées sur la ceinture, et elle eut envie de pleurer pour la centième fois depuis qu'elle était arrivée.
 
 Elle ne remarqua l'homme qu'en baissant les yeux.
 
@@ -160,4 +160,4 @@ Elle resta une heure. Ils ne dirent presque rien. Ils regardèrent Orion se leve
 
 Il passa près d'elle pour regagner le sentier. À cet instant, la lampe de la cabine, en contrebas, l'éclaira un instant de profil : les tempes grises, et au-dessus du sourcil gauche, très fine, une cicatrice blanche.
 
-Élise la regarda s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia.
+Élise regarda l'homme s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia.

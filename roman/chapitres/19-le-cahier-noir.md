@@ -56,9 +56,9 @@ Et, au milieu d'une page, seule, une phrase qui n'était pas une mesure.
 
 La voix venait de derrière elle. Elle se retourna si vite qu'elle heurta la paillasse, et le bac numéro sept tangua, l'eau grise clapota contre la paroi de polycarbonate.
 
-Il était debout à l'entrée du rideau. Grand, mince, en blouse blanche. La lumière violette venait d'en bas, de sous les paillasses, et elle éclairait la blouse, les mains, le menton, mais pas le visage. Le visage restait dans l'ombre, comme si la lumière avait décidé de s'arrêter là. Il tenait dans la main gauche un petit appareil dont l'écran luisait vert, et dans la main droite, rien.
+Un homme se tenait à l'entrée du rideau. Grand, mince, en blouse blanche. La lumière violette venait d'en bas, de sous les paillasses, et elle éclairait la blouse, les mains, le menton, mais pas le visage. Le visage restait dans l'ombre, comme si la lumière avait décidé de s'arrêter là. Il tenait dans la main gauche un petit appareil dont l'écran luisait vert, et dans la main droite, rien.
 
-Elle reconnut la silhouette. Kerr. Le directeur. Elle l'avait vu de loin, une fois, à la fenêtre de son bureau, sur une photo que Sophia avait prise.
+Elle reconnut la silhouette. Kerr. Le directeur. Elle l'avait vu une fois, sur une photo que Sophia avait prise de loin, à la fenêtre de son bureau.
 
 Ce n'était pas Kerr.
 
@@ -76,7 +76,7 @@ Il regarda le bac numéro sept, les aiguilles rouges qui s'étaient redressées 
 
 — Le temps qu'il reste, dit-il.
 
-Élise sentit le froid lui monter le long du dos. Elle ne savait pas pourquoi cette phrase lui faisait si peur. Elle n'avait jamais entendu parler de Rose Roch. Elle ne savait pas qu'une jeune femme l'avait entendue soixante-huit ans plus tôt, au pied du même mur, de la même voix.
+Élise sentit le froid lui monter le long du dos. Elle ne savait pas pourquoi cette phrase lui faisait si peur. Elle n'avait jamais entendu parler de Rose Roch. Elle ne savait pas qu'une jeune femme avait entendu ces mots-là soixante-huit ans plus tôt, au pied du même mur, de la même voix.
 
 — C'est vous, dit-elle. La lampe sur la marche.
 
@@ -98,7 +98,7 @@ Il fit un geste vers la porte.
 
 Mais il s'était déjà détourné. Il s'était allongé sur le lit défait, le lit de Kerr, à un mètre du bac numéro sept. Il avait tiré la couverture pliée sur ses jambes. Il avait fermé les yeux, ou du moins elle le supposa, puisqu'elle ne voyait toujours pas son visage.
 
-En moins d'une minute, sa respiration changea. Elle devint lente, lourde, régulière. Il dormait.
+En moins d'une minute, son souffle changea, devint lent, lourd, régulier. Il dormait.
 
 Élise demeura immobile au milieu de la salle violette, à regarder un homme dormir à côté d'un bac de cristal. Puis elle comprit, avec une netteté qui la glaça : celui qui dormait maintenant, c'était Kerr. L'autre était parti. Ou plutôt, il était descendu, tout au fond, là où elle-même descendait chaque matin, quand Sophia ouvrait les yeux.
 

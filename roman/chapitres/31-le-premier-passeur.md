@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-Il la ramena à la cabine comme on ramène un blessé, en la tenant par le coude, à petits pas. Elle ne se souvint pas d'avoir remonté les cent douze marches.
+Anselme la ramena à la cabine comme on ramène un blessé, en la tenant par le coude, à petits pas. Elle ne se souvint pas d'avoir remonté les cent douze marches.
 
 Il la fit asseoir sur l'unique chaise, face à la fenêtre et au lac. Il alluma le réchaud et mit l'eau à chauffer. Cette fois, il attendit qu'elle bouille. Il en versa dans deux tasses, avec deux sachets de tilleul, et en posa une devant elle. Elle regarda la vapeur monter. Elle pensa qu'en quarante-six ans de nuits, c'était peut-être la première fois que l'eau servait à quelque chose.
 
@@ -26,19 +26,19 @@ Il ne répondit pas tout de suite. Il regarda les murs.
 
 Avant de commencer, il posa la main sur le mur de la cabine, à un endroit où il n'y avait pas de dessin, juste le crépi jaune écaillé.
 
-— Lui, Anselme, est né en bas, dit-il. Dans la troisième maison à gauche, au fond du lac. Sa mère, Rose, a mis la table pour une cuisine noyée pendant vingt-deux ans. Le soir de la vidange, elle a pleuré sur le parapet. Le lendemain, il a touché la veine. Et le soir, nous sommes tombées dedans.
+— Lui, Anselme, est né en bas, dit-il. Dans la troisième maison à gauche, au fond du lac. Sa mère, Rose, a mis la table pour cinq pendant vingt-deux ans, comme dans la cuisine qu'elle avait laissée sous l'eau. Le soir de la vidange, elle a pleuré sur le parapet. Le lendemain, il a touché la veine. Et le soir, nous sommes tombées dedans.
 
 Il eut un petit rire triste.
 
 — Une maison qu'on noie ne meurt pas. Elle attend. Il le pensait déjà, ce jour-là. Il ne savait pas qu'il parlait de lui.
 
-Il le raconta en désordre, avec des trous, des répétitions, des phrases qui commençaient à la première personne et finissaient à la troisième. Elle ne l'interrompit pas. Elle était archiviste. Elle savait remettre en ordre les textes abîmés.
+Il raconta tout en désordre, avec des trous, des répétitions, des phrases qui commençaient à la première personne et finissaient à la troisième. Elle ne l'interrompit pas. Elle était archiviste. Elle savait remettre en ordre les textes abîmés.
 
 Quand le cristal se brisait, le fil qui reliait la voyageuse à son temps se rompait d'un coup. Elle ne pouvait plus remonter vers 2137. Elle tombait alors vers le seul autre point d'ancrage que le cristal connaissait : la dernière fois que le gisement avait été ouvert, en octobre 1980, quand on avait vidé le lac. Elle tombait dans le seul ancêtre qui se trouvait là, à quelques mètres du gisement, une pelle à la main, à l'heure où il dormait. Le père de Sophia.
 
 Elle n'avait plus de fil pour rentrer. Elle restait.
 
-Elle vivait ses nuits. Elle apprenait ce corps-là comme elle avait appris celui de Sophia : des jambes plus longues encore, une voix grave dont il fallait se méfier, des mains qui savaient manier des vannes. Le jour, Anselme vivait sa vie sans rien savoir : il épousait Hélène, il devenait gardien du barrage, il avait une fille. La nuit, elle se levait, elle marchait dans la maison, elle comptait. Elle prenait le bébé dans ses bras quand il pleurait et elle chantait la seule chanson qu'elle connaissait par cœur, celle de sa mère, celle d'Iris.
+La voyageuse vivait les nuits d'Anselme. Elle apprenait ce corps-là comme elle avait appris celui de Sophia : des jambes plus longues encore, une voix grave dont il fallait se méfier, des mains qui savaient manier des vannes. Le jour, Anselme vivait sa vie sans rien savoir : il épousait Hélène, il devenait gardien du barrage, il avait une fille. La nuit, elle se levait, elle marchait dans la maison, elle comptait. Elle prenait le bébé dans ses bras quand il pleurait et elle chantait la seule chanson qu'elle connaissait par cœur, celle de sa mère, celle d'Iris.
 
 — *Dors, la rivière*, murmura Élise.
 
@@ -68,7 +68,7 @@ Elle pensa : *c'est moi qui le lui ai appris.*
 
 Il hésita, puis baissa la voix :
 
-— Il y a un tour dont nous nous souvenons à peine. Comme d'un rêve qu'on aurait fait quelqu'un d'autre. Un tour où vous n'avez pas tenu, l'homme aux étoiles et toi. Une nuit d'octobre trop froide. Une cuisine. Les règles, toutes, l'une après l'autre. Au matin, elle s'est réveillée dans un lit qu'elle n'avait pas choisi. Elle a eu peur. Elle a quitté le docteur, la vallée, tout. Il n'y a pas eu d'Anne. Ce n'est pas d'avoir été aimée à sa place qui l'a fait fuir. C'est de ne pas avoir été consultée. Elle est partie avec quelque chose. Nous ne savons pas quoi.
+— Il y a un tour dont nous nous souvenons à peine. Comme d'un rêve qu'on aurait fait quelqu'un d'autre. Un tour où vous n'avez pas tenu, l'homme aux étoiles et toi. Une nuit d'octobre trop froide. Une cuisine. Les règles, toutes, l'une après l'autre. Au matin, Sophia s'est réveillée dans un lit qu'elle n'avait pas choisi. Elle a eu peur. Elle a quitté le docteur, la vallée, tout. Il n'y a pas eu d'Anne. Ce n'est pas d'avoir été aimée à sa place qui l'a fait fuir. C'est de ne pas avoir été consultée. Elle est partie avec quelque chose. Nous ne savons pas quoi.
 
 Élise sentit le sol se dérober.
 
@@ -94,7 +94,7 @@ Il se tut un moment, puis ajouta, plus bas, comme on parle d'une locataire qui d
 
 Élise frissonna. Elle pensa que quarante-six ans de nuits dans un vieil homme pouvaient déformer n'importe quel souvenir, et elle ne posa pas de question.
 
-Élise se leva. Ses jambes tremblaient. Elle s'approcha du mur, toucha du bout des doigts un dessin récent, puis un plus ancien, jauni, presque effacé.
+Elle se leva. Ses jambes tremblaient. Elle s'approcha du mur, toucha du bout des doigts un dessin récent, puis un plus ancien, jauni, presque effacé.
 
 — C'est Iris, dit-elle.
 
@@ -174,7 +174,6 @@ Elle se figea.
 Anselme lâcha sa manche. Il se tourna vers la fenêtre, vers le jour qui se levait, et elle sut qu'il était en train de redevenir lui-même, qu'il ne restait plus que quelques secondes avant que les femmes en lui ne retournent dormir.
 
 — Demande-lui, dit-il, qui dort dans le lit vide.
-
 
 ---
 

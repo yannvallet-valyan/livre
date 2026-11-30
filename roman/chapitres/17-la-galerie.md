@@ -42,7 +42,7 @@ Et dans la vase, il y avait les veines.
 
 Élise s'arrêta à l'entrée. Sacha s'arrêta à côté d'elle. La lampe frontale éclairait la paroi, et la paroi lui renvoyait un reflet rouge.
 
-C'était un réseau. Des filaments couleur rouille couraient dans la vase grise, s'entrecroisaient, se divisaient, se rejoignaient, comme les nervures d'une feuille, comme les vaisseaux d'un poumon, comme un plan de métro. À certains endroits, ils se renflaient en nœuds plus gros que le poing, hérissés d'aiguilles. Au centre de la paroi, à hauteur de visage, il y avait un nœud plus grand que les autres, de la taille d'une tête d'enfant. Il ne brillait pas, mais il donnait l'impression de briller : c'était plutôt comme s'il retenait la lumière.
+C'était un réseau. Des filaments couleur rouille couraient dans la vase grise, s'entrecroisaient, se divisaient, se rejoignaient, comme les nervures d'une feuille, comme les vaisseaux d'un poumon, comme un plan de métro. À certains endroits, ils se renflaient en nœuds plus gros que le poing, hérissés d'aiguilles. Au centre de la paroi, à hauteur de visage, il y avait un nœud plus grand que les autres, de la taille d'une tête d'enfant. Il ne brillait pas. On aurait plutôt dit qu'il retenait la lumière.
 
 — Le gisement, murmura Sacha.
 
@@ -50,7 +50,7 @@ C'était un réseau. Des filaments couleur rouille couraient dans la vase grise,
 
 ---
 
-C'était comme une pente. Comme un courant d'air qui tire une porte. Elle sentit d'abord une douceur, une immense fatigue bienveillante qui lui disait de s'asseoir et de fermer les yeux, qu'elle avait assez marché, assez compté, assez porté. Elle fit un autre pas. Le ronronnement du barrage s'était fondu dans un autre bruit, plus profond, qui venait de la paroi : une sorte de chant sans mélodie, fait de milliers de voix trop basses pour être entendues une par une.
+Ce fut d'abord comme une pente, comme un courant d'air qui tire une porte. Elle sentit d'abord une douceur, une immense fatigue bienveillante qui lui disait de s'asseoir et de fermer les yeux, qu'elle avait assez marché, assez compté, assez porté. Elle fit un autre pas. Le ronronnement du barrage s'était fondu dans un autre bruit, plus profond, qui venait de la paroi : une sorte de chant sans mélodie, fait de milliers de voix trop basses pour être entendues une par une.
 
 Puis elle sentit qu'on la vidait.
 
@@ -68,7 +68,7 @@ Elle voulait reculer et ne pouvait pas. Ses jambes, celles de Sophia, ne lui ob�
 
 Une main lui saisit le poignet.
 
-Sacha la tira en arrière, d'un coup, si fort qu'elle heurta le mur de béton et que la lampe frontale lui glissa sur l'œil. Il la tint par les deux épaules. Elle ne voyait plus rien. Elle sentait seulement ses mains à lui, sur elle, à travers le manteau de Sophia, et elle ne pensa pas un instant à leur promesse.
+Sacha la tira en arrière d'un coup, si fort qu'elle heurta le mur de béton et que la lampe frontale lui glissa sur l'œil. Il la tint par les deux épaules. Elle ne voyait plus rien. Elle sentait seulement ses mains à lui, sur elle, à travers le manteau de Sophia, et elle ne pensa pas un instant à leur promesse.
 
 — Pense à elle, disait-il. Élise. Pense à Iris. Pense à ses mains. Ses mains pleines de craie. Elle en avait toujours jusqu'aux poignets, tu te rappelles ? Pense à la craie.
 

@@ -43,7 +43,7 @@ Et en bas de la page, plus petit, comme une note qu'on se laisse à soi-même :
 
 Kerr relut la page dix fois. Il ne comprenait pas un mot de ce qui était écrit, sauf la dernière ligne, et c'est la dernière ligne qui lui fit peur.
 
-Il chercha. Il compara l'écriture avec celle des volontaires, celle d'Inès, celle des techniciens. Rien. Il compara avec la sienne : elle ne lui ressemblait en rien. Il pensa au gardien, qui avait un badge et descendait la nuit. Il pensa à Sophia Varenne, qui posait trop de questions. Il pensa au colis anonyme d'il y a trois ans, *ce qui efface*, et à la main tremblante qui l'avait écrit, qui n'était pas celle-là non plus.
+Il chercha. Il compara l'écriture avec celle des volontaires, celle d'Inès, celle des techniciens. Rien. Il compara avec la sienne : elle ne lui ressemblait en rien. Il pensa au gardien, qui avait un badge et descendait la nuit. Il pensa à Sophia Varenne, qui posait trop de questions. Il pensa au colis anonyme reçu trois ans plus tôt, *ce qui efface*, et à la main tremblante qui l'avait écrit, qui n'était pas celle-là non plus.
 
 Il tourna les pages. Il y en avait d'autres. Une par nuit, depuis la mi-septembre, toujours les nuits où il avait dormi au laboratoire. Toujours la même écriture. *Tour 47.* Des chiffres, des initiales, des mots qu'il ne comprenait pas : *spirale*, *chute*, *ligne B*.
 

@@ -52,7 +52,7 @@ Elle s'arrêta. Elle avait voulu écrire autre chose : *et ne va pas dans la gal
 
 Ce fut d'abord une raideur dans le poignet, puis une crampe qui remonta jusqu'au coude, vive, brutale, comme si on lui avait tordu le bras. Le stylo dérapa et traça une longue rayure noire en travers de la page. Élise lâcha tout. Elle se massa le bras en serrant les dents. Elle avait les larmes aux yeux.
 
-*Elle ne veut pas*, pensa-t-elle. *Le corps ne veut pas.*
+*Elle ne veut pas*, pensa Élise. *Le corps ne veut pas.*
 
 Ou bien ce n'était pas le corps. Ou bien c'était autre chose, plus profond que Sophia et qu'elle, qui savait ce que signifiait cette date et refusait qu'on l'écrive.
 
@@ -62,7 +62,7 @@ Elle attendit que la douleur passe. Elle ne réessaya pas. Elle signa d'une seul
 
 Avant d'écrire la vraie page, elle s'était entraînée.
 
-Pendant trois nuits, elle avait pris dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse, et elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais elle voulait écrire *à sa façon* : vite, en penchant vers l'avant, en avalant la fin des mots. Élise voulait écrire lentement. Chaque fois, il y avait une sorte de lutte silencieuse entre les deux, au bout des doigts, et l'écriture qui en sortait n'était ni celle de Sophia ni la sienne. Une troisième. Lente, appliquée, comme celle d'une enfant qui recopie un modèle.
+Pendant trois nuits, elle avait pris dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse, et elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais cette main voulait écrire *à sa façon* : vite, en penchant vers l'avant, en avalant la fin des mots. Élise voulait écrire lentement. Chaque fois, il y avait une sorte de lutte silencieuse entre les deux, au bout des doigts, et l'écriture qui en sortait n'était ni celle de Sophia ni la sienne. Une troisième. Lente, appliquée, comme celle d'une enfant qui recopie un modèle.
 
 Elle brûlait ensuite les papiers un à un, dans l'évier, avec les allumettes de la cuisinière, et ouvrait la fenêtre pour chasser l'odeur.
 
