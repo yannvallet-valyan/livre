@@ -138,9 +138,9 @@ Puis il n'y eut plus de galerie. Plus de Sophia. Rien qu'une chute, longue, inte
 
 Elle ouvrit les yeux dans un autre corps.
 
-Elle se tenait debout au milieu d'un lac sans eau. Une immense étendue de boue grise, craquelée, sous un ciel de fin d'après-midi, cernée de montagnes. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Elle portait des bottes de pêcheur qui lui montaient jusqu'à la taille et une pelle sur l'épaule. Ses mains étaient grandes, carrées, rouges de froid. Des mains d'homme. Ces bottes, cette boue, elle les avait déjà vues : sur la photo du jeune homme, dans la boîte à chaussures de Sophia.
+Une paillasse, dans le noir. L'odeur de la tôle, de la laine mouillée, de quinze hommes endormis. Ses mains étaient grandes, carrées, gercées. Des mains d'homme. Elle sortit pieds nus et se tint debout au milieu d'un lac sans eau : une immense étendue de boue grise, craquelée, sous les étoiles. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Près de la porte du baraquement, des bottes de pêcheur pleines de vase et une pelle. Ces bottes, cette boue, elle les avait déjà vues : sur la photo du jeune homme, dans la boîte à chaussures de Sophia.
 
-Quelque part, un transistor posé sur une caisse diffusait une chanson inconnue, et une voix d'animateur annonça : *… ce lundi 13 octobre 1980…*
+Quelque part, sous une couverture, un transistor que quelqu'un avait oublié d'éteindre grésillait, et une voix de nuit annonça : *… il est minuit passé, nous sommes le mardi 14 octobre 1980…*
 
 ---
 

@@ -59,7 +59,7 @@ Elle murmura *merci* à personne, et personne ne lui répondit.
 
 ---
 
-Bastien Kerr arriva à huit heures cinquante. Il aurait dû être là à sept heures, mais son badge avait disparu pendant la nuit. Il avait mis une heure et demie à le retrouver, dans le congélateur de la salle de pause, posé sur un bac à glaçons. À côté, il y en avait un second à son nom, celui qu'il avait perdu au début du mois. Il arriva avec une équipe de quatre personnes et deux caisses de matériel de découpe. Il trouva l'escalier occupé par des tuyaux et la galerie pleine de béton jusqu'au plafond de la brèche. Ménard lui tendit l'arrêté d'urgence signé par la préfecture à cinq heures du matin. Kerr le lut deux fois, puis le rendit.
+Bastien Kerr arriva à huit heures cinquante. Il aurait dû être là à sept heures, mais son badge avait disparu pendant la nuit. Il avait mis une heure et demie à le retrouver, dans le congélateur de la salle de pause, posé sur un bac à glaçons. À côté, il y en avait un second à son nom, celui qu'il avait perdu au début du mois. Quelqu'un les avait rangés là tous les deux, côte à côte, comme une politesse. Il arriva avec une équipe de quatre personnes et deux caisses de matériel de découpe. Il trouva l'escalier occupé par des tuyaux et la galerie pleine de béton jusqu'au plafond de la brèche. Ménard lui tendit l'arrêté d'urgence signé par la préfecture à cinq heures du matin. Kerr le lut deux fois, puis le rendit.
 
 Sophia le vit, plus tard, assis sur une marche de l'escalier de fer, son téléphone à la main, sans appeler personne. Il regardait le coulis gris qui débordait du coffrage. Il avait l'air, étrangement, soulagé.
 

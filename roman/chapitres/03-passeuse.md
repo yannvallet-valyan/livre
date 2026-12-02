@@ -87,7 +87,7 @@ Puis elle se leva et sortit sans se retourner. Elle avait peur qu'un second rega
 
 Le dernier matin, elle ouvrit le registre rouge.
 
-C'était un cahier d'écolier à la couverture fanée. Les premières pages étaient de la main de son père, Paul, une écriture de réparateur de lampes, carrée, sans fioritures. Des noms, des dates, des flèches. *Sophia VARENNE, née en 1988. Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé. Jeanne…* Plus bas, l'écriture changeait : c'était celle d'Élise à dix ans. Elle avait recopié les pages abîmées pour apprendre à écrire.
+C'était un cahier d'écolier à la couverture fanée. Les premières pages étaient de la main de son père, Paul, une écriture de réparateur de lampes, carrée, sans fioritures. Des noms, des dates, des flèches. *Sophia VARENNE, née en 1988. Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé. Jeanne…* Depuis Anne, les Varenne transmettaient le nom des mères ; personne ne savait plus pourquoi, et personne n'avait jamais voulu changer. Plus bas, l'écriture changeait : c'était celle d'Élise à dix ans. Elle avait recopié les pages abîmées pour apprendre à écrire.
 
 La dernière ligne disait : *Iris VARENNE, née en 2130 au refuge, d'Élise Varenne et de* — et puis un blanc. Il y avait eu un nom, à cet endroit. Sept ans plus tôt, Élise l'avait écrit au crayon, comme tout ce qu'on écrivait au refuge en attendant d'avoir de l'encre. À force de tourner les pages, les doigts l'avaient effacé. Quand elle s'en était aperçue, elle ne savait plus quel nom c'était.
 

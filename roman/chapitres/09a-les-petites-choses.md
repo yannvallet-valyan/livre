@@ -12,7 +12,7 @@ Le soir, elle écrivit dans le carnet, en capitales :
 
 > *LE DENTIFRICE SE PRESSE PAR LE BAS.*
 
-Le matin, sous sa ligne, d'une écriture penchée, appliquée, comme celle d'une enfant qui recopie un modèle :
+Le matin, sous sa ligne, de cette écriture penchée et appliquée qu'elle commençait à connaître :
 
 > *Pourquoi ?*
 

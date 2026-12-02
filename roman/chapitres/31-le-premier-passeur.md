@@ -143,7 +143,7 @@ Plus tard, quand le ciel commença à pâlir au-dessus de la crête, elle posa l
 
 — Quand ?
 
-— Dans d'autres tours. Plusieurs fois. On t'a tout dit, dès la première nuit. Tu nous as pas crues. Pourquoi tu aurais cru un vieux fou qui parle avec une voix de femme ? Tu as eu peur. Tu t'es méfiée. Tu as frappé plus tôt. Une fois, tu as frappé dès le 2 novembre, parce que tu croyais qu'on voulait t'en empêcher. La poussière est partie encore plus tôt. C'était pire.
+— Dans d'autres tours. Plusieurs fois. On t'a tout dit, dès la première nuit. Tu nous as pas crues. Pourquoi tu aurais cru un vieux fou qui parle avec une voix de femme ? Tu as eu peur. Tu t'es méfiée. Une fois, tu as cru qu'on voulait t'en empêcher : tu es descendue le 14 dès minuit, et tu as frappé deux fois, de toutes tes forces. La poussière est allée plus loin. C'était pire.
 
 Il secoua la tête.
 

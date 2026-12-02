@@ -36,7 +36,7 @@ Corinne le serra si fort qu'il grimaça. Elle répétait son prénom dans ses ch
 
 Sophia ne répondit pas. Elle regarda la chambre, le lit collé contre le mur mitoyen. De l'autre côté de ce mur, à quarante centimètres, il y avait son propre lit. Son propre oreiller.
 
-*Il y a quelqu'un dans ma tête, la nuit. Il y a quelqu'un qui frappe. Il y a quelque chose qui se propage.* Ce qu'Élise avait écrit lui revint, sur les résidus que les voyageurs déposent dans le cerveau de leurs hôtes, sur ce qui passe de dormeur en dormeur. *Corinne dort à un mètre de moi.*
+*Il y a quelqu'un dans ma tête, la nuit. Il y a quelqu'un qui frappe. Il y a quelque chose qui se propage.* La phrase d'Étienne lui revint, le soir de la liste : *un truc en plus, qui accélère. Elle. Lui. Nous.* Florian, Martine, Corinne : tous dormaient près de quelqu'un qui ne dormait pas seul. *Corinne dort à un mètre de moi.*
 
 Elle sortit très vite de la chambre, sans un mot, et alla vomir dans les toilettes de Corinne.
 
@@ -64,7 +64,7 @@ Elle le regarda sans comprendre, puis haussa les épaules.
 
 Avant de partir, Corinne retint Sophia par le bras, sur le pas de la porte.
 
-— Tu te rappelles, quand on était petites ? L'été où t'es venue chez ma mère, à Vallorce. T'avais cinq ans, moi treize. Ta mère t'avait laissée deux semaines, elle avait un boulot à Grenoble. Elle avait juré qu'elle te laisserait jamais venir ici, mais cet été-là, elle avait pas le choix.
+— Tu te rappelles, quand on était petites ? L'été où t'es venue chez ma mère, à Vallorce. T'avais cinq ans, moi treize. Ta mère t'avait laissée deux semaines : elle se faisait opérer à Grenoble, et elle avait personne d'autre. Elle avait été à l'école avec ma mère. Elle avait juré qu'elle te laisserait jamais venir ici, et elle a pleuré au téléphone en le demandant. Ton père l'a jamais su. Ma mère lui a rien dit.
 
 Sophia ne se rappelait pas.
 

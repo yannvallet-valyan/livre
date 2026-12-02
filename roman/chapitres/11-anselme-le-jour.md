@@ -18,7 +18,7 @@ Sa journée ne changeait pas. Elle n'avait pas changé depuis 1991.
 
 >> *24 septembre 2026. 7 h 12. Cote : 412,60. Temps couvert. Rien à signaler.*
 
-Ce jour-là, sans savoir pourquoi, sa main avait tremblé en écrivant le chiffre.
+Ce jour-là, sa main avait tremblé en écrivant le chiffre.
 
 ---
 
@@ -47,6 +47,8 @@ Il se rasait de près, mettait la chemise à carreaux qui n'était pas trouée, 
 Il ne le dit jamais à Sophia. Il ne savait pas dire ce genre de choses. Il la regardait boire son café en silence sur la terrasse, de profil, tournée vers le lac, si semblable à sa mère et si semblable à lui, et il cherchait une phrase, une seule, capable de franchir les trente-cinq ans qui les séparaient.
 
 Il trouvait toujours la même, et toujours trop tard, quand elle était déjà debout, les clés à la main :
+
+Un dimanche, il faillit lui dire que la maison qu'elle louait était la sienne, qu'elle y avait dormi ses deux premières années. Il ouvrit la bouche. Quelque chose, tout au fond de lui, la lui referma doucement, comme on ferme une porte sur un enfant qui dort.
 
 — Fais attention au lac.
 

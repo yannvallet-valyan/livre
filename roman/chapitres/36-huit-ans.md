@@ -46,7 +46,7 @@ Il avait vingt-cinq ans, elle vingt-trois. Depuis sept ans, il recopiait les arc
 
 — Au bout d'une heure. Encore plus furieuse que moi. Tu as dit : *vous le faites exprès*. J'ai dit oui.
 
-Elle rit sans savoir pourquoi. Elle n'avait aucun souvenir de cette scène, pas même une forme, une odeur. Mais elle riait comme on rit d'une chose qu'on reconnaît. Et en riant, elle comprit que c'était exactement ce qu'elle aurait fait. C'était tout à fait elle. Cet homme la connaissait mieux qu'elle ne se connaissait.
+Elle rit. Elle n'avait aucun souvenir de cette scène, pas même une forme, une odeur. Mais elle riait comme on rit d'une chose qu'on reconnaît. Et en riant, elle comprit que c'était exactement ce qu'elle aurait fait. C'était tout à fait elle. Cet homme la connaissait mieux qu'elle ne se connaissait.
 
 ---
 

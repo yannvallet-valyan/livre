@@ -34,7 +34,7 @@ Cinquante-sept. Cinquante-huit. Cinquante-neuf.
 
 Plus rien.
 
-Elle attendit le soixantième. Il ne vint pas. Elle garda la main posée à plat sur le papier peint, là où les coups avaient résonné, les larmes aux yeux sans savoir pourquoi. Puis elle se dit qu'un enfant rêvait, et n'en parla pas dans le carnet.
+Elle attendit le soixantième. Il ne vint pas. Elle garda la main posée à plat sur le papier peint, là où les coups avaient résonné, les larmes aux yeux. Puis elle se dit qu'un enfant rêvait, et n'en parla pas dans le carnet.
 
 Les coups revinrent la nuit suivante, et celle d'après. Elle finit par les attendre.
 

@@ -64,7 +64,7 @@ Elle attendit que la douleur passe et n'essaya pas une deuxième fois. Elle sign
 
 Avant d'écrire la vraie page, elle s'était entraînée.
 
-Pendant trois nuits, elle avait récupéré dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse. Elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais elle voulait le faire *à sa façon* : vite, penchée vers l'avant, en avalant la fin des mots. Élise, elle, voulait écrire lentement. Chaque fois, une lutte silencieuse se livrait au bout des doigts, et l'écriture qui en sortait n'appartenait ni à Sophia ni à Élise. C'était une troisième écriture. Lente, appliquée, comme celle d'une enfant qui recopie un modèle.
+Pendant trois nuits, elle avait récupéré dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse. Elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais elle voulait le faire *à sa façon* : vite, penchée vers l'avant, en avalant la fin des mots. Élise, elle, voulait écrire lentement. Chaque fois, une lutte silencieuse se livrait au bout des doigts, et l'écriture qui en sortait n'appartenait ni à Sophia ni à Élise. C'était une troisième écriture. Lente, appliquée, une écriture d'écolière qui s'applique.
 
 Ensuite, elle brûlait les papiers un à un dans l'évier, avec les allumettes de la cuisinière, et ouvrait la fenêtre pour chasser l'odeur.
 

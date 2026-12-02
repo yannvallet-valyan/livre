@@ -8,7 +8,7 @@ Après les deux départs, il n'y avait plus personne pour Iris.
 
 Ruben s'en aperçut le troisième jour, en traversant le dortoir B pour aller réviser la lampe du couloir. La petite était assise par terre entre deux lits, comme toujours, avec son ardoise et sa craie. Personne n'était assis à un mètre d'elle. La place d'Élise était vide. Le lit en trop, contre le mur, celui qu'on n'avait jamais attribué, était vide aussi. Il le resterait.
 
-Les éducatrices faisaient ce qu'elles pouvaient. Elles étaient quatre pour trente enfants, et la moitié des enfants oubliaient chaque matin leur prénom. Iris n'était pas un cas particulier. Une enfant de plus dont les parents étaient « partis devant ».
+Les éducatrices faisaient ce qu'elles pouvaient. Elles étaient quatre pour trente enfants, et la moitié des enfants oubliaient chaque matin leur prénom. Iris n'était pas la plus malade : elle savait son prénom, ses lettres, le chemin du réfectoire. Elle n'avait perdu qu'un visage, celui de sa mère. Une enfant de plus dont les parents étaient « partis devant ».
 
 Ruben resta sur le seuil, sa boîte à outils à la main. Il ne savait pas parler aux enfants. Il savait parler aux lampes, au générateur, à la vieille machine du voyage qui ronronnait au troisième sous-sol quand on lui demandait l'impossible. Il parlait aussi à une radio d'avant la guerre. Elle ne captait rien de toute l'année, sauf la nuit du solstice d'hiver : une voix très lointaine, venue d'en haut, lisait alors des chiffres, puis des noms, puis se taisait. Les enfants l'appelaient l'étoile qui parle. Ruben recopiait les chiffres dans un cahier sans savoir ce qu'ils mesuraient. Les enfants, c'était autre chose. Ils posaient des questions.
 

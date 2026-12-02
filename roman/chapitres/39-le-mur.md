@@ -74,7 +74,7 @@ Iris raconta. Elle parlait lentement, avec une bouche d'enfant qui ne savait pas
 
 — Dans un enfant.
 
-— Dans un enfant qui dort pas. Je vis qu'une heure ou deux par nuit, quand il finit par s'endormir. Je peux pas sortir : sa mère ferme la porte à clé. Je peux pas parler : qui écouterait un gamin de neuf ans qui dit qu'il vient du futur ? Alors je frappais. C'est tout ce que je pouvais faire. Frapper au mur, et compter avec toi.
+— Dans un enfant qui dort pas. Je vis que quelques heures par nuit, quand il finit par s'endormir. Je peux pas sortir : sa mère ferme la porte à clé. Je peux pas parler : qui écouterait un gamin de neuf ans qui dit qu'il vient du futur ? Alors je frappais. C'est tout ce que je pouvais faire. Frapper au mur, et compter avec toi.
 
 Élise ferma les yeux. Les jointures écorchées de Mathis. Sa mère qui le retrouvait endormi contre le mur. *Six semaines. Ma fille était à quarante centimètres de moi, et je croyais que c'était un tuyau.*
 
@@ -86,7 +86,7 @@ Iris raconta. Elle parlait lentement, avec une bouche d'enfant qui ne savait pas
 
 Iris ne répondit pas tout de suite.
 
-— Je sais ce que tu vas faire, dit-elle enfin. Je l'ai lu dans le carnet de Sophia, par la fenêtre, avec les yeux de Mathis, l'autre nuit. *Troisième porte. Rester.*
+— Je sais ce que tu vas faire, dit-elle enfin. Je t'ai vue l'écrire, l'autre nuit, par la fenêtre, avec les yeux de Mathis : trois colonnes, et la dernière toute seule. Après, je t'ai entendue la lire à voix haute, contre le mur. *Troisième porte. Rester.*
 
 — Iris…
 

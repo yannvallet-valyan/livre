@@ -112,6 +112,8 @@ Le lendemain, à l'encre bleue :
 
 > *Tu as bien fait d'avoir peur. Mais tu as eu tort de dire non pour ça.*
 
+Elle relut sa phrase et sentit le rouge lui monter aux joues, aux joues de Sophia. De quel droit ? Elle n'existait que si cette femme avait un enfant. Elle venait de plaider sa propre cause en se donnant l'air de consoler. Elle aurait pu barrer. Elle ne barra pas. C'était, elle le savait, la première fois qu'elle trichait.
+
 Sophia ne répondit pas à cette phrase. Mais le lendemain, sur la table, à côté du carnet, Élise trouva un bol de soupe encore tiède sous une assiette retournée, et un mot : *Je ne sais pas si tu as faim, là-dedans. Au cas où.*
 
 Puis vint une nuit où Sophia ne posa aucune question.

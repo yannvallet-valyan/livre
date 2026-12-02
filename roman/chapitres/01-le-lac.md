@@ -68,7 +68,7 @@ Elle recula si vite qu'elle tomba assise dans les galets.
 
 *Iris.* Elle prononça le nom à voix haute. La voix qui sortit n'était pas la sienne : plus grave, plus claire, avec des consonnes qu'elle n'avait plus entendues depuis l'enfance. « Iris. » Les syllabes roulèrent sur l'eau, revinrent, se perdirent. Elle porta les mains à sa bouche et se mit à pleurer, sans savoir pour qui, ni dans quel corps coulaient les larmes.
 
-Dans la bibliothèque, la dernière fois, Iris avait tendu le doigt vers son visage et demandé : *C'est qui ?*
+Dans la bibliothèque, la dernière fois, Iris avait posé le doigt sur le dessin de son visage et demandé : *C'est qui ?*
 
 Le froid mit du temps à reprendre ses droits. Il revint par les cuisses, par les reins, par les coudes. Avec lui revint la conscience d'une limite. Elle n'avait que cette nuit, et les nuits suivantes. Chaque matin, quelque part sous elle, une femme endormie ouvrirait les yeux sans savoir où elle avait passé la nuit.
 
