@@ -1,0 +1,208 @@
+# Audit éditorial de la trilogie — suivi
+
+Méthode validée le 2026-12-02 (étapes 0 à 8). Rien n'est corrigé pendant l'audit.
+Gravité : C = critique, I = important, M = modéré, m = mineur. Statut : **certain** (erreur vérifiable dans le texte) / **interprétation** (jugement de lecture).
+
+## Séance 1 — Tome 1
+
+### Carte de référence (construite depuis le texte du T1 seul ; à compléter avec T2/T3)
+
+**Chronologie (T1)**
+| Date | Événement | Source |
+|---|---|---|
+| 1932 | Naissance de Rose Peyret | `25` |
+| 1956 | Naissance d'Anselme Roch (2 ans en nov. 1958) | `00`, `32` |
+| été-nov. 1958 | Ouverture du gisement (chantier). Rose change (cheveux ras, compte jusqu'à 59). Nuit de la mise en eau : l'homme en blanc (K) à la lumière verte. | `32` |
+| 1960 | Naissance d'Hélène (25 ans en 1985) | `10` |
+| mars 1971 | Mort de Jean Roch | `25` |
+| 13 oct. 1980 (lundi) | Vidange. Anselme touche la veine, garde une aiguille ; à 22 h 04 une voyageuse (cheveux longs, « Maman ») tombe en lui et dessine Iris | `00`, `30`, `31` |
+| 14 juil. 1985 | Anselme rencontre Hélène ; gardien | `10`, `22` |
+| automne 1986 | Mariage ; maison rue des Fontaines | `10` |
+| 25 avr. 1986, 23 h 23 | Note « Quelque chose a crié… à l'est » (Tchernobyl) | `22` |
+| juin 1988 | Note « Elle s'appellera Sophia… » | `22` |
+| 12 nov. 1988 | Naissance de Sophia (Grenoble) | `22`, `40` |
+| 17 févr. 1991 | Hélène part avec Sophia | `10`, `22` |
+| été 1993 | Sophia (5 ans) gardée à Vallorce par la mère de Corinne | `27` |
+| 1999 | Mort de Rose | `25` |
+| 2007 | Naissance d'Hugo Marle | `35` |
+| 2008 | Étienne et Claire achètent la maison | `15` |
+| 2009 | Lettre d'Hélène à Sophia (21 ans) | `05` |
+| 2019 | Mort de Claire (anévrisme) | `08`, `13` |
+| août 2022 | Théo Kerr se noie (Annecy) | `18`, `29` |
+| 2022-2023 | Divorce de Sophia ; Lac Blanc, juillet 2023 | `06`, `09a` |
+| 2023 | Les Élise d'Anselme envoient l'aiguille à Kerr (« Ce qui efface ») ; création de Léthé | `11`, `29`, `31` |
+| juin 2026 | Sophia arrive, loue la maison ; laboratoire construit au printemps ; badges | `06`, `11`, `13` |
+| début sept. 2026 | Noé arrive dans Étienne | `14` |
+| 15 sept. 2026 | Élise arrive dans Sophia (sur la grève) ; lumière ×3 | `01`, `05`, `11` |
+| 24 sept. (jeudi) | 412,60 : première preuve | `07`, `08` |
+| ~1er oct. | Premiers coups au mur (Iris dans Mathis) | `12`, `39` |
+| 4 oct. | Sophia revoit Étienne ; première rencontre Élise/Sacha (~même période) | `12` |
+| 16 oct. | Cuisine d'Étienne, les règles | `15` |
+| 19 oct. | Galerie | `17` |
+| 24 oct. (samedi) | Biscotte ; premier baiser | `20` |
+| 25 oct. | Mort de Martine Pradel (enterrée le 29) | `20`, `43` |
+| 26-30 oct. | Mathis ; cabine ; registres | `21`, `22` |
+| nuit 30-31 oct. | « Tu reviens toujours », neige | `23` |
+| 1er nov. | Toussaint ; nuit : Sophia veille Étienne (Sacha) | `25`, `26` |
+| 2 nov. | « La boucle doit tourner » ; mains tenues ; badge de Kerr | `26` |
+| 4 nov. | Corinne à la fontaine ; analyses d'eau | `27`, `28` |
+| 6 nov. | Kerr, Ménard ; nuit Sophia/Étienne (conception d'Anne) | `29` |
+| nuit 6-7 nov. | Réveil des voyageurs ; la vision ; « C'est moi » ; Anselme raconte | `30`, `31` |
+| 7 nov. (samedi) | Sophia lit les 12 pages ; Hugo arrive | `33`, `34` |
+| nuit 7-8 | Lavoir : « Je m'appelle Noé » | `33` |
+| nuit 8-9 | Hugo sauvé ; Élise au cimetière, « trois portes » | `35`, `37` |
+| nuit 9-10 | « Huit ans » | `36` |
+| 10 nov. | « Tu auras une fille » ; Sophia le dit à Étienne | `38` |
+| 11 nov. | Sophia offre la dernière nuit | `38` |
+| nuit 12-13 | Le soixantième coup ; Iris parle | `39` |
+| 13 nov. | P7 à 3,2 bars ; Ménard ; plans d'Anselme | `40` |
+| nuit 13-14 | Dernière nuit ; Orion ; Iris frappe le 60e | `41`, `42` |
+| 14 nov., 6 h → 9 h 40 | Injection ; niveau 3 ; dissolution d'Élise | `43` |
+| 15-20 nov./déc. | Hélène, Anselme, Kerr ; départ pour Lyon le 20 déc. | `43` |
+| 3 août 2027 | Naissance d'Anne (Lyon) | `03`, `12` |
+| déc. 2033 | Anne (6 ans) nomme les étoiles | `44` |
+| 2052 | Naissance de Jeanne (7 ans en 2059) | `45` |
+| **Version A (refuge)** | | |
+| 2057 | Naissance d'Oriane | `04` |
+| 2090 | Guerre du Partage, arrêtée par la Rouille | `26` |
+| 2101 / 2103 | Naissances de Noé / d'Élise | `36`, `09` |
+| 2117-2118 | Paul donne la page à Oriane ; Paul rouille | `04`, `01` |
+| 2124 | Marthe s'éteint | `02` |
+| 2126 | Rencontre Élise/Noé | `33`, `36` |
+| 2130 | Naissance d'Iris (dortoir B) | `03`, `33` |
+| 2134 | Manuel « Ce qui efface » retrouvé à Genève ; comète | `04` |
+| 15 / 17 sept. 2137 | Départs d'Élise / de Noé | `03`, `41` |
+| 2159 | Mort de Ruben | `41` |
+| 2160 / 2164 | Iris voyage une première fois / part dans Mathis | `41` |
+| **Version B (épilogue)** | | |
+| 2103 | Naissance d'Iris B (fille de Paul) | `45` |
+| 2108 | Legs de Mathis Delorme à la bibliothèque | `45` |
+| 2130 | Naissance d'Élise B | `45` |
+| avr. 2137 | « C'est toi » (ardoise) | `45` |
+| nov. 2141 | Élise B dans le lac ; Iris lit les pages noires ; ouvre la fiole | `45` |
+| 2146 → | Fenêtres murées | `46` |
+| 2164 | Élise B (34 ans) part ; arrive en sept. 2026 ; écrit la page arrachée | `46` |
+
+**Personnages (T1) — âges vérifiés** : Sophia 37 → 38 (12 nov.) ✓ ; Étienne 46 ✓ ; Hugo 19 ✓ ; Anselme 70 (né 1956) ✓ ; Corinne 46 (née 1980) ✓ ; Mathis 9 ✓ ; Kerr 35 ; Inès 24 ; Ménard 50 ; Martine Pradel 71 ; Élise 34 (née 2103) ✓ ; Noé 36 ; Iris 7 → 34 en 2164 ✓ ; Oriane 80 ✓ ; Ruben 20 en 2137 ✓.
+Généalogie A : Sophia → Anne (2027) × Mathis Delorme → Jeanne (2052) → Paul → Élise (2103) × Noé Marle → Iris (2130). Lignée Marle : Étienne → Hugo (2007) → … → Noé (Hugo = grand-père de son grand-père ✓).
+
+**Règles du cristal (T1)**
+1. On ne remonte que dans son sang (`03`). Constant.
+2. On n'habite l'ancêtre que quand il dort (`03`). Une exception apparente : T1-12.
+3. L'hôte ne se souvient pas ; traces (`03`). Constant.
+4. Rien ne voyage, sauf le par-cœur ; le courant use les visages ; une ancre (`03`). Constant (grain de beauté perdu dans la galerie).
+5. « Cinquième règle » : trop changer la lignée défait sa naissance (`03`). Constant, central.
+6. Il faut que l'ancêtre soit près du gisement « ouvert » (lac bas) (`02`). Constant.
+7. Compter jusqu'à 60 pour s'installer (`01`, `03`). Constant ; motif du 59.
+8. Le cristal pousse près des dormeurs en sommeil paradoxal (`13`, `19`). Constant.
+9. Briser → le fil casse → chute dans le dernier point d'ouverture (1980, Anselme) (`31`).
+10. Noyer → le fil se coupe doucement → la voyageuse se dissout dans l'hôte (`37`, `43`).
+11. L'ordre d'arrivée ne suit pas l'ordre de départ (`14`, dit une seule fois).
+12. Chaque tour recouvre le précédent ; ne survit que ce qui sort « par le sang, par les tiroirs » (`18`, `31`).
+13. La poussière dans l'eau propage la Rouille ; « jamais dans l'évier » (`28`, `42`, `45`).
+
+### Journal de lecture (premier lecteur)
+- `00` Prologue : accroche forte (village qui réapparaît, veine tiède, « quelqu'un d'autre ouvrit les yeux »). Mystère voulu et lisible : une femme dans un corps d'homme, « Iris », 59. Le lecteur ne sait pas encore qu'il s'agit d'Élise : bon mystère.
+- `01` : arrivée sensorielle réussie ; enjeux posés (Sophia, Iris, la cabine). Fin de chapitre efficace.
+- `02` : monde de 2137 posé avec économie (recettes, Matthias, mur des noms, Iris qui ne reconnaît pas sa mère). Exposé du voyage par Oriane un peu « dossier », mais court. Très bonne scène de l'ardoise.
+- `03` : règles claires, ancre (grain de beauté), homme qui pleure à la porte. Ruben vivant.
+- `04` Oriane : dilemme moral fort (se taire pour exister). Révèle tôt que la Passeuse est l'« incident » : choix d'ironie dramatique assumé, le lecteur en sait plus qu'Élise.
+- `05` : découverte du corps et du monde très sensible (pomme, lumière). Lettre d'Hélène un peu trop « explicative » mais crédible pour une lettre.
+- `06` : Sophia posée avec précision (fioles, cicatrice, divorce, peur d'hériter). Kerr en deux traits. Le dimanche à la cabine est juste.
+- `07` : le carnet. Belle idée (crampe sur le « 1 » de 14). La section « elle s'était entraînée » arrive après la scène qu'elle prépare : retour en arrière un peu maladroit.
+- `08` : consultation très réussie (« Je n'ai pas dit *elle* »). Étienne vivant, drôle, blessé.
+- `09` : l'échange par carnet fonctionne (le chat Capitaine : l'ignorance avouée convainc mieux que les chiffres, excellent).
+- `09a` : chapitre de transition délicat et juste (dentifrice, radio, fioles, « Tu chantes faux »).
+- `10` Hélène : interlude fort. La chute (« interdire un lieu à quelqu'un, c'est d'abord lui apprendre qu'il existe ») est belle mais c'est une « morale » de fin de paragraphe, procédé fréquent.
+- `11` Anselme : très beau portrait de la solitude. L'aiguille disparue « trois ans plus tôt » : mystère posé, à suivre.
+- `12` : installation du triangle (Sophia/Élise/Étienne-Sacha), les coups au mur, Corinne. Rencontre sur le barrage très réussie.
+- `13` : enquête de Sophia, révélation du laboratoire (1-4-1-1 = 14/11). Bon chapitre « thriller ». Kerr humanisé par la photo et le caillou.
+- `14` : l'amour à distance. « Alors il a eu de la chance. — D'avoir été tellement regardé. » : grand moment. Lecteur attentif devine que Sacha est le père : ironie bien dosée.
+- `15` : les lentilles trop salées, scène-clef réussie. La tirade de Sacha sur « leur nuit » est longue et très explicative (dialogue au service du lecteur), mais elle pose l'enjeu central : acceptable.
+- `16` Ruben : interlude très émouvant ; Ruben écrit *Noé* et *Pas encore revenue*. Iris toujours décrite comme « enfant rouillée » (cf. T1-02).
+- `17` : la galerie. Scène d'horreur douce réussie (la bonde, le visage qui part par le bas). « Pense à la craie » : indice parfait. Anselme : « Tu es en avance, cette fois. »
+- `18` Kerr : humanisation forte (Théo, trois minutes). Le cahier « Tour 47 » ouvre la dimension boucle : mystère voulu, dense mais excitant.
+- `19` : rencontre avec K. Atmosphère réussie. Nouvelle couche de mystère (spirale, ligne B, variante rester) : le lecteur commence à accumuler beaucoup de termes non expliqués.
+- `20` : Biscotte, liste d'Étienne, premier baiser, mort de Martine Pradel. Chapitre très riche, émotion bien placée (les pantoufles).
+- `21` Mathis : voix d'enfant crédible, dessins d'Anselme (cheveux longs/courts : indice remarquable).
+- `22` : les registres. Chapitre-clef, mécanique d'horlogerie (Tchernobyl 25/04/1986 23 h 23 : belle trouvaille). Révélation forte.
+- `23` : neige, Anselme qui compte. « Il t'aime. C'est pour ça qu'il arrive toujours trop tard. » Très bon.
+- `24` : jalousie de Sophia, dispute Étienne/Sophia (naturelle). La lettre d'Élise est belle mais trop parfaite (chiasme « Je ne veux pas t'aimer à ta place. Je veux que tu aimes à ta place. ») : cf. étape 7.
+- `25` : Toussaint. Rose, la table pour cinq, « Et la maison », l'homme en blanc de 1958. Très bon chapitre de transmission.
+- `26` : Sacha démasqué (« le Veilleur »), mains tenues. Sophia veille Étienne : scène très réussie. Le récit de la Guerre du Partage est un exposé dans la bouche de Sacha, mais il porte l'enjeu moral (la Rouille a sauvé l'humanité ?).
+- `27` Corinne : la fontaine, la seconde où Corinne ne reconnaît pas Mathis : glaçant. Souvenir de Sophia à 5 ans.
+- `28` : Sophia mesure (eau du robinet), échec institutionnel crédible. « Pas dans l'évier. Jamais dans l'eau » : bonne graine pour l'Épilogue.
+- `29` : Kerr sincère, Ménard très bien croqué, nuit d'amour Sophia/Étienne (6 nov.), le mot dans le pull.
+- `30` : grande révélation (« C'est moi »). Le réveil des deux voyageurs dans le lit des hôtes est l'une des meilleures scènes du tome.
+- `31` : explication de la boucle par Anselme. Dense mais émouvante (Anselme pleure « comme une femme de trente-quatre ans »). Le colis de Kerr venait des Élise : belle fermeture. Beaucoup d'informations d'un coup (tour brisé, couches, plus ancienne) : point de saturation possible pour le lecteur débutant.
+- `32` Rose : interlude superbe (la table pour cinq, l'homme à la lumière verte, la lampe dont la pile ne s'use pas). Raccord parfait avec `25`.
+- `33` : Noé se nomme. Scène du lavoir réussie ; débat moral clair (briser / laisser faire / troisième porte). Fin très belle (Sophia regarde Étienne « comme une maison habitée avant vous »).
+- `34` Hugo : respiration bienvenue, humour, puis inquiétude (« on dirait que ça chante »).
+- `35` : sauvetage d'Hugo, Noé comprend qu'il n'a aucun droit sur Élise. Chapitre fort, tension physique réelle.
+- `36` : « Huit ans ». Le cœur émotionnel du livre ; la question « J'étais une bonne mère ? — Je sais pas » est d'une honnêteté rare. Très bon.
+- `36a` Noé : magnifique (« monsieur des lentilles », le nom effacé du pouce).
+
+### Anomalies relevées
+(numérotées T1-xx ; vérification croisée T2/T3 à faire avant de trancher)
+
+**T1-01** — ~~résolu en lisant `14`~~ : Sacha dit être arrivé « début septembre. Avant toi. Le courant respecte pas l'ordre des départs ». Pas d'erreur. (Garder en tête : la règle « l'ordre d'arrivée ne suit pas l'ordre de départ » n'est dite qu'une fois, par un personnage qui ment ailleurs.) Entrée d'origine : `08-les-mots-de-la-main.md`, Étienne : « Je trouve ces feuilles dans mon tiroir le matin, depuis trois semaines. »
+Problème : Noé part le 17 septembre 2137 (`41`, registre de départ), deux jours après Élise, qui arrive le 15 septembre 2026. La consultation a lieu vers le 25-28 septembre : Noé ne peut écrire que depuis ~10 jours. Gravité : M. Statut : certain *si* l'arrivée suit la date de départ (comme pour Élise : 15/09 → 15/09) ; à vérifier en T2/T3. Proposition : « depuis une dizaine de jours ».
+
+**T1-02** — `02` / `41` / `39` : Iris enfant est montrée **rouillée** en 2137 (elle ne reconnaît pas sa mère, « les enfants rouillés »), puis adulte lucide, archiviste à 20 ans, capable de lire le dossier gris.
+Problème : le texte affirme ailleurs que la Rouille ne recule pas. Rien n'explique que l'enfant guérisse. Gravité : I (risque C). Statut : à vérifier en T2/T3 (explication possible : la Rouille de l'enfant ne touchait que le visage de la mère ?).
+
+**T1-03** — `01` : « Iris avait tendu le doigt vers son visage et demandé : C'est qui ? » ; en `02`, Iris pose le doigt sur la **silhouette de l'ardoise**, pas sur le visage d'Élise. Gravité : m. Statut : certain. Proposition : « vers le dessin ».
+
+**T1-04** — Nom de famille Varenne : Sophia le porte (nom de sa mère, expliqué en `06`). Mais Anne épouse Mathis **Delorme** (`39`) ; leur fille Jeanne, puis Paul et Élise, s'appellent pourtant Varenne. Gravité : m. Statut : interprétation (transmission par les femmes possible, mais jamais dite). Proposition : une demi-phrase (« chez les Varenne, le nom passait par les femmes »).
+
+**T1-05** — (gravité ramenée à m après `22` : le registre dit « Elle louera la maison sans savoir. Il ne faudra pas l'empêcher » ; la coïncidence est assumée par la boucle, et le silence d'Anselme y trouve une raison) `10`/`11` : Sophia loue sans le savoir la maison de ses parents (la sienne jusqu'à 2 ans), à son père, et il ne le lui dit jamais alors qu'elle vient chaque dimanche. Gravité : M. Statut : interprétation. Coïncidence forte (lisible comme « la boucle », mais jamais assumée) et silence d'Anselme psychologiquement fragile. Proposition : qu'Anselme manque de le dire (une phrase avortée le dimanche) ou que Sophia l'apprenne plus tard (vérifier `40`/`43`).
+
+**T1-06** — `09` : Élise écrit à Sophia « tu as eu tort de dire non [à un enfant] pour ça ». Élise n'existe que si Sophia a un enfant : conflit d'intérêts énorme, ni Élise ni Sophia ne le relèvent. Gravité : M. Statut : interprétation. Proposition : qu'Élise s'arrête sur sa propre phrase (« Elle relut. Elle n'avait pas le droit d'écrire ça. Elle le laissa. »).
+
+**T1-07** — `05` : bascule ponctuelle dans le point de vue de Sophia au milieu d'un chapitre Élise (le livre corné, « Quelqu'un lit mes livres »). Gravité : m. Effet réussi, mais c'est le seul passage de ce type ; à garder en connaissance de cause.
+
+**T1-08** — `17` : la galerie est « à l'intérieur même du mur, au pied du barrage » ; une brèche y donne « directement sur l'ancien fond du lac », paroi de vase « mise à nu par la baisse des eaux ». Or il reste au pied du mur une « flaque noire » (`12`, `25`, `35`).
+Problème : une ouverture dans le parement amont, au pied, sous ou contre l'eau résiduelle, noierait la galerie ; et percer un barrage en exploitation sans que l'exploitant le sache n'est pas crédible. Gravité : I (crédibilité, étape 6). Statut : certain sur le plan physique, à vérifier : T2/T3 ou `40` expliquent-ils la brèche (Ménard, Léthé) ? Proposition : préciser que la brèche est au-dessus de la cote résiduelle (le gisement affleure *au-dessus* de l'eau restante, contre le mur) et qu'elle a été percée par Léthé sous couvert des travaux d'injection.
+
+**T1-09** — `24` : au café, un ivrogne : « Bourré la nuit, on peut pas me voler mon corps. » Rien n'indique que le village sache que des corps sont « volés » la nuit. Gravité : m. Statut : interprétation (rumeur née des « cent euros la nuit » ?). Proposition : rattacher à la rumeur (« Paraît qu'au labo, on te vole tes nuits »).
+
+**T1-10** — `20` : « là où, cinq semaines plus tôt, quelqu'un s'était réveillé pieds nus dans le corps de Sophia. Elle ne le savait pas. » Sophia a noté « pieds sales » dès le premier matin et la règle est « tu me dis tout » : elle le sait sans doute. Gravité : m. Statut : interprétation. Proposition : « Elle ne savait pas que c'était là. »
+
+**T1-11** — `26` : Sacha dit qu'« en deux ans » la Rouille a arrêté la Guerre du Partage de 2090. Or la Rouille commence en 2026-2027 dans la vallée. Comment met-elle 60 ans à atteindre les généraux, puis seulement deux ans à les toucher tous ? Gravité : I. Statut : à vérifier (T2/T3, `canon.md` : station internationale, propagation par l'eau ?). Proposition : une phrase sur la propagation lente puis brutale (« pendant soixante ans, elle n'avait été qu'une maladie de vallées ; puis l'eau des barrages de la guerre… »).
+
+**T1-12** — `30` : la vision de 1980 montre Élise « dans » Anselme **en fin d'après-midi**, debout, pelle à l'épaule, radio allumée. Or (a) la règle 2 dit qu'on n'habite l'hôte que quand il dort ; (b) le prologue fait arriver la voyageuse à 22 h 04, Anselme endormi au baraquement. Gravité : M. Statut : certain (contradiction de règle), sauf à lire la vision comme un souvenir d'Anselme transmis par le cristal. Proposition : soit placer la vision la nuit (« sur une paillasse, dans un baraquement de tôle… »), soit signaler qu'elle voit *par les yeux* d'un homme éveillé (« ce n'était pas une arrivée : c'était un souvenir, le sien à lui »).
+
+**T1-13** — `31` : « Une fois, tu as frappé dès le 2 novembre. » Si la date du bris change d'un tour à l'autre, le rapport du dossier gris (« 14 novembre 2026 ») devrait changer aussi, puisqu'il vient du tour précédent. Gravité : M. Statut : interprétation (logique de boucle). Proposition : que l'écart joue sur la *diffusion* (la Rouille arrive plus tôt) et non sur la date du bris, qui reste le 14 ; ou qu'Anselme précise que ce tour-là « n'a pas laissé de rapport ».
+
+**T1-14** — `27` : Hélène, qui a fui Vallorce et fait promettre à sa fille de ne jamais y revenir, la confie deux semaines à la mère de Corinne, à Vallorce, quand Sophia a 5 ans. Gravité : M. Statut : interprétation (psychologie). « Elle avait pas le choix » est faible pour une peur aussi forte. Proposition : une raison concrète (hospitalisation d'Hélène) et la mention qu'Anselme n'en a rien su, ou l'a vue de loin.
+
+**T1-15** — `27` : « Ce qu'Élise avait écrit lui revint, sur les résidus que les voyageurs déposent dans le cerveau de leurs hôtes, sur ce qui passe de dormeur en dormeur. » Cette règle (les voyageurs propagent) n'a jamais été montrée ni écrite avant. Gravité : M. Statut : certain (information donnée en rappel alors qu'elle n'a pas été posée). Proposition : planter une ligne d'Élise dans le carnet en `20` (après la liste d'Étienne), ou supprimer le rappel.
+
+**T1-16** — Durée de la séparation Élise/Noé : « depuis deux ans » (`15` lentilles, `33` « la seule chose dont je suis sûr depuis deux ans », « pour la première fois depuis deux ans ») contre « trois ans » (`36a` : « Il n'en mettait plus [de mot] depuis trois ans », « Pendant trois ans, il avait préparé cent phrases »). Avec « rencontre en 2126 » + « huit ans ensemble », on obtient 2134, donc trois ans. Gravité : M. Statut : certain. Proposition : harmoniser sur « trois ans » partout (`15`, `33`), ou sur deux en `36a`.
+
+**T1-17** — `36a` : Iris dit « Elle [maman] a les cheveux longs. Là, je lui ai fait courts » et Noé, « Je l'ai beaucoup regardée », redessine des cheveux longs. Or Élise A porte les cheveux ras (`02`, `36` : « Tu les coupais toi-même… de travers »). Gravité : I. Statut : certain en l'état, **sauf** indice voulu (écho d'Élise B aux cheveux longs, ou confusion de l'enfant rouillée) : à vérifier en T2/T3. Si c'est voulu, Noé ne peut pas, lui, dessiner des cheveux longs sans réagir. Proposition : soit Iris dit « courts » et Noé ajoute un détail juste (la mèche dressée), soit Noé s'étonne (« Elle les a jamais eus longs. » — « Dans ma tête, si. »), ce qui transforme l'erreur en mystère.
+
+**T1-18** — Heures de vie d'Iris dans Mathis : « Je vis qu'une heure ou deux par nuit » (`39`) contre « Elle ne vivait qu'entre une heure et six heures du matin » (`41`), et Mathis se rendort vers une heure (`21`). Gravité : m. Statut : certain. Proposition : en `39`, « Je vis que quelques heures par nuit, quand il finit par s'endormir ».
+
+**T1-19** — `43` : on retrouve dans le congélateur le badge de Kerr « perdu au début du mois », c'est-à-dire celui que K a donné à Élise le 2 novembre et qu'elle a dans le manteau de Sophia (`26`, `30`). Qui l'a remis là ? Gravité : m. Statut : interprétation (peut-être K ou Noé la dernière nuit). Proposition : une demi-phrase la dernière nuit (Noé le dépose en passant devant le laboratoire), ou laisser comme petit mystère volontaire en le signalant (« qu'il n'avait pas pu poser là »).
+
+**T1-20** — Compréhension de l'Épilogue et de la Coda. Le lecteur doit comprendre seul que (a) Élise B, partie en 2164, arrive en septembre 2026 « comme » Élise A, dans un autre tour ; (b) c'est elle la « plus ancienne » d'Anselme et la dormeuse du prologue ; (c) c'est elle qui écrit la page arrachée du dossier gris. Tout est là, de façon cohérente, mais (a) n'est dit nulle part en clair dans le T1 (seulement « chaque tour recouvre le précédent », `18`, `31`). Gravité : I (compréhension). Statut : interprétation (mystère voulu, mais risque fort de confusion : « deux Élise dans Sophia en même temps ? »). Proposition : une phrase dans la Coda, côté Élise B, sur le carnet trouvé « neuf, sous cellophane, comme si personne ne l'avait jamais ouvert » (indice que le tour précédent a été effacé) ; ou, dans `31`, Anselme : « Et une autre, encore avant, qui venait d'un monde avec des fenêtres. »
+
+**T1-21** — `39` : Iris dit avoir lu « Troisième porte. Rester. » dans le carnet de Sophia, « par la fenêtre, avec les yeux de Mathis ». Lire une écriture manuscrite à travers deux fenêtres, de nuit, n'est guère crédible. Gravité : m. Statut : interprétation. Proposition : « J'ai vu ta page sur la table, ta lampe allumée. Le reste, je l'ai deviné. »
+
+**T1-22** — (étape 6, à confirmer avec T2/T3) `28` : le captage d'eau potable « dans la retenue » continue de fonctionner alors que le lac n'est plus qu'une flaque au pied du mur (`25`, `34`). Gravité : m. Statut : interprétation technique. Proposition : préciser que le captage est profond, au pied du mur, donc dans la flaque restante (ce qui renforce d'ailleurs la concentration en cristal).
+
+### Écriture : premières mesures (T1, hors citations `>`)
+~69 300 mots narratifs.
+- « comme on… » : 55 ; « comme si » : 25. Raisonnable, mais la comparaison en « comme on [verbe] quelqu'un/une chose » devient une signature (ex. `43` « comme on salue quelqu'un qu'on reverra », `36` « comme on rend un objet cherché »).
+- « comme celle d'une enfant qui recopie un modèle » et variantes : 7. C'est un motif voulu (l'écriture d'Élise), mais 7 fois la même formule finit par se voir : garder 2-3 occurrences, varier les autres.
+- « sans savoir (pourquoi) » : 30 (dont 11 « sans savoir pourquoi »). Tic réel : les personnages ignorent sans cesse pourquoi ils font ou ressentent. À réduire de moitié.
+- « longtemps » : 53 ; « ne répondit pas » : 26 ; « relut » : 26 ; « Pas encore » : 25 ; « pour la première fois » : 18.
+- Paragraphes d'**une seule phrase courte** (≤ 8 mots) : 327 sur ~1 800 (18 %). C'est le procédé le plus « mécanique » du livre (« Elle ne bougea pas. », « Il ne répondit pas. », « Il revint la nuit suivante. »). Efficace dans les scènes de tension, il s'use ailleurs. À réserver aux vraies chutes.
+- Dialogues : voix bien différenciées (Corinne, Mathis, Ménard, Kerr très bons). Élise et Noé deviennent parfois trop éloquents dans les moments-clefs (lettres `24`, `38`, `42` ; tirades `15`, `26`) : phrases en chiasme ou en maxime (« Je ne veux pas t'aimer à ta place. Je veux que tu aimes à ta place. »). Une sur deux pourrait être plus maladroite.
+- Fins de paragraphe en « morale » ou maxime (« interdire un lieu à quelqu'un, c'est d'abord lui apprendre qu'il existe », « Chaque jour, dans ce monde, il y avait des matins comme celui-là. Et personne ne les remarquait. ») : belles une à une, trop nombreuses ensemble.
+
+### Bilan provisoire du tome 1 (premier lecteur)
+- **Ce qui marche** : l'idée du carnet à deux encres ; la montée du mystère par indices (registres, dessins, cheveux longs/courts, craie) ; Sophia, Étienne, Anselme, Corinne, Mathis, Kerr sont humains et contradictoires ; les révélations de `30`-`31` et `33`-`36` sont préparées et payées ; la fin (dissolution consentie, Anne, Épilogue-tragédie, Coda-boucle) est forte et cohérente.
+- **Ce qui fragilise** : (1) saturation de termes de boucle à partir de `18`-`19` puis `31` (tours, spirale, ligne B, écart de poussière, variante rester) : le lecteur débutant peut lâcher ; (2) quelques contradictions factuelles (T1-02, T1-16, T1-17, T1-18) ; (3) deux points de crédibilité physique (T1-08 la brèche, T1-11 la propagation jusqu'en 2090) ; (4) la Coda demande au lecteur un saut non balisé (T1-20).
+- **Personnages à surveiller** (analyse complète à l'étape 2) : Élise est presque toujours juste et lucide ; il lui manque une vraie faute assumée ou un moment d'égoïsme visible (elle se le reproche, mais n'agit jamais mal). Noé a, lui, sa part d'ombre (le mensonge, « là-bas elle ne saura pas qu'elle m'a oublié ») : c'est le personnage le plus humain du couple. Sophia est remarquable (jalousie, colère, rature « Et si je ne voulais pas ? »).
