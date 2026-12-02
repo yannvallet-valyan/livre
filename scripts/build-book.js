@@ -15,7 +15,7 @@ function readTome(dir, prefix, tome) {
   let label = "", title = f, n = null;
   const blocks = [];
   let buf = [];
-  const flush = () => { if (buf.length) { blocks.push({ t: "p", s: buf.join(" ") }); buf = []; } };
+  const flush = () => { if (buf.length) { blocks.push({ t: buf.t || "p", s: buf.join(" ") }); } buf = []; };
   for (const line of lines) {
     const h1 = line.match(/^#\s+(.+)$/);
     if (h1) {
@@ -25,6 +25,16 @@ function readTome(dir, prefix, tome) {
       else { const k = h1[1].split(/\s+—\s+/); label = k[0].trim(); title = (k.slice(1).join(" — ") || k[0]).trim(); }
       continue;
     }
+    const h4 = line.match(/^####\s+(.+)$/);                        // repère : #### Lieu, date
+    if (h4) { flush(); blocks.push({ t: "d", s: h4[1].trim() }); continue; }
+    const q = line.match(/^(>>?)\s?(.*)$/);                         // > texte écrit, >> archive
+    if (q) {
+      const t = q[1] === ">>" ? "a" : "q";
+      if (!q[2].trim()) { flush(); continue; }
+      if (buf.length && buf.t !== t) flush();
+      buf.t = t; buf.push(q[2].trim()); continue;
+    }
+    if (buf.t) flush();
     const h2 = line.match(/^##\s+(.+)$/);
     if (h2) { flush(); blocks.push({ t: "h", s: h2[1].trim() }); continue; }
     if (/^\*\(.*\)\*\s*$/.test(line.trim())) continue;           // note de suivi : *(premier jet)*

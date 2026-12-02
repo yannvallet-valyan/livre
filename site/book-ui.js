@@ -6,7 +6,7 @@
   const root = $("book");
 
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const inline = (s) => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  const inline = (s) => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>").replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");  // espaces insécables (typographie française)
   const pages = (w) => Math.max(1, Math.round(w / 280));
 
   /* ---------- Progression de lecture (localStorage, jamais bloquant) ---------- */
@@ -102,9 +102,14 @@
     const i = BOOK.chapters.findIndex((c) => c.id === id || String(c.n) === id);
     if (i < 0) return toc();
     const c = BOOK.chapters[i], sameTome = (x) => x && (x.tome || 1) === (c.tome || 1), prev = sameTome(BOOK.chapters[i - 1]) ? BOOK.chapters[i - 1] : null, next = sameTome(BOOK.chapters[i + 1]) ? BOOK.chapters[i + 1] : null;
-    let h = '<p class="chapter">' + esc(c.label) + '</p><h1 tabindex="-1">' + esc(c.title) + '</h1><div class="prose">';
-    c.blocks.forEach((b) => {
-      h += b.t === "hr" ? '<p class="sep" aria-hidden="true">·&nbsp;·&nbsp;·</p>' : b.t === "h" ? '<h2 class="part">' + esc(b.s) + "</h2>" : "<p>" + inline(b.s) + "</p>";
+    let h = '<p class="chapter">' + esc(c.label) + '</p><h1 tabindex="-1">' + esc(c.title) + '</h1>';
+    let blocks = c.blocks;
+    while (blocks.length && blocks[0].t === "d") { h += '<p class="lieu">' + inline(blocks[0].s) + "</p>"; blocks = blocks.slice(1); }
+    h += '<div class="prose">';
+    blocks.forEach((b) => {
+      h += b.t === "hr" ? '<p class="sep" aria-hidden="true">·&nbsp;·&nbsp;·</p>' : b.t === "h" ? '<h2 class="part">' + esc(b.s) + "</h2>" :
+        b.t === "d" ? '<p class="lieu">' + inline(b.s) + "</p>" : b.t === "q" ? '<p class="ecrit">' + inline(b.s) + "</p>" :
+        b.t === "a" ? '<p class="archive">' + inline(b.s) + "</p>" : "<p>" + inline(b.s) + "</p>";
     });
     h += '</div><nav class="pager" aria-label="Chapitres">' +
       (prev ? '<a href="#livre/' + prev.id + '">← ' + esc(prev.title) + "</a>" : "<span></span>") +

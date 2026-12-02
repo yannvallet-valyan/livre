@@ -36,6 +36,10 @@ h2 { font-size: 1.15em; text-align: center; margin: 2.2em 0 1em; font-weight: no
 p { margin: 0; text-indent: 1.4em; orphans: 2; widows: 2; }
 p.first, h2 + p, p.sep + p { text-indent: 0; }
 p.sep { text-align: center; text-indent: 0; margin: 1.6em 0; letter-spacing: .6em; color: #7a3a1e; }
+p.lieu { text-align: center; text-indent: 0; font-style: italic; color: #7a3a1e; margin: -.6em 0 2em; }
+p.ecrit { text-indent: 0; margin: .3em 1em .3em 2em; font-style: italic; text-align: left; }
+p.archive { text-indent: 0; margin: .3em 1em .3em 2em; font-family: sans-serif; font-size: .88em; text-align: left; border-left: 1px solid #7a3a1e; padding-left: .7em; }
+p.archive em { font-style: normal; }
 em { font-style: italic; }
 .titlepage { text-align: center; margin-top: 28%; page-break-after: always; }
 .titlepage h1 { font-size: 2.6em; letter-spacing: .2em; text-transform: uppercase; page-break-before: avoid; margin: 0 0 .4em; }
@@ -58,7 +62,9 @@ def esc(s):
 
 def inline(s):
     s = esc(s)
-    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
+    s = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
+    s = re.sub(r" ([:;?!»])", "\u00a0\\1", s)  # espaces insécables avant : ; ? ! »
+    return s.replace("« ", "«\u00a0")
 
 
 def parse(path, idx):
@@ -66,11 +72,14 @@ def parse(path, idx):
     label, title, n = "", os.path.basename(path), None
     blocks, buf = [], []
 
+    kind = ["p"]
+
     def flush():
         nonlocal buf
         if buf:
-            blocks.append(("p", " ".join(buf)))
-            buf = []
+            blocks.append((kind[0], " ".join(buf)))
+        buf = []
+        kind[0] = "p"
 
     for line in lines:
         m1 = re.match(r"^#\s+(.+)$", line)
@@ -85,6 +94,19 @@ def parse(path, idx):
                 parts = re.split(r"\s+—\s+", t)
                 label = parts[0].strip(); title = (" — ".join(parts[1:]) or parts[0]).strip()
             continue
+        m4 = re.match(r"^####\s+(.+)$", line)
+        if m4:
+            flush(); blocks.append(("d", m4.group(1).strip())); continue
+        mq = re.match(r"^(>>?)\s?(.*)$", line)
+        if mq:
+            k = "a" if mq.group(1) == ">>" else "q"
+            if not mq.group(2).strip():
+                flush(); continue
+            if buf and kind[0] != k:
+                flush()
+            kind[0] = k; buf.append(mq.group(2).strip()); continue
+        if kind[0] != "p":
+            flush()
         m2 = re.match(r"^##\s+(.+)$", line)
         if m2:
             flush(); blocks.append(("h", m2.group(1).strip())); continue
@@ -107,6 +129,12 @@ def chapter_xhtml(c):
             out.append('<p class="sep">· · ·</p>'); first = True
         elif kind == "h":
             out.append("<h2>%s</h2>" % esc(text)); first = True
+        elif kind == "d":
+            out.append('<p class="lieu">%s</p>' % inline(text)); first = True
+        elif kind == "q":
+            out.append('<p class="ecrit">%s</p>' % inline(text)); first = False
+        elif kind == "a":
+            out.append('<p class="archive">%s</p>' % inline(text)); first = False
         else:
             out.append('<p%s>%s</p>' % (' class="first"' if first else "", inline(text))); first = False
     heading = '<h1><span class="label">%s</span>%s</h1>' % (esc(c["label"]), esc(c["title"])) if c["label"] and c["label"] != c["title"] else "<h1>%s</h1>" % esc(c["title"])

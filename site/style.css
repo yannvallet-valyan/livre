@@ -206,7 +206,7 @@ body[data-view="story"][data-scene="titre"] .choice { text-align: center; border
 
 .prose p { margin: 0 0 1.05rem; text-indent: 1.5em; text-align: justify; hyphens: auto; }
 .prose p:first-child, .prose .sep + p, .prose h2.part + p { text-indent: 0; }
-.prose > p:first-child::first-letter {
+.prose > p:first-child:not(.ecrit):not(.archive)::first-letter {
   float: left; font: 400 4.2em/.8 var(--display); color: var(--rust-hi); margin: .08em .1em 0 0;
   text-shadow: 0 0 24px var(--rust-glow);
 }
@@ -343,3 +343,11 @@ body[data-view="livre"], body[data-view="chrono"] { --glow: radial-gradient(elli
 /* V3.85 : site réduit aux livres */
 .bar a.brand { text-decoration: none; color: inherit; }
 .bar .byline { margin-left: auto; font: 400 .72rem/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+
+/* V3.103 : repère de lieu/date, textes écrits, archives */
+.lieu { text-align: center; font-style: italic; color: var(--rust-hi); letter-spacing: .04em; margin: -.4rem 0 2rem; opacity: .85; }
+.prose .lieu { margin: 1.4rem 0; }
+.prose p.ecrit { text-indent: 0; margin: 0 1.2em .8rem 2.2em; font-style: italic; text-align: left; }
+.prose p.ecrit em { font-style: italic; }
+.prose p.archive { text-indent: 0; margin: 0 1em .7rem 2.2em; font-family: ui-sans-serif, system-ui, "Helvetica Neue", Arial, sans-serif; font-size: .9em; text-align: left; border-left: 2px solid var(--rust); padding-left: .8em; }
+.prose p.archive em { font-style: normal; }
