@@ -144,7 +144,7 @@ Elle le glissa dans sa poche. Kerr l'espionnait-il ? Un piège ? Anselme ? Elle 
 
 À une heure quarante, elle était sur le barrage.
 
-Il était là, au milieu, sur le parapet, la tête renversée vers les étoiles. Il se tourna en l'entendant venir et comprit à sa démarche, avant même qu'elle ouvre la bouche. Il descendit du parapet et resta debout, les mains dans les poches du manteau, sans chercher à s'approcher.
+Sacha était là, au milieu, sur le parapet, la tête renversée vers les étoiles. Il se tourna en l'entendant venir et comprit à sa démarche, avant même qu'elle ouvre la bouche. Il descendit du parapet et resta debout, les mains dans les poches du manteau, sans chercher à s'approcher.
 
 Elle s'arrêta à trois mètres.
 

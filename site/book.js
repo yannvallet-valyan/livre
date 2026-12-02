@@ -648,7 +648,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "On lui apprit les règles pendant neuf jours."
+     "s": "On apprit les règles à Élise pendant neuf jours."
     },
     {
      "t": "p",
@@ -892,7 +892,7 @@ window.BOOK = {
      "s": "Le froid vint avant tout le reste."
     }
    ],
-   "words": 1389
+   "words": 1390
   },
   {
    "id": "04-interlude-oriane",
@@ -1082,7 +1082,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle apprit à parler. La voix de Sophia était plus basse que la sienne, avec un léger accent qu'elle ne savait pas situer et des voyelles un peu traînantes. Pour l'apprivoiser, elle se parlait tout bas dans la cuisine. Elle lisait à voix haute les étiquettes des conserves, les titres des livres, les mots du calendrier des Postes punaisé au mur. *Septembre. Équinoxe. Saint Matthieu.* Chaque mot était un fruit qu'elle mordait."
+     "s": "Élise apprit à parler. La voix de Sophia était plus basse que la sienne, avec un léger accent qu'elle ne savait pas situer et des voyelles un peu traînantes. Pour l'apprivoiser, elle se parlait tout bas dans la cuisine. Elle lisait à voix haute les étiquettes des conserves, les titres des livres, les mots du calendrier des Postes punaisé au mur. *Septembre. Équinoxe. Saint Matthieu.* Chaque mot était un fruit qu'elle mordait."
     },
     {
      "t": "p",
@@ -1148,7 +1148,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne s'arrêta qu'à l'aube, à la page cent douze, quand le corps commença à la reprendre. Elle remit le livre à sa place, ouvert, retourné, pour que Sophia ne s'aperçoive de rien."
+     "s": "Élise ne s'arrêta qu'à l'aube, à la page cent douze, quand le corps commença à la reprendre. Elle remit le livre à sa place, ouvert, retourné, pour que Sophia ne s'aperçoive de rien."
     },
     {
      "t": "p",
@@ -1480,7 +1480,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "L'idée du carnet lui était venue des archives."
+     "s": "L'idée du carnet, Élise l'avait trouvée dans les archives."
     },
     {
      "t": "p",
@@ -1644,7 +1644,7 @@ window.BOOK = {
      "s": "*Il sait que je suis réveillée.*"
     }
    ],
-   "words": 1279
+   "words": 1280
   },
   {
    "id": "08-les-mots-de-la-main",
@@ -2342,7 +2342,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ensuite, elle se mit à deviner."
+     "s": "Ensuite, Sophia se mit à deviner."
     },
     {
      "t": "p",
@@ -3125,7 +3125,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Au laboratoire, elle se mit à regarder ce qu'on ne lui montrait pas."
+     "s": "Au laboratoire, Sophia se mit à regarder ce qu'on ne lui montrait pas."
     },
     {
      "t": "p",
@@ -3350,7 +3350,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il s'appelait Sacha. C'est du moins ce qu'il dit la deuxième nuit."
+     "s": "L'homme du barrage s'appelait Sacha. C'est du moins ce qu'il dit à Élise la deuxième nuit."
     },
     {
      "t": "p",
@@ -3642,7 +3642,7 @@ window.BOOK = {
      "s": "Elle eut honte, et sortit quand même."
     }
    ],
-   "words": 1335
+   "words": 1339
   },
   {
    "id": "15-les-lentilles",
@@ -3714,7 +3714,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il servit les lentilles dans deux bols et s'assit en face d'elle, à l'autre bout de la table, à un mètre cinquante, le plus loin possible. Elle prit la cuillère, souffla, goûta."
+     "s": "Sacha servit les lentilles dans deux bols et s'assit en face d'elle, à l'autre bout de la table, à un mètre cinquante, le plus loin possible. Elle prit la cuillère, souffla, goûta."
     },
     {
      "t": "p",
@@ -4180,7 +4180,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce fut d'abord comme une pente, comme un courant d'air qui tire une porte. Une douceur l'envahit, une immense fatigue bienveillante qui lui disait de s'asseoir et de fermer les yeux : elle avait assez marché, assez compté, assez porté. Elle fit un autre pas. Le ronronnement du barrage s'était fondu dans un bruit plus profond, qui montait de la paroi. Une sorte de chant sans mélodie, fait de milliers de voix trop basses pour qu'on les distingue une à une."
+     "s": "Ce fut d'abord comme une pente, comme un courant d'air qui tire une porte. Une douceur envahit Élise, une immense fatigue bienveillante qui lui disait de s'asseoir et de fermer les yeux : elle avait assez marché, assez compté, assez porté. Elle fit un autre pas. Le ronronnement du barrage s'était fondu dans un bruit plus profond, qui montait de la paroi. Une sorte de chant sans mélodie, fait de milliers de voix trop basses pour qu'on les distingue une à une."
     },
     {
      "t": "p",
@@ -4306,7 +4306,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle allait refermer le carnet quand une pensée l'arrêta."
+     "s": "Élise allait refermer le carnet quand une pensée l'arrêta."
     },
     {
      "t": "p",
@@ -4325,7 +4325,7 @@ window.BOOK = {
      "s": "Elle rangea le carnet, éteignit la lampe et alla dormir. Elle n'y pensa plus."
     }
    ],
-   "words": 1372
+   "words": 1373
   },
   {
    "id": "18-interlude-kerr",
@@ -5441,7 +5441,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle rangea les quarante-sept cahiers dans leur carton et le poussa sous le lit, contre le mur mitoyen, là où chaque nuit, sans qu'elle le sache, quelqu'un frappait cinquante-neuf fois."
+     "s": "Sophia rangea les quarante-sept cahiers dans leur carton et le poussa sous le lit, contre le mur mitoyen, là où chaque nuit, sans qu'elle le sache, quelqu'un frappait cinquante-neuf fois."
     },
     {
      "t": "p",
@@ -5591,7 +5591,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "L'escalier de fer sonnait sous ses pas. Elle n'essaya pas d'être discrète. En haut, la porte de la cabine était entrouverte, et de la lumière filtrait par l'interstice."
+     "s": "L'escalier de fer sonnait sous les pas d'Élise. Elle n'essaya pas d'être discrète. En haut, la porte de la cabine était entrouverte, et de la lumière filtrait par l'interstice."
     },
     {
      "t": "p",
@@ -5754,7 +5754,7 @@ window.BOOK = {
      "s": "— C'est pour ça qu'il arrive toujours trop tard."
     }
    ],
-   "words": 1423
+   "words": 1424
   },
   {
    "id": "24-quatre",
@@ -6517,7 +6517,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il était là, au milieu, sur le parapet, la tête renversée vers les étoiles. Il se tourna en l'entendant venir et comprit à sa démarche, avant même qu'elle ouvre la bouche. Il descendit du parapet et resta debout, les mains dans les poches du manteau, sans chercher à s'approcher."
+     "s": "Sacha était là, au milieu, sur le parapet, la tête renversée vers les étoiles. Il se tourna en l'entendant venir et comprit à sa démarche, avant même qu'elle ouvre la bouche. Il descendit du parapet et resta debout, les mains dans les poches du manteau, sans chercher à s'approcher."
     },
     {
      "t": "p",
@@ -7571,7 +7571,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il était tiède, comme une peau, et vibrait légèrement, comme un chat qui ronronne. Dès que sa paume le toucha, la galerie disparut."
+     "s": "Le nœud était tiède, comme une peau, et vibrait légèrement, comme un chat qui ronronne. Dès que sa paume le toucha, la galerie disparut."
     },
     {
      "t": "p",
@@ -7602,7 +7602,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle se tenait debout au milieu d'un lac sans eau. Une immense étendue de boue grise, craquelée, sous un ciel de fin d'après-midi, cernée de montagnes. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Elle portait des bottes de pêcheur qui lui montaient jusqu'à la taille et une pelle sur l'épaule. Ses mains étaient grandes, carrées, rouges de froid. Des mains d'homme."
+     "s": "Elle se tenait debout au milieu d'un lac sans eau. Une immense étendue de boue grise, craquelée, sous un ciel de fin d'après-midi, cernée de montagnes. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Elle portait des bottes de pêcheur qui lui montaient jusqu'à la taille et une pelle sur l'épaule. Ses mains étaient grandes, carrées, rouges de froid. Des mains d'homme. Ces bottes, cette boue, elle les avait déjà vues : sur la photo du jeune homme, dans la boîte à chaussures de Sophia."
     },
     {
      "t": "p",
@@ -7679,7 +7679,7 @@ window.BOOK = {
      "s": "— Elle n'a pas d'origine, dit Anselme. Elle n'a que toi."
     }
    ],
-   "words": 1654
+   "words": 1678
   },
   {
    "id": "31-le-premier-passeur",
@@ -8291,7 +8291,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle lut les douze pages debout, puis assise, puis allongée par terre, la joue contre le plancher froid, juste au-dessus du creux sous la lame. Elle alla jusqu'au bout. À la fin, elle ne pleura pas. Elle resta une heure immobile, le carnet sur la poitrine, à regarder le plafond. Puis elle se leva, se lava le visage, prit ses clés et monta à la cabine."
+     "s": "Sophia lut les douze pages debout, puis assise, puis allongée par terre, la joue contre le plancher froid, juste au-dessus du creux sous la lame. Elle alla jusqu'au bout. À la fin, elle ne pleura pas. Elle resta une heure immobile, le carnet sur la poitrine, à regarder le plafond. Puis elle se leva, se lava le visage, prit ses clés et monta à la cabine."
     },
     {
      "t": "p",
@@ -8421,7 +8421,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il lui raconta tout. Cette fois, sans mensonge. Elle le sut à sa voix, qui ne cherchait plus rien."
+     "s": "Noé lui raconta tout. Cette fois, sans mensonge. Elle le sut à sa voix, qui ne cherchait plus rien."
     },
     {
      "t": "p",
@@ -10516,7 +10516,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne se souvenait pas de l'avoir fait. Ni des chiffres sur le bois du lit. Mais ses mains, elles, s'en souvenaient : sans qu'elle le décide, elles s'étaient mises à taper doucement sur le papier peint. Un. Deux. Trois."
+     "s": "Élise ne se souvenait pas de l'avoir fait. Ni des chiffres sur le bois du lit. Mais ses mains, elles, s'en souvenaient : sans qu'elle le décide, elles s'étaient mises à taper doucement sur le papier peint. Un. Deux. Trois."
     },
     {
      "t": "p",
@@ -12858,11 +12858,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il monta par la plante des pieds, une morsure nette, minérale. Du gravier, mouillé, incliné. Le lac, noir, sans lune. À droite, une paroi immense, et tout en haut une lampe jaune. Un ronronnement grave qui lui traversait les côtes."
+     "s": "Le froid monta par la plante des pieds, une morsure nette, minérale. Du gravier, mouillé, incliné. Le lac, noir, sans lune. À droite, une paroi immense, et tout en haut une lampe jaune. Un ronronnement grave qui lui traversait les côtes."
     },
     {
      "t": "p",
-     "s": "Elle compta jusqu'à soixante. Le corps ne se débattit pas."
+     "s": "Élise compta jusqu'à soixante. Le corps qu'elle venait de prendre, celui de la femme à l'encre bleue, ne se débattit pas."
     },
     {
      "t": "p",
@@ -12975,7 +12975,7 @@ window.BOOK = {
      "s": "Elle reviendrait toujours."
     }
    ],
-   "words": 1586
+   "words": 1598
   },
   {
    "id": "47-annexe",

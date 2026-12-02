@@ -122,7 +122,7 @@ Anselme posa la lampe tempête sur le béton. Éclairé par en dessous, son visa
 
 Élise posa la main sur le nœud.
 
-Il était tiède, comme une peau, et vibrait légèrement, comme un chat qui ronronne. Dès que sa paume le toucha, la galerie disparut.
+Le nœud était tiède, comme une peau, et vibrait légèrement, comme un chat qui ronronne. Dès que sa paume le toucha, la galerie disparut.
 
 Elle était là, dans la galerie. La même. Il faisait nuit, ou bien il faisait toujours nuit, en bas. Elle portait le manteau de Sophia et tenait au-dessus de sa tête, à deux mains, quelque chose de lourd : une masse d'atelier au manche gainé de caoutchouc, prise dans l'appentis du barrage. Son visage était mouillé. Elle comptait à voix haute. *Cinquante-huit. Cinquante-neuf.*
 
@@ -138,7 +138,7 @@ Puis il n'y eut plus de galerie. Plus de Sophia. Rien qu'une chute, longue, inte
 
 Elle ouvrit les yeux dans un autre corps.
 
-Elle se tenait debout au milieu d'un lac sans eau. Une immense étendue de boue grise, craquelée, sous un ciel de fin d'après-midi, cernée de montagnes. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Elle portait des bottes de pêcheur qui lui montaient jusqu'à la taille et une pelle sur l'épaule. Ses mains étaient grandes, carrées, rouges de froid. Des mains d'homme.
+Elle se tenait debout au milieu d'un lac sans eau. Une immense étendue de boue grise, craquelée, sous un ciel de fin d'après-midi, cernée de montagnes. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Elle portait des bottes de pêcheur qui lui montaient jusqu'à la taille et une pelle sur l'épaule. Ses mains étaient grandes, carrées, rouges de froid. Des mains d'homme. Ces bottes, cette boue, elle les avait déjà vues : sur la photo du jeune homme, dans la boîte à chaussures de Sophia.
 
 Quelque part, un transistor posé sur une caisse diffusait une chanson inconnue, et une voix d'animateur annonça : *… ce lundi 13 octobre 1980…*
 

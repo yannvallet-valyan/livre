@@ -52,7 +52,7 @@ C'était un réseau. Des filaments couleur rouille couraient dans la vase grise,
 
 ---
 
-Ce fut d'abord comme une pente, comme un courant d'air qui tire une porte. Une douceur l'envahit, une immense fatigue bienveillante qui lui disait de s'asseoir et de fermer les yeux : elle avait assez marché, assez compté, assez porté. Elle fit un autre pas. Le ronronnement du barrage s'était fondu dans un bruit plus profond, qui montait de la paroi. Une sorte de chant sans mélodie, fait de milliers de voix trop basses pour qu'on les distingue une à une.
+Ce fut d'abord comme une pente, comme un courant d'air qui tire une porte. Une douceur envahit Élise, une immense fatigue bienveillante qui lui disait de s'asseoir et de fermer les yeux : elle avait assez marché, assez compté, assez porté. Elle fit un autre pas. Le ronronnement du barrage s'était fondu dans un bruit plus profond, qui montait de la paroi. Une sorte de chant sans mélodie, fait de milliers de voix trop basses pour qu'on les distingue une à une.
 
 Puis elle sentit qu'on la vidait.
 
@@ -116,7 +116,7 @@ Il ne dit pas qui était *elle*. Il resta là, sa lampe à la main, près de la 
 
 Ils se séparèrent devant le laboratoire presque sans un mot. Élise rentra chez Sophia et écrivit tout dans le carnet, les mains encore tremblantes : la paroi, les veines, la bonde, la voix d'Anselme. Elle écrivit *il m'a appelée par mon prénom* et souligna deux fois.
 
-Elle allait refermer le carnet quand une pensée l'arrêta.
+Élise allait refermer le carnet quand une pensée l'arrêta.
 
 *Ses mains pleines de craie.*
 

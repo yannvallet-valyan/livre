@@ -54,7 +54,7 @@ Un long silence. Puis la voix, plus bas encore, presque coupable :
 
 Élise sentit quelque chose se rompre dans sa poitrine, la poitrine de Sophia.
 
-Elle ne se souvenait pas de l'avoir fait. Ni des chiffres sur le bois du lit. Mais ses mains, elles, s'en souvenaient : sans qu'elle le décide, elles s'étaient mises à taper doucement sur le papier peint. Un. Deux. Trois.
+Élise ne se souvenait pas de l'avoir fait. Ni des chiffres sur le bois du lit. Mais ses mains, elles, s'en souvenaient : sans qu'elle le décide, elles s'étaient mises à taper doucement sur le papier peint. Un. Deux. Trois.
 
 — Iris, dit-elle.
 

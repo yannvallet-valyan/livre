@@ -4,7 +4,7 @@
 
 #### Vallorce, nuit du 23 au 24 septembre 2026
 
-L'idée du carnet lui était venue des archives.
+L'idée du carnet, Élise l'avait trouvée dans les archives.
 
 Dans la bibliothèque, au rayon des écrits intimes, on conservait des centaines de journaux : cahiers d'écolier, agendas, livres de comptes où quelqu'un avait noté, entre deux colonnes de chiffres, une naissance ou un chagrin. Élise les avait catalogués pendant deux ans. Une chose l'avait toujours frappée : les gens n'écrivaient presque jamais pour les autres. Ils écrivaient pour la personne qu'ils seraient le lendemain. *Ne pas oublier de. Penser à. Je dois me rappeler que.* Un journal, c'était une lettre qu'on s'envoyait à soi-même à travers le sommeil.
 

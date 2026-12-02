@@ -83,7 +83,7 @@ La réponse vint la nuit suivante, en noir, très courte, d'une écriture qui h�
 
 Sophia relut la réponse dix fois. Elle la crut. C'est ce qui la terrifia le plus : elle la crut entièrement. Élise ne savait pas. Élise n'était jamais venue. Et pourtant, depuis 1986, quelqu'un recopiait dans les marges des registres de son père les chiffres qu'Élise lui donnerait en 2026. Quelqu'un avait choisi le prénom de Sophia avant sa naissance.
 
-Elle rangea les quarante-sept cahiers dans leur carton et le poussa sous le lit, contre le mur mitoyen, là où chaque nuit, sans qu'elle le sache, quelqu'un frappait cinquante-neuf fois.
+Sophia rangea les quarante-sept cahiers dans leur carton et le poussa sous le lit, contre le mur mitoyen, là où chaque nuit, sans qu'elle le sache, quelqu'un frappait cinquante-neuf fois.
 
 Elle ne put pas dormir. Pour une fois, cela voulait dire qu'Élise non plus.
 

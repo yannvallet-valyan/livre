@@ -8,7 +8,7 @@ Sophia trouva le carnet ouvert sur la table de la cuisine, avec douze pages couv
 
 Élise n'avait rien omis. La masse, la poussière, l'eau, la chute. Le jeune homme en bottes au milieu de la boue. Les tours, les couches, les dessins. *Ton père n'est pas fou, Sophia. Ton père, la nuit, c'est moi.*
 
-Elle lut les douze pages debout, puis assise, puis allongée par terre, la joue contre le plancher froid, juste au-dessus du creux sous la lame. Elle alla jusqu'au bout. À la fin, elle ne pleura pas. Elle resta une heure immobile, le carnet sur la poitrine, à regarder le plafond. Puis elle se leva, se lava le visage, prit ses clés et monta à la cabine.
+Sophia lut les douze pages debout, puis assise, puis allongée par terre, la joue contre le plancher froid, juste au-dessus du creux sous la lame. Elle alla jusqu'au bout. À la fin, elle ne pleura pas. Elle resta une heure immobile, le carnet sur la poitrine, à regarder le plafond. Puis elle se leva, se lava le visage, prit ses clés et monta à la cabine.
 
 Son père lui ouvrit avant qu'elle frappe. Il avait l'air épuisé, les yeux rouges, comme quelqu'un qui a pleuré dans son sommeil.
 
@@ -74,7 +74,7 @@ Derrière le visage d'Étienne, elle chercha l'homme qu'elle avait aimé. Il ét
 
 ---
 
-Il lui raconta tout. Cette fois, sans mensonge. Elle le sut à sa voix, qui ne cherchait plus rien.
+Noé lui raconta tout. Cette fois, sans mensonge. Elle le sut à sa voix, qui ne cherchait plus rien.
 
 Ils s'étaient rencontrés dans la bibliothèque, onze ans plus tôt. Il était historien, ou ce qui en tenait lieu. Il recopiait les archives de la fin du siècle, les traités, les cartes de la Guerre du Partage. Il tenait aussi un mince dossier que personne ne lui demandait, sur des hommes envoyés étudier le cristal là-haut, avant l'oubli, et jamais redescendus. Elle cataloguait les journaux intimes dans la salle d'à côté. Elle lisait plus vite que lui. Ça l'agaçait, puis ça l'émerveillait. Elle comptait quand elle avait peur. Ils avaient vécu huit ans ensemble. Iris était née dans le dortoir B, une nuit de coupure de lampes. C'est lui qui l'avait tenue en premier, parce qu'Élise s'était évanouie.
 

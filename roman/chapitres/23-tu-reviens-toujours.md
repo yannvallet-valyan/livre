@@ -61,7 +61,7 @@ Elle s'arrêta sur le seuil, la main encore sur la poignée. Elle ne l'avait pas
 
 ---
 
-L'escalier de fer sonnait sous ses pas. Elle n'essaya pas d'être discrète. En haut, la porte de la cabine était entrouverte, et de la lumière filtrait par l'interstice.
+L'escalier de fer sonnait sous les pas d'Élise. Elle n'essaya pas d'être discrète. En haut, la porte de la cabine était entrouverte, et de la lumière filtrait par l'interstice.
 
 Elle allait frapper quand elle entendit la voix.
 
