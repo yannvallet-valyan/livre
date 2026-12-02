@@ -73,6 +73,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tome", default="1")
     ap.add_argument("--author", default="Yann Vallet")
+    ap.add_argument("--from", dest="start", type=int, help="commencer au chapitre N (numéro affiché)")
     a = ap.parse_args()
     if a.tome == "1":
         src, title, subtitle, slug = be.SRC, be.TITLE, "Tome 1", "la-rouille-tome1"
@@ -81,6 +82,11 @@ def main():
         src, title, subtitle, slug = t["src"], t["title"], "La Rouille, tome %s" % a.tome, "la-rouille-tome%s" % a.tome
     files = sorted(f for f in os.listdir(src) if f.endswith(".md"))
     chapters = [be.parse(os.path.join(src, f), i + 1) for i, f in enumerate(files)]
+    if a.start:
+        k = next(i for i, c in enumerate(chapters) if c["n"] == a.start)
+        chapters = chapters[k:]
+        slug += "-depuis-ch%d" % a.start
+        subtitle += ", à partir du chapitre %d" % a.start
 
     toc = "".join('<li><a href="#%s"><span class="label">%s</span>%s</a></li>' % (
         c["id"], be.esc(c["label"]) if c["label"] != c["title"] else "", be.esc(c["title"])) for c in chapters)
