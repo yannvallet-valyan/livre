@@ -4,7 +4,7 @@
 
 #### Vallorce-le-Bas, juillet-août 1958
 
-Elle commença par écrire.
+Iris commença par écrire.
 
 C'était la solution des gens bien élevés. Elle avait appris, à Lyon, que quand on veut changer le monde on envoie une lettre, au propre, et qu'on la signe. Ici, il n'y avait ni écran ni imprimante, pas même une machine à écrire. Elle avait un crayon, trois feuilles arrachées à un cahier d'écolier, et la lampe de la cuisine. Elle s'installa à la table de noyer, dans la nuit, pendant que Rose dormait, et se mit à composer une supplique.
 
@@ -12,7 +12,7 @@ Elle écrivit à la préfecture. Elle écrivit au ministère. Elle écrivit au d
 
 Elle se relisait comme on fouille un suspect. Elle barra *gérer*, *impact*, *stressée*, *écosystème* : des mots qui n'existaient pas encore, ou qui ne voulaient pas dire la même chose. Elle barra *sédiments contaminés* et écrivit *une terre malade*. Elle barra *données* et écrivit *ce que j'ai vu*. Chaque rature lui coûtait un argument. À la fin, il ne restait plus que des phrases de paysanne, et elle comprit qu'on ne la croirait pas davantage, mais qu'au moins on ne la prendrait pas pour une espionne.
 
-Elle les porta elle-même, à pied, au bureau de poste du chef-lieu, quatorze kilomètres aller et autant au retour, par des chemins de crête, au milieu de la nuit. Elle avait compté dans la boîte à sucre de Rose de quoi payer les timbres, vingt francs la lettre, en pièces jaunes et en piécettes d'aluminium si légères qu'elle les crut fausses, et elle avait vu, sur le carnet de dépenses que Rose tenait au crayon derrière la porte, la ligne qu'il faudrait expliquer : *Timbres, 220 F.* Elle les glissa dans la boîte, une à une, avec une tendresse de gamine qui jette une bouteille à la mer. Elle rentra à l'aube, les pieds en sang, et se jeta sur le lit sans se laver. Quand Rose se réveilla, elle ne fit aucune remarque. Elle regarda les chaussures pleines de boue, posées sous la fenêtre. Elle les nettoya.
+Elle les porta elle-même, à pied, au bureau de poste du chef-lieu, quatorze kilomètres aller et autant au retour, par des chemins de crête, au milieu de la nuit. Elle avait compté dans la boîte à sucre de Rose de quoi payer les timbres, vingt francs la lettre, en pièces jaunes et en piécettes d'aluminium si légères qu'elle les crut fausses. Sur le carnet de dépenses que Rose tenait au crayon derrière la porte, elle avait vu la ligne qu'il faudrait expliquer : *Timbres, 220 F.* Elle les glissa dans la boîte, une à une, avec une tendresse de gamine qui jette une bouteille à la mer. Elle rentra à l'aube, les pieds en sang, et se jeta sur le lit sans se laver. Quand Rose se réveilla, elle ne fit aucune remarque. Elle regarda les chaussures pleines de boue, posées sous la fenêtre. Elle les nettoya.
 
 ---
 

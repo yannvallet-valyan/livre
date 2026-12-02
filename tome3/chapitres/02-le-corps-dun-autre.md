@@ -6,7 +6,7 @@
 
 Il y avait quelqu'un dedans.
 
-C'est la première chose que Kerr comprit, avant la lumière, avant l'odeur de moquette et de café refroidi, avant même de savoir qu'il avait des mains. Il y avait quelqu'un, derrière ses yeux, qui hurlait. Pas un cri : une pression, une poussée de l'intérieur, comme si on avait enfermé un homme dans une boîte à sa mesure et qu'il en cognait les parois à coups de tête.
+C'est la première chose que Kerr comprit, avant la lumière, avant l'odeur de moquette et de café refroidi, avant même de savoir qu'il avait des mains. Derrière ses yeux, quelqu'un hurlait sans bruit : une pression, une poussée de l'intérieur, comme si on avait enfermé un homme dans une boîte à sa mesure et qu'il en cognait les parois à coups de tête.
 
 *Compte.*
 
@@ -46,7 +46,7 @@ C'était faux. Il ne savait pas encore à quel point.
 
 Le premier matin, le téléphone de Bastien refusa de s'ouvrir devant lui ; il le regarda reconnaître son visage comme un chien reconnaît son maître, et il eut peur, une seconde, d'avoir été démasqué par un objet. Il ne savait pas conduire. Il prit un taxi jusqu'au laboratoire, puis se rappela qu'on paie sans billets, avec une carte, et resta les mains vides devant le chauffeur, comme un enfant. Au refuge, on comptait l'eau au litre et la lumière à l'heure. Ici, l'eau coulait sans qu'on la regarde, et toutes les lampes du couloir s'allumaient pour un seul homme. Il éteignit derrière lui, porte après porte, jusqu'à ce qu'une secrétaire lui demande, inquiète, s'il se sentait bien.
 
-Le soir, la navette du laboratoire le ramena par la route de la vallée, et il colla son front à la vitre. Il y avait des forêts. Pas des taches d'arbres entre deux ruines, comme sur les photographies des archives : des forêts entières, d'un seul tenant, qui montaient jusqu'aux crêtes et redescendaient de l'autre côté sans que rien les interrompe. Les bouleaux étaient blancs. Personne ne les regardait. Dans la navette, les gens lisaient leur téléphone, la tête penchée, et dehors le monde entier passait, intact, en pleine lumière, comme un livre ouvert que personne ne lit. Il eut envie de leur dire. Il ne sut pas quoi.
+Le soir, la navette du laboratoire le ramena par la route de la vallée, et il colla son front à la vitre. Les forêts n'avaient rien des taches d'arbres entre deux ruines qu'on voyait sur les photographies des archives. Elles étaient entières, d'un seul tenant, qui montaient jusqu'aux crêtes et redescendaient de l'autre côté sans que rien les interrompe. Les bouleaux étaient blancs. Personne ne les regardait. Dans la navette, les gens lisaient leur téléphone, la tête penchée, et dehors le monde entier passait, intact, en pleine lumière, comme un livre ouvert que personne ne lit. Il eut envie de leur dire. Il ne sut pas quoi.
 
 Il apprit les gestes de Bastien en trois jours. Sa poignée de main, le sourire de publicité, la politesse un peu trop parfaite, comme un manteau qu'on ne boutonne pas. On ne se faisait pas aimer en étant sincère : on se faisait respecter en étant poli. Il garda cela.
 

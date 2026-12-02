@@ -8,7 +8,7 @@ On enterra l'enfant le 19 décembre, par un matin de gel.
 
 Il se tint debout à côté d'elle, les mains dans les poches de son manteau, le visage fermé. Il ne la toucha pas. Il n'avait plus le droit. Elle ne le regarda pas non plus. Elle tenait entre ses doigts un caillou blanc, lisse, qu'il lui avait donné dix-neuf ans plus tôt. Elle le serrait si fort que ses phalanges avaient blanchi.
 
-Il regarda le cercueil descendre. C'était du sapin clair, sans vernis, que le menuisier du village avait préparé en deux jours. Il regarda la terre tomber dessus, une pelletée, deux, trois. Il compta. Il pensa à une petite voix dans un dortoir, un soir de mai, qui disait : *Mon crayon est tout petit, maintenant.* Il pensa à une autre, très loin, dans un autre siècle, qui demanderait : *Vous êtes mon père ?*
+Il regarda le cercueil descendre. C'était du sapin clair, sans vernis, que le menuisier du village avait préparé en deux jours. Il regarda la terre tomber dessus, une pelletée, deux, trois. Il compta. Une petite voix lui revint, dans un dortoir, un soir de mai, qui disait : *Mon crayon est tout petit, maintenant.* Et une autre, très loin, dans un autre siècle, qui demanderait : *Vous êtes mon père ?*
 
 Il fit un pas. Il s'arrêta. Il regarda le trou. *C'est ici que je les laisse.*
 
@@ -36,7 +36,7 @@ Il partit cette nuit-là.
 
 Il ne prit pas de valise. Il laissa sur la table de la cuisine un mot, d'une écriture fine, droite, qu'il avait recopié trois fois : *Pardon. Je ne pouvais pas faire autrement. Compte. — T.* Il le relut. Il le trouva trop court. Il le trouva trop long. Il le posa sur la nappe, entre deux tasses, à la place exacte où elle poserait ses mains en le lisant.
 
-Il demeura un instant debout dans l'obscurité. Il regarda la pièce : le poêle éteint, la table, l'étagère. Il regarda l'escalier. *Elle dort en haut.* Il ne monta pas. Il se dit qu'il n'en avait pas le droit. Il se dit aussi qu'il n'en avait pas la force.
+Il demeura un instant debout dans l'obscurité. Il regarda la pièce : le poêle éteint, la table, l'étagère. Il regarda l'escalier. *Elle dort en haut.* Il ne monta pas. Il n'en avait pas le droit, se dit-il. Ni la force.
 
 Il sortit.
 
@@ -60,15 +60,15 @@ Il sortit. Il referma la porte avec douceur, à la façon dont on referme la por
 
 Il marcha jusqu'au lac.
 
-Il y arriva vers quatre heures. La lune, à son dernier quartier, était haute au-dessus de la crête. Il faisait un froid sec, immobile. L'eau, devant lui, était noire, lisse, d'une immobilité d'huile. Il y avait, à gauche, le ponton de bois, où un enfant de cinq ans, dans un maillot rayé, avait tendu un jour un caillou blanc à un photographe. Il y avait, à droite, la crête, les sapins, le ciel à peine plus clair que la nuit. Il y avait, au loin, très haut, le barrage, qui dressait sa paume.
+Il y arriva vers quatre heures. La lune, à son dernier quartier, était haute au-dessus de la crête. Il faisait un froid sec, immobile. L'eau, devant lui, était noire, lisse, d'une immobilité d'huile. À gauche s'avançait le ponton de bois, où un enfant de cinq ans, dans un maillot rayé, avait tendu un jour un caillou blanc à un photographe. À droite montaient la crête, les sapins, le ciel à peine plus clair que la nuit. Au loin, très haut, le barrage dressait sa paume.
 
 Il s'assit sur le muret. Il regarda l'eau.
 
-Il pensait à un autre lac. Il pensait à une plage, à Annecy, en août 2022. Il pensait à un petit corps, sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Il pensait à cet homme, à cet autre homme, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. Il pensait : *je lui dois trois minutes.*
+Il avait sous les yeux un autre lac : une plage, à Annecy, en août 2022, et un petit corps sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Cet homme-là, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. *Je lui dois trois minutes.*
 
 Il se leva. Il enleva son manteau. Il le plia, avec soin, sur le muret. Il posa dessus ses souliers, ses chaussettes, sa montre. Il garda son pantalon et sa chemise. Il avança, pieds nus, sur les planches du ponton. Elles étaient froides, mouillées de gel. Il s'arrêta au bout.
 
-Il y avait, sur l'eau, une petite brume très pâle.
+Une petite brume très pâle flottait sur l'eau.
 
 *Ce n'est pas un suicide,* pensa-t-il. *Je ne meurs pas. Ce corps n'est pas à moi. Il ne reviendra jamais. Je lui rends ce que je lui ai pris : le silence.*
 

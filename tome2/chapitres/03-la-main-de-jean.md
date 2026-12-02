@@ -4,11 +4,11 @@
 
 #### Vallorce-le-Bas, juin 1958
 
-Elle apprit la maison comme on apprend une langue : par les objets, et en se trompant.
+Iris apprit la maison comme on apprend une langue : par les objets, et en se trompant.
 
 Une marmite de fonte, qu'on ne lavait pas, qu'on essuyait. Un missel aux coins rongés, ouvert à la page de la Saint-Martin, avec un signet de dentelle fait d'un vieux col. Un pot de saindoux. Un tire-bouchon sans bouteille. Un fer à repasser en fonte qu'on chauffait sur le poêle et qui laissait, sur le torchon d'essai, une auréole jaune. Une photographie de mariage dans un cadre de bois noir : un grand garçon maigre aux mains d'ouvrier, et une jeune femme brune, petite, les tresses épinglées en couronne, qui regardait l'objectif avec une obstination qu'Iris connaissait : c'était celle de sa mère.
 
-Elle ne vivait que la nuit. Le jour appartenait à Rose, qui lavait, pétrissait, portait l'enfant sur la hanche jusqu'au lavoir, et dont Iris ne gardait que des traces au réveil : un dos courbaturé, de la farine sous les ongles, le goût du pain tiède dans la bouche, un genou écorché sans histoire. Elle découvrait chaque soir une maison légèrement déplacée, comme après le passage d'une femme de ménage trop zélée : le balai à gauche de la porte, les clous du fer à repasser alignés, le torchon plié en trois et non en quatre.
+Elle ne vivait que la nuit. Le jour appartenait à Rose, qui lavait, pétrissait, portait l'enfant sur la hanche jusqu'au lavoir. Iris n'en gardait que des traces au réveil : un dos courbaturé, de la farine sous les ongles, le goût du pain tiède dans la bouche, un genou écorché sans histoire. Elle découvrait chaque soir une maison légèrement déplacée, comme après le passage d'une femme de ménage trop zélée : le balai à gauche de la porte, les clous du fer à repasser alignés, le torchon plié en trois et non en quatre.
 
 Elle avait fini par laisser des mots sur le mur, en ôtant de son écriture toutes les lettres qui l'auraient trahie. *Le lait a tourné. Anselme a de la fièvre à gauche, la joue.* Le lendemain matin, une autre main avait répondu, au charbon, d'une écriture appliquée, un peu raide : *Je sais.*
 
@@ -24,13 +24,13 @@ La fièvre d'Anselme monta la troisième nuit.
 
 Elle le trouva rouge, sec, les yeux brillants, la joue gauche gonflée comme un fruit. Elle sut tout de suite ce que c'était, avec la netteté de son métier : une dent, un abcès, une infection qui cherchait sa route. Elle sut aussi ce qu'il fallait. Un antibiotique, cinq jours, une boîte blanche qu'on achète en bas de chez soi. Elle avait vu cent enfants guérir de cela en une semaine, à Lyon, sans que personne ait peur.
 
-Elle chercha dans la maison. Il y avait du tilleul, du vinaigre, de l'alcool de prune, une bouteille d'huile camphrée, un sachet de farine de lin, une image de sainte Apolline épinglée près du lit. Le médecin était au chef-lieu, à quatorze kilomètres, et l'on ne le dérangeait pas pour une joue. Il faudrait une ordonnance, le pharmacien, de l'argent, et surtout le jour, qui n'était pas à elle.
+Elle chercha dans la maison. Elle trouva du tilleul, du vinaigre, de l'alcool de prune, une bouteille d'huile camphrée, un sachet de farine de lin, une image de sainte Apolline épinglée près du lit. Le médecin était au chef-lieu, à quatorze kilomètres, et l'on ne le dérangeait pas pour une joue. Il faudrait une ordonnance, le pharmacien, de l'argent, et surtout le jour, qui n'était pas à elle.
 
 Elle fit ce qu'on pouvait faire en 1958 avec deux mains. Elle tiédit de l'eau, mouilla un linge de vinaigre, le posa sur le front, fit chauffer la farine de lin pour un cataplasme, compta la respiration de l'enfant jusqu'à l'aube. Elle se sentit plus ignorante qu'une femme qui n'avait jamais ouvert un livre : elle savait le nom de ce qui le guérirait, et ce nom ne servait à rien.
 
 Elle écrivit sur le mur : *Anselme a de la fièvre. La joue. Il faut le médecin.*
 
-Le soir, sous la phrase, Rose avait écrit : *La Marie des Combes est venue.* Et dans l'assiette, sur le poêle, il y avait une soupe de poireaux que personne n'avait demandée, un pot de miel, et un mot au crayon, tout de travers : *Pour le petit. On rendra le pot.* La fièvre tomba le quatrième jour, à cause du cataplasme, ou de la soupe, ou de rien. Iris ne sut jamais. Elle pensa longtemps au pot de miel. À Lyon, en trente-huit ans, personne n'avait jamais déposé de soupe devant sa porte sans qu'elle l'ait demandée.
+Le soir, sous la phrase, Rose avait écrit : *La Marie des Combes est venue.* Et dans l'assiette, sur le poêle, il y avait une soupe de poireaux que personne n'avait demandée, un pot de miel, et un mot au crayon, tout de travers : *Pour le petit. On rendra le pot.* La fièvre tomba le quatrième jour, à cause du cataplasme, ou de la soupe, ou de rien. Iris ne sut jamais. Le pot de miel lui resta en tête des jours entiers. À Lyon, en trente-huit ans, personne n'avait jamais déposé de soupe devant sa porte sans qu'elle l'ait demandée.
 
 ---
 
@@ -38,7 +38,7 @@ La nuit, elle sortait, parfois, pour voir.
 
 Elle ne s'éloignait pas. Elle restait sur le seuil, dans le châle de laine, et regardait le hameau. Vingt-trois maisons serrées autour d'une église, de part et d'autre d'une rue de pierre, avec des volets clos, des fumiers sous les fenêtres, des chiens attachés. Une lampe brûlait chez la boulangère, Odette Girard, qui commençait ses fournées à deux heures. Un homme rentrait d'un bal, à pas incertains, en chantant la moitié d'un refrain. Plus haut, dans le noir, brillaient les lanternes du chantier, par grappes, comme des lucioles de fer.
 
-Il y avait un silence particulier, qu'elle avait mis des jours à nommer. C'était celui d'un lieu dont tout le monde sait qu'il va finir. On ne chuchotait pas, mais on ne parlait pas fort. On ne s'était pas habitué à la mort du village : on l'attendait chaque soir, au tournant, avec l'air gêné de gens qui ont rendez-vous.
+Un silence particulier régnait là, qu'elle avait mis des jours à nommer. C'était celui d'un lieu dont tout le monde sait qu'il va finir. On ne chuchotait pas, mais on ne parlait pas fort. On ne s'était pas habitué à la mort du village : on l'attendait chaque soir, au tournant, avec l'air gêné de gens qui ont rendez-vous.
 
 *Je pourrais crier. Je pourrais leur dire.* Elle ne savait pas quoi. Elle les aurait pris par les épaules, un par un, elle leur aurait dit : *dessous, il y a quelque chose, ne le noyez pas.* Ils l'auraient regardée comme on regarde une folle. Rose avait déjà une réputation de têtue, de dévote, de femme qu'on ne contrarie pas : on lui pardonnerait peut-être de perdre la tête.
 
@@ -84,7 +84,7 @@ Elle s'arrêta. Elle n'avait pas de mot pour la fin de la phrase.
 
 — Folle ?
 
-Il sourit. C'était un sourire fatigué, sans reproche, le sourire d'un homme qui a décidé d'aimer ce qu'il ne comprend pas. Elle pensa, très vite, à un autre homme, à Lyon, une autre cuisine, un autre sourire qu'elle ne pouvait plus se représenter, et elle sentit une chose tourner dans sa poitrine, qui n'était pas à elle.
+Il sourit. C'était un sourire fatigué, sans reproche, le sourire d'un homme qui a décidé d'aimer ce qu'il ne comprend pas. Un autre homme lui traversa l'esprit, à Lyon, une autre cuisine, un autre sourire qu'elle ne pouvait plus se représenter, et elle sentit une chose tourner dans sa poitrine, qui n'était pas à elle.
 
 — Mange, dit-elle.
 
@@ -104,4 +104,4 @@ Il lui prit la main.
 
 Elle ne put pas la lui retirer. C'était la main de Rose, et il la tenait : paume contre paume, le pouce sur le dos, sans rien demander de plus. Elle compta, parce qu'il fallait bien faire quelque chose. Un. Deux. Elle comptait les battements de son pouce contre sa peau. À vingt, il pencha la tête sur la table. À trente, il dormait.
 
-Elle resta immobile jusqu'à l'aube, les doigts d'un autre dans les siens, à regarder la bougie se consumer, en pensant à la femme qui allait se réveiller dans ce lit, dans cette maison, avec le goût de cette nuit dans la bouche. Elle pensa qu'elle devait quelque chose à cette femme. Elle ne savait pas quoi. Elle sut seulement, à la dernière seconde, avant que le sommeil la reprenne, qu'elle le paierait.
+Elle resta immobile jusqu'à l'aube, les doigts d'un autre dans les siens, à regarder la bougie se consumer, en pensant à la femme qui allait se réveiller dans ce lit, dans cette maison, avec le goût de cette nuit dans la bouche. Elle devait quelque chose à cette femme. Elle ne savait pas quoi. Elle sut seulement, à la dernière seconde, avant que le sommeil la reprenne, qu'elle le paierait.

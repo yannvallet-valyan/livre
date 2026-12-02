@@ -90,7 +90,7 @@ Il écrivit, très lentement, avec son crayon, entre le pouce et le majeur :
 
 *Je n'ai rien à leur pardonner.*
 
-Il s'arrêta. Il regarda l'eau. Il pensa à lui-même, qui, vingt ans plus tard, dans l'autre tour, entrerait au bord de ce lac-ci dans le corps de Théo. Il pensa à un papier laissé sur une table de cuisine : *Pardon. Je ne pouvais pas faire autrement. Compte.*
+Il s'arrêta. Il regarda l'eau. Lui-même, vingt ans plus tard, dans l'autre tour, entrerait au bord de ce lac-ci dans le corps de Théo. Il laisserait un papier sur une table de cuisine : *Pardon. Je ne pouvais pas faire autrement. Compte.*
 
 Il écrivit encore :
 

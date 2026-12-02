@@ -6,7 +6,7 @@
 
 Une fois par an, le 14 août, il rendait à Bastien une heure.
 
-Il ne l'avait jamais écrit. Ce n'était dans aucun carnet, aucun manuel, aucune règle. Il l'avait décidé seul, le premier été, en 2027, sur la plage d'Annecy où il était venu par une sorte de superstition, parce que c'était la date et que le corps, ce jour-là, tirait vers le lac comme un chien vers sa niche. Il s'était assis sur le sable, au bout de la plage publique, à l'endroit exact où, cinq ans plus tôt, un homme avait couru le long de l'eau en criant un nom. Il avait senti, au fond, la poussée. Pas un cri, ce jour-là. Une supplication.
+Il ne l'avait jamais écrit. Ce n'était dans aucun carnet, aucun manuel, aucune règle. Il l'avait décidé seul, le premier été, en 2027, sur la plage d'Annecy où il était venu par une sorte de superstition, parce que c'était la date et que le corps, ce jour-là, tirait vers le lac comme un chien vers sa niche. Il s'était assis sur le sable, au bout de la plage publique, à l'endroit exact où, cinq ans plus tôt, un homme avait couru le long de l'eau en criant un nom. Il avait senti, au fond, la poussée. Ce jour-là, elle avait le ton d'une supplication.
 
 Il avait ouvert les mains.
 

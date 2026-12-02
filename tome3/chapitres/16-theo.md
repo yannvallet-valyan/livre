@@ -4,7 +4,7 @@
 
 #### Vallorce, janvier-mars 2046
 
-Il ouvrit les yeux dans un corps qui ne criait pas.
+Kerr ouvrit les yeux dans un corps qui ne criait pas.
 
 C'était ce qu'il avait attendu, et il en fut bouleversé. Il n'y avait personne. Il n'y avait pas de poussée, pas de plainte, pas de parois contre lesquelles on se cogne. Il y avait un grand vide, très doux, tiède, comme une pièce où l'on aurait ouvert toutes les fenêtres. Il y respira. Il leva les mains. Elles étaient fines, longues, un peu pâles. Elles tremblaient, très légèrement. Il les regarda comme un homme qui vient d'obtenir quelque chose qu'il redoutait.
 
@@ -58,7 +58,7 @@ Il tendit la main. Il la posa sur celle du vieil homme, qui était froide, tach�
 
 Il resta ainsi, la main sur la sienne, jusqu'à ce que la nuit tombe. Bastien finit par s'endormir. Le garçon resta assis à son chevet jusqu'à l'aube, sans bouger, les yeux ouverts, à regarder dormir l'homme qu'il avait habité vingt ans.
 
-Il comprit, en le regardant, qu'il avait pris à cet homme vingt ans de vie. Pas seulement des souvenirs. Une carrière, des visages, une façon de dormir. Bastien ne le savait pas. Il se plaignait, d'une voix douce, qu'on ne lui eût rien dit : que l'infirmière lui parlait comme à un étranger, que ses collaborateurs le saluaient avec des précautions de sacristains, qu'il ne reconnaissait pas son écriture sur les documents qu'on lui tendait. Il fit son deuil, sans le savoir, de ces années qu'il avait vécues sans y être. Il le fit le soir, dans un salon blanc, devant le lac plein, avec un petit sourire, à la façon dont on fait celui d'un parent dont on n'a pas été au chevet.
+Il comprit, en le regardant, qu'il avait pris à cet homme vingt ans de vie : des souvenirs, une carrière, des visages, une façon de dormir. Bastien ne le savait pas. Il se plaignait, d'une voix douce, qu'on ne lui eût rien dit : que l'infirmière lui parlait comme à un étranger, que ses collaborateurs le saluaient avec des précautions de sacristains, qu'il ne reconnaissait pas son écriture sur les documents qu'on lui tendait. Il fit son deuil, sans le savoir, de ces années qu'il avait vécues sans y être. Il le fit le soir, dans un salon blanc, devant le lac plein, avec un petit sourire, à la façon dont on fait celui d'un parent dont on n'a pas été au chevet.
 
 Kerr le regardait faire. Il aurait voulu lui dire : *c'est moi.* Il aurait voulu lui demander pardon. Il se tut.
 

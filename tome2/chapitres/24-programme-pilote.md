@@ -100,7 +100,7 @@ C'était la seule chose qu'il n'avait pas appris à gérer, après tant d'année
 
 Il avait trente-quatre ans, ce soir de septembre 2063, et le visage d'un autre.
 
-La cabane était un cabanon de jardin, que le docteur Marle avait fait construire en 2049, en planches de mélèze, avec un toit de tôle et une fenêtre sans rideau. Il y avait là une table, une chaise, un lit de camp, un poêle à bois. Il y avait des étagères, sur lesquelles s'alignaient, dans un ordre rigoureux, cinquante-quatre cahiers noirs. Il y avait une lampe à pétrole, dont il changeait chaque soir la mèche ; il aurait pu avoir l'électricité, comme la maison, mais il avait grandi dans un endroit où l'on comptait l'huile, et la lumière qui ne coûte rien l'empêchait de penser. Il y avait, accroché au mur, un calendrier sur lequel il n'avait pas barré une seule date.
+La cabane était un cabanon de jardin, que le docteur Marle avait fait construire en 2049, en planches de mélèze, avec un toit de tôle et une fenêtre sans rideau. Elle contenait une table, une chaise, un lit de camp, un poêle à bois. Sur des étagères s'alignaient, dans un ordre rigoureux, cinquante-quatre cahiers noirs. Une lampe à pétrole l'éclairait, dont il changeait chaque soir la mèche ; il aurait pu avoir l'électricité, comme la maison, mais il avait grandi dans un endroit où l'on comptait l'huile, et la lumière qui ne coûte rien l'empêchait de penser. Au mur pendait un calendrier sur lequel il n'avait pas barré une seule date.
 
 Il ouvrit le cahier du jour. Il prit le crayon. Il le tint entre le pouce et le majeur.
 
@@ -122,13 +122,13 @@ Il se leva. Il alla à la fenêtre. Dans le jardin, la lune éclairait la maison
 
 *Dors, la rivière, dors sous le pont.*
 
-Il ne bougea pas. Il la regarda faire. Il s'appuya contre la planche, le front contre le verre froid, les mains à plat de part et d'autre. Il resta ainsi, dans la même position, comme un homme qui prie.
+Il resta immobile. Il la regarda faire. Il s'appuya contre la planche, le front contre le verre froid, les mains à plat de part et d'autre. Il resta ainsi, dans la même position, comme un homme qui prie.
 
 Il pensa à ce qu'il lui devait.
 
 Il lui devait tout. Il lui devait le seul temps où il avait été heureux. Il lui devait un fils, qu'il n'avait pas demandé. Il lui devait de n'avoir pas su, ni dit, ni refusé. Il lui devait de la regarder vieillir, à rebours, sans jamais pouvoir lui dire que chacun de ses cheveux blancs était un chapitre qu'il avait lu.
 
-Il pensa à ce qu'il allait lui faire.
+Et à ce qu'il allait lui faire.
 
 La nuit du 11 au 12 décembre 2065, il le savait depuis toujours, il s'assiérait au bord du lit de leur fils, un éclat à la main. Il le savait depuis très longtemps. Il le savait depuis qu'on lui avait fait recopier, enfant, une phrase : *Que la boucle tourne.* Il le savait, et il la regardait chanter dans la lumière de la cuisine, et il ne lui disait pas : *prends-le, pars, emporte-le.* Il ne lui disait pas : *je t'aime.* Il écrivait, dans un cahier : *Je n'interviens pas.*
 

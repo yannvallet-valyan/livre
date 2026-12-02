@@ -4,7 +4,7 @@
 
 #### Vallorce, nuit du 16 au 17 octobre 2026, à l'aube. Premier tour
 
-Elle regarda Noé.
+Élise regarda Noé.
 
 Elle le regarda longuement, de l'autre côté de la cuisine, dans la lumière grise de l'aube. Elle ne parla pas. Elle n'en avait pas besoin. Il comprit qu'elle lui posait la question.
 
@@ -44,7 +44,7 @@ Il sourit. Il avait le visage d'Étienne, ses rides, sa cicatrice. Mais c'était
 
 — Alors nous le porterons, dit Noé.
 
-Élise ne répondit pas. Elle regarda, derrière lui, les deux hommes assis à la table : le directeur au costume sombre, les mains à plat, les yeux baissés, qui avait cessé de respirer. Elle pensa à un garçon qu'elle n'avait pas encore vu, à un autre, plus âgé, qui lui avait tendu une assiette de lentilles. Elle pensa à une petite fille de sept ans dans une bibliothèque.
+Élise ne répondit pas. Elle regarda, derrière lui, les deux hommes assis à la table : le directeur au costume sombre, les mains jointes, les yeux baissés, qui avait cessé de respirer. Elle eut en tête un garçon qu'elle n'avait pas encore vu, et un autre, plus âgé, qui lui avait tendu une assiette de lentilles. Et une petite fille de sept ans dans une bibliothèque.
 
 *Je ne la verrai pas grandir.*
 

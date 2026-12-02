@@ -118,7 +118,7 @@ Il s'effaça. Le jeune homme entra. Il déposa son sac sur le banc de l'entrée.
 
 — Je lui ai laissé un mot, dit Théo. Elle le lira demain.
 
-Étienne le regarda. Il y avait dans ce visage de trente-six ans, lisse et pâle, une immense fatigue. Il y avait aussi une beauté qu'il n'avait jamais remarquée : une beauté de vieille pierre usée par les mains.
+Étienne le regarda. Ce visage de trente-six ans, lisse et pâle, portait une immense fatigue. Il y découvrit aussi une beauté qu'il n'avait jamais remarquée : une beauté de vieille pierre usée par les mains.
 
 — Asseyez-vous, dit-il.
 
@@ -180,7 +180,7 @@ Il se tut. Il ajouta, à mi-voix :
 
 — Elle a mon front.
 
-Théo ne bougea pas. Il regarda le vieil homme avec une attention douloureuse, presque paternelle. Il dit :
+Théo ne fit pas un geste. Il regarda le vieil homme avec une attention douloureuse, presque paternelle. Il dit :
 
 — Je ne peux pas vous le confirmer.
 

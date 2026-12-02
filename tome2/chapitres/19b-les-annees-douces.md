@@ -38,7 +38,7 @@ Iris le prit. Elle sentit, dans sa paume, un poids lisse, tiède, qui ressemblai
 
 — À celui de papa.
 
-Théo ne bougea pas. Elle le regarda. Il avait l'air d'un homme qu'on vient de surprendre.
+Théo resta immobile. Elle le regarda. Il avait l'air d'un homme qu'on vient de surprendre.
 
 — Je lui ai montré le tien, dit-il à mi-voix. Une fois.
 
@@ -100,13 +100,13 @@ Il se tut. Il ajouta, à voix presque inaudible :
 
 — C'est étrange. J'ai le sentiment d'en avoir un.
 
-Elle ne répondit pas. Elle posa sa main sur son bras. Il la regarda. Il y avait, dans ses yeux gris, derrière les lunettes, une question qu'il ne posa pas.
+Elle ne répondit pas. Elle posa sa main sur son bras. Il la regarda. Ses yeux gris, derrière les lunettes, gardaient une question qu'il ne posa pas.
 
 ---
 
 Les soirs, Théo riait.
 
-Elle ne l'avait jamais vu rire avant l'enfant. Pas ce rire-là : un rire large, d'abandon, qui lui renversait la tête, qui lui faisait des rides au coin des yeux. Il riait des maladresses de Sacha, des bons mots d'Étienne, des histoires qu'on racontait sur le maire. Il riait à table, la cuillère à la main, en renversant son verre. Il riait au lit, la nuit, dans le noir, en la prenant dans ses bras.
+Elle ne l'avait jamais vu rire avant l'enfant. Il avait un rire large, d'abandon, qui lui renversait la tête, qui lui faisait des rides au coin des yeux. Il riait des maladresses de Sacha, des bons mots d'Étienne, des histoires qu'on racontait sur le maire. Il riait à table, la cuillère à la main, en renversant son verre. Il riait au lit, la nuit, dans le noir, en la prenant dans ses bras.
 
 — Tu ne dors toujours pas ? demandait-elle.
 

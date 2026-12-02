@@ -6,9 +6,9 @@
 
 L'odeur vint avant tout le reste. De la lessive à la cendre, un fond de lait tourné, et par-dessus, très loin, une odeur de terre ouverte qu'Iris reconnut sans pouvoir dire d'où.
 
-Elle ne bougea pas. *Compte.*
+Elle resta immobile. *Compte.*
 
-Elle avait traversé quelque chose. Elle ne savait pas quoi. Elle se rappelait une cuisine, une lampe, une main d'homme âgé sur la sienne, un front brûlant sous un petit éclat rouge. Elle se rappelait être descendue, à travers des couches de sommeil de plus en plus épaisses, des voix de femmes qu'elle n'avait jamais entendues et qui l'appelaient par son nom, des nuits qui se superposaient comme des draps étendus, jusqu'à ce que plus rien ne lui appartienne, sinon une phrase, apprise par cœur, recopiée trois fois à l'encre pour la tenir. *À soixante, le corps comprend que tu restes.*
+Elle avait traversé quelque chose. Elle ne savait pas quoi. Elle se rappelait une cuisine, une lampe, une main d'homme âgé sur la sienne, un front brûlant sous un petit éclat rouge. Elle se rappelait être descendue à travers des couches de sommeil de plus en plus épaisses. Il y avait eu des voix de femmes qu'elle n'avait jamais entendues et qui l'appelaient par son nom, des nuits qui se superposaient comme des draps étendus. À la fin, plus rien ne lui appartenait, sinon une phrase, apprise par cœur, recopiée trois fois à l'encre pour la tenir. *À soixante, le corps comprend que tu restes.*
 
 Elle ne se rappelait plus de qui était l'écriture.
 
@@ -18,7 +18,7 @@ Sous son dos, un sommier qui craquait. Sous ses doigts, une toile rêche, un dra
 
 Vingt et un.
 
-Elle tourna la tête. La chambre n'avait pas de fenêtre, seulement une lucarne obstruée de papier gras, par où passait un gris de fin de nuit. Il y avait une paillasse posée contre le lit, une couverture militaire marquée d'un tampon effacé, et dessus, roulé en boule, un petit garçon aux poings serrés sous le menton.
+Elle tourna la tête. La chambre n'avait pas de fenêtre, seulement une lucarne obstruée de papier gras, par où passait un gris de fin de nuit. Une paillasse était posée contre le lit, avec une couverture militaire marquée d'un tampon effacé, et dessus, roulé en boule, un petit garçon aux poings serrés sous le menton.
 
 Elle connaissait ce menton.
 
@@ -26,11 +26,13 @@ Elle ne le connaissait pas : elle ne l'avait jamais vu. Mais elle l'avait vu, en
 
 *Anselme.*
 
+Elle, elle s'appelait Iris. Iris Varenne, fille de Sophia, née à Lyon en juillet 2027. La dernière chose qu'elle savait de sa propre vie, c'était le lit de sa mère, dans l'appartement de Lyon, un soir de janvier 2066 ; elle avait trente-huit ans. Et elle se réveillait en 1958, à côté de cet enfant.
+
 Elle porta la main à sa bouche. Ce ne fut pas sa main. Courte, large, des ongles ras, la peau du pouce épaisse et crevassée de lavandière, avec une petite brûlure ancienne au creux de la paume, une cicatrice de poêle. Elle la regarda comme on regarde un outil trouvé au fond d'un tiroir, dont on devine l'usage sans en connaître le propriétaire. Elle ferma le poing. Le poing se ferma, avec une force qu'elle n'avait jamais eue, et une lenteur, aussi, comme si le corps, avant d'obéir, vérifiait qu'on avait bien le droit de le lui demander.
 
 Quarante. Quarante et un.
 
-Elle voulut dire le nom de son fils, pour l'avoir à voix haute, pour s'accrocher. Elle le chercha. Il était là, juste derrière quelque chose, comme un objet tombé derrière un meuble : elle en voyait le contour, la première lettre, peut-être. Rien d'autre. Elle savait seulement qu'il avait quinze ans, qu'il avait tenu un crayon entre le pouce et le majeur, et qu'elle venait de laisser un vieux médecin ouvrir le crâne de son fils, de ses mains douces, parce qu'elle le lui avait demandé et qu'il ne savait pas pourquoi.
+Elle voulut dire le nom de son fils, pour l'avoir à voix haute, pour s'accrocher. Elle le chercha. Il était là, juste derrière quelque chose, comme un objet tombé derrière un meuble : elle en voyait le contour, la première lettre, peut-être. Rien d'autre. Elle savait seulement qu'il avait quinze ans, qu'il avait tenu un crayon entre le pouce et le majeur. Et elle venait de laisser un vieux médecin ouvrir le crâne de son fils, de ses mains douces, parce qu'elle le lui avait demandé. Lui ne savait pas pourquoi.
 
 *Non.* Elle ne pensa pas plus loin. Elle compta.
 
@@ -42,15 +44,15 @@ Elle resta un long moment sans bouger. La maison respirait autour d'elle, à pet
 
 ---
 
-Elle se leva à la fin de la nuit, pieds nus sur le plancher froid, avec une jupe de laine qu'on lui avait vêtue à l'envers. Elle ne savait pas comment on l'avait habillée. C'était Rose qui l'avait fait, la veille, avant de s'effondrer dans le lit : les gestes d'un corps fatigué ne se reconnaissent pas toujours d'une soirée à l'autre.
+Iris se leva à la fin de la nuit, pieds nus sur le plancher froid, avec une jupe de laine qu'on lui avait vêtue à l'envers. Elle ne savait pas comment on l'avait habillée. C'était Rose qui l'avait fait, la veille, avant de s'effondrer dans le lit : les gestes d'un corps fatigué ne se reconnaissent pas toujours d'une soirée à l'autre.
 
 La cuisine donnait sur la cour. Une grande pièce basse, au plafond enfumé, avec un évier de pierre, un poêle de fonte éteint dont la porte pendait sur une charnière, des casseroles de cuivre accrochées au mur, noircies. Des oignons en tresse sous la poutre. Un calendrier des postes, ouvert à juin 1958, avec une image de la Vierge. Dans un coin, un berceau sans fond, qui servait de caisse à bois.
 
 La table était mise pour cinq. Cinq assiettes, cinq verres, une soupe froide prise en gelée dans une marmite de fonte. Elle compta : un, deux, trois, quatre, cinq. Il n'y avait pourtant dans la maison que deux dormeurs : Jean, de nuit au chantier, n'était pas rentré.
 
-Elle resta un moment à la regarder. C'était une table de noyer, noire de soixante ans de mains. Il y avait, dans le bois, un trou de nœud rond, plein de miettes, et une brûlure de cigarette en forme de virgule. Les assiettes, de faïence blanche, portaient chacune un petit ébréchement à la même place, comme si on les avait toutes fait tomber du même geste.
+Elle resta un moment à la regarder. C'était une table de noyer, noire de soixante ans de mains. Le bois portait un trou de nœud rond, plein de miettes, et une brûlure de cigarette en forme de virgule. Les assiettes, de faïence blanche, portaient chacune un petit ébréchement à la même place, comme si on les avait toutes fait tomber du même geste.
 
-Elle pensa : *qui mange ici ?*
+Une question lui vint : *qui mange ici ?*
 
 Elle ne trouva pas la réponse. Elle toucha la cinquième assiette, la plus éloignée. Elle était tiède.
 
@@ -64,7 +66,7 @@ Et, tout au fond, à un kilomètre peut-être, une courbe immense et pâle qui m
 
 Le barrage. Neuf. Sans cabine. Sans lumière.
 
-Elle ne l'avait jamais vu ainsi. Elle l'avait connu vieux, sali de mousse, tatoué de coulées blanches, avec un petit escalier de fer qui montait le long du flanc et une cabine de gardien collée à la paroi comme un nid de guêpes. Là, il n'y avait pas de cabine. Il n'y avait pas de gardien. Il y avait un grand mur lisse, d'un blanc de plâtre, qui n'avait pas encore appris à se taire.
+Elle ne l'avait jamais vu ainsi. Elle l'avait connu vieux, sali de mousse, tatoué de coulées blanches, avec un petit escalier de fer qui montait le long du flanc et une cabine de gardien collée à la paroi comme un nid de guêpes. Là, il n'y avait pas de cabine. Il n'y avait pas de gardien. Au fond se dressait un grand mur lisse, d'un blanc de plâtre, qui n'avait pas encore appris à se taire.
 
 Elle descendit.
 

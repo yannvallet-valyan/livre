@@ -4,7 +4,7 @@
 
 #### Vallorce, nuit du 16 au 17 octobre 2026. Premier tour
 
-Il entra par la fenêtre, dans la nuit du 16 au 17 octobre 2026, parce que la porte, ce soir-là, était fermée.
+Kerr entra par la fenêtre, dans la nuit du 16 au 17 octobre 2026, parce que la porte, ce soir-là, était fermée.
 
 Il ne s'y attendait pas. Les carnets disaient : *Il laisse la porte ouverte. Il dit qu'on n'a jamais volé chez lui.* Les carnets mentaient, ou plutôt ils décrivaient un autre soir : celui d'avant la fuite de Sophia, celui d'avant les règles brisées. Cette nuit-là, quelqu'un avait tourné la clé. Quelqu'un avait baissé le store. Il comprit, debout dans le jardin glacé, devant la maison noire, que la boucle, pour la première fois, avait changé un détail.
 
@@ -26,7 +26,7 @@ Il ne savait pas cuisiner. Il avait appris, une fois, dans le refuge, devant la 
 
 Il trouva une casserole dans le placard. Il la remplit. Il lava les lentilles dans une passoire, sous le robinet, en regardant l'eau trouble s'éclaircir. Il coupa l'oignon. Il pleura, comme tout le monde, et il en eut honte, parce qu'il ne pleurait pas pour l'oignon.
 
-Il avait lu dans un carnet que la soupe de lentilles était, pour Noé, le goût de son enfance. Pas de la sienne : de celle d'Étienne, l'hôte, dont les souvenirs lui revenaient par bribes, sans qu'il les ait demandés. *Des lentilles au cumin, trop salées.* C'était une des phrases qui l'avaient fait pleurer à dix ans. Il ne savait pas pourquoi.
+Il avait lu dans un carnet que la soupe de lentilles était, pour Noé, le goût de l'enfance d'Étienne, l'hôte, dont les souvenirs lui revenaient par bribes, sans qu'il les ait demandés. *Des lentilles au cumin, trop salées.* C'était une des phrases qui l'avaient fait pleurer à dix ans. Il ne savait pas pourquoi.
 
 Il ne savait pas non plus que c'était la phrase de Sophia, plus tard, devant Étienne : *Il mettait trop de sel.* Il ne le saurait que plus tard, dans un autre corps, à la lecture d'une vieille lettre.
 
@@ -36,7 +36,7 @@ Il sourit, de ce sourire de publicité qui n'était pas le sien, et qui, cette f
 
 ---
 
-Il y avait un cahier noir sur la table.
+Un cahier noir était posé sur la table.
 
 Il ne l'avait pas posé là. Il le vit seulement quand il s'assit, un peu après minuit, pour attendre : un petit cahier à couverture toilée, ouvert à une page blanche, avec un crayon entre les feuillets. Il reconnut l'écriture avant de lire. *Fine, droite, typographique.* La sienne. Celle de l'autre.
 
@@ -46,11 +46,11 @@ Il sourit. Il prit le crayon, entre le pouce et le majeur. Il écrivit, dessous 
 
 *Je le sais.*
 
-Il referma le cahier. Il le glissa dans sa poche. Il s'assit à la table, face à la porte, les mains à plat.
+Il referma le cahier. Il le glissa dans sa poche. Il s'assit à la table, face à la porte, les mains jointes devant lui.
 
 Il attendit.
 
-Il y avait, dans la maison, le silence d'une maison vide. Quelque part, une pendule. Un craquement de plancher, très haut, qui n'était personne. Le propriétaire n'était pas là : il était sur le barrage, à cette heure, dans le froid, avec une femme qui n'était pas tout à fait la femme qu'il croyait connaître. Il pensait à ces deux-là. Un homme et une femme qui s'aimaient sans se l'être dit, et qui ne savaient pas que deux autres, enfouis dans leurs corps, regardaient par leurs yeux. Il pensait : *ce sont eux qui vont me juger.* Il pensait : *les vrais.*
+Il y avait, dans la maison, le silence d'une maison vide. Quelque part, une pendule. Un craquement de plancher, très haut, qui n'était personne. Le propriétaire n'était pas là : il était sur le barrage, à cette heure, dans le froid, avec une femme qui n'était pas tout à fait la femme qu'il croyait connaître. Ces deux-là : un homme et une femme qui s'aimaient sans se l'être dit, et qui ne savaient pas que deux autres, enfouis dans leurs corps, regardaient par leurs yeux. *Ce sont eux qui vont me juger. Les vrais.*
 
 À une heure du matin, la lampe de la cuisinière grésilla. Les lentilles se mirent à embaumer.
 

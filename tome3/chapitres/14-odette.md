@@ -4,9 +4,9 @@
 
 #### Vallorce-le-Bas, juin 1958
 
-Elle arriva à Vallorce-le-Bas par la boulangerie.
+Iris arriva à Vallorce-le-Bas par la boulangerie.
 
-C'est ce qu'elle se rappellerait toujours : l'odeur. Une odeur de pain brûlé, de farine chaude, de levain qui travaille dans les murs. Elle ouvrit les yeux dans un lit de bois, sous un édredon de plume, à côté d'un homme qui ronflait. Il y avait de la lumière à la fenêtre, très pâle, et un coq. Elle resta immobile. Elle compta jusqu'à cinquante-neuf, à voix basse, à la façon dont on le lui avait appris, et le corps ne résista pas.
+C'est ce qu'elle se rappellerait toujours : l'odeur. Une odeur de pain brûlé, de farine chaude, de levain qui travaille dans les murs. Elle ouvrit les yeux dans un lit de bois, sous un édredon de plume, à côté d'un homme qui ronflait. Une lumière très pâle venait à la fenêtre, et un coq chantait. Elle resta immobile. Elle compta jusqu'à cinquante-neuf, à voix basse, à la façon dont on le lui avait appris, et le corps ne résista pas.
 
 C'était un mardi de juin 1958. Elle avait trente ans, depuis six jours, dans la tête. Elle en avait vingt-huit dans les mains.
 
@@ -86,7 +86,7 @@ Elles parlèrent. De ce qu'on perdait, le matin. Des mots. Du compte. Elle n'ava
 
 Elle n'avait pas voulu lui faire de mal. Elle voulait lui donner quelque chose. Elle ne savait pas quoi. Elle décrivit leur mère pendant une heure, de mémoire, sans rien omettre : l'encre noire, les lentilles trop salées, le compte à voix basse. L'autre l'écoutait, très droite, les mains à plat sur les genoux. Elle dit : « Alors c'est la mienne. » Elle ne dit pas : *notre.*
 
-Elle comprit, à cet instant, qu'elle venait de lui voler quelque chose. Pas une chose qu'elle avait. Une chose qu'elle n'aurait pas dû avoir : le droit de dire *ma mère* devant elle.
+Elle comprit, à cet instant, qu'elle venait de lui voler quelque chose. Une chose qu'elle n'aurait pas dû avoir : le droit de dire *ma mère* devant elle.
 
 Elle ne s'en excusa pas. Elle se leva, remit ses chaussures, partit la première. Elle s'appuya, dehors, contre le mur du lavoir, le dos contre la pierre froide, et ne bougea plus.
 

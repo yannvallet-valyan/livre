@@ -56,7 +56,7 @@ Ils parlèrent de Tanguy, du caillou, de la table pour cinq. Ils parlèrent d'Ir
 
 Kerr répondit : *Il m'a élevé.*
 
-Ils firent silence. Il y avait, entre eux, un grand espace blanc, qu'aucun des deux ne remplissait.
+Ils firent silence. Entre elles restait un grand espace blanc, qu'aucun des deux ne remplissait.
 
 Vers onze heures, Sacha écrivit :
 

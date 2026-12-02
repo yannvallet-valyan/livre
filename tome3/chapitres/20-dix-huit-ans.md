@@ -4,9 +4,9 @@
 
 #### Vallorce, 14 janvier 2047
 
-Il avait quarante-quatre ans dans la tête, et ce soir-là il en avait dix-huit dans les mains.
+Kerr avait quarante-quatre ans dans la tête, et ce soir-là il en avait dix-huit dans les mains.
 
-C'était le 14 janvier 2047. Étienne avait fait un gâteau, un gâteau trop plat, au chocolat, que personne n'avait osé critiquer, et planté dessus une unique bougie, de travers, qui coulait déjà sur le glaçage. Iris avait mis la table dans la grande pièce du haut, celle qui donnait sur la place. Il y avait du vin, un peu, du pain, un fromage d'alpage, des pommes. Il y avait une nappe à carreaux. Il y avait, au milieu, dans une assiette creuse, un caillou blanc qu'il avait offert six mois plus tôt, et qu'elle gardait là, maintenant, comme une pièce à conviction.
+C'était le 14 janvier 2047. Étienne avait fait un gâteau, un gâteau trop plat, au chocolat, que personne n'avait osé critiquer, et planté dessus une unique bougie, de travers, qui coulait déjà sur le glaçage. Iris avait mis la table dans la grande pièce du haut, celle qui donnait sur la place. On avait mis un peu de vin, du pain, un fromage d'alpage, des pommes. La nappe était à carreaux. Au milieu, dans une assiette creuse, trônait un caillou blanc qu'il avait offert six mois plus tôt, et qu'elle gardait là, maintenant, comme une pièce à conviction.
 
 — Souffle, dit Étienne.
 
@@ -42,7 +42,7 @@ Il sursauta. Elle l'observait, de l'autre côté de la table, le menton dans la 
 
 — À mon père, dit-il. Il aurait aimé être ici.
 
-C'était à moitié vrai. Il pensa à Bastien, dans sa grande maison blanche, qui ne se souvenait plus des vingt dernières années et qui avait voulu venir. Il avait dit non. Il avait dit qu'il y avait trop de monde.
+C'était à moitié vrai. Il y avait Bastien, dans sa grande maison blanche, qui ne se souvenait plus des vingt dernières années et qui avait voulu venir. Il avait dit non. Il avait dit qu'il y avait trop de monde.
 
 — Je pourrais l'inviter, dit Iris.
 
@@ -84,7 +84,7 @@ Il ne répondit pas.
 
 — Tu avais compté.
 
-Il ne bougea plus, le torchon à la main. Il pensa à la façon dont elle pouvait dire les choses sans y penser, et qu'elles fussent justes. Il eut envie de pleurer.
+Il ne bougea plus, le torchon à la main. Elle disait les choses sans y penser, et elles tombaient juste. Il eut envie de pleurer.
 
 — Je n'ai pas le droit de te demander quoi que ce soit, dit-il. Je ne suis pas…
 

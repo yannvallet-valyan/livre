@@ -10,7 +10,7 @@ Elle n'en tirait aucune gloire. C'était une nécessité de comptable : il y ava
 
 On la vidait. Il n'y avait pas d'autre mot. On avait détourné la rivière dans un tunnel de béton, et ce qui restait du fond, la glaise grasse des jardins, des prés, de la place de l'église, on le décapait à la pelle mécanique, par bandes. La nuit, les camions roulaient avec leurs projecteurs, et la vallée était pleine de lumière jaune, de poussière et de cris de contremaîtres. Les maisons restaient debout, avec leurs volets, leurs numéros peints à la chaux, qu'on abattrait en septembre.
 
-Au bas du chantier, contre le mur, il y avait un homme.
+Au bas du chantier, contre le mur, se tenait un homme.
 
 Elle le remarqua la quatrième nuit. Il descendait seul, à la tombée du jour, quand les équipes de nuit prenaient la relève et que les gardes fumaient près des baraques. Il portait un pardessus sombre, trop chaud pour la saison, et une casquette de toile. Il marchait lentement, les mains dans le dos, comme un homme qui visite un cimetière. Au pied du mur, il s'arrêtait. Il posait la paume à plat sur le béton. Il restait ainsi longtemps, la tête penchée, les yeux fermés.
 
@@ -58,11 +58,11 @@ Ces gens n'étaient pas des ennemis. Ils étaient des pères. Ils avaient des en
 
 Elle ne voulait pas le comprendre. Cela l'empêchait de haïr.
 
-Elle apprit aussi la baraque des ingénieurs, un baraquement de planches, avec trois fenêtres, une lampe allumée toute la nuit et une cheminée de tôle. On y voyait, par les carreaux, des tables couvertes de plans, des règles, des tasses de café froid. Walther y travaillait jusqu'à tard, courbé, une cigarette éteinte aux lèvres. Il y avait, accroché au mur, un grand portrait de la reine d'Angleterre, découpé dans un magazine, que quelqu'un avait mis là par plaisanterie et que personne n'avait enlevé.
+Elle apprit aussi la baraque des ingénieurs, un baraquement de planches, avec trois fenêtres, une lampe allumée toute la nuit et une cheminée de tôle. On y voyait, par les carreaux, des tables couvertes de plans, des règles, des tasses de café froid. Walther y travaillait jusqu'à tard, courbé, une cigarette éteinte aux lèvres. Au mur pendait un grand portrait de la reine d'Angleterre, découpé dans un magazine, que quelqu'un avait mis là par plaisanterie et que personne n'avait enlevé.
 
 Un soir, elle le vit sortir et se tenir sur le seuil, à contempler la vallée. Il resta ainsi un quart d'heure. Il ne bougeait pas. Il avait la tête levée vers les étoiles, avec une expression d'enfant. Il murmura quelque chose, qu'elle n'entendit pas. Un chant, peut-être. Un psaume.
 
-Elle pensa à son fils. Elle ne sut pas pourquoi. Elle chercha son nom, et ne le trouva pas. Elle éprouva une peur très brève, très pure, et elle se détourna.
+Son fils lui revint, sans raison. Elle chercha son nom, et ne le trouva pas. Elle éprouva une peur très brève, très pure, et elle se détourna.
 
 ---
 
@@ -80,7 +80,7 @@ Il se retourna. Elle se jeta au sol, la joue contre la poussière, les mains sur
 
 Elle ne bougea pas pendant une heure.
 
-*Il savait mon nom.* Elle pensa : *il ne savait pas que c'était moi. Il parlait à elle. À Rose.* Et elle comprit, d'un coup, ce que cela voulait dire : cet homme aimait Rose, ou plutôt, il aimait quelque chose en elle qu'il ne pouvait ni dire ni ravoir, et qui, chaque soir, descendait au pied du mur pour demander pardon à la terre qu'on lui faisait noyer.
+*Il savait mon nom.* Et aussitôt : *il ne savait pas que c'était moi. Il parlait à elle. À Rose.* Et elle comprit, d'un coup, ce que cela voulait dire : cet homme aimait Rose, ou plutôt, il aimait quelque chose en elle qu'il ne pouvait ni dire ni ravoir, et qui, chaque soir, descendait au pied du mur pour demander pardon à la terre qu'on lui faisait noyer.
 
 Elle ne savait pas si elle devait le haïr ou le plaindre.
 

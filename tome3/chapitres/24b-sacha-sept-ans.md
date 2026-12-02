@@ -6,7 +6,7 @@
 
 Sacha dessinait toujours la même maison.
 
-Elle avait un toit rouge, deux fenêtres carrées, une porte au milieu, une cheminée d'où montait une fumée en spirale. À côté, il y avait un soleil, avec des rayons trop longs, et un bonhomme à grosse tête, les bras en croix. Il dessinait cela à sept ans, en 2057, à la table de la cuisine, avec un crayon de papier, entre le pouce et le majeur, parce que son père le lui avait appris ainsi, sans jamais dire d'où lui venait ce geste.
+Elle avait un toit rouge, deux fenêtres carrées, une porte au milieu, une cheminée d'où montait une fumée en spirale. À côté brillait un soleil, avec des rayons trop longs, et un bonhomme à grosse tête, les bras en croix. Il dessinait cela à sept ans, en 2057, à la table de la cuisine, avec un crayon de papier, entre le pouce et le majeur, parce que son père le lui avait appris ainsi, sans jamais dire d'où lui venait ce geste.
 
 Sa mère disait : « Tu pourrais dessiner autre chose. »
 
@@ -34,7 +34,7 @@ Il l'aimait beaucoup. Il l'appelait « papa », comme tout le monde. Il avait de
 
 — Et après ?
 
-— Je ne sais pas.
+— Je sais pas.
 
 — Moi non plus, disait son père, avec un sourire. On verra.
 
@@ -90,6 +90,6 @@ Il y inscrivit, en bas, d'une écriture fine :
 
 *Je vous vois.*
 
-Sa mère le trouva le soir, sur la table. Elle le lut. Elle ne bougea pas. Elle prit la feuille. Elle la plia en quatre. Elle la glissa dans son corsage, contre sa peau.
+Sa mère le trouva le soir, sur la table. Elle le lut. Elle ne fit pas un geste. Elle prit la feuille. Elle la plia en quatre. Elle la glissa dans son corsage, contre sa peau.
 
 Elle la garda jusqu'à sa mort.

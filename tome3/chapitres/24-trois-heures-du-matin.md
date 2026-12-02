@@ -4,7 +4,7 @@
 
 #### Vallorce, 3 février 2050
 
-Il avait lu la scène cent fois, et il n'était pas prêt.
+Kerr avait lu la scène cent fois, et il n'était pas prêt.
 
 C'était écrit, dans un carnet de K., d'une plume sèche, sans adjectif : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid. Étienne l'accouche. Théo est derrière elle. Il dit : pardon.* Il avait lu la phrase à vingt-quatre ans, dans un dortoir du refuge, à la lueur d'une lampe. Il avait pensé : *je ne dirai pas pardon.* Il se l'était promis.
 
@@ -32,7 +32,7 @@ Théo vit sa main libre monter, très lentement, vers son propre visage, et touc
 
 Il comprit, d'un coup. Il comprit que le vieil homme avait vu le grain de beauté. Qu'il avait senti quelque chose se déplacer en lui, dans une pièce qu'il croyait vide. Qu'il savait. Qu'il ne saurait jamais.
 
-Il eut envie de lui dire : *oui.* Il eut envie de dire : *c'est votre petit-fils. C'est votre sang. C'est aussi, par un détour que vous ne comprendrez pas, le mien.* Il ne dit rien. Il se tint debout derrière le lit, les mains sur les épaules de la femme qu'il aimait, et il regarda Étienne tenir l'enfant contre lui, longtemps, trop longtemps, avec un visage qu'il n'aurait jamais voulu voir : celui d'un homme qui reçoit ce qu'il n'attendait plus.
+Il eut envie de lui dire : *oui.* Il eut envie de dire : *c'est votre petit-fils. C'est votre sang. C'est aussi, par un détour que vous ne comprendrez pas, le mien.* Il ne dit rien. Il se tint debout derrière le lit, les mains sur les épaules de la femme qu'il aimait. Il regarda Étienne tenir l'enfant contre lui, longtemps, trop longtemps, avec un visage qu'il n'aurait jamais voulu voir : celui d'un homme qui reçoit ce qu'il n'attendait plus.
 
 ---
 
@@ -64,13 +64,13 @@ Il se figea.
 
 — Si, tu l'as dit. Trois fois. Je n'ai pas compris. Je ne te demande pas de m'expliquer. Je veux seulement savoir pourquoi.
 
-Il la regarda. Il vit, dans ses yeux gris, d'un gris de glaise, une attention fixe, sans reproche, qu'il avait appris à craindre. Il sut qu'il pouvait mentir. Il pensa à son père, à Ruben, à Agathe, à tous ceux qui, dans leur vie, avaient choisi de ne pas dire. Il dit :
+Il la regarda. Il vit, dans ses yeux gris, d'un gris de glaise, une attention fixe, sans reproche, qu'il avait appris à craindre. Il sut qu'il pouvait mentir. Il revit son père, Ruben, Agathe, tous ceux qui, dans leur vie, avaient choisi de ne pas dire. Il dit :
 
 — Parce que je ne pourrai pas rester.
 
 Il n'avait pas préparé la phrase. Elle lui sortit de la bouche comme un oiseau qu'on ne sait pas qu'on tient.
 
-Elle ne bougea pas. Elle regarda l'enfant. Elle regarda le plafond, les poutres noires, la fumée du poêle. Elle ne dit rien.
+Elle resta immobile. Elle regarda l'enfant. Elle regarda le plafond, les poutres noires, la fumée du poêle. Elle ne dit rien.
 
 — Pas aujourd'hui ? dit-elle enfin.
 
@@ -100,7 +100,7 @@ Il écrivit, au matin, dans le cahier noir :
 
 *Sacha, né le 3 février 2050, 3 h 02. Mère : Iris. Père : moi.*
 
-Il ne rayait rien. Il regarda longuement les mots. Il pensa à un enfant de quatre ans qui avait dit, un soir de mai, dans un dortoir, à quelqu'un qui n'était pas là : *Mon crayon est tout petit, maintenant.* Les mots d'un livre pouvaient être faux et vrais à la fois.
+Il ne rayait rien. Il regarda longuement les mots. Un enfant de quatre ans avait dit, un soir de mai, dans un dortoir, à quelqu'un qui n'était pas là : *Mon crayon est tout petit, maintenant.* Les mots d'un livre pouvaient être faux et vrais à la fois.
 
 Il écrivit, en dessous :
 

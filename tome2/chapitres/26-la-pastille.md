@@ -22,7 +22,7 @@ Il ne répondit pas. Elle s'approcha. Elle posa la main sur son épaule. Il éta
 
 — Cinquante-neuf.
 
-Il s'arrêta. Il resta immobile, la bouche entrouverte, comme un petit garçon au bord d'une marche manquante. Il tourna la tête, très lentement, vers elle. Ses yeux étaient d'un gris très clair. Il y avait dedans autre chose que de la peur : une fatigue, un recul, une distance. Un enfant qui s'était éloigné de lui-même d'un pas.
+Il s'arrêta. Il resta immobile, la bouche entrouverte, comme un petit garçon au bord d'une marche manquante. Il tourna la tête, très lentement, vers elle. Ses yeux étaient d'un gris très clair. Elle y lisait autre chose que de la peur : une fatigue, un recul, une distance. Un enfant qui s'était éloigné de lui-même d'un pas.
 
 — Maman, dit-il. Je ne retrouve pas le prénom de Bastien.
 
@@ -92,7 +92,7 @@ Le trait n'était plus tout à fait net. Il tremblait, très légèrement, à la
 
 — Où ?
 
-Il ne répondit pas. Il pensa, très vite, à une nuit de juillet, il y avait longtemps, à un couloir de maternité, à des mains qui n'étaient pas les siennes. Il pensa à un homme qu'il avait connu et qui, un matin, ne s'était plus souvenu de lui. Il se retourna. Il avait le visage gris.
+Il ne répondit pas. Il pensa, très vite, à une nuit de juillet, il y avait longtemps, à un couloir de maternité, à des mains qui n'étaient pas les siennes. Puis à un homme qu'il avait connu et qui, un matin, ne s'était plus souvenu de lui. Il se retourna. Il avait le visage gris.
 
 — C'est une atrophie, dit-il. Une perte de mémoire. Elle avance vite.
 

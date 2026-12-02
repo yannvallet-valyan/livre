@@ -4,7 +4,7 @@
 
 #### Le refuge, 9 mai 2180
 
-Il leur restait une nuit, et personne ne le savait que lui.
+Il leur restait une nuit, et personne ne le savait que Kerr.
 
 C'était le 9 mai 2180. Il avait vingt-quatre ans. Tanguy en avait vingt-trois ; il portait, depuis trois ans, une alliance en laiton qu'il tournait sans cesse autour de son doigt. Il avait une fille de dix-huit mois, qui s'appelait Lison, qui marchait déjà, qui disait « Ker » pour appeler son parrain. Il avait grossi encore. Il avait un petit ventre, un début de calvitie. Il était heureux. Cela se voyait de loin.
 
@@ -12,7 +12,7 @@ Kerr passa chez eux à neuf heures du soir. Ils habitaient une des quatre maison
 
 Il frappa deux coups, comme toujours. Lucie vint ouvrir, un linge à la main. Elle avait les cheveux relevés, l'air fatigué des mères. Elle sourit. Elle dit : « Entre. Il est sur la terrasse. Je mettais l'enfant au lit. »
 
-Il traversa la maison. Elle sentait la soupe, le feu de bois, le linge propre. Il y avait des jouets par terre, un cheval de bois, une poupée de chiffon. Il s'arrêta devant la porte de la chambre. Par l'entrebâillement, il vit le petit lit, la forme endormie sous la couverture. Il resta là un moment. Il écouta le souffle.
+Il traversa la maison. Elle sentait la soupe, le feu de bois, le linge propre. Des jouets traînaient par terre, un cheval de bois, une poupée de chiffon. Il s'arrêta devant la porte de la chambre. Par l'entrebâillement, il vit le petit lit, la forme endormie sous la couverture. Il resta là un moment. Il écouta le souffle.
 
 *Je te vois, Lison.* Il pensa : *tu ne te souviendras pas de moi.* *C'est bien.*
 
@@ -116,7 +116,7 @@ Ils s'approchèrent, d'un même mouvement. Ils se prirent dans les bras, très f
 
 — Parce que c'est comme ça que ça marche, dit Kerr.
 
-Il avait compris cela, tout à coup, en le disant. Il avait parlé sans réfléchir, la gorge serrée. Il sut, à l'instant, que c'était vrai : que ceux qu'il aimait, quand il partirait, ne garderaient de lui qu'une ombre, une impression, un manque sans nom. Il le savait depuis les carnets. Il le comprenait maintenant, dans son corps. Il pensa à une femme qui avait oublié un homme, pendant dix-huit ans. *Voilà donc ce qu'elle a vécu.*
+Il avait compris cela, tout à coup, en le disant. Il avait parlé sans réfléchir, la gorge serrée. Il sut, à l'instant, que c'était vrai : que ceux qu'il aimait, quand il partirait, ne garderaient de lui qu'une ombre, une impression, un manque sans nom. Il le savait depuis les carnets. Il le comprenait maintenant, dans son corps. Une femme avait oublié un homme, pendant dix-huit ans. *Voilà donc ce qu'elle a vécu.*
 
 ---
 
@@ -124,13 +124,13 @@ Il resta presque jusqu'au matin.
 
 Ils ne dormirent pas. Ils parlèrent, comme autrefois dans la niche de la galerie sud. Ils se rappelèrent le pot de pâte volé, les dames sans pions, la tour d'aération, le ciel. Ils rirent. Ils pleurèrent. Ils burent trois bouteilles. Tanguy s'endormit sur le banc, vers deux heures, la tête sur l'épaule de Kerr, la bouche ouverte.
 
-Kerr ne bougea pas. Il regarda le ciel tourner au-dessus des pommiers. Il compta les étoiles, une à une. Il compta jusqu'à cinquante-neuf. Il s'arrêta.
+Kerr ne fit pas un geste. Il regarda le ciel tourner au-dessus des pommiers. Il compta les étoiles, une à une. Il compta jusqu'à cinquante-neuf. Il s'arrêta.
 
 Il dégagea doucement son épaule. Il posa la tête de Tanguy sur un coussin. Il le couvrit d'un plaid. Il se pencha. Il lui murmura à l'oreille, si bas que lui-même n'entendit pas :
 
 — Merci.
 
-Il se redressa. Il regarda la maison, la terrasse, les pommiers, le chemin. Il enregistra tout, avec cette mémoire froide qui était la sienne, comme on grave sur une plaque. Il pensa : *voilà ce que je laisse.* *Voilà ce que j'emporte.*
+Il se redressa. Il regarda la maison, la terrasse, les pommiers, le chemin. Il enregistra tout, avec cette mémoire froide qui était la sienne, comme on grave sur une plaque. *Voilà ce que je laisse.* *Voilà ce que j'emporte.*
 
 Il sortit par la porte du jardin. Il referma sans bruit.
 

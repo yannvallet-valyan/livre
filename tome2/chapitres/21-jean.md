@@ -8,9 +8,9 @@ Le gardien de la prison du chef-lieu lui avait donné une pomme, le jour de sa l
 
 Il avait compris, en prison, trois choses.
 
-La première, qu'il n'avait pas dévissé la pompe. Il l'avait su depuis le début, avec cette évidence tranquille des innocents qui s'accusent. Il savait aussi qui l'avait fait. Il avait compris, en cellule, à force de regarder le mur, qu'il le savait depuis juin : depuis la nuit où il était rentré trois heures plus tôt que d'habitude et avait trouvé sa femme assise à la table, à regarder un livre qu'elle ne lisait pas, avec une voix qui n'était pas la sienne.
+La première, qu'il n'avait pas dévissé la pompe. Il l'avait su depuis le début, avec cette évidence tranquille des innocents qui s'accusent. Il savait aussi qui l'avait fait. Il avait compris, en cellule, à force de regarder le mur, qu'il le savait depuis juin. Depuis la nuit où il était rentré trois heures plus tôt que d'habitude, et avait trouvé sa femme assise à la table, à regarder un livre qu'elle ne lisait pas, avec une voix qui n'était pas la sienne.
 
-La deuxième, qu'elle n'était pas seule. Il avait mis des mois à se l'avouer. Il avait d'abord cru à la fatigue, puis à une fièvre qui ne montait pas, puis à des soucis qu'elle lui cachait, de l'argent, la maison, peut-être un autre homme. Il avait pensé à la maladie de sa mère, qui parlait la nuit au curé. Il avait failli faire venir le médecin du chef-lieu, et ne l'avait pas fait, à cause du mot qu'on prononce après le médecin : l'asile. Il ne restait, quand il eut tout essayé, que ce qu'il ne savait pas nommer. Il y avait quelqu'un avec Rose. Il ne savait pas dire qui, ni quoi. Il savait qu'elle parlait la nuit dans une langue qu'il n'avait jamais entendue, qu'elle se levait à trois heures, qu'elle revenait avec de la glaise aux chevilles, et qu'au matin, à son réveil, elle le regardait avec ses yeux de toujours, qui ne se rappelaient rien. Il y avait, dans sa femme, une autre femme. Il ne l'avait jamais vue. Il l'avait entendue chanter.
+La deuxième, qu'elle n'était pas seule. Il avait mis des mois à se l'avouer. Il avait d'abord cru à la fatigue, puis à une fièvre qui ne montait pas, puis à des soucis qu'elle lui cachait, de l'argent, la maison, peut-être un autre homme. Il avait pensé à la maladie de sa mère, qui parlait la nuit au curé. Il avait failli faire venir le médecin du chef-lieu, et ne l'avait pas fait, à cause du mot qu'on prononce après le médecin : l'asile. Il ne restait, quand il eut tout essayé, que ce qu'il ne savait pas nommer. Il y avait quelqu'un avec Rose. Il ne savait pas dire qui, ni quoi. Il savait qu'elle parlait la nuit dans une langue qu'il n'avait jamais entendue, qu'elle se levait à trois heures, qu'elle revenait avec de la glaise aux chevilles. Et au matin, à son réveil, elle le regardait avec ses yeux de toujours, qui ne se rappelaient rien. Il y avait, dans sa femme, une autre femme. Il ne l'avait jamais vue. Il l'avait entendue chanter.
 
 La troisième, qu'il l'aimait quand même.
 
@@ -40,7 +40,7 @@ Elle releva les yeux. Elle regarda cet homme de vingt-neuf ans qui en paraissait
 
 — Elle a embrassé l'ingénieur, dit-elle.
 
-Il ne bougea pas. Elle continua, très vite :
+Il ne fit pas un geste. Elle continua, très vite :
 
 — Le jour de l'enfant. Au canal. Je l'ai vu de ma fenêtre. Il lui avait sauvé le petit, et elle…
 
@@ -70,7 +70,7 @@ Rose l'avait trompé. Il le comprit comme on comprend une dette : en deux temps,
 
 Il pensa : *elle l'a fait en plein jour. Elle l'a fait sans moi.*
 
-Il pensa aussi : *ce n'était peut-être pas elle.*
+Puis, plus bas : *ce n'était peut-être pas elle.*
 
 C'était la pensée qui lui faisait le plus mal. Il ne parvenait pas à savoir, de l'une ou de l'autre, laquelle il détestait le moins. Il aurait voulu haïr l'une. Il aurait voulu pardonner à l'autre. Il y avait, entre ces deux femmes qui n'en faisaient qu'une, un espace où un homme comme lui ne pouvait pas vivre, et où il vivrait pourtant jusqu'à la fin de ses jours.
 

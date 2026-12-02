@@ -6,7 +6,7 @@
 
 Elle ne se souvint jamais que de deux mots.
 
-Tout le reste, plus tard, lui revint en morceaux, sans ordre, comme les pièces d'un puzzle qu'on aurait jeté d'une fenêtre : le néon qui grésillait au-dessus de la table, la peinture écaillée en forme de Bretagne, le goût de métal dans la bouche, le mot « poussez » dit par une femme qui avait l'accent du Sud, et qu'elle haïssait. Elle haïssait tout le monde. Elle haïssait son corps, qui ne lui obéissait plus, qui avait pris la décision de sa propre autorité, des mois plus tôt, une nuit qu'elle refusait de nommer.
+Tout le reste, plus tard, lui revint en morceaux, sans ordre, comme les pièces d'un puzzle qu'on aurait jeté d'une fenêtre : le néon qui grésillait au-dessus de la table, la peinture écaillée en forme de Bretagne, le goût de métal dans la bouche. Et le mot « poussez », dit par une femme qui avait l'accent du Sud, et qu'elle haïssait. Elle haïssait tout le monde. Elle haïssait son corps, qui ne lui obéissait plus, qui avait pris la décision de sa propre autorité, des mois plus tôt, une nuit qu'elle refusait de nommer.
 
 Elle était arrivée à la maternité à sept heures du soir, avec un sac de sport et une valise de layette que sa mère avait remplie sans rien dire. Hélène l'avait accompagnée jusqu'à la porte, en taxi, la main serrée sur la sienne, et n'avait pas voulu monter. « Je n'aime pas les hôpitaux », avait-elle dit. C'était la seule fois que Sophia l'avait entendue mentir.
 
@@ -18,15 +18,15 @@ La sage-femme s'appelait Madame Ferrand. C'était une grande femme brune, aux br
 
 Elle haïssait aussi le couloir, l'odeur de savon et de javel, les pas qui passaient, le chariot qui grinçait, les rires d'une infirmière, très loin, qu'elle entendait comme on entend, dans un train, des gens qui s'amusent dans un autre wagon. Elle se sentait seule. Elle n'avait jamais été aussi seule. Il n'y avait personne pour lui tenir la main, personne à qui dire *j'ai peur*, personne à qui reprocher quoi que ce soit.
 
-Elle pensa à l'homme. Elle chercha son visage. Elle le retrouva en morceaux : une cicatrice au-dessus du sourcil, une façon de se gratter la nuque, un rire un peu trop grave pour un médecin. Elle pensa : *je lui aurais dit.* Elle pensa : *non.* Elle ferma les yeux plus fort.
+Elle chercha le visage de l'homme. Elle le retrouva en morceaux : une cicatrice au-dessus du sourcil, une façon de se gratter la nuque, un rire un peu trop grave pour un médecin. *Je lui aurais dit.* Puis : *non.* Elle ferma les yeux plus fort.
 
 ---
 
 Vers deux heures, les lampes s'éteignirent.
 
-Pas seulement les lampes : l'ascenseur, la machine qui comptait les battements, les pas dans le couloir. Un silence dense, sans bord, comme un puits. Quelqu'un dit : « Le groupe électrogène, ça va revenir. » Quelqu'un apporta des bougies, qui sentaient la cire d'église. La sage-femme travaillait dans un cercle jaune qui tremblait.
+Avec elles s'arrêtèrent l'ascenseur, la machine qui comptait les battements, les pas dans le couloir. Un silence dense, sans bord, comme un puits. Quelqu'un dit : « Le groupe électrogène, ça va revenir. » Quelqu'un apporta des bougies, qui sentaient la cire d'église. La sage-femme travaillait dans un cercle jaune qui tremblait.
 
-Elle crut qu'elle allait mourir. Elle ne le dit à personne. Elle regardait le plafond et pensait à ses fioles : quarante-trois fioles de lacs, alignées sur une étagère, qu'un homme lui avait renvoyées de Vallorce sans un mot. Elle pensait : *je n'ai pas fini mon rapport.* C'était absurde. C'était la seule pensée qui lui restât.
+Elle crut qu'elle allait mourir. Elle ne le dit à personne. Elle regardait le plafond et pensait à ses fioles : quarante-trois fioles de lacs, alignées sur une étagère, qu'un homme lui avait renvoyées de Vallorce sans un mot. Une phrase tournait : *je n'ai pas fini mon rapport.* C'était absurde. C'était la seule pensée qui lui restât.
 
 C'est alors qu'elle sentit quelqu'un.
 

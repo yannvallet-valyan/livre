@@ -10,7 +10,7 @@ Elle s'asseyait au fond, près de la fenêtre, un cahier ouvert devant elle, et 
 
 Elle n'avait qu'une amie.
 
-Lise Marchand avait changé de ville, de lycée, de coiffure, et n'avait jamais changé d'Iris. Elles se retrouvaient le mercredi après-midi sur le toit de l'immeuble d'Hélène, une terrasse de zinc qu'on atteignait par une échelle de service, d'où l'on voyait toute la ville : les toits d'ardoise de la Croix-Rousse, les clochers de Fourvière, la ligne de brume bleue des Alpes, très loin, les jours de grand vent. Elles y apportaient des bonbons, des cigarettes qu'elles ne fumaient pas, un transistor qui grésillait. Elles y parlaient pendant des heures.
+Lise Marchand avait changé de ville, de lycée, de coiffure, et n'avait jamais changé d'Iris. Elles se retrouvaient le mercredi après-midi sur le toit de l'immeuble d'Hélène, une terrasse de zinc qu'on atteignait par une échelle de service. De là, on voyait toute la ville : les toits d'ardoise de la Croix-Rousse, les clochers de Fourvière, la ligne de brume bleue des Alpes, très loin, les jours de grand vent. Elles y apportaient des bonbons, des cigarettes qu'elles ne fumaient pas, un transistor qui grésillait. Elles y parlaient pendant des heures.
 
 — Tu veux vivre où, plus tard ? demandait Lise.
 
@@ -74,7 +74,7 @@ Elles se regardèrent.
 
 — Qui est mon père ?
 
-La question était venue toute seule. Elle ne l'avait jamais posée. Elle l'avait portée pendant des années, en ne le sortant que pour le toucher. Sophia ne bougea pas. Elle resta immobile, la bouche entrouverte, comme quelqu'un qui cherche, sur une étagère haute, un objet qu'il sait avoir rangé.
+La question était venue toute seule. Elle ne l'avait jamais posée. Elle l'avait portée pendant des années, en ne le sortant que pour le toucher. Sophia ne fit pas un geste. Elle resta immobile, la bouche entrouverte, comme quelqu'un qui cherche, sur une étagère haute, un objet qu'il sait avoir rangé.
 
 — Je ne sais pas.
 

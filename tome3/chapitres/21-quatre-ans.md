@@ -6,7 +6,7 @@
 
 Agathe n'avait jamais voulu d'enfant, et elle en élevait quarante.
 
-C'était le dortoir B, au refuge : une longue salle voûtée, au sol de pierre, éclairée par six lampes à huile et un luminaire de secours qui ne marchait plus depuis dix ans. Il y avait quarante lits de fer alignés le long des murs, quarante petites tables de nuit, quarante paires de chaussons en feutre. Il y avait, au fond, un poêle qu'on ne rallumait qu'en hiver, un grand coffre à jouets, et une table de bois où Agathe tenait ses registres. Elle avait quarante-sept ans, des cheveux blancs coupés ras, des mains rouges de lessive, et une façon de parler aux enfants, très bas, sans se pencher, comme à des collègues.
+C'était le dortoir B, au refuge : une longue salle voûtée, au sol de pierre, éclairée par six lampes à huile et un luminaire de secours qui ne marchait plus depuis dix ans. Quarante lits de fer s'alignaient le long des murs, quarante petites tables de nuit, quarante paires de chaussons en feutre. Au fond se trouvaient un poêle qu'on ne rallumait qu'en hiver, un grand coffre à jouets, et une table de bois où Agathe tenait ses registres. Elle avait quarante-sept ans, des cheveux blancs coupés ras, des mains rouges de lessive, et une façon de parler aux enfants, très bas, sans se pencher, comme à des collègues.
 
 Elle les élevait depuis dix-sept ans, depuis la mort de leur ancienne éducatrice, une vieille dame qui avait pris le poste en 2137 et ne l'avait quitté que pour un cercueil. Elle ne se rappelait pas avoir choisi. On l'avait désignée. Elle avait dit : « Je ne sais pas faire. » On lui avait répondu : « Personne ne sait. »
 
@@ -54,9 +54,9 @@ Un silence.
 
 Un silence plus long. Il écouta, la tête penchée, comme quelqu'un qui reçoit une réponse. Puis il sourit.
 
-— Oui, dit-il. Je veux bien. Je ne le dirai à personne.
+— Oui, dit-il. Je veux bien. Je le dirai à personne.
 
-Agathe resta immobile. Elle sentit sa gorge se serrer. Elle comprit qu'il parlait à quelqu'un qui n'était pas là, et que ce quelqu'un lui répondait. Elle se demanda lequel. Elle pensa au rouillé qu'on appelait Tobie, qui riait parfois, depuis quelques années, d'un rire qui n'était pas à lui. Elle pensa à l'homme qui venait chaque soir au dortoir, sur le seuil, sans entrer, avec ses carnets sous le bras, et qui regardait les enfants dormir.
+Agathe resta immobile. Elle sentit sa gorge se serrer. Elle comprit qu'il parlait à quelqu'un qui n'était pas là, et que ce quelqu'un lui répondait. Elle se demanda lequel. Il y avait le rouillé qu'on appelait Tobie, qui riait parfois, depuis quelques années, d'un rire qui n'était pas à lui. Et l'homme qui venait chaque soir au dortoir, sur le seuil, sans entrer, avec ses carnets sous le bras, et qui regardait les enfants dormir.
 
 Elle ne dit rien. Elle recula, aussi doucement qu'elle l'avait approché. Elle retourna à sa table. Elle écrivit, dans son registre, d'une écriture ronde :
 

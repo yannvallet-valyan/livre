@@ -335,3 +335,6 @@ Le T3 est le plus architecturé : il explique la boucle (Kerr, K./Sacha, Walther
 
 ### Repères lieu/date
 Le T3 avait des repères en italique ; ils sont convertis au format `####` du T1, les « Même nuit » sont explicités (`41c`-`41g`), et la Coda `42` reçoit le sien (« Quarante-huitième tour »).
+
+## Séance 4 — Lisibilité des trois Iris et style (V3.111)
+Question de l'auteur : « Le lecteur peut-il suivre ? » Diagnostic : le T3 l'expliquait bien (`06`), mais trois points faibles. (1) T2 `01` s'ouvre sur « Iris » en 1958 : un lecteur du T1 pense à l'enfant à la craie de 2130 ; rien ne disait avant `07` qu'il s'agit d'une autre femme, née en 2027. (2) Le même prénom n'était pas justifié (Sophia : « Ça m'est venu »). (3) Au T3, l'archiviste réapparaît (`03`) juste après la mort de l'Iris du T2, et la scène du cristal (`40`) ne disait pas laquelle était laquelle. Corrections : voir `canon.md` (V3.111). Style : voir `revision-stylistique.md`.

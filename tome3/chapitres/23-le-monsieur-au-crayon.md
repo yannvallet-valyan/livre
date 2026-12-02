@@ -4,9 +4,9 @@
 
 #### Le refuge, hiver 2162-2163
 
-Il avait six ans, et il tenait un crayon comme on tient un oiseau.
+Kerr avait six ans, et il tenait un crayon comme on tient un oiseau.
 
-C'était en décembre 2162. Dans la salle du fond, au refuge, il y avait une table, deux chaises, une lampe à huile et un cahier d'écolier ouvert à la première page. Le petit était assis sur la chaise de gauche. Il avait les pieds qui ne touchaient pas le sol. Il tenait le crayon d'une main crispée, la pointe enfoncée dans le papier, avec une application féroce qui lui plissait le front.
+C'était en décembre 2162. La salle du fond, au refuge, contenait une table, deux chaises, une lampe à huile et un cahier d'écolier ouvert à la première page. Le petit était assis sur la chaise de gauche. Il avait les pieds qui ne touchaient pas le sol. Il tenait le crayon d'une main crispée, la pointe enfoncée dans le papier, avec une application féroce qui lui plissait le front.
 
 — Pas si fort, dit une voix douce.
 
@@ -64,7 +64,7 @@ L'homme le regarda. Il ne dit rien. Il passa le bout du doigt sous les lettres, 
 
 — Oui, dit l'homme. Il est à toi. Personne ne peut le dire à ta place.
 
-Il se leva brusquement. Il alla jusqu'à la porte, tourna le dos, resta debout, très droit, les mains jointes. L'enfant le regarda, étonné. Il ne comprit pas. Il pensa que le monsieur était fâché. Il l'appela, très doucement :
+Il se leva brusquement. Il alla jusqu'à la porte, tourna le dos, resta debout, très droit, les mains jointes. L'enfant le regarda, étonné. Il ne comprit pas. Le monsieur devait être fâché. Il l'appela, très doucement :
 
 — Monsieur ?
 
@@ -86,7 +86,7 @@ Il se tourna. Il avait les yeux rouges, et il souriait. Il s'accroupit devant la
 
 Le jour, c'était un autre.
 
-Kerr ne le comprit pas tout de suite. Il avait remarqué que le monsieur au crayon, parfois, avait un autre visage. Pas un autre corps : le même. Un autre air. Un homme plus lent, plus rond, avec des yeux d'un brun très doux, qui disait « pardon » aux portes et qui riait de bon cœur quand on lui racontait une bêtise. Celui-là ne tenait pas de crayon. Il tenait une clé, un tournevis, un joint de caoutchouc. Il avait la manie de regarder les tuyaux en inclinant la tête, à la façon dont on écoute un malade.
+Kerr ne le comprit pas tout de suite. Il avait remarqué que le monsieur au crayon, parfois, prenait un autre air, dans le même corps : un homme plus lent, plus rond, avec dans les mêmes yeux gris une douceur qu'on n'y voyait pas le soir, qui disait « pardon » aux portes et qui riait de bon cœur quand on lui racontait une bêtise. Celui-là ne tenait pas de crayon. Il tenait une clé, un tournevis, un joint de caoutchouc. Il avait la manie de regarder les tuyaux en inclinant la tête, à la façon dont on écoute un malade.
 
 — Tu viens voir ? disait-il.
 
@@ -106,11 +106,11 @@ Kerr y allait. Il restait debout devant la machine, dans la salle des pompes, le
 
 Il avait dit le mot sans y penser. Il se figea. L'homme se figea aussi. Ils restèrent un moment face à face, un enfant de six ans et un homme de trente ans, de part et d'autre d'une machine qui faisait *tac, tac, tac*, au milieu d'un souffle d'eau.
 
-— Je suis désolé, dit Kerr. Je voulais dire…
+— Pardon, dit Kerr. Je voulais dire…
 
 — Je sais.
 
-— Je ne sais pas pourquoi.
+— Je sais pas pourquoi.
 
 — Moi non plus, dit l'homme.
 

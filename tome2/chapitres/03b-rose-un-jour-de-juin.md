@@ -18,7 +18,7 @@ Anselme dormait encore, couché sur le ventre, les poings serrés. Elle lui touc
 
 ---
 
-Elle était boulangère de métier, sans en avoir le fonds. Odette Girard, la voisine, faisait le pain pour tout le hameau, mais la belle-mère d'autrefois lui avait appris à pétrir, et Rose faisait le sien, deux miches par jour, qu'elle vendait en sous-main aux trois familles du haut qui n'aimaient pas Odette. Cela rapportait quatre-vingts francs. Les jours de fête, le double. Elle les glissait dans une boîte de fer-blanc, dans l'armoire, sous le drap brodé. Elle appelait cela *la boîte du départ*.
+Rose était boulangère de métier, sans en avoir le fonds. Odette Girard, la voisine, faisait le pain pour tout le hameau, mais la belle-mère d'autrefois lui avait appris à pétrir, et Rose faisait le sien, deux miches par jour, qu'elle vendait en sous-main aux trois familles du haut qui n'aimaient pas Odette. Cela rapportait quatre-vingts francs. Les jours de fête, le double. Elle les glissait dans une boîte de fer-blanc, dans l'armoire, sous le drap brodé. Elle appelait cela *la boîte du départ*.
 
 Elle ne disait jamais *départ* à voix haute.
 
@@ -32,7 +32,7 @@ Elle resta immobile devant la huche, les mains sur les hanches.
 
 Elle savait qu'il ne répondrait pas. Elle savait aussi, avec cette sûreté des femmes qui tiennent une maison, que ce n'était pas lui. Les mains de Jean ne pétrissaient pas ainsi : elles étaient plus tendres, plus hésitantes, et farineuses jusqu'aux coudes. Celles-ci avaient serré. Elles avaient serré trop fort, de peur de rater, et elles s'étaient rappelé, au milieu du geste, qu'il fallait les desserrer.
 
-Elle ne dit rien. Elle prit la pâte, la rompit en deux miches, les roula, les entailla d'un coup de couteau. Elle les glissa au four. Elle se lava les mains dans l'évier. Elle regarda le mur, au-dessus, à côté du crucifix, où il y avait des traces de charbon effacées à la hâte. Elle y lut des mots qui n'y étaient plus.
+Elle ne dit rien. Elle prit la pâte, la rompit en deux miches, les roula, les entailla d'un coup de couteau. Elle les glissa au four. Elle se lava les mains dans l'évier. Elle regarda le mur, au-dessus, à côté du crucifix, où restaient des traces de charbon effacées à la hâte. Elle y lut des mots qui n'y étaient plus.
 
 *Pardon. Le lait a tourné.*
 
@@ -42,7 +42,7 @@ Elle ne s'en souvenait pas. Elle savait pourtant qu'elle les avait lus. Elle ava
 
 À huit heures, elle prit l'enfant sur la hanche et monta au lavoir.
 
-Il y avait déjà six femmes, agenouillées sur les dalles, les manches retroussées, qui frappaient les draps avec des battoirs de bois. Il y avait Madame Pellissier, la plus vieille, qui lavait toujours les mêmes torchons depuis quarante ans et ne les rendait jamais propres. Il y avait la Marie des Combes, grosse, rieuse, qui avait cinq enfants et une langue. Il y avait Odette Girard, la voisine, la boulangère, qui lui adressa un petit signe de tête sans lever les yeux de son baquet.
+Six femmes étaient déjà agenouillées sur les dalles, les manches retroussées, qui frappaient les draps avec des battoirs de bois. Il y avait Madame Pellissier, la plus vieille, qui lavait toujours les mêmes torchons depuis quarante ans et ne les rendait jamais propres. Plus loin, la Marie des Combes, grosse, rieuse, qui avait cinq enfants et une langue. Et Odette Girard, la voisine, la boulangère, qui lui adressa un petit signe de tête sans lever les yeux de son baquet.
 
 — Alors, Rose ? On a des nouvelles ?
 
@@ -74,7 +74,7 @@ Rose leva la tête. Odette ne souriait pas. Elle essorait un drap, torsion aprè
 
 — Rien, dit Odette. Que tu devrais te reposer.
 
-Elle tourna le dos. Rose la regarda ranger son linge, charger son panier, monter les marches du lavoir avec cette raideur qu'elle avait toujours eue, comme si on lui avait laissé un balai dans le dos. Elle pensa : *elle me regarde comme un chien malade.* Elle ne sut pas pourquoi cette image lui était venue. Elle n'aimait pas qu'on la soigne.
+Elle tourna le dos. Rose la regarda ranger son linge, charger son panier, monter les marches du lavoir avec cette raideur qu'elle avait toujours eue, comme si on lui avait laissé un balai dans le dos. *Elle me regarde comme un chien malade*, se dit Rose. Elle ne sut pas pourquoi cette image lui était venue. Elle n'aimait pas qu'on la soigne.
 
 ---
 
@@ -96,7 +96,7 @@ Elle ne savait pas d'où lui venait la phrase. Elle l'avait dite à voix haute. 
 
 ---
 
-Elle rentra à la tombée du soir. Jean était reparti pour son équipe. Elle fit manger le petit, le lava, le coucha. Elle chanta un peu. Elle ne chanta pas bien. Elle se coucha tôt, avec une lassitude de bête, en regardant le plafond.
+Rose rentra à la tombée du soir. Jean était reparti pour son équipe. Elle fit manger le petit, le lava, le coucha. Elle chanta un peu. Elle ne chanta pas bien. Elle se coucha tôt, avec une lassitude de bête, en regardant le plafond.
 
 Avant de s'endormir, elle posa la main à plat sur son ventre, sans savoir pourquoi, comme pour s'assurer d'une présence. Elle crut sentir un très léger battement, très loin, qui ne venait pas du cœur.
 

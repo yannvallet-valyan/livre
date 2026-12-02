@@ -20,7 +20,7 @@ Il n'y avait presque rien. Une table, une chaise, un poêle éteint, un lit de c
 
 Les dates ne lui disaient rien. *2026-11-14.* *1980-10.* *1958-11-14.* Elles s'alignaient en colonnes, reliées par des flèches. Certaines n'existaient pas encore. Une seule était entourée d'un cercle rouge : *2026-10-16.* Au-dessous, en lettres plus petites : *Cuisine. Ne pas les réveiller.* Elle ne comprit pas.
 
-Sous le lit, dans une caisse de bois, il y avait des cahiers.
+Sous le lit, dans une caisse de bois, dormaient des cahiers.
 
 Une dizaine, à couverture noire, serrés les uns contre les autres. Elle en ouvrit un. L'écriture était celle du mot : fine, droite, sans rature, d'une propreté presque inhumaine. Elle lut une ligne au hasard :
 
@@ -52,7 +52,7 @@ Elle la regarda. Elle ne la comprenait pas. C'était une prière, ou une consign
 
 Elle en lut un autre, le soir même.
 
-Elle s'assit sur le lit de camp, à la lueur de la lampe à pétrole. Elle ouvrit le troisième cahier. Elle y trouva des listes de noms, de dates, de lieux, d'une écriture très serrée. *Élise V., 2137. Noé M., 2137. Iris, 2027. Anselme R., 1980.* Il y avait des flèches, des croix, des cercles. Il y avait, en marge, des phrases brèves : *À prévenir. À ne pas prévenir. Trop tôt. Trop tard.*
+Elle s'assit sur le lit de camp, à la lueur de la lampe à pétrole. Elle ouvrit le troisième cahier. Elle y trouva des listes de noms, de dates, de lieux, d'une écriture très serrée. *Élise V., 2137. Noé M., 2137. Iris, 2027. Anselme R., 1980.* Des flèches, des croix, des cercles couvraient la page. En marge couraient des phrases brèves : *À prévenir. À ne pas prévenir. Trop tôt. Trop tard.*
 
 Elle lut une page qui disait : *Elle va dire non. Je le sais. Je ne dois pas le lui reprocher.* Elle ne comprit pas de quoi il parlait. Elle crut que c'était d'elle. Elle lut plus loin : *Il va prendre la pastille. Je ne peux pas l'en empêcher.* Elle s'arrêta de respirer. Elle relut. Elle se cassa, en elle, de très ancien.
 
@@ -78,7 +78,7 @@ Elle tint. Elle tint comme on tient une porte contre le vent, par une sorte de r
 
 Mathis resta le dernier. Il lava les tasses, sans rien dire. Il s'essuya les mains. Il lui dit, sur le seuil : « Si tu as besoin de quelque chose, je suis à la mairie. » Elle ne répondit pas. Il ajouta : « Je suis désolé pour Théo. » À ce moment, elle s'aperçut qu'elle n'y avait pas encore pensé.
 
-La maison était vide. Il n'y avait plus ni cris d'enfant, ni bruit de pas, ni chaise qui grince. Elle fit le tour des pièces, avec la lenteur d'une inspection. Elle ouvrit la chambre de Sacha. Le lit était fait. Les draps sentaient la lavande. Sur la table de nuit, il y avait un verre d'eau à moitié plein, qu'elle n'avait pas vidé. Elle le but. Elle le but d'un trait, pour ne pas le jeter.
+La maison était vide. Il n'y avait plus ni cris d'enfant, ni bruit de pas, ni chaise qui grince. Elle fit le tour des pièces, avec la lenteur d'une inspection. Elle ouvrit la chambre de Sacha. Le lit était fait. Les draps sentaient la lavande. Sur la table de nuit restait un verre d'eau à moitié plein, qu'elle n'avait pas vidé. Elle le but. Elle le but d'un trait, pour ne pas le jeter.
 
 Elle s'assit sur le lit. Elle toucha l'oreiller. Elle y trouva, sous la taie, un petit dessin plié en quatre. Une maison basse, au toit de lauzes, entourée d'eau. Au verso, d'une écriture fine : *Pour que tu saches où.* Elle ne l'avait pas vu.
 
@@ -88,7 +88,7 @@ Elle le garda contre elle toute la nuit.
 
 Étienne pleura en l'écoutant.
 
-C'était dans le cabinet, à la nuit, sous la lampe du bureau. Il était assis, très droit, les mains à plat sur le buvard. Il avait quatre-vingt-cinq ans, des joues creuses, une cicatrice blanche au sourcil, et il écoutait Iris parler de sa voix la plus calme, sans le regarder. Elle lui disait tout ce qu'elle pouvait dire : la porte, l'éclat, le compte. Elle ne lui dit pas où elle voulait aller. Elle lui demanda seulement s'il y avait, dans le crâne de son fils, une chose qu'on pouvait lui retirer.
+C'était dans le cabinet, à la nuit, sous la lampe du bureau. Il était assis, très droit, les mains jointes sur le buvard. Il avait quatre-vingt-cinq ans, des joues creuses, une cicatrice blanche au sourcil, et il écoutait Iris parler de sa voix la plus calme, sans le regarder. Elle lui disait tout ce qu'elle pouvait dire : la porte, l'éclat, le compte. Elle ne lui dit pas où elle voulait aller. Elle lui demanda seulement s'il y avait, dans le crâne de son fils, une chose qu'on pouvait lui retirer.
 
 Il resta silencieux. Puis il dit :
 

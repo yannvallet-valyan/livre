@@ -4,7 +4,7 @@
 
 #### Le refuge, 3 mai 2166
 
-Elle lui lut le registre rouge le soir de ses dix ans.
+Agathe lut le registre rouge à Kerr le soir de ses dix ans.
 
 Elle avait hésité longtemps. Elle avait pensé : *il est trop petit.* Elle avait pensé : *il comprendra mal.* Elle avait pensé, surtout, que c'était à Iris de le faire, et qu'Iris était partie, et que c'était à elle, par défaut, comme tout. Elle avait pris le gros cahier d'écolier dans le tiroir de la table, celui que Ruben avait tenu pendant vingt ans, dont la couverture était tachée de thé et les coins mangés de souris. Elle l'avait posé sur ses genoux. Elle l'avait ouvert.
 
@@ -100,7 +100,7 @@ Elle venait de comprendre quelque chose qu'elle n'oublierait pas : qu'on peut pr
 
 Elle lui lut ensuite un carnet noir.
 
-Elle l'avait pris dans un tiroir de la salle des archives, où Iris l'avait laissé. Elle l'avait lu elle-même, la veille, à la lueur d'une lampe, avec le sentiment d'un cambriolage. C'était un carnet de Sacha, écrit d'une main fine, droite, presque typographique. Il y avait des lignes brèves, sans commentaire. *Tour 12. J + 3. Hôte : stable.* *Tour 17. J + 41. Elle ne dort pas.* *Tour 22. Je n'interviens pas.*
+Elle l'avait pris dans un tiroir de la salle des archives, où Iris l'avait laissé. Elle l'avait lu elle-même, la veille, à la lueur d'une lampe, avec le sentiment d'un cambriolage. C'était un carnet de Sacha, écrit d'une main fine, droite, presque typographique. Les lignes étaient brèves, sans commentaire. *Tour 12. J + 3. Hôte : stable.* *Tour 17. J + 41. Elle ne dort pas.* *Tour 22. Je n'interviens pas.*
 
 — C'est lui qui l'a écrit ? dit Kerr.
 

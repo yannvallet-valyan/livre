@@ -4,7 +4,7 @@
 
 #### Le refuge, 2153-2155
 
-Elle ne dit à personne qu'elle le voyait tous les jours.
+Iris ne dit à personne qu'elle voyait Walther tous les jours.
 
 C'était une règle qu'elle s'était donnée sans en avoir décidé : ne pas parler de lui. Elle se faufilait à la cantine à huit heures, par le couloir sud, avec son registre sous le bras, comme pour une vérification de routine. Il l'attendait, assis à sa place au bout du banc, les mains jointes, et se levait quand elle entrait, ce que personne ne faisait au refuge depuis cent ans.
 
@@ -72,11 +72,11 @@ Elle ne répondit pas par des mots.
 
 ---
 
-Ce ne fut pas toujours doux. Elle eut des matins où elle ne le supporta pas. Elle se réveillait avec la certitude que ce qu'elle faisait était une trahison, qu'elle bâtissait une vie dans le dos d'un homme qui lui avait demandé pardon, qu'elle avait pris un deuxième amour dans le corps d'un garçon mort, qu'elle recommençait, avec plus de soin, ce qu'elle avait reproché à Sacha : décider pour les autres. Elle le dit un jour à Walther, sèchement, en lui reprochant de ne pas se défendre. Il répondit, avec une maladresse qui la fit sourire malgré elle, qu'il n'avait jamais su se défendre qu'en calculant des poutres.
+Ce ne fut pas toujours doux. Elle eut des matins où elle ne le supporta pas. Elle se réveillait avec la certitude de trahir. Elle bâtissait une vie dans le dos d'un homme qui lui avait demandé pardon. Elle avait pris un deuxième amour dans le corps d'un garçon mort, et elle recommençait, avec plus de soin, ce qu'elle avait reproché à Sacha : décider pour les autres. Elle le dit un jour à Walther, sèchement, en lui reprochant de ne pas se défendre. Il répondit, avec une maladresse qui la fit sourire malgré elle, qu'il n'avait jamais su se défendre qu'en calculant des poutres.
 
-Elle avait peur. Pas de lui : de la perdre. Elle avait perdu une mère, à sept ans ; Ruben vieillissait ; Sacha, qu'elle avait cru pouvoir aimer comme un frère, lui avait montré à quoi ressemble un homme qui sait trop. Elle craignait de s'attacher à un homme qui n'avait qu'un jour et pas de siècle, et qui pouvait s'éteindre un matin comme il était venu. Elle se mettait en colère sans raison. Elle lui disait : « Tu es trop poli. » Il disait : « Je sais. » Elle disait : « Ça m'énerve. » Il disait : « Je vous demande pardon. » Elle claquait la porte, et revenait une heure plus tard, avec des lentilles.
+Elle avait peur de la perdre. Elle avait perdu une mère, à sept ans ; Ruben vieillissait ; Sacha, qu'elle avait cru pouvoir aimer comme un frère, lui avait montré à quoi ressemble un homme qui sait trop. Elle craignait de s'attacher à un homme qui n'avait qu'un jour et pas de siècle, et qui pouvait s'éteindre un matin comme il était venu. Elle se mettait en colère sans raison. Elle lui disait : « Tu es trop poli. » Il disait : « Je sais. » Elle disait : « Ça m'énerve. » Il disait : « Je vous demande pardon. » Elle claquait la porte, et revenait une heure plus tard, avec des lentilles.
 
-Il eut ses maladresses aussi. Il fut jaloux, un après-midi de février, sans oser le dire, en découvrant sur la table de la salle des pompes un carnet qu'il savait être celui de l'autre. Il ne l'ouvrit pas. Il resta devant, les mains derrière le dos, avec une honte qu'il n'osa pas nommer. Il pensa : *il a le droit de l'aimer. Il l'a connue avant moi. Il la connaîtra après.* Il se dit qu'il habitait une chambre qui ne lui appartenait pas, qu'il s'y était fait un lit, qu'il y recevait une femme qui n'était pas la sienne et qu'il commençait, malgré lui, à croire que si.
+Il eut ses maladresses aussi. Il fut jaloux, un après-midi de février, sans oser le dire, en découvrant sur la table de la salle des pompes un carnet qu'il savait être celui de l'autre. Il ne l'ouvrit pas. Il resta devant, les mains derrière le dos, avec une honte qu'il n'osa pas nommer. *Il a le droit de l'aimer. Il l'a connue avant moi. Il la connaîtra après.* Il se dit qu'il habitait une chambre qui ne lui appartenait pas, qu'il s'y était fait un lit, qu'il y recevait une femme qui n'était pas la sienne et qu'il commençait, malgré lui, à croire que si.
 
 Il ne lui en parla jamais. Elle le devina. Elle posa, un soir, sa tête contre son épaule, sans rien dire. Il fut si heureux qu'il en eut peur.
 
@@ -98,7 +98,7 @@ Elle le dit à Walther dans la salle des pompes, le soir même. Il ne dit rien. 
 
 — Je veux tout, dit-il. Je veux tout ce que vous voulez bien me laisser. Mais je n'ai pas le droit de dire « mon fils ». Ce corps n'est pas à moi. Cet enfant aura le sang de Tobie, et une âme qui n'est pas la sienne dans le ventre de la femme qui m'a choisi. Il aura trois pères : celui qui est mort, celui qui est dans le corps, celui qui n'a rien fait. Je n'ai pas le droit de l'appeler comme moi.
 
-Elle écouta, en silence, le compte qu'il venait de faire. Elle le refit à voix haute, très bas, ainsi qu'on récite une leçon difficile : le corps était celui de Tobie, un garçon vide, descendant de Léa, qui avait donné sa chair sans le savoir ; l'esprit était celui de Walther, qui avait donné ce qu'on appelle un père ; l'homme de la nuit, qui partageait le même corps sans jamais l'habiter en même temps, n'avait rien donné, rien pris, rien su. Trois hommes, et un seul d'entre eux qui comptait. Elle ne sut pas lequel. Elle sut seulement que ce n'était pas celui qui croyait.
+Elle écouta, en silence, le compte qu'il venait de faire. Elle le refit à voix haute, très bas, ainsi qu'on récite une leçon difficile. Le corps était celui de Tobie, un garçon vide, descendant de Léa, qui avait donné sa chair sans le savoir ; l'esprit était celui de Walther, qui avait donné ce qu'on appelle un père. L'homme de la nuit, qui partageait le même corps sans jamais l'habiter en même temps, n'avait rien donné, rien pris, rien su. Trois hommes, et un seul d'entre eux qui comptait. Elle ne sut pas lequel. Elle sut seulement que ce n'était pas celui qui croyait.
 
 Elle sourit, malgré elle.
 

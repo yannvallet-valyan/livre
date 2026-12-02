@@ -6,7 +6,7 @@
 
 Rose entendit la voix le matin du jeudi 16 octobre.
 
-Elle était à genoux devant le petit autel qu'elle s'était fait dans un coin de la chambre, une étagère, un crucifix, une photographie de sa mère, et elle priait comme on prie quand on n'a plus que cela : à voix basse, en regardant le mur. Elle disait le *Je vous salue Marie*, qu'elle savait par cœur depuis l'enfance. Elle venait d'arriver à *priez pour nous pauvres pécheurs*, et quelqu'un, très doucement, de l'intérieur, lui répondit :
+Elle était à genoux devant le petit autel qu'elle s'était fait dans un coin de la chambre, une étagère, un crucifix, une photographie de sa mère. Elle priait comme on prie quand on n'a plus que cela : à voix basse, en regardant le mur. Elle disait le *Je vous salue Marie*, qu'elle savait par cœur depuis l'enfance. Elle venait d'arriver à *priez pour nous pauvres pécheurs*, et quelqu'un, très doucement, de l'intérieur, lui répondit :
 
 *Maintenant.*
 
@@ -64,7 +64,7 @@ Elle se laissa tomber sur le lit. Elle avait les genoux qui tremblaient. Elle ne
 
 ---
 
-Elle ne savait pas par où commencer. Il y avait trop de choses, un trop-plein de reproches qui lui serraient la gorge comme un mors. Elle se tint un moment debout au milieu de la chambre, les mains sur les hanches, à regarder le plancher. Elle entendait, à travers la cloison, le souffle de Jean, qui dormait. Elle entendait l'enfant qui se retournait dans son lit. Elle entendait, au loin, le chantier, qui ne s'arrêtait jamais.
+Rose ne savait pas par où commencer. Il y avait trop de choses, un trop-plein de reproches qui lui serraient la gorge comme un mors. Elle se tint un moment debout au milieu de la chambre, les mains sur les hanches, à regarder le plancher. Elle entendait, à travers la cloison, le souffle de Jean, qui dormait. Elle entendait l'enfant qui se retournait dans son lit. Elle entendait, au loin, le chantier, qui ne s'arrêtait jamais.
 
 Elle dit enfin, à voix basse :
 
@@ -206,11 +206,11 @@ Elle apprit que Rose détestait les oignons, qu'elle en mangeait pourtant à cha
 
 — Vous voulez la voir ? dit-elle un soir.
 
-Iris hésita. Elle sentit la main de Rose descendre, soulever une lame de parquet, tâtonner dans la poussière. Elle en retira un petit mouchoir de coton, noué. Elle l'ouvrit sur la table. Il y avait là une bague, très simple, d'un or pâle qui n'en était pas, avec un petit cœur gravé.
+Iris hésita. Elle sentit la main de Rose descendre, soulever une lame de parquet, tâtonner dans la poussière. Elle en retira un petit mouchoir de coton, noué. Elle l'ouvrit sur la table. Elle y trouva une bague, très simple, d'un or pâle qui n'en était pas, avec un petit cœur gravé.
 
 — Il n'avait pas le sou, dit Rose.
 
-Iris regarda la bague. Elle sentit les larmes monter, qui n'étaient pas les siennes. Elle pensa à Théo, à un caillou blanc qu'il lui avait donné un jour d'été. Elle ne dit rien. Elle laissa la main de Rose refermer le mouchoir.
+Iris regarda la bague. Elle sentit les larmes monter, qui n'étaient pas les siennes. Théo lui revint, et un caillou blanc qu'il lui avait donné un jour d'été. Elle ne dit rien. Elle laissa la main de Rose refermer le mouchoir.
 
 — Et Jean ? dit-elle, enfin, d'une voix qu'elle ne reconnut pas.
 

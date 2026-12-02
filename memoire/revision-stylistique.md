@@ -63,3 +63,21 @@ Le livre fait partager un même corps à deux personnes (Élise/Sophia, Sacha-No
 - Un « il » ne doit jamais renvoyer à une chose (le froid, le nœud) quand un personnage masculin peut être compris : répéter le nom de la chose.
 - À chaque arrivée dans un corps, dire tout de suite que ce corps n'est pas le sien (le nom peut venir plus tard).
 - Outils : le script de repérage des débuts de scène et des « Elle » après « Élise + Sophia » (voir journal V3.107) se refait sur `tome2/chapitres` et `tome3/chapitres`.
+
+
+## Suivi — tomes 2 et 3 (V3.111) : passe ciblée
+Même méthode que le tome 1, mais par tic plutôt que chapitre par chapitre (≈ 160 000 mots). Blocs `> ` / `>> ` et cahiers de K. en italique laissés tels quels.
+
+| Mesure | T2 avant → après | T3 avant → après | T1 (repère) |
+|---|---|---|---|
+| « Elle/Il pensa » | 82 → 15 | 86 → 18 | 14 |
+| « Pas X. » (narration, regex large) | 25 → 16 | 38 → 20 | 49 |
+| « Il y avait » | 145 → 78 | 111 → 62 | 61 |
+| « ne bougea pas » | 27 → 12 | 23 → 9 | 9 |
+| « Il se dit » en doublet | — | 30 → 14 | 2 |
+| Phrases ≥ 45 mots (narration) | 35 → 14 | 31 → 17 | 4 |
+| « à plat » hors lignée | Kerr, Étienne, Walther, Lise corrigés (mains jointes, croisées, poings appuyés) ; reste : Rose, Sophia, Iris, Sacha, Odette-Iris, objets | | |
+
+- **Clarté (règle V3.106)** : 28 débuts de scène du T2 (1958 : Iris ou Rose ? Odette ou celle qui l'habite ?) et 27 débuts de chapitre du T3 (Kerr, Sacha, Iris, Agathe, Élise) nomment maintenant le personnage. `18-la-riviere` : « ce fils qui n'était pas le sien ».
+- **Voix d'enfants** : Kerr à 4 et 6 ans (`21`, `23`), Sacha à 7 ans (`24b`) et 11 ans (T2 `22a`) laissent tomber le « ne ».
+- **Reste possible** : une relecture complète chapitre par chapitre (dialogues adultes, incises moyennes, « quelque chose » ≈ 75 par tome, « très bas » ≈ 35).

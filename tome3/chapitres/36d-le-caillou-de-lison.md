@@ -10,7 +10,7 @@ C'était le 21 septembre 2195. Il pleuvait. Elle revenait de l'atelier de tissag
 
 Son père l'attendait dans la cuisine.
 
-Il était assis à la table, devant une tasse qu'il ne buvait pas. Il avait vieilli. Il avait trente-neuf ans, des cheveux qui grisonnaient déjà, un dos un peu voûté. Il avait toujours le visage rond, les taches de rousseur, le rire facile. Mais il y avait, dans ses yeux, depuis longtemps, une espèce de tristesse patiente, qu'elle ne s'expliquait pas.
+Il était assis à la table, devant une tasse qu'il ne buvait pas. Il avait vieilli. Il avait trente-neuf ans, des cheveux qui grisonnaient déjà, un dos un peu voûté. Il avait toujours le visage rond, les taches de rousseur, le rire facile. Mais ses yeux gardaient, depuis longtemps, une espèce de tristesse patiente, qu'elle ne s'expliquait pas.
 
 — Assieds-toi, dit-il.
 
@@ -18,7 +18,7 @@ Il était assis à la table, devant une tasse qu'il ne buvait pas. Il avait viei
 
 — Assieds-toi quand même.
 
-Elle s'assit. Il posa, devant elle, sur la table, un petit objet enveloppé dans un chiffon. Elle le déplia. C'était un caillou blanc, poli, de la taille d'une noix. Il y avait, dessus, trois mots, à demi effacés par le temps : *Pour Lison. Compte.*
+Elle s'assit. Il posa, devant elle, sur la table, un petit objet enveloppé dans un chiffon. Elle le déplia. C'était un caillou blanc, poli, de la taille d'une noix. Dessus, trois mots, à demi effacés par le temps : *Pour Lison. Compte.*
 
 — Qu'est-ce que c'est ?
 
@@ -94,7 +94,7 @@ Elle réfléchit. Elle posa le caillou sur le coin de la table, entre la salièr
 
 — Alors c'est la pluie, dit-il, en riant.
 
-Elle se leva. Elle contourna la table. Elle l'entoura de ses bras, d'un geste brusque, maladroit, en lui écrasant le nez contre son épaule. Il sentait la laine mouillée, la graisse de mouton, l'odeur de la jeunesse. Il ferma les yeux. *Elle a ses mains.* Il pensa : *elle a ses yeux.* Il ne savait plus de qui.
+Elle se leva. Elle contourna la table. Elle l'entoura de ses bras, d'un geste brusque, maladroit, en lui écrasant le nez contre son épaule. Il sentait la laine mouillée, la graisse de mouton, l'odeur de la jeunesse. Il ferma les yeux. *Elle a ses mains.* *Elle a ses yeux.* Il ne savait plus de qui.
 
 — Je le garderai, dit-elle.
 

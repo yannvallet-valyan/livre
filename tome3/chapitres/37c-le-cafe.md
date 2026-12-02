@@ -22,7 +22,7 @@ Il la regarda avec une expression qu'elle ne put définir : comme si elle venait
 
 — Oui, dit-il. Beaucoup.
 
-Elle sortit. Elle pensa : *drôle d'homme.* Elle pensa : *il parle comme quelqu'un qui n'a pas le droit.* Elle oublia, dans la journée. Elle avait d'autres choses à penser : un ingénieur à convaincre, une brèche, un P7.
+Elle sortit. *Drôle d'homme*, se dit-elle. *Il parle comme quelqu'un qui n'a pas le droit.* Elle oublia, dans la journée. Elle avait d'autres choses à penser : un ingénieur à convaincre, une brèche, un P7.
 
 ---
 

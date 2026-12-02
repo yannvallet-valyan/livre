@@ -36,7 +36,7 @@ Elle écouta trois fois. À la troisième, elle ne riait plus.
 
 ---
 
-Elle ne dit rien à Iris. Elle n'en eut pas le courage, ou l'envie, ou la bonté. Le dimanche soir, assise à la table de la cuisine, avec son père qui lisait un rapport en sirotant un verre de blanc, elle posa le téléphone entre eux et dit : « Écoute ça. »
+Lise ne dit rien à Iris. Elle n'en eut pas le courage, ou l'envie, ou la bonté. Le dimanche soir, assise à la table de la cuisine, avec son père qui lisait un rapport en sirotant un verre de blanc, elle posa le téléphone entre eux et dit : « Écoute ça. »
 
 Antoine Marchand avait quarante-six ans, des lunettes sans monture et une carrière de technicien-ingénieur dans un laboratoire de Vallorce dont il parlait à peine. Léthé. Tout le monde connaissait le nom : on le voyait sur les quais du métro, en lettres douces, au-dessus d'un visage endormi, *Léthé Doux, le sommeil qui répare*, et dans toutes les pharmacies, au comptoir, à côté des pastilles pour la gorge. Il avait la prudence de ceux qui travaillent pour des gens qui ne souhaitent pas être cités. Il écouta. À mi-chemin, il posa son verre. À la fin, il remit l'enregistrement du début.
 

@@ -6,7 +6,7 @@
 
 Un matin de juillet 2153, Tobie leva la tête, et ce n'était pas lui.
 
-Ce n'était pas Sacha non plus. Iris le sut avant d'avoir cherché à savoir pourquoi. Elle venait déposer, comme chaque semaine, le registre des rations sur la table du dortoir D, et elle l'avait trouvé assis au bout du banc, devant un bol qu'une main amie avait rempli. Il tenait sa cuillère comme tout le monde. Il ne la regardait pas. Mais il y avait dans la façon dont il restait assis, dos droit, les pieds posés l'un contre l'autre, les mains à plat de chaque côté du bol, quelque chose de si poli, de si respectueux du bol, qu'elle s'arrêta net.
+Ce n'était pas Sacha non plus. Iris le sut avant d'avoir cherché à savoir pourquoi. Elle venait déposer, comme chaque semaine, le registre des rations sur la table du dortoir D, et elle l'avait trouvé assis au bout du banc, devant un bol qu'une main amie avait rempli. Il tenait sa cuillère comme tout le monde. Il ne la regardait pas. Mais il y avait dans la façon dont il restait assis, dos droit, les pieds posés l'un contre l'autre, les mains posées de chaque côté du bol, quelque chose de si poli, de si respectueux du bol, qu'elle s'arrêta net.
 
 Sacha, depuis le printemps, ne se montrait plus le jour. Elle ne le lui avait pas demandé. Il l'avait fait seul : il disparaissait à l'aube, laissait le corps de Tobie à sa torpeur habituelle, et ne revenait que le soir, quand la salle se vidait. Il avait dit à Ruben : « Elle ne veut pas que je la regarde. » Ruben avait haussé les épaules. Il n'avait rien dit.
 
@@ -58,7 +58,7 @@ Il ne se plaignit jamais de vivre sous terre. Il avait connu les galeries du cha
 
 ---
 
-Elle aurait dû appeler Ruben. Elle ne l'appela pas.
+Iris aurait dû appeler Ruben. Elle ne l'appela pas.
 
 Elle s'assit, en face de lui, au bout du banc. Elle ne savait pas ce qu'elle faisait. Elle posa les coudes sur la table. Elle le regarda manger, une cuillerée après l'autre, à la façon d'un homme qui goûte une chose pour la première fois et qui s'en excuse. Il mangea tout. Il reposa la cuillère, parallèle au bord du bol. Il dit :
 
@@ -120,7 +120,7 @@ Elle ne répondit pas. Il détourna les yeux. Il dit, sans la regarder :
 
 — Pardon. Je n'avais pas le droit de demander.
 
-Il y avait dans sa voix une pudeur si franche qu'elle eut envie de rire, ou de pleurer. Elle ne fit ni l'un ni l'autre. Elle prit son registre. Elle le serra contre elle.
+Sa voix avait une pudeur si franche qu'elle eut envie de rire, ou de pleurer. Elle ne fit ni l'un ni l'autre. Elle prit son registre. Elle le serra contre elle.
 
 — Je reviendrai demain, dit-elle.
 

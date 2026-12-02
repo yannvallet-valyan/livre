@@ -6,11 +6,11 @@
 
 Le matin du 15 novembre 2026, il alla au cimetière avec une craie qu'un garçon lui avait donnée.
 
-Il y avait du brouillard. Un brouillard épais, froid, laiteux, qui effaçait les murs, les arbres, les tombes, et ne laissait voir que des fragments : une croix de fer, un bout de grille, la branche d'un if. Il marchait lentement, les mains dans les poches du manteau du directeur. Il n'avait pas dormi. Il s'était lavé, rasé, habillé, par habitude, comme un homme qui part pour un enterrement. Il y allait, en un sens.
+Le brouillard était tombé. Un brouillard épais, froid, laiteux, qui effaçait les murs, les arbres, les tombes, et ne laissait voir que des fragments : une croix de fer, un bout de grille, la branche d'un if. Il marchait lentement, les mains dans les poches du manteau du directeur. Il n'avait pas dormi. Il s'était lavé, rasé, habillé, par habitude, comme un homme qui part pour un enterrement. Il y allait, en un sens.
 
 Le cimetière du haut se trouvait au-dessus du village, sur un replat, face aux montagnes : le seul qu'on n'avait pas noyé. On l'avait agrandi en 1958, après la mise en eau, pour les morts que l'on avait dû déplacer. Il connaissait le chemin. Il l'avait lu cent fois. Il alla droit, entre les rangées, sans hésiter, jusqu'au fond, contre le muret, là où l'herbe était haute.
 
-Elle était là, sous un if : une pierre grise, simple, sans ornement, de la hauteur d'un genou. Il y avait, gravés, deux noms : *Jean Roch, 1929-1971.* *Rose Roch, née Peyret, 1932-1999.* Et, dessous, de la main d'un fils reconnaissant, ces trois mots :
+Elle était là, sous un if : une pierre grise, simple, sans ornement, de la hauteur d'un genou. On y lisait, gravés, deux noms : *Jean Roch, 1929-1971.* *Rose Roch, née Peyret, 1932-1999.* Et, dessous, de la main d'un fils reconnaissant, ces trois mots :
 
 *Et la maison.*
 

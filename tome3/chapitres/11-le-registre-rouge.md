@@ -10,7 +10,7 @@ Il avait quarante-deux ans. Il en paraissait soixante. Il avait la peau grise de
 
 Il était assis au bord d'un lit étroit, sous une lampe à huile, avec le grand cahier d'écolier sur les genoux. Il avait trempé la plume dans l'encre. Il regardait la page, sans écrire.
 
-Il y avait, à côté de lui, un enfant qui dormait.
+À côté de lui, un enfant dormait.
 
 Un petit garçon de trois ans, les poings serrés sous le menton, un front trop grand pour sa figure, des sourcils droits. Il respirait avec un petit sifflement, au bout, comme celui d'un enfant qui rêve qu'il court. Il s'appelait Kerr. Ce n'était pas un prénom. On l'avait déclaré sous ce nom à la naissance, parce que sa mère l'avait voulu, et qu'elle avait dit qu'il en comprendrait la raison, plus tard.
 
@@ -18,9 +18,9 @@ Ruben ne la comprenait pas. Il l'aimait quand même.
 
 ---
 
-Il y avait quatre ans qu'il gardait les carnets.
+Cela faisait quatre ans qu'il gardait les carnets.
 
-Il ne les avait jamais ouverts. Pas tous. Il en avait lu trois, au début, par prudence, pour savoir ce qu'on faisait à Iris. Il en avait lu un quatrième, un soir, parce qu'il ne pouvait pas faire autrement. Il y avait trouvé son nom, une fois, dans la marge, à la date du 2 mars 2159. Il y avait lu : *Ruben mourra à l'automne. Il ne faut pas qu'il le sache. Je ne dois pas le lui dire.*
+Il ne les avait presque jamais ouverts. Il en avait lu trois, au début, par prudence, pour savoir ce qu'on faisait à Iris. Il en avait lu un quatrième, un soir, parce qu'il ne pouvait pas faire autrement. Il y avait trouvé son nom, une fois, dans la marge, à la date du 2 mars 2159. Il y avait lu : *Ruben mourra à l'automne. Il ne faut pas qu'il le sache. Je ne dois pas le lui dire.*
 
 Il avait refermé le carnet, très doucement. Il l'avait remis dans le tiroir, avec les autres. Il avait pris un quart d'heure, ce soir-là, à regarder le mur.
 

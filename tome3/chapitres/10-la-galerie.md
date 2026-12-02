@@ -4,7 +4,7 @@
 
 #### Vallorce, octobre 2026. Premier tour
 
-Il connaissait la date par cœur.
+Kerr connaissait la date par cœur.
 
 Le lundi 19 octobre 2026, à deux heures sept du matin, une femme de trente-sept ans descendrait par l'escalier de service, avec une lampe et un badge, jusqu'à la galerie du barrage. Elle y resterait une heure. Elle en remonterait sans avoir rien dit, avec du sang sur la lèvre, et sa vie ne serait plus tout à fait la sienne. Il l'avait lu, enfant, dans une page des carnets de K., qu'il avait recopiée deux fois pour mieux la retenir. *La paroi garde ce qu'elle portait.*
 
@@ -12,7 +12,7 @@ Il ne l'avait pas comprise à six ans. Il ne la comprenait pas mieux à vingt-qu
 
 Il descendit avant elle. Il avait la clé de Bastien. Il avait aussi, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le bureau le deuxième jour. Il ne savait pas à qui elle avait appartenu. Il la gardait à la façon dont on garde un caillou ramassé sans raison.
 
-La galerie était longue, étroite, blanche de salpêtre. Elle sentait la vase et le fer. À mi-chemin, une ouverture avait été percée dans le mur, une niche carrée, qui donnait sur la paroi : une masse de glaise grise, luisante, couverte de filaments rouges qui couraient comme des veines. Il y avait de la chaleur. Il y avait un très faible bourdonnement, qu'on ne percevait qu'au bout de quelques minutes, comme on perçoit le bruit de sa propre circulation.
+La galerie était longue, étroite, blanche de salpêtre. Elle sentait la vase et le fer. À mi-chemin, une ouverture avait été percée dans le mur, une niche carrée, qui donnait sur la paroi : une masse de glaise grise, luisante, couverte de filaments rouges qui couraient comme des veines. Il y avait de la chaleur. Un très faible bourdonnement montait, qu'on ne percevait qu'au bout de quelques minutes, comme on perçoit le bruit de sa propre circulation.
 
 Il s'adossa à la paroi opposée, dans l'ombre, éteignit sa lampe, et attendit.
 
@@ -66,7 +66,7 @@ Il pouvait l'empêcher. Il le savait. Il avait entre les mains un seul geste : s
 
 Il ne le fit pas.
 
-Il se dit que c'était pour eux. Il se dit que c'était pour qu'ils soient. Il le savait mieux que personne : c'était pour lui. C'était pour qu'il y ait un Kerr, un cahier, un refuge, une loi, une berceuse. Il s'était juré, au premier tour, de ne jamais intervenir. Il vit, ce matin-là, que ce n'était pas une promesse de politesse, mais un aveu d'égoïsme, et qu'il ne l'oublierait plus.
+C'était pour eux, se dit-il. Pour qu'ils soient. Il le savait mieux que personne : c'était pour lui. C'était pour qu'il y ait un Kerr, un cahier, un refuge, une loi, une berceuse. Il s'était juré, au premier tour, de ne jamais intervenir. Il vit, ce matin-là, que ce n'était pas une promesse de politesse, mais un aveu d'égoïsme, et qu'il ne l'oublierait plus.
 
 Il alluma la petite lampe grise. Un cône de lumière blanche tomba sur le sol. Il le regarda un long moment.
 

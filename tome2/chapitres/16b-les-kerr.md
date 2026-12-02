@@ -6,7 +6,7 @@
 
 La maison des Kerr dominait la place, comme un geste d'autorité.
 
-C'était une grande bâtisse blanche, aux volets bleus, qu'on appelait « la préfecture » parce qu'elle avait la rigidité d'un bâtiment public. Elle avait été construite en 2031, à l'époque où Léthé avait obtenu ses premiers brevets, par un architecte de Genève qui avait dessiné une façade lisse, sans balcon, sans corniche, où la pierre semblait avoir été polie à la main. Un escalier de six marches montait à une porte à double battant. Il y avait, sur le seuil, un paillasson qui disait *Bienvenue* dans toutes les langues.
+C'était une grande bâtisse blanche, aux volets bleus, qu'on appelait « la préfecture » parce qu'elle avait la rigidité d'un bâtiment public. Elle avait été construite en 2031, à l'époque où Léthé avait obtenu ses premiers brevets, par un architecte de Genève qui avait dessiné une façade lisse, sans balcon, sans corniche, où la pierre semblait avoir été polie à la main. Un escalier de six marches montait à une porte à double battant. Sur le seuil, un paillasson qui disait *Bienvenue* dans toutes les langues.
 
 Iris y fut conviée le dimanche 6 mai 2046. Elle n'avait pas voulu venir. C'était Théo qui avait insisté, avec cette douceur obstinée qu'il mettait dans ses requêtes. « Mon père voudrait te connaître. » « Il ne veut rien. » « Il ne veut pas me voir seul. » Elle avait mis la robe grise de sa mère, qu'elle avait raccourcie, et des souliers trop neufs.
 
@@ -34,7 +34,7 @@ Bastien Kerr les reçut dans un salon blanc, aux murs nus, avec deux canapés de
 
 Théo n'avait jamais parlé de lui. Iris le savait. À la façon dont il prononça la phrase, il l'avait dite cent fois, à cent autres personnes, sans plus y croire qu'à une formule de cuisine.
 
-Ils dînèrent à huit heures dans une salle à manger aussi blanche que le salon, autour d'une table de verre trop grande pour trois. Une domestique silencieuse, qu'on appelait Madame Aubert, servit une soupe froide, un poisson, des légumes vapeur. Il y avait une carafe d'eau, pas de vin. Bastien mangeait avec une lenteur de métronome. Il posait sa fourchette entre chaque bouchée, s'essuyait les lèvres, reprenait. Il parlait peu. Il posait des questions courtoises : d'où elle venait, ce qu'elle faisait, si elle se plaisait. Il n'écoutait pas les réponses.
+Ils dînèrent à huit heures dans une salle à manger aussi blanche que le salon, autour d'une table de verre trop grande pour trois. Une domestique silencieuse, qu'on appelait Madame Aubert, servit une soupe froide, un poisson, des légumes vapeur. Sur la table, une carafe d'eau, pas de vin. Bastien mangeait avec une lenteur de métronome. Il posait sa fourchette entre chaque bouchée, s'essuyait les lèvres, reprenait. Il parlait peu. Il posait des questions courtoises : d'où elle venait, ce qu'elle faisait, si elle se plaisait. Il n'écoutait pas les réponses.
 
 Elle remarqua, au fond de la salle, sur une console, une photographie. Un petit garçon de cinq ans, en maillot rayé, sur un ponton, qui riait en tendant un caillou blanc. Le cadre était d'argent. Le verre était très propre.
 

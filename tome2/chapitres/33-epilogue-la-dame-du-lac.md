@@ -6,7 +6,7 @@
 
 Le 14 novembre au soir, quand le camion eut déposé les derniers meubles au Haut, Rose revint seule.
 
-Elle remonta la vallée à pied, sous la pluie fine, par le chemin des crêtes, un châle sur la tête. Elle marcha deux heures. Elle arriva au belvédère, au-dessus de l'ancien village, à la tombée de la nuit, et resta debout dans le vent. Il n'y avait plus de hameau. Il y avait un grand miroir gris, très calme, qui avait commencé de monter par le fond. Les toits dépassaient encore, posés sur l'eau comme des barques retournées, et la pointe du clocher. Elle regarda. Elle ne pleura pas.
+Elle remonta la vallée à pied, sous la pluie fine, par le chemin des crêtes, un châle sur la tête. Elle marcha deux heures. Elle arriva au belvédère, au-dessus de l'ancien village, à la tombée de la nuit, et resta debout dans le vent. Il n'y avait plus de hameau. Ce n'était plus qu'un grand miroir gris, très calme, qui avait commencé de monter par le fond. Les toits dépassaient encore, posés sur l'eau comme des barques retournées, et la pointe du clocher. Elle regarda. Elle ne pleura pas.
 
 Elle redescendit à la nuit. En arrivant à l'appartement au-dessus de la boulangerie, elle trouva sur le paillasson, posée là, allumée, tournée vers le bas, une petite lampe de poche qui n'appartenait à personne. Elle la reconnut sans savoir d'où : un cylindre gris, lisse, tiède. Un cône de lumière blanche tombait sur le seuil. La pile était neuve.
 
@@ -30,7 +30,7 @@ Il y eut, entre-temps, des jours.
 
 Le premier hiver, au Haut, le poêle fuma. L'appartement était mal isolé, humide, trop petit pour leurs meubles ; on y vécut serrés, toute une vie, sans jamais dire que c'était provisoire. Jean travailla à la scierie de Chambéry, puis dans une carrière, puis dans le bâtiment. Il rentrait tard, le dimanche, avec les mains qui saignaient. Il ne se plaignait pas. Il ne s'est jamais plaint. Il tenait ce qu'on lui avait appris : qu'un homme ne se plaint pas, qu'il se tait, qu'il fait.
 
-Le 2 décembre 1959, au soir, le barrage de Malpasset céda, au-dessus de Fréjus. La radio parla d'un mur d'eau de quarante mètres, d'une ville noyée en pleine nuit, de plus de quatre cents morts. Rose écouta tout, debout, une main sur le buffet. Puis elle alla à la fenêtre et regarda le lac de Vallorce, immobile sous la lune, et le mur blanc qui le tenait. Elle pensa à l'ingénieur qui disait l'avoir calculé trois fois. Elle ne sut pas si cela la rassurait. Elle ne dormit pas de la nuit. Elle compta, et vers le matin elle s'arrêta, comme toujours, avant la fin.
+Le 2 décembre 1959, au soir, le barrage de Malpasset céda, au-dessus de Fréjus. La radio parla d'un mur d'eau de quarante mètres, d'une ville noyée en pleine nuit, de plus de quatre cents morts. Rose écouta tout, debout, une main sur le buffet. Puis elle alla à la fenêtre et regarda le lac de Vallorce, immobile sous la lune, et le mur blanc qui le tenait. Elle se rappela l'ingénieur qui disait l'avoir calculé trois fois. Elle ne sut pas si cela la rassurait. Elle ne dormit pas de la nuit. Elle compta, et vers le matin elle s'arrêta, comme toujours, avant la fin.
 
 Rose eut un autre enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean. Elle ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus.
 
@@ -48,7 +48,7 @@ Le dernier jour, il lui demanda :
 
 — L'autre.
 
-Rose ne bougea pas. Elle regarda son mari. Il avait le visage cireux, les joues creuses, les lèvres sèches. Il tenait sa main avec une force qu'elle n'aurait pas cru. Elle dit :
+Rose resta immobile. Elle regarda son mari. Il avait le visage cireux, les joues creuses, les lèvres sèches. Il tenait sa main avec une force qu'elle n'aurait pas cru. Elle dit :
 
 — Elle dort.
 

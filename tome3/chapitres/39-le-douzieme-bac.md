@@ -6,9 +6,9 @@
 
 Dans la nuit du 13 au 14 novembre 2026, à trois heures, il posa l'aiguille dans le douzième bac.
 
-C'était un geste de rien, de ceux que l'on fait sans y penser, avec deux doigts, sous une lumière violette. Il y avait, dans la salle de culture, au fond de la galerie, une rangée de douze bacs, numérotés au feutre, où la vase rouge avait poussé ses mains. Le douzième était le plus petit. Il y restait un fond de boue grise, abandonné, que personne ne regardait plus. Il se tenait devant, dans le costume du directeur, les mains gantées. Il tenait entre le pouce et le majeur une aiguille rouge, pas plus longue qu'un ongle, qu'il avait prélevée la veille dans le nœud central, avec une pince, ainsi qu'on cueille une fleur.
+C'était un geste de rien, de ceux que l'on fait sans y penser, avec deux doigts, sous une lumière violette. Dans la salle de culture, au fond de la galerie, s'alignaient douze bacs, numérotés au feutre, où la vase rouge avait poussé ses mains. Le douzième était le plus petit. Il y restait un fond de boue grise, abandonné, que personne ne regardait plus. Il se tenait devant, dans le costume du directeur, les mains gantées. Il tenait entre le pouce et le majeur une aiguille rouge, pas plus longue qu'un ongle, qu'il avait prélevée la veille dans le nœud central, avec une pince, ainsi qu'on cueille une fleur.
 
-Il avait à peine dormi. K. dormait, dans le fond de ce même corps : c'était la seule nuit où il le laissait, d'ordinaire, prendre la main. Kerr s'était réveillé à trois heures moins le quart, la joue sur un cahier, dans une cuisine au bord du lac, et il était venu dans la nuit sans réfléchir. Il avait repassé dans sa tête tout ce que disaient les carnets. Le douzième bac. L'aiguille. Un geste qu'il avait vu faire à un autre, dans un autre corps, un matin de novembre, à une autre heure : un homme que tout le monde appelait K., dans un tour plus ancien, qui avait posé le fragment dans la vase, puis reculé de trois pas, comme devant un autel.
+Il avait à peine dormi. K. dormait, dans le fond de ce même corps : c'était la seule nuit où il le laissait, d'ordinaire, prendre la main. Kerr s'était réveillé à trois heures moins le quart, la joue sur un cahier, dans une cuisine au bord du lac, et il était venu dans la nuit sans réfléchir. Il avait repassé dans sa tête tout ce que disaient les carnets. Le douzième bac. L'aiguille. Un geste qu'il avait vu faire à un autre, dans un autre corps, un matin de novembre, à une autre heure : un homme que tout le monde appelait K., dans un tour plus ancien. Il avait posé le fragment dans la vase, puis reculé de trois pas, comme devant un autel.
 
 Il savait ce qui en découlerait. Il savait que, le même jour, dans l'après-midi, une femme de trente-huit ans viendrait vider les bacs avec des gants, en retenant son souffle, et qu'elle trouverait, au fond du plus petit, une aiguille, une seule, couchée dans la vase. Qu'elle la fixerait. Qu'elle la garderait. Qu'une fiole, étiquetée à l'encre bleue, *Vallorce, 14/11/2026*, dormirait cent quinze ans, sur une étagère puis dans une armoire de famille,, jusqu'à ce qu'une main l'ouvre.
 
@@ -22,7 +22,7 @@ Il resta dix minutes immobile.
 
 Il pensa à Sophia.
 
-C'était étrange : il y pensait peu, d'ordinaire. Elle appartenait à une catégorie de personnes qu'il tenait à distance, à la façon dont on tient à distance celles qu'on a trop lues. Mais, ce matin-là, devant les bacs, elle s'imposa, avec une netteté cruelle : une femme de trente-huit ans depuis deux jours, en blouse d'hydrologue, qui chantonnait faux en classant des fioles, qui écrivait à l'encre bleue, qui avait, à la lisière des cheveux, trois fils blancs qu'elle refusait de teindre. Elle lui avait parlé, une fois, une semaine plus tôt, dans son bureau, quand il lui avait retiré son badge. Elle lui avait dit, d'une voix sèche : « Vous avez l'air fatigué, monsieur Kerr. » Il avait répondu : « Je le suis. » Elle avait ajouté, après un temps : « Il y a du café dans la salle de pause. » Il n'avait pas osé lui dire qu'il n'en avait pas le droit.
+C'était étrange : il y pensait peu, d'ordinaire. Elle appartenait à une catégorie de personnes qu'il tenait à distance, à la façon dont on tient à distance celles qu'on a trop lues. Mais, ce matin-là, devant les bacs, elle s'imposa, avec une netteté cruelle : une femme de trente-huit ans depuis deux jours, en blouse d'hydrologue. Elle chantonnait faux en classant des fioles, écrivait à l'encre bleue, et avait, à la lisière des cheveux, trois fils blancs qu'elle refusait de teindre. Elle lui avait parlé, une fois, une semaine plus tôt, dans son bureau, quand il lui avait retiré son badge. Elle lui avait dit, d'une voix sèche : « Vous avez l'air fatigué, monsieur Kerr. » Il avait répondu : « Je le suis. » Elle avait ajouté, après un temps : « Il y a du café dans la salle de pause. » Il n'avait pas osé lui dire qu'il n'en avait pas le droit.
 
 Il se rappelait ses mains. Elles avaient tremblé en rendant le badge.
 
@@ -40,7 +40,7 @@ Il n'y pensait jamais, d'habitude, dans cette pièce. Il évitait. Mais il étai
 
 Il plongea l'aiguille à trois heures douze.
 
-Il n'y eut pas de bruit. Pas de lueur. La vase grise s'ouvrit, comme une lèvre, referma sur le cuivre rouge. Une petite bulle monta à la surface, creva. C'était tout.
+Il n'y eut ni bruit ni lueur. La vase grise s'ouvrit, comme une lèvre, referma sur le cuivre rouge. Une petite bulle monta à la surface, creva. C'était tout.
 
 Il retira les gants. Il les jeta. Il recula de trois pas, sans savoir pourquoi, comme on recule devant un autel.
 
@@ -58,7 +58,7 @@ C'était la formule exacte de sa condition. Il la connaissait depuis l'enfance, 
 
 Il sortit de la salle de culture. Il referma la porte à clé. Dans la galerie, la veille, un technicien l'avait salué : « Bonne nuit, monsieur le directeur. » Il avait répondu : « Bonne nuit. »
 
-Il monta l'escalier de fer. Il sortit à l'air libre. Le ciel était gris, mouillé, immense. Il resta un moment sur le perron, à respirer, la main sur la rampe. Il pensa à un garçon qui irait à l'école, ce matin-là, à quelque cinquante kilomètres de là, et qui ne saurait jamais qu'il était, d'une certaine façon, l'enfant de ce geste.
+Il monta l'escalier de fer. Il sortit à l'air libre. Le ciel était gris, mouillé, immense. Il resta un moment sur le perron, à respirer, la main sur la rampe. Quelque part, un garçon irait à l'école, ce matin-là, à quelque cinquante kilomètres de là, et qui ne saurait jamais qu'il était, d'une certaine façon, l'enfant de ce geste.
 
 *C'est un garçon.*
 

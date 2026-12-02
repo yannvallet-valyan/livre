@@ -12,7 +12,7 @@ Elle ne l'avait pas décidé non plus. Elle était simplement sortie, et ses pas
 
 Elle s'arrêta sur le seuil du lavoir.
 
-Il y avait une femme assise sur le rebord du grand bassin, les pieds dans l'eau, la nuque courbée. Elle avait relevé sa jupe jusqu'aux genoux, et ses mollets blancs brillaient sous la lune. Elle ne se retourna pas.
+Une femme était assise sur le rebord du grand bassin, les pieds dans l'eau, la nuque courbée. Elle avait relevé sa jupe jusqu'aux genoux, et ses mollets blancs brillaient sous la lune. Elle ne se retourna pas.
 
 — Vous êtes en retard, dit-elle.
 
@@ -44,17 +44,17 @@ Iris s'assit. Elle trempa les pieds. L'eau était glacée. Ses orteils, ceux de 
 
 ---
 
-Elle avait failli ne pas venir.
+Iris avait failli ne pas venir.
 
 Elle s'était arrêtée trois fois, sur le sentier, devant des ombres qui n'étaient que des buissons. Elle avait reculé à l'entrée du lavoir, quand une chouette avait traversé le toit. Elle se disait : *c'est un piège.* Elle se disait : *elle est comme moi.* Elle se disait que ces deux phrases pouvaient être vraies ensemble, et que c'était, au fond, la définition même de leur condition.
 
-Elle avait appris, dans les carnets de Théo, à se méfier de ceux qui disent la vérité trop tôt. Elle avait appris, par expérience, à se méfier de ceux qui mentent. Elle ne savait pas comment on se fiait à quelqu'un dont on ne connaissait ni l'âge, ni l'époque, ni les intentions. Elle pensa à Rose, qui se fiait à tout le monde, avec la naïveté têtue des gens qui n'ont pas le choix.
+Elle avait appris, dans les carnets de Théo, à se méfier de ceux qui disent la vérité trop tôt. Elle avait appris, par expérience, à se méfier de ceux qui mentent. Elle ne savait pas comment on se fiait à quelqu'un dont on ne connaissait ni l'âge, ni l'époque, ni les intentions. Rose, elle, se fiait à tout le monde, avec la naïveté têtue des gens qui n'ont pas le choix.
 
 Elle entra. Elle s'assit. Elle trempa ses pieds. Sans le décider, elle venait de faire ce que Rose aurait fait.
 
 ---
 
-Elles parlèrent. Pas de ce qu'on aurait cru. Pas de lac, ni de barrage, ni de mission. Elles parlèrent du compte, de la façon dont il fallait s'asseoir pour ne pas se faire refuser par un corps, des mots qu'on perdait le matin, du goût des choses. L'autre avait perdu *aubépine*. Iris, *chevreuil*. Elles se les rendirent à tour de rôle, comme deux ouvrières qui échangent des outils.
+Elles parlèrent, et ce ne fut ni du lac, ni du barrage, ni de leur mission. Elles parlèrent du compte, de la façon dont il fallait s'asseoir pour ne pas se faire refuser par un corps, des mots qu'on perdait le matin, du goût des choses. L'autre avait perdu *aubépine*. Iris, *chevreuil*. Elles se les rendirent à tour de rôle, comme deux ouvrières qui échangent des outils.
 
 À un moment, Iris dit, sans savoir pourquoi :
 
@@ -94,7 +94,7 @@ Elle ne dit pas autre chose. Elle ne dit pas *notre*. Iris, qui n'aurait pas su 
 
 ---
 
-Elle ne demanda pas son nom. Elle ne demanda pas ce qu'elle faisait là. Quand elles se séparèrent, vers cinq heures, sur la berge, avec la nuit qui commençait à se déchirer à l'est, elle ne s'inquiéta pas de la revoir. On se reverrait. Elle sut aussi qu'elle venait de recevoir quelque chose, et que cela se paierait.
+Iris ne demanda pas son nom. Elle ne demanda pas ce qu'elle faisait là. Quand elles se séparèrent, vers cinq heures, sur la berge, avec la nuit qui commençait à se déchirer à l'est, elle ne s'inquiéta pas de la revoir. On se reverrait. Elle sut aussi qu'elle venait de recevoir quelque chose, et que cela se paierait.
 
 Elle remonta par le sentier. Elle se recoucha avant le jour, dans le lit de Rose, à côté de l'enfant.
 

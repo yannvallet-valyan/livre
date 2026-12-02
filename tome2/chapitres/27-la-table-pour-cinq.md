@@ -36,7 +36,7 @@ Elle ne répondit pas tout de suite.
 
 ---
 
-Ils parlèrent peu. Ils n'avaient plus rien à se dire. Il y avait entre eux ce silence plein, serré, des gens qui s'aiment et qui ne savent plus comment l'exprimer.
+Ils parlèrent peu. Ils n'avaient plus rien à se dire. Entre eux régnait ce silence plein, serré, des gens qui s'aiment et qui ne savent plus comment l'exprimer.
 
 Jean toucha le rebord de la table, du bout du doigt, pour sentir le grain du bois. Il le caressa. Il dit : « C'est ton père qui l'avait faite ? » Elle répondit : « Mon grand-père. » Il dit : « Elle est belle. » Elle dit : « Elle est lourde. » Il sourit. Il dit : « On ne la prendra pas. » Elle dit : « Non. »
 
@@ -78,7 +78,7 @@ Rose ne bougea pas.
 
 — Je viens dire pardon.
 
-Elle ne s'expliqua pas. Elle resta là, sous la pluie, les yeux fixés sur le visage de Rose, avec une expression qui n'était ni de la honte, ni du repentir : une sorte de stupeur, comme celle d'une très vieille personne qui revoit, pour la dernière fois, un endroit où elle a vécu.
+Elle ne s'expliqua pas. Elle resta là, sous la pluie, les yeux fixés sur le visage de Rose. Ce n'était ni de la honte, ni du repentir, mais une sorte de stupeur, comme celle d'une très vieille personne qui revoit, pour la dernière fois, un endroit où elle a vécu.
 
 — C'est tout ? dit Rose.
 
@@ -112,7 +112,7 @@ Puis il repartit.
 
 La pluie cessa vers deux heures. Le froid tomba d'un coup, et la boue du chemin se mit à durcir.
 
-Rose ne bougea pas. Elle resta assise devant la table pour cinq, seule avec les cinq assiettes, les cinq verres, les quatre absents. Et dans la femme, une autre femme, qui retenait sa respiration.
+Rose resta immobile. Elle resta assise devant la table pour cinq, seule avec les cinq assiettes, les cinq verres, les quatre absents. Et dans la femme, une autre femme, qui retenait sa respiration.
 
 Personne ne toucha à la soupe. Elle refroidit sur la table.
 

@@ -8,11 +8,11 @@
 
 Il l'apprit à l'aube, dans le couloir d'une maternité de Lyon, pieds nus, en pyjama de coton, avec du goudron noir collé entre les orteils et un nouveau-né dans les bras. Il ne le crut pas. Il resta un long moment immobile, les yeux sur les petits poings fermés, sur les paupières qui battaient, sur la bouche minuscule qui cherchait le sein d'un homme. Il pensa : *je rêve.* Puis il sentit la fraîcheur du carrelage sous ses plantes, et il comprit que non.
 
-Il y avait quelqu'un d'autre dans sa tête. Pas une voix. Une présence qui s'éloignait, doucement, avec la dignité de quelqu'un qui vient d'accomplir ce pour quoi il était venu. Étienne le sentit partir. Il voulut le retenir. Il ne savait pas qui.
+Quelqu'un d'autre était dans sa tête : une présence muette qui s'éloignait, doucement, avec la dignité de quelqu'un qui vient d'accomplir ce pour quoi il était venu. Étienne le sentit partir. Il voulut le retenir. Il ne savait pas qui.
 
 Il avait la route en morceaux, comme un film qu'on a vu à moitié endormi. Une portière qui claque. Un volant froid, sous des mains qu'il ne guidait pas. Des phares sur du goudron mouillé, des bornes blanches qui défilaient, un virage où le corps s'inclinait de lui-même avant que l'œil n'ait vu la courbe. Une aire d'autoroute, avec une pompe, un homme en gilet jaune qui lui avait demandé : « Ça va, monsieur ? » Il avait répondu, d'une voix qu'il ne reconnaissait pas, très calme : « J'ai quelqu'un à voir. » L'homme avait haussé les épaules. Il lui avait rendu sa monnaie.
 
-Il se rappelait aussi une voix. Pas dans l'oreille : dans la poitrine, derrière les côtes, un timbre un peu rauque, un peu las, qui répétait la même phrase avec une patience d'instituteur. *Plus vite. On y est presque. Plus vite.* Il se rappelait avoir répondu *oui*, comme on répond à une mère, et avoir senti, dans ses jambes, un empressement qui n'était pas à lui.
+Il se rappelait aussi une voix, qui parlait dans sa poitrine, derrière les côtes, un timbre un peu rauque, un peu las, qui répétait la même phrase avec une patience d'instituteur. *Plus vite. On y est presque. Plus vite.* Il se rappelait avoir répondu *oui*, comme on répond à une mère, et avoir senti, dans ses jambes, un empressement qui n'était pas à lui.
 
 Il se rappelait enfin un escalier, un couloir blanc, un nom sur une porte, et cette certitude absurde, terrible, d'être attendu.
 
@@ -61,6 +61,8 @@ Il les vit. Elle venait de les ouvrir : gris, très pâles, déjà trop attentif
 — Pourquoi ?
 
 — Je n'en sais rien. Ça m'est venu.
+
+Elle ne lui dit pas le reste : au moment où le nom lui était venu, elle avait vu une petite fille qu'elle ne connaissait pas, sept ans peut-être, les doigts blancs de craie, dans une salle de pierre sans fenêtre.
 
 Il voulut s'asseoir au bord du lit. Elle leva la main : un geste sec, sans colère, comme on arrête un enfant au bord d'une route.
 

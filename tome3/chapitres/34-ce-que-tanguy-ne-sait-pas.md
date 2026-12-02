@@ -48,7 +48,7 @@ Ils s'arrêtèrent au bord de l'étang, dans le haut du vallon, loin de la rivi�
 
 — Je me marie.
 
-Kerr ne bougea pas. La pluie coulait sur son front, dans ses yeux. Il dit, d'une voix qu'il crut calme :
+Kerr ne fit pas un geste. La pluie coulait sur son front, dans ses yeux. Il dit, d'une voix qu'il crut calme :
 
 — Avec qui ?
 
@@ -132,7 +132,7 @@ Tanguy le regarda, très sérieusement. Puis il éclata de rire, et le rire sonn
 
 — Dis-moi une chose vraie. Une seule. Pour mon mariage.
 
-Kerr resta un moment sans répondre. La pluie s'était changée en bruine. Il regarda son ami : ses yeux inquiets, son sourire qui ne tenait plus. Il pensa à un enfant de huit ans devant une porte de métal, à un homme qui comptait derrière un mur. Il pensa qu'il n'avait jamais, de toute sa vie, rien dit de vrai à quelqu'un.
+Kerr resta un moment sans répondre. La pluie s'était changée en bruine. Il regarda son ami : ses yeux inquiets, son sourire qui ne tenait plus. Il revit un enfant de huit ans devant une porte de métal, un homme qui comptait derrière un mur. Il n'avait jamais, de toute sa vie, rien dit de vrai à quelqu'un.
 
 — Tu es la seule personne, dit-il, qui m'ait jamais fait penser que c'était possible.
 

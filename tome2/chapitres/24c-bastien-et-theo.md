@@ -42,7 +42,7 @@ Il leva les yeux. Il regarda Théo, avec cette attention fixe qu'ont les très v
 
 ---
 
-Théo ne bougea pas.
+Théo ne fit pas un geste.
 
 Il se tenait debout devant la table, les mains dans le dos, très droit. Il regardait le vieil homme sans broncher, avec ce visage lisse que son père connaissait depuis dix-sept ans : un visage de pasteur, de diplomate, d'enfant bien élevé.
 
@@ -70,7 +70,7 @@ Il se tut. Il avait les larmes aux yeux. Il les laissa couler, sans honte, le lo
 
 Théo resta silencieux très longtemps.
 
-Il finit par s'asseoir, en face du vieil homme, sur le bord du lit de camp, les mains entre les genoux. Il le regarda. Il y avait dans ses yeux une immense tristesse, un respect sans mesure.
+Il finit par s'asseoir, en face du vieil homme, sur le bord du lit de camp, les mains entre les genoux. Il le regarda. Ses yeux disaient une immense tristesse, un respect sans mesure.
 
 — Je suis désolé, dit-il.
 
@@ -94,7 +94,7 @@ Il avait dit cela d'une voix très basse, presque inaudible. Le vieil homme rest
 
 — Dans vous.
 
-Bastien ferma les yeux. Il resta ainsi un moment, la tête penchée, les épaules affaissées. Quand il releva le visage, il y avait sur ses lèvres un petit sourire, très pâle, très doux, un sourire d'enfant qui vient de recevoir un cadeau.
+Bastien ferma les yeux. Il resta ainsi un moment, la tête penchée, les épaules affaissées. Quand il releva le visage, ses lèvres portaient un petit sourire, très pâle, très doux, un sourire d'enfant qui vient de recevoir un cadeau.
 
 — Merci, dit-il.
 

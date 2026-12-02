@@ -26,7 +26,7 @@ Il y eut un silence. Élise dit :
 
 — Plus rien de moi, dit Sacha.
 
-Il le dit sans élever la voix. Il le dit comme on énonce une date. Il tenait ses mains à plat sur la table, les doigts un peu écartés. Il ne tremblait pas.
+Il le dit sans élever la voix. Il le dit comme on énonce une date. Il tenait ses mains immobiles sur la table, les doigts un peu écartés. Il ne tremblait pas.
 
 Élise le regardait. Elle avait les yeux brillants, le visage tendu comme une corde. Elle dit :
 

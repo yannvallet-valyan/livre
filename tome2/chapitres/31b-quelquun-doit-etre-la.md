@@ -20,7 +20,7 @@ Et dessous, plus petit, d'une encre un peu différente :
 
 *Hôte W. : il aime. Il ne l'a dit à personne. Pardon.*
 
-Il resta longtemps immobile, avec la feuille entre les doigts. Il lut deux fois le dernier mot. Quelque chose, très doucement, se relâcha dans sa poitrine : le soupçon, ou la honte. Il pensa : *il n'était pas méchant.* Il pensa que c'était étrange, d'être remercié, ou excusé, par quelqu'un qu'on n'avait jamais vu.
+Il resta longtemps immobile, avec la feuille entre les doigts. Il lut deux fois le dernier mot. Quelque chose, très doucement, se relâcha dans sa poitrine : le soupçon, ou la honte. *Il n'était pas méchant.* C'était étrange, d'être remercié, ou excusé, par quelqu'un qu'on n'avait jamais vu.
 
 ---
 
@@ -36,7 +36,7 @@ Il remonta le chemin du Bas, par la berge de ciment, d'un pas régulier, sans co
 
 Il arriva devant la troisième maison à gauche.
 
-La porte était ouverte. Dans la cuisine, sur la grande table de noyer, il y avait cinq assiettes. Dans chacune, de la soupe d'oignons, prise en gelée. Au bout de la table, une chaise tirée en arrière, comme si quelqu'un s'était levé à l'instant. Par terre, sur le seuil, il y avait la marque d'un petit cylindre qui avait roulé, une trace dans la poussière, très nette.
+La porte était ouverte. Dans la cuisine, sur la grande table de noyer, il y avait cinq assiettes. Dans chacune, de la soupe d'oignons, prise en gelée. Au bout de la table, une chaise tirée en arrière, comme si quelqu'un s'était levé à l'instant. Par terre, sur le seuil, on voyait la marque d'un petit cylindre qui avait roulé, une trace dans la poussière, très nette.
 
 Il entra.
 
@@ -44,7 +44,7 @@ Il entra.
 
 Il ne toucha à rien. Il resta debout au milieu de la cuisine, son chapeau à la main, comme on reste debout dans une chambre où l'on n'est pas invité. Il regarda les murs nus, les clous, les rectangles plus clairs. Il regarda, sur le mur, à côté de l'emplacement d'un crucifix, des traces de charbon effacées à la hâte, qu'il ne put pas lire. Il regarda le petit miroir fêlé, au-dessus de l'évier, où le jour naissant dessinait un quadrilatère rose.
 
-Il pensa à une femme petite et brune, aux tresses enroulées en couronne, qui avait dit « non » devant le village entier.
+Une femme lui revint, petite et brune, aux tresses enroulées en couronne, qui avait dit « non » devant le village entier.
 
 Puis il s'assit.
 
@@ -56,7 +56,7 @@ Il n'y avait personne pour lui répondre. Il n'en attendait pas.
 
 Il resta là une heure, peut-être plus. Il entendit la fontaine se taire. Il entendit un chien qui hurlait, très loin, dans les hauteurs. Il parla à la pièce vide, à mi-voix, avec cette douceur de ceux qui n'ont plus rien à gagner. Il dit : « Je suis désolé, madame Roch. » Il dit : « J'ai fait de mon mieux. » Il dit : « Ce n'était pas assez. » Il dit : « J'aurais voulu vous dire autre chose. » Il ne dit pas quoi.
 
-Il pensa à une lettre, restée dans le tiroir du bas de la baraque, sous les plans, avec son timbre et son adresse. *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich.* Il savait qu'il ne la posterait pas. Il posa la main sur sa poitrine, à l'endroit où l'on garde une médaille, comme si elle y était.
+Et une lettre, restée dans le tiroir du bas de la baraque, sous les plans, avec son timbre et son adresse. *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich.* Il savait qu'il ne la posterait pas. Il posa la main sur sa poitrine, à l'endroit où l'on garde une médaille, comme si elle y était.
 
 Il pensa : *quelqu'un doit être là.*
 
@@ -70,17 +70,17 @@ Elle vint d'abord par la porte, un mince filet gris, qui se faufila sur le seuil
 
 Il ne bougea pas.
 
-Il regardait la lampe à pétrole, au milieu de la table, dont la flamme tremblait. Il pensa qu'elle allait s'éteindre. Elle ne s'éteignit pas tout de suite. L'eau lui prit les chevilles, les genoux. Elle était froide, comme une main qui se serre. Elle sentait la terre retournée, le fer, la glaise. Elle avait un goût de métal qui lui monta jusqu'à la gorge.
+Il regardait la lampe à pétrole, au milieu de la table, dont la flamme tremblait. Elle allait s'éteindre, croyait-il. Elle ne s'éteignit pas tout de suite. L'eau lui prit les chevilles, les genoux. Elle était froide, comme une main qui se serre. Elle sentait la terre retournée, le fer, la glaise. Elle avait un goût de métal qui lui monta jusqu'à la gorge.
 
 Il vit alors, dans l'eau claire qui montait à ses pieds, quelque chose briller. Une ligne fine, rouge, presque brune, qui courait sous la surface comme une veine sous la peau. Puis une autre. Puis un nœud de lignes, gros comme un poing, qui s'approchait de lui, en tournant doucement, avec une sorte de curiosité.
 
 Il n'eut pas peur.
 
-Il pensa à Rose. Il pensa à un petit garçon de deux ans, qu'il avait tenu dans ses bras, trempé, glacé, qui criait. Il pensa à la façon dont elle l'avait embrassé : sans y penser, sans lui laisser le temps de croire qu'elle l'aimait. Il pensa que c'était la plus grande chose qu'on lui eût jamais donnée, et qu'on la lui avait donnée par erreur. Il pensa que c'était peut-être pour cela qu'elle était si précieuse.
+Il revit Rose, et un petit garçon de deux ans, qu'il avait tenu dans ses bras, trempé, glacé, qui criait. Elle l'avait embrassé sans y penser, sans lui laisser le temps de croire qu'elle l'aimait. C'était la plus grande chose qu'on lui eût jamais donnée, et on la lui avait donnée par erreur. C'était peut-être pour cela qu'elle était si précieuse.
 
 Il ne bougea pas de la journée, ni de la nuit. L'eau lui prit la poitrine le lendemain, à la tombée du jour, après trente-six heures. Elle éteignit la lampe.
 
-Il resta assis, les mains à plat sur la table, dans le noir qui montait. Il dit, une dernière fois, d'une voix très calme, à la pièce, aux assiettes, à la maison que personne ne reverrait avant vingt-deux ans :
+Il resta assis, les mains posées de part et d'autre de son assiette, dans le noir qui montait. Il dit, une dernière fois, d'une voix très calme, à la pièce, aux assiettes, à la maison que personne ne reverrait avant vingt-deux ans :
 
 — Je suis là.
 

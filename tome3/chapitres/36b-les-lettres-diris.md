@@ -82,7 +82,7 @@ Elle prit la plume. Elle écrivit :
 
 *Aujourd'hui, tu as vingt-quatre ans. Je ne sais pas où tu es.*
 
-Elle s'arrêta. Elle regarda la page. Elle pensa, pour la première fois depuis seize ans, qu'elle devait l'envoyer. Pas à Kerr : à quelqu'un qui le connaissait. À Walther. Elle n'avait jamais osé lui écrire. Elle avait peur de ce qu'il dirait. Elle avait peur de ne pas supporter qu'il la pardonne.
+Elle s'arrêta. Elle regarda la page. Pour la première fois depuis seize ans, elle se dit qu'elle devait l'envoyer. Pas à Kerr : à quelqu'un qui le connaissait. À Walther. Elle n'avait jamais osé lui écrire. Elle avait peur de ce qu'il dirait. Elle avait peur de ne pas supporter qu'il la pardonne.
 
 Elle reprit :
 
@@ -100,7 +100,7 @@ Elle reprit :
 
 Elle plia la feuille. Elle la glissa dans une enveloppe. Elle écrivit, au dos, l'adresse du refuge, d'une main qui ne tremblait pas.
 
-Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il pleuvait, au dehors, une pluie fine de printemps, qui luisait sur les toits. Elle pensa à un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »
+Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il pleuvait, au dehors, une pluie fine de printemps, qui luisait sur les toits. Elle revit un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »
 
 Elle dit tout haut, dans la pièce vide :
 

@@ -6,11 +6,11 @@
 
 Agathe mourut le 2 mars 2178, à quatre heures du matin, dans la chambre qu'elle occupait depuis quarante ans.
 
-Elle n'avait pas voulu qu'on la transporte à l'infirmerie. Elle avait dit, d'une voix qui ne tremblait plus : « Ici, j'ai mes murs. » On lui avait installé un lit plus haut, des oreillers, une lampe. Il y avait sur la commode un verre d'eau qu'elle ne buvait plus, un livre ouvert qu'elle ne lisait plus, une photographie de sa mère. Il y avait, sur la chaise, un jeune homme de vingt et un ans, en pull sombre, qui ne dormait pas non plus.
+Elle n'avait pas voulu qu'on la transporte à l'infirmerie. Elle avait dit, d'une voix qui ne tremblait plus : « Ici, j'ai mes murs. » On lui avait installé un lit plus haut, des oreillers, une lampe. La commode portait un verre d'eau qu'elle ne buvait plus, un livre ouvert qu'elle ne lisait plus, une photographie de sa mère. Sur la chaise veillait un jeune homme de vingt et un ans, en pull sombre, qui ne dormait pas non plus.
 
 Il ne l'avait pas quittée depuis quatre jours.
 
-Il lui lisait des pages, à voix basse. Pas des carnets : des livres. Elle avait demandé un roman, un vieux roman de la bibliothèque, dont la reliure s'effritait. Il lisait lentement, en pesant les mots. Elle fermait les yeux. De temps en temps, elle disait : « Recommence cette phrase. » Il recommençait. Il se disait qu'elle n'écoutait pas le sens, qu'elle écoutait la voix.
+Il lui lisait des pages, à voix basse. Des livres, jamais les carnets. Elle avait demandé un roman, un vieux roman de la bibliothèque, dont la reliure s'effritait. Il lisait lentement, en pesant les mots. Elle fermait les yeux. De temps en temps, elle disait : « Recommence cette phrase. » Il recommençait. Il se disait qu'elle n'écoutait pas le sens, qu'elle écoutait la voix.
 
 À trois heures et demie, elle ouvrit les yeux.
 
@@ -76,7 +76,7 @@ Elle eut un petit rire, un souffle à peine. Elle serra ses doigts, avec ce qui 
 
 ---
 
-Elle ne parla plus de la nuit. Il resta, assis, sa main dans la sienne, à regarder le visage qui s'effaçait. Il voyait, sous le papier de la peau, la forme du crâne, les orbites, la mâchoire. Il se dit qu'il n'avait jamais regardé un mort de cette façon. Il se dit aussi qu'elle n'était pas morte : qu'elle respirait encore, par intervalles, avec une lenteur d'horloge.
+Elle ne parla plus de la nuit. Il resta, assis, sa main dans la sienne, à regarder le visage qui s'effaçait. Il voyait, sous le papier de la peau, la forme du crâne, les orbites, la mâchoire. Il n'avait jamais regardé un mort de cette façon. D'ailleurs, elle n'était pas morte : qu'elle respirait encore, par intervalles, avec une lenteur d'horloge.
 
 À quatre heures moins dix, elle dit :
 
@@ -122,7 +122,7 @@ Il la veilla jusqu'à l'aube.
 
 Quand le jour parut, il se leva. Il ouvrit la fenêtre. L'air était froid, humide, vivant. Il referma les yeux d'Agathe, d'un geste qu'il avait lu dans un livre. Il rangea le roman sur l'étagère. Il éteignit la lampe.
 
-Il prit, sur la commode, la photographie de la mère d'Agathe. Il la regarda. Une femme sévère, en robe sombre, qui souriait à peine. Il la retourna. Il y avait, au dos, une dédicace au crayon : *À ma fille, pour qu'elle garde la maison.*
+Il prit, sur la commode, la photographie de la mère d'Agathe. Il la regarda. Une femme sévère, en robe sombre, qui souriait à peine. Il la retourna. Au dos, une dédicace au crayon : *À ma fille, pour qu'elle garde la maison.*
 
 Il la remit à sa place.
 

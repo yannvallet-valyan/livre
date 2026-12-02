@@ -6,7 +6,7 @@
 
 Une nuit par an, au refuge, on allumait toutes les lampes.
 
-C'était la plus longue nuit de l'année, celle du solstice, et personne ne savait plus qui avait décidé cela, ni pourquoi. Les registres disaient seulement, à la date du 21 décembre 2096, d'une écriture ancienne : *Ce soir, on ne compte pas l'huile.* On ne l'avait plus comptée depuis, ce soir-là. Le reste de l'année, on vivait à trois lampes par galerie, une par dortoir, et l'on apprenait aux enfants à se déplacer dans le noir en touchant les murs. Le 21 décembre, on sortait des réserves les cent quarante lampes à huile, les lampes-tempête, les deux lustres de fer de la grande salle, et on les allumait toutes, d'un coup, à six heures du soir, pendant que le groupe électrogène tournait à plein pour les ampoules.
+C'était la plus longue nuit de l'année, celle du solstice, et personne ne savait plus qui avait décidé cela, ni pourquoi. Les registres disaient seulement, à la date du 21 décembre 2096, d'une écriture ancienne : *Ce soir, on ne compte pas l'huile.* On ne l'avait plus comptée depuis, ce soir-là. Le reste de l'année, on vivait à trois lampes par galerie, une par dortoir, et l'on apprenait aux enfants à se déplacer dans le noir en touchant les murs. Le 21 décembre, on sortait des réserves les cent quarante lampes à huile, les lampes-tempête, les deux lustres de fer de la grande salle. On les allumait toutes, d'un coup, à six heures du soir, pendant que le groupe électrogène tournait à plein pour les ampoules.
 
 On appelait cela la fête des Lumières. Les enfants l'attendaient onze mois.
 
@@ -90,7 +90,7 @@ Iris approcha avec Kerr. Ruben posa la tranche dans la petite main. L'enfant la 
 
 — Pa, dit-il.
 
-Walther ne bougea pas. Il regarda la tranche de pêche dans la main minuscule, poisseuse, tendue vers lui. Il regarda Iris. Il regarda Ruben, qui baissa les yeux sur la boîte.
+Walther resta immobile. Il regarda la tranche de pêche dans la main minuscule, poisseuse, tendue vers lui. Il regarda Iris. Il regarda Ruben, qui baissa les yeux sur la boîte.
 
 — Elle est à toi, dit Walther, très doucement. Mange.
 

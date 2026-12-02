@@ -12,7 +12,7 @@ Le cahier était ouvert.
 
 Il le regarda comme un animal entré par erreur. Puis il s'assit, lentement, et le fit glisser vers lui.
 
-Il y avait, sous ses trois lignes, une écriture qu'il connaissait. Fine, régulière, d'une propreté presque typographique. Une écriture qui ne rature pas, qui ne tremble pas, qui trace chaque lettre comme on tire un fil à plomb. Il l'avait vue des centaines de fois, dans les carnets de K., dans les lignes du refuge, dans les marges des manuels. C'était l'écriture qu'il avait apprise à l'école, à six ans, de la main d'Agathe, en recopiant un modèle. Il avait appris à écrire en imitant la main d'un homme qu'il n'avait jamais vu.
+Sous ses trois lignes courait une écriture qu'il connaissait. Fine, régulière, d'une propreté presque typographique. Une écriture qui ne rature pas, qui ne tremble pas, qui trace chaque lettre comme on tire un fil à plomb. Il l'avait vue des centaines de fois, dans les carnets de K., dans les lignes du refuge, dans les marges des manuels. C'était l'écriture qu'il avait apprise à l'école, à six ans, de la main d'Agathe, en recopiant un modèle. Il avait appris à écrire en imitant la main d'un homme qu'il n'avait jamais vu.
 
 C'était la sienne.
 
@@ -52,7 +52,7 @@ Il apprit à partager.
 
 Cela ne se fit pas d'un coup. Il fallut dix nuits pour comprendre que l'autre ne le combattait pas. Il ne demandait rien. Il écrivait, il mesurait, il notait. Il laissait des mots dans le cahier, que Kerr trouvait le matin, tout tièdes. *Coulis : niveau 2. Piézomètre 4 : anomalie. Gardien : lève la main trois fois.* Des phrases sèches, de laboratoire, qui n'avaient pas besoin de lui.
 
-Un matin, devant une page, il sut que ce n'était pas un hôte. Ni un voyageur. Ni un ennemi. C'était un témoin.
+Un matin, devant une page, il sut que c'était un témoin.
 
 Il le comprit à une ligne seulement : *Tour 1. J + 12. Variable inconnue : cesse de me chercher. Je ne dois pas lui parler. Pas encore.*
 

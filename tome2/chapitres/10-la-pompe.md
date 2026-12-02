@@ -4,7 +4,7 @@
 
 #### Vallorce-le-Bas, fin août 1958
 
-Elle remonta jusqu'au joint, à quatre pattes, derrière la conduite.
+Iris remonta jusqu'au joint, à quatre pattes, derrière la conduite.
 
 Ce n'était pas une machine compliquée : un moteur diesel de la taille d'une armoire, une conduite de fonte large comme un homme, qui montait la rivière détournée par-dessus la crête et la renvoyait dans le tunnel. À mi-parcours, à l'endroit où la conduite faisait un coude, un joint à brides tenait l'ensemble par douze boulons. Elle l'avait regardé si souvent qu'elle l'aurait dessiné les yeux fermés.
 
@@ -14,7 +14,7 @@ Elle remit la clé au clou. Elle rentra par le talus, courbée, une main sur la 
 
 ---
 
-Elle crut avoir gagné.
+Iris crut avoir gagné.
 
 Le lendemain, à midi, la conduite lâcha. On entendit le bruit depuis les maisons : un grondement sec, puis un jet blanc, large comme une tour, qui retomba en pluie sur le chantier et fit courir les hommes. Le moteur s'emballa, hurla, et se tut. La rivière revint dans sa vieille vallée, une demi-heure, brune, énorme, qui lécha le seuil des premières maisons avant qu'on ne lui referme la porte à coups de sacs de sable.
 

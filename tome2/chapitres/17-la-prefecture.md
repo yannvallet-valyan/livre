@@ -4,7 +4,7 @@
 
 #### Grenoble, 13 octobre 1958
 
-Elle prit le lundi 13 octobre.
+Iris prit le lundi 13 octobre.
 
 Dix jours plus tôt, elle avait rendu à Rose sa maison. Elle avait tenu dix jours.
 
@@ -28,7 +28,7 @@ Elle prit l'enfant. Ses mains tremblaient un peu. Iris ne le remarqua pas. Elle 
 
 ---
 
-Le car de six heures quarante la déposa à Grenoble à dix. Elle n'avait jamais vu une ville, depuis le début de sa deuxième vie, sinon de loin, par les yeux de ceux qui en revenaient. Il y avait des trolleybus. Il y avait des gens qui se hâtaient sur les trottoirs, sans rien savoir, avec des cartables, des journaux, des cigarettes, et chaque visage, chaque démarche, lui causait une douleur sourde : ils étaient tous vivants, tous si pressés d'aller là où ils iraient.
+Le car de six heures quarante la déposa à Grenoble à dix. Elle n'avait jamais vu une ville, depuis le début de sa deuxième vie, sinon de loin, par les yeux de ceux qui en revenaient. Des trolleybus passaient. Des gens se hâtaient sur les trottoirs, sans rien savoir, avec des cartables, des journaux, des cigarettes, et chaque visage, chaque démarche, lui causait une douleur sourde : ils étaient tous vivants, tous si pressés d'aller là où ils iraient.
 
 La préfecture avait un perron de pierre grise, des colonnes, un huissier à chaîne d'argent. Elle monta les marches. Elle dit qu'elle voulait voir le préfet.
 
@@ -40,7 +40,7 @@ La préfecture avait un perron de pierre grise, des colonnes, un huissier à cha
 
 — Le barrage de Vallorce.
 
-L'huissier la regarda, ou plutôt il regarda la robe, les mains, les souliers, et son visage prit cette expression que Rose avait déjà vue cent fois et dont Iris, pour la première fois, mesura le poids : la politesse des puissants devant ceux qui ne comptent pas.
+L'huissier la regarda, ou plutôt il regarda la robe, les mains, les souliers. Son visage prit cette expression que Rose avait déjà vue cent fois et dont Iris, pour la première fois, mesura le poids : la politesse des puissants devant ceux qui ne comptent pas.
 
 — Le préfet ne reçoit pas sans rendez-vous.
 
@@ -72,9 +72,9 @@ Il la regarda sortir, très calme, avec ce sourire un peu pitoyable des fonction
 
 ---
 
-Elle sortit sur le perron, aveuglée. Il faisait grand jour, un jour d'octobre vif, froid, sans nuage. Les marronniers de la place laissaient tomber leurs feuilles sur les trottoirs. Elle resta immobile, en haut des marches, la main au-dessus des yeux. Elle regarda les gens passer : un facteur à vélo, une femme avec un cabas, deux écoliers qui se poursuivaient. Elle pensa : *ils ne savent rien.*
+Iris sortit sur le perron, aveuglée. Il faisait grand jour, un jour d'octobre vif, froid, sans nuage. Les marronniers de la place laissaient tomber leurs feuilles sur les trottoirs. Elle resta immobile, en haut des marches, la main au-dessus des yeux. Elle regarda les gens passer : un facteur à vélo, une femme avec un cabas, deux écoliers qui se poursuivaient. *Ils ne savent rien*, se dit-elle.
 
-Elle descendit. Elle marcha sans but dans les rues, avec la robe bleue qui lui serrait les épaules, les souliers du dimanche qui lui faisaient mal. Elle passa devant une boulangerie, une mercerie, un café dont la porte vitrée laissait échapper une odeur de chicorée. Elle s'arrêta devant une vitrine de librairie. Il y avait là, exposés, des livres à couverture jaune, un atlas, un missel, une revue qui annonçait en gros caractères *LE BARRAGE DE VALLORCE, TRIOMPHE DU GÉNIE FRANÇAIS.*
+Elle descendit. Elle marcha sans but dans les rues, avec la robe bleue qui lui serrait les épaules, les souliers du dimanche qui lui faisaient mal. Elle passa devant une boulangerie, une mercerie, un café dont la porte vitrée laissait échapper une odeur de chicorée. Elle s'arrêta devant une vitrine de librairie. La vitrine exposait des livres à couverture jaune, un atlas, un missel, une revue qui annonçait en gros caractères *LE BARRAGE DE VALLORCE, TRIOMPHE DU GÉNIE FRANÇAIS.*
 
 Elle resta à regarder la photographie du mur. Un cliché en noir et blanc, pris d'avion. On y voyait la courbe, le canal, les camions minuscules, la vallée nue. On ne voyait pas le village. Il avait été effacé, par une retouche, d'un coup de pinceau sur le négatif.
 
@@ -90,7 +90,7 @@ Elle entra dans le café. Elle commanda un verre d'eau. Elle but, à petites gor
 
 — Vous avez l'air de quelqu'un qui n'a pas dormi.
 
-Elle sourit. Elle ne répondit pas. Elle pensa qu'il avait raison, et qu'elle était, de tous les êtres vivants de cette ville, la seule qui ne dormait pas depuis cent ans.
+Elle sourit. Elle ne répondit pas. Il avait raison. Elle était, de tous les êtres vivants de cette ville, la seule qui ne dormait pas depuis cent ans.
 
 Elle courut jusqu'à l'arrêt. Elle manqua le car de deux heures. Elle prit le suivant, qui roulait mal, qui s'arrêtait dans tous les hameaux, qui sentait la sueur et le tabac. Elle regardait par la vitre le jour qui baissait. Elle comptait les bornes. Elle ne savait pas pourquoi elle avait peur.
 

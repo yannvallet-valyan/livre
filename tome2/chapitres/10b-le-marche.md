@@ -4,7 +4,7 @@
 
 #### Vallorce-le-Bas, fin août 1958
 
-Elle retourna au lavoir la nuit du samedi, sans l'avoir décidé non plus. C'était devenu son habitude : ne rien décider, et se retrouver là.
+Iris retourna au lavoir la nuit du samedi, sans l'avoir décidé non plus. C'était devenu son habitude : ne rien décider, et se retrouver là.
 
 Odette Girard l'attendait. Elle avait les pieds dans l'eau, la jupe relevée, une couverture sur les épaules, et cette façon de ne pas se retourner qui, déjà, ne ressemblait plus à une façon de boulangère.
 
@@ -82,13 +82,13 @@ Elle dit « plus tard » comme on dit « ici ». Iris la regarda. Elle ne voyait
 
 — Pourquoi vous ?
 
-Odette tourna enfin la tête. Elle avait, dans la lueur de la lune, une expression qu'Iris ne sut pas lire. Ni triomphe, ni pitié : une fatigue très ancienne, une patience de bête qui a attendu.
+Odette tourna enfin la tête. Elle avait, dans la lueur de la lune, une expression qu'Iris ne sut pas lire. Elle y vit une fatigue très ancienne, une patience de bête qui a attendu.
 
 — Parce que je suis la seule qui sache quoi faire, dit-elle. Et parce que vous n'avez personne d'autre.
 
 ---
 
-Elle resta longtemps sans répondre. Elles s'assirent côte à côte sur le rebord du bassin. Aucune ne parla. Elles trempèrent leurs mains dans l'eau, l'une à côté de l'autre, pendant dix minutes. Iris regardait ses doigts blanchir, se rider, devenir ceux d'une vieille. Elle osa :
+Iris resta longtemps sans répondre. Elles s'assirent côte à côte sur le rebord du bassin. Aucune ne parla. Elles trempèrent leurs mains dans l'eau, l'une à côté de l'autre, pendant dix minutes. Iris regardait ses doigts blanchir, se rider, devenir ceux d'une vieille. Elle osa :
 
 — Comment vous savez ?
 

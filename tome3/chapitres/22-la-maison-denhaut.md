@@ -4,11 +4,11 @@
 
 #### Vallorce, 2047-2050
 
-Il apprit, cette année-là, ce que c'est que de vivre avec quelqu'un.
+Kerr apprit, cette année-là, ce que c'est que de vivre avec quelqu'un.
 
 Il ne l'avait jamais su. Dans les dortoirs du refuge, les gens se croisent ; dans le corps de Bastien, il habitait seul. Il y avait eu des repas, des conversations, des silences. Il n'y avait pas eu cela : une paire de chaussures posée sous la table, un peigne oublié sur le bord du lavabo, une main qui cherche votre épaule dans le noir. Il apprit à partager un lit trop étroit. Il apprit à ne pas parler le matin. Il apprit qu'on peut avoir, pour une personne, deux sentiments à la fois : l'envie qu'elle reste et la certitude qu'elle devra partir.
 
-Elle s'installa chez lui en avril 2047, avec un sac de toile et une valise de cahiers. Elle avait quitté la chambre de Claire, au-dessus du cabinet, avec une gêne un peu raide, sous le regard d'Étienne qui avait dit : « Je comprends. » Il avait ajouté, en regardant ailleurs : « Il y a de la place en haut. » Il n'y avait pas de place. Il y avait deux pièces mansardées, une cuisine minuscule, un poêle qui fumait. Ils y vécurent quatre ans.
+Elle s'installa chez lui en avril 2047, avec un sac de toile et une valise de cahiers. Elle avait quitté la chambre de Claire, au-dessus du cabinet, avec une gêne un peu raide, sous le regard d'Étienne qui avait dit : « Je comprends. » Il avait ajouté, en regardant ailleurs : « Il y a de la place en haut. » Il n'y avait pas de place. C'étaient deux pièces mansardées, avec une cuisine minuscule et un poêle qui fumait. Ils y vécurent quatre ans.
 
 Il se souvint de ces années à la façon dont on se souvient d'un cadeau qu'on n'a pas mérité et qu'on a gardé quand même.
 
@@ -18,7 +18,7 @@ Il y eut d'abord des matins.
 
 Elle se levait à six heures. Il l'entendait descendre pieds nus, allumer le poêle, mettre l'eau à chauffer. Il se tournait dans le lit. Il écoutait. Il comptait ses pas. Il avait appris que, du lit à la cuisine, il y avait vingt-sept pas, et qu'elle en faisait vingt-six quand elle était pressée, vingt-neuf quand elle était triste. Il savait ce genre de choses. Il ne les lui disait pas.
 
-Elle revenait avec deux bols. Elle s'asseyait sur le bord du lit, sans rien dire. Ils buvaient. Elle avait les cheveux défaits, les yeux gonflés de sommeil, et ce front trop grand qu'il ne se lassait pas de regarder. Il pensait : *c'est elle.* Il pensait : *c'est la mère de Sacha.* Il pensait : *c'est elle que je suis en train de voler.*
+Elle revenait avec deux bols. Elle s'asseyait sur le bord du lit, sans rien dire. Ils buvaient. Elle avait les cheveux défaits, les yeux gonflés de sommeil, et ce front trop grand qu'il ne se lassait pas de regarder. *C'est elle. C'est la mère de Sacha. C'est elle que je suis en train de voler.*
 
 Elle l'embrassait sur la tempe, un matin sur deux, sans y penser. Elle disait : « Tu as dormi ? » Il disait : « Oui. » Elle disait : « Menteur. » Elle riait. Elle ne cherchait pas à savoir.
 
@@ -30,7 +30,7 @@ Mais elle lui laissait des signes. Elle laissait une fenêtre ouverte. Elle lais
 
 Il y eut ensuite des soirs.
 
-Étienne montait, avec un pain ou une bouteille, et s'asseyait à la table, sans qu'on l'invite. Il parlait d'un patient, d'un livre, d'un voisin. Il racontait des histoires qu'il avait déjà racontées. Iris riait. Théo ne riait pas : il écoutait. Il regardait ce vieil homme tendre, ironique, un peu tremblant, qui s'épuisait à les rendre heureux, et il pensait à un autre homme, dans une autre cuisine, qui laisserait un jour des lentilles trop salées devant une porte. Il pensait : *tu seras le grand-père de Sacha, Étienne.* Il le pensait avec une tendresse qu'il ne se connaissait pas.
+Étienne montait, avec un pain ou une bouteille, et s'asseyait à la table, sans qu'on l'invite. Il parlait d'un patient, d'un livre, d'un voisin. Il racontait des histoires qu'il avait déjà racontées. Iris riait. Théo ne riait pas : il écoutait. Il regardait ce vieil homme tendre, ironique, un peu tremblant, qui s'épuisait à les rendre heureux, et il en voyait un autre, dans une autre cuisine, qui laisserait un jour des lentilles trop salées devant une porte. *Tu seras le grand-père de Sacha, Étienne.* Cela lui venait avec une tendresse qu'il ne se connaissait pas.
 
 Il ne lui disait rien. Il lui servait du vin.
 
@@ -100,7 +100,7 @@ Elle rit, un petit rire cassé.
 
 — Je sais.
 
-Elle posa sa tête sur son épaule. Il ne bougea plus. Il sentit son souffle contre son cou. Il pensa à une phrase, dans un carnet de K. : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.* L'homme qui avait écrit cela l'avait écrit pour lui. Le futur était déjà un souvenir, et il avait le droit d'en être triste.
+Elle posa sa tête sur son épaule. Il ne bougea plus. Il sentit son souffle contre son cou. Une phrase d'un carnet de K. lui revint : *Sacha naît le 3 février 2050, à trois heures du matin, dans la chambre du haut, par grand froid.* L'homme qui avait écrit cela l'avait écrit pour lui. Le futur était déjà un souvenir, et il avait le droit d'en être triste.
 
 — Je serai là, dit-il.
 

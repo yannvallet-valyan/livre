@@ -6,7 +6,7 @@
 
 Hugo avait dix-neuf ans, et il savait qu'il y avait un monsieur.
 
-Il ne l'aurait pas dit comme ça. Il aurait dit : « Il y a quelqu'un. » Il l'avait compris depuis qu'il était arrivé à Vallorce, le samedi 7 novembre, pour voir son père, sans savoir pourquoi il avait pris la route : une présence, à la lisière des choses, qui ne faisait pas de bruit. Un homme, quelque part dans la maison, dans la rue, au bord du lac, qui regardait. Pas méchant. Il en avait la certitude, à la façon dont on a celle d'un chien qui ne mord pas. Seulement très triste.
+Il ne l'aurait pas dit comme ça. Il aurait dit : « Il y a quelqu'un. » Il l'avait compris depuis qu'il était arrivé à Vallorce, le samedi 7 novembre, pour voir son père, sans savoir pourquoi il avait pris la route : une présence, à la lisière des choses, qui ne faisait pas de bruit. Un homme, quelque part dans la maison, dans la rue, au bord du lac, qui regardait, sans méchanceté. Il en avait la certitude, à la façon dont on a celle d'un chien qui ne mord pas. Seulement très triste.
 
 Il n'en parlait à personne. Son père n'avait plus de sourire, depuis la mort de sa mère ; il parlait de plus en plus bas, par phrases courtes. Sophia, l'hydrologue, lui parlait peu. Il se sentait de trop. Il avait fait, en dix jours, une nuit de somnambulisme jusqu'au lac, et il avait failli s'y noyer ; son père l'avait retenu, dans l'eau jusqu'à la taille. Il l'avait remercié, le lendemain. Son père n'avait pas eu l'air de comprendre de quoi il parlait, comme si c'était un autre qui l'avait rattrapé.
 
@@ -76,7 +76,7 @@ Il dit : « Non. De passage. »
 
 Elle ne comprit pas. Il ne chercha pas à expliquer.
 
-Il se contenta de serrer contre lui le petit paquet chaud, sa fille, son sang, sa surprise. Il pensa à un homme sur un muret, à un geste, à une craie. *Je ne t'ai pas connu.* *Mais je t'ai reconnu.*
+Il se contenta de serrer contre lui le petit paquet chaud, sa fille, son sang, sa surprise. Il revit un homme sur un muret, un geste, une craie. *Je ne t'ai pas connu.* *Mais je t'ai reconnu.*
 
 Il pensa : *merci pour les lentilles.*
 

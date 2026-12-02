@@ -88,7 +88,7 @@ Elle s'allongea sur le lit de sa mère, dans la chambre au papier peint à fleur
 
 — Un peu.
 
-Il ne dit rien. Il resserra ses doigts. Elle regarda le plafond, les moulures, la tache d'humidité en forme de carte. Elle pensa à Théo. Elle pensa à Sacha, qui n'avait plus de nom. Elle pensa à la craie qu'elle tenait entre le pouce et le majeur, quand elle avait trois ans, et à une femme qui lui chantait quelque chose qu'elle ne comprenait pas.
+Il ne dit rien. Il resserra ses doigts. Elle regarda le plafond, les moulures, la tache d'humidité en forme de carte. Théo. Sacha, qui n'avait plus de nom. La craie qu'elle tenait entre le pouce et le majeur, quand elle avait trois ans, et à une femme qui lui chantait quelque chose qu'elle ne comprenait pas.
 
 — Étienne.
 

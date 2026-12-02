@@ -20,7 +20,7 @@ Elle se leva. Ce fut un geste simple. Elle posa les pieds sur le plancher, qui �
 
 ---
 
-Elle alla à la fenêtre. Elle ouvrit le volet.
+Iris alla à la fenêtre. Elle ouvrit le volet.
 
 La vallée s'étendait sous ses yeux, nue, rousse, couverte de brume. Les camions, au loin, avaient commencé leur ronde. Un homme remontait le sentier avec une pelle. Sur le seuil d'en face, une vieille secouait un tapis.
 
@@ -44,17 +44,17 @@ Elle ne trouva pas de réponse. Il n'y en avait pas qu'elle aurait voulu entendr
 
 ---
 
-Elle s'attarda à la fenêtre, plus longtemps qu'elle ne l'aurait dû, pour la simple joie d'être debout.
+Iris s'attarda à la fenêtre, plus longtemps qu'elle ne l'aurait dû, pour la simple joie d'être debout.
 
 Elle regarda les choses, une à une, avec l'avidité d'une convalescente. Le toit d'en face, dont une tuile manquait. La cheminée de la boulangerie, qui fumait. La chienne rousse, couchée au pied du mur, la tête sur les pattes. Un papillon blanc, un seul, très tard dans la saison, qui tournait autour d'un pot de géranium. Elle découvrit qu'on pouvait sentir l'air sur son visage et savoir que c'était l'air du matin : une fraîcheur de pierre mouillée, mêlée à l'odeur du pain, du bois, d'une lessive qu'on faisait bouillir quelque part. Elle ne l'avait jamais senti ainsi. Elle avait vécu, pendant des mois, dans une nuit où les odeurs n'avaient pas de lumière.
 
-Elle toucha le rebord de la fenêtre, le cadre de bois, le petit crochet de fer. Elle les toucha avec la paume, lentement, comme on apprend à lire un objet dans le noir. Elle pensa : *je n'ai pas de corps.* Elle pensa : *j'en ai un.* Elle sut qu'elle ne le possédait pas, qu'elle l'empruntait. Jamais, de sa vie, elle n'avait éprouvé d'aussi près ce que c'est que d'exister.
+Elle toucha le rebord de la fenêtre, le cadre de bois, le petit crochet de fer. Elle les toucha avec la paume, lentement, comme on apprend à lire un objet dans le noir. *Je n'ai pas de corps.* Et la seconde d'après : *j'en ai un.* Elle sut qu'elle ne le possédait pas, qu'elle l'empruntait. Jamais, de sa vie, elle n'avait éprouvé d'aussi près ce que c'est que d'exister.
 
 — Rose ?
 
 Jean venait de s'éveiller. Il s'était levé sur un coude, les cheveux dressés, les yeux collés par le sommeil. Il la regardait, debout dans la lumière, nue sous sa chemise, une main sur le volet.
 
-Elle ne répondit pas tout de suite. Il se redressa. Il y avait dans sa voix cette inquiétude très douce qu'ont les hommes qui n'osent plus poser de questions.
+Elle ne répondit pas tout de suite. Il se redressa. Sa voix avait cette inquiétude très douce qu'ont les hommes qui n'osent plus poser de questions.
 
 — Tu es réveillée.
 
@@ -64,7 +64,7 @@ Elle ne répondit pas tout de suite. Il se redressa. Il y avait dans sa voix cet
 
 — Non.
 
-Il hésita. Il y avait entre eux, depuis le retour de la prison, une pudeur nouvelle. Il ne la touchait plus que du bout des doigts. Il l'appelait « Rose » avec une gravité de prêtre.
+Il hésita. Depuis le retour de la prison, une pudeur nouvelle s'était glissée entre eux. Il ne la touchait plus que du bout des doigts. Il l'appelait « Rose » avec une gravité de prêtre.
 
 — Tu m'as l'air plus calme, dit-il enfin. Depuis que je suis revenu.
 

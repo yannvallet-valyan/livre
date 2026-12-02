@@ -18,7 +18,7 @@ Elle l'élevait seule, et elle l'élevait mal : par excès de silence. Elle trav
 
 Les nuits étaient difficiles.
 
-Iris ne dormait pas comme les autres enfants. Elle dormait en deux temps : un premier sommeil lourd, profond, d'où il était impossible de la tirer, puis, vers trois heures, quelqu'un se redressait en elle. Elle s'asseyait dans son lit, les yeux ouverts, et parlait. Pas des mots d'enfant. Des phrases entières, claires, posées, dans une voix qui n'était pas la sienne. Une voix de femme, grave, fatiguée.
+Iris ne dormait pas comme les autres enfants. Elle dormait en deux temps : un premier sommeil lourd, profond, d'où il était impossible de la tirer, puis, vers trois heures, quelqu'un se redressait en elle. Elle s'asseyait dans son lit, les yeux ouverts, et parlait, par phrases entières, claires, posées, dans une voix qui n'était pas la sienne. Une voix de femme, grave, fatiguée.
 
 Elle disait : « Ne bouge pas. Je compte. »
 

@@ -4,7 +4,7 @@
 
 #### Vallorce et Genève, 2026-2045. Premier tour
 
-Il lui fallut vingt ans pour comprendre qu'on peut habiter un homme sans cesser de lui devoir quelque chose.
+Il fallut vingt ans à Kerr pour comprendre qu'on peut habiter un homme sans cesser de lui devoir quelque chose.
 
 Dans le tour brisé, après la nuit du 16 octobre, Kerr resta dans le corps du directeur. Il n'y avait pas d'autre choix : c'était l'ancêtre, la porte, le seul endroit où il avait le droit d'être. Il y vécut le jour, comme la règle le voulait, pendant que Sacha, la nuit, y mesurait les tours. Ils ne se parlaient pas. Ils s'écrivaient. Un cahier circulait entre eux, sans jamais être caché : le soir, Kerr laissait trois lignes ; au matin, une réponse l'attendait, d'une écriture fine, typographique, qui ne rature pas.
 

@@ -104,6 +104,6 @@ Elle sourit. Elle ne sut pas pourquoi cela lui fit du bien.
 
 Le soir, quand tout le monde fut couché, elle descendit dans la cuisine. Elle ouvrit le placard, sortit le reste du gigot, qu'on avait laissé sur le plat. Elle le coupa en tranches fines, pour le lendemain. Elle les rangea dans un bol. Elle s'assit à la table, devant la lampe, sans penser à rien. Elle écouta la pluie.
 
-Elle pensa que c'était peut-être ça, être heureux : un gigot raté, un vieux médecin qui ment mal, un enfant qui lit sa viande, un homme qui ne se trompe pas.
+C'était peut-être ça, être heureux : un gigot raté, un vieux médecin qui ment mal, un enfant qui lit sa viande, un homme qui ne se trompe pas.
 
 Elle ne le pensa pas longtemps. Elle ne se le pardonna pas.

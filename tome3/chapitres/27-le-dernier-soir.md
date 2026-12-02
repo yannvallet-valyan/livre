@@ -4,7 +4,7 @@
 
 #### Le refuge, 13 novembre 2164
 
-Elle ne fit pas d'adieux.
+Iris ne fit pas d'adieux.
 
 Elle y avait pensé pendant des mois. Elle avait imaginé des discours, des lettres, une dernière nuit entière à regarder dormir son fils. Elle avait rédigé dans sa tête dix versions du même mot : *Pardon.* *Je reviendrai.* *Je t'aime.* Elle les avait écartées, une à une, comme des vêtements trop étroits. Elle avait compris qu'on ne dit pas adieu à un enfant de huit ans : on lui dit *à demain.*
 
@@ -34,7 +34,7 @@ Elle sourit. Elle prit une cuillerée de lentilles, qu'elle porta à ses lèvres
 
 — Tu me montres ?
 
-Il posa sa cuillère. Il sortit de sa poche un petit cahier de toile, tout gris, aux coins roulés. Il le lui tendit. Elle l'ouvrit. Il y avait, sur chaque page, dans une écriture ronde, appliquée, quelques lignes. *Lundi. J'ai mangé. J'ai joué avec Tanguy. J'ai appris à régler un joint. Maman est triste.* *Mardi. Maman est triste. Je ne sais pas pourquoi.* *Mercredi. J'ai demandé à maman pourquoi elle était triste. Elle a dit : « Je suis fatiguée. » Elle ment bien.*
+Il posa sa cuillère. Il sortit de sa poche un petit cahier de toile, tout gris, aux coins roulés. Il le lui tendit. Elle l'ouvrit. Chaque page portait quelques lignes, d'une écriture ronde, appliquée. *Lundi. J'ai mangé. J'ai joué avec Tanguy. J'ai appris à régler un joint. Maman est triste.* *Mardi. Maman est triste. Je ne sais pas pourquoi.* *Mercredi. J'ai demandé à maman pourquoi elle était triste. Elle a dit : « Je suis fatiguée. » Elle ment bien.*
 
 Elle leva les yeux. Il la regardait, d'un air sérieux, sans reproche.
 
@@ -136,7 +136,7 @@ Elle eut un petit rire. Elle appuya sa tête contre le mur.
 
 — C'est la première fois que je ne sais pas ce que ça donne, dit-il.
 
-Elle le regarda. Il y avait, dans ses yeux, une expression qu'elle ne lui avait jamais vue : une douceur sans calcul, d'homme qui renonce.
+Elle le regarda. Ses yeux avaient une expression qu'elle ne lui avait jamais vue : une douceur sans calcul, d'homme qui renonce.
 
 — Je ne te pardonne pas, dit-elle. Je te l'ai dit.
 

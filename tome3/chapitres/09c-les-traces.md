@@ -4,13 +4,13 @@
 
 #### Le refuge, 2154-2155. La nuit
 
-Il revenait chaque soir dans un corps qui avait vécu sans lui.
+Sacha revenait chaque soir dans un corps qui avait vécu sans lui.
 
 Il l'avait toujours su, d'une certaine façon. Depuis qu'il avait cessé de se montrer le jour, au printemps 2153, il quittait Tobie à l'aube et le retrouvait au crépuscule, comme on retrouve une chambre louée : à peu près dans l'état où on l'avait laissée. On l'avait assis, on l'avait nourri, on l'avait recouché. C'était la vie des rouillés. Il n'y pensait pas.
 
 Il commença à y penser à l'automne 2154, à cause d'une odeur.
 
-Le corps sentait la graisse. Pas celle des cuisines : une graisse noire, épaisse, minérale, qui s'incrustait sous les ongles et dans les plis des phalanges. Il la trouva un soir, en reprenant les mains de Tobie, et resta un long moment à les regarder sous la lampe. Il les frotta au savon noir. Le lendemain, elle était revenue. Le surlendemain aussi.
+Le corps sentait une graisse noire, épaisse, minérale, qui s'incrustait sous les ongles et dans les plis des phalanges. Il la trouva un soir, en reprenant les mains de Tobie, et resta un long moment à les regarder sous la lampe. Il les frotta au savon noir. Le lendemain, elle était revenue. Le surlendemain aussi.
 
 *Hôte T. : mains sales. On le fait travailler ?* écrivit-il dans son carnet.
 
@@ -90,7 +90,7 @@ C'était un soir de grand froid dans les galeries. Ruben toussait plus que d'hab
 
 — Elle attend un enfant.
 
-Sacha ne bougea pas.
+Sacha ne fit pas un geste.
 
 — Qui ?
 
@@ -128,7 +128,7 @@ Il se leva. Il alla jusqu'à la table. Il ouvrit le carnet, le vieux, celui qu'i
 
 *Faire naître Kerr.*
 
-Il regarda les mots. Il regarda ses mains, celles de Tobie, posées à plat de part et d'autre du carnet, avec leurs ongles noirs de graisse et leur coupure au pouce. Il pensa : *elle vient voir ce corps le jour.* Il pensa : *ce corps est le mien la nuit.* Il pensa, et la pensée lui fit si mal qu'il ferma les yeux : *alors c'est le mien.*
+Il regarda les mots. Il regarda ses mains, celles de Tobie, posées à plat de part et d'autre du carnet, avec leurs ongles noirs de graisse et leur coupure au pouce. *Elle vient voir ce corps le jour. Ce corps est le mien la nuit.* Puis une dernière pensée, qui lui fit si mal qu'il ferma les yeux : *alors c'est le mien.*
 
 Il prit le crayon. Il écrivit, sous la phrase ancienne :
 

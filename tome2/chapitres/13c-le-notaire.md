@@ -26,7 +26,7 @@ Rose ne répondit pas. Elle fixait la porte.
 
 — Madame Roch. Monsieur Roch. Entrez, je vous prie.
 
-Il les fit asseoir. Il ouvrit un dossier. Il y avait, sur son bureau, une pile de papiers à en-tête, un encrier, un buvard. Il y avait aussi, assis à l'angle de la pièce, très droit, sur une chaise d'osier, un homme qu'elle reconnut : l'ingénieur suisse, un cahier sur les genoux, la casquette à la main. Il la salua d'un signe de tête. Il détourna les yeux.
+Il les fit asseoir. Il ouvrit un dossier. Son bureau portait une pile de papiers à en-tête, un encrier, un buvard. À l'angle de la pièce, très droit sur une chaise d'osier, se tenait un homme qu'elle reconnut : l'ingénieur suisse, un cahier sur les genoux, la casquette à la main. Il la salua d'un signe de tête. Il détourna les yeux.
 
 — Monsieur Kerr assiste aux transactions, expliqua Maître Bonnet. Pour la Compagnie. Une simple formalité.
 

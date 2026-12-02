@@ -34,7 +34,7 @@ L'homme ferma les yeux. Il prit une inspiration.
 
 — Sacha, dit-il.
 
-Noé ne bougea pas. Il ne cilla pas. Le mot tomba dans la cuisine comme une pierre dans un puits, et il en attendit le bruit.
+Noé resta immobile. Il ne cilla pas. Le mot tomba dans la cuisine comme une pierre dans un puits, et il en attendit le bruit.
 
 Il vint, quelques secondes plus tard, sous la forme d'un souffle étranglé. Noé porta la main à sa poitrine. Il vacilla. Il chercha la table de l'autre main, ne la trouva pas, se rattrapa au dossier d'une chaise. Il dit, d'une voix qu'il ne reconnut pas :
 
@@ -58,7 +58,7 @@ Il se leva. Il fit le tour de la table. Il s'arrêta à un mètre. Il avait, sur
 
 Noé le regarda.
 
-Il le regarda comme on regarde, après une longue absence, la silhouette qu'on a cru perdre au coin d'une rue. Il ne pensa pas : *c'est impossible.* *Il a le front d'Iris.* Il pensa : *il a ses mains.* Il pensa, absurdement, que la cuillère, dans la casserole, était en train de brûler.
+Il le regarda comme on regarde, après une longue absence, la silhouette qu'on a cru perdre au coin d'une rue. Il ne pensa pas : *c'est impossible.* *Il a le front d'Iris.* Il pensa : *il a ses mains.* Une idée absurde lui vint : la cuillère, dans la casserole, était en train de brûler.
 
 — Sacha, dit-il.
 
