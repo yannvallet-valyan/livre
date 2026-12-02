@@ -26,7 +26,7 @@ Elle ne le connaissait pas : elle ne l'avait jamais vu. Mais elle l'avait vu, en
 
 *Anselme.*
 
-Elle, elle s'appelait Iris. Iris Varenne, fille de Sophia, née à Lyon en juillet 2027. La dernière chose qu'elle savait de sa propre vie, c'était le lit de sa mère, dans l'appartement de Lyon, un soir de janvier 2066 ; elle avait trente-huit ans. Et elle se réveillait en 1958, à côté de cet enfant.
+Elle savait encore son nom, Iris, et que ce n'était pas dans ce lit-là qu'elle s'était couchée. Elle s'était couchée sur le lit de sa mère morte, dans un appartement de la Croix-Rousse, un soir de neige, avec trente-huit ans derrière elle. Le reste s'en allait par morceaux.
 
 Elle porta la main à sa bouche. Ce ne fut pas sa main. Courte, large, des ongles ras, la peau du pouce épaisse et crevassée de lavandière, avec une petite brûlure ancienne au creux de la paume, une cicatrice de poêle. Elle la regarda comme on regarde un outil trouvé au fond d'un tiroir, dont on devine l'usage sans en connaître le propriétaire. Elle ferma le poing. Le poing se ferma, avec une force qu'elle n'avait jamais eue, et une lenteur, aussi, comme si le corps, avant d'obéir, vérifiait qu'on avait bien le droit de le lui demander.
 

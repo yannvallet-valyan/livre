@@ -13156,7 +13156,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle, elle s'appelait Iris. Iris Varenne, fille de Sophia, née à Lyon en juillet 2027. La dernière chose qu'elle savait de sa propre vie, c'était le lit de sa mère, dans l'appartement de Lyon, un soir de janvier 2066 ; elle avait trente-huit ans. Et elle se réveillait en 1958, à côté de cet enfant."
+     "s": "Elle savait encore son nom, Iris, et que ce n'était pas dans ce lit-là qu'elle s'était couchée. Elle s'était couchée sur le lit de sa mère morte, dans un appartement de la Croix-Rousse, un soir de neige, avec trente-huit ans derrière elle. Le reste s'en allait par morceaux."
     },
     {
      "t": "p",
@@ -13301,7 +13301,7 @@ window.BOOK = {
      "s": "Elle ne se retourna pas tout de suite. Elle savait ce qu'elle verrait. Elle savait aussi qu'il n'avait pas parlé à elle."
     }
    ],
-   "words": 1672,
+   "words": 1665,
    "tome": 2
   },
   {
