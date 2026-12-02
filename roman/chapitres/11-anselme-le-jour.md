@@ -4,61 +4,61 @@
 
 #### Le barrage de Vallorce, fin septembre 2026
 
-Anselme Roch se réveillait tous les matins à six heures, dans le fauteuil, avec de la poussière de crayon sous les ongles.
+Chaque matin, Anselme Roch se réveillait à six heures dans le fauteuil, de la poussière de crayon sous les ongles.
 
-Il ne se rappelait pas s'être assis dans le fauteuil. Il se couchait chaque soir sur le lit de camp, à dix heures, après le bulletin météo de la radio, et chaque matin il se retrouvait là, face à la fenêtre et au lac, une couverture sur les genoux qu'il n'avait pas dépliée, les mains posées à plat sur les cuisses. Il avait arrêté de s'en étonner vers 1995. Il avait arrêté de s'en inquiéter un peu plus tard. Il se levait, il allait se laver les mains à l'évier, il frottait le gris sous ses ongles avec une brosse à chiendent, et il ne regardait pas le mur.
+Il ne se rappelait pas s'y être assis. Il se couchait chaque soir à dix heures sur le lit de camp, après le bulletin météo de la radio. Et chaque matin, il se retrouvait là, face à la fenêtre et au lac, avec sur les genoux une couverture qu'il n'avait pas dépliée et les mains posées à plat sur les cuisses. Vers 1995, il avait cessé de s'en étonner. Un peu plus tard, de s'en inquiéter. Il se levait, se lavait les mains à l'évier, frottait le gris sous ses ongles avec une brosse à chiendent, et évitait de regarder le mur.
 
-Il y avait toujours un dessin de plus sur le mur. Il le savait sans le voir, comme on sait qu'il a neigé dans la nuit à la qualité du silence. Il avait appris à ne pas les regarder. On n'examine pas ses propres cicatrices. S'il les regardait, il se mettait à compter, et il ne savait pas s'arrêter.
+Il y avait toujours un dessin de plus sur le mur. Il le savait sans le voir, comme on devine qu'il a neigé dans la nuit à la qualité du silence. Il avait appris à ne pas les regarder. On n'examine pas ses propres cicatrices. Quand il les regardait, il se mettait à compter, et il ne savait plus s'arrêter.
 
 ---
 
 Sa journée ne changeait pas. Elle n'avait pas changé depuis 1991.
 
-À six heures vingt, il mettait l'eau à chauffer. À six heures trente, il faisait sa première ronde sur le couronnement, avec la lampe frontale, même l'été, même quand il faisait déjà jour : il vérifiait les garde-corps, les joints, les drains, la petite plaque de fonte qui disait *Barrage de Vallorce, 1955-1958* et qu'il essuyait d'un revers de manche. À sept heures douze, il relevait la cote du lac sur la vieille échelle limnimétrique peinte sur le mur, au feutre, la même que lisaient les capteurs électroniques depuis vingt ans et que personne ne lui demandait plus de lire. Il la notait quand même dans le registre de l'ouvrage, d'une écriture parfaite, penchée, à l'encre violette, comme on le lui avait appris à l'école de Vallorce-le-Haut en 1963.
+À six heures vingt, il mettait l'eau à chauffer. À six heures trente, il faisait sa première ronde sur le couronnement, avec la lampe frontale, même l'été, même quand il faisait déjà jour. Il vérifiait les garde-corps, les joints, les drains, et la petite plaque de fonte, *Barrage de Vallorce, 1955-1958*, qu'il essuyait d'un revers de manche. À sept heures douze, il relevait la cote du lac sur la vieille échelle peinte sur le mur. Des capteurs électroniques la lisaient depuis vingt ans, et personne ne lui demandait plus rien. Il la notait quand même dans le registre de l'ouvrage, à l'encre violette, d'une écriture penchée et parfaite, celle qu'on lui avait apprise en 1963 à l'école de Vallorce-le-Haut.
 
 >> *24 septembre 2026. 7 h 12. Cote : 412,60. Temps couvert. Rien à signaler.*
 
-Il ne savait pas pourquoi, ce jour-là, sa main avait tremblé en écrivant le chiffre.
+Ce jour-là, sans savoir pourquoi, sa main avait tremblé en écrivant le chiffre.
 
 ---
 
 Ensuite, il montait des mouches.
 
-C'était son seul plaisir, et son seul vice. Il avait sur la table une petite boîte de bois à compartiments, des plumes de coq, de la soie, des fils de cuivre, des hameçons minuscules, et un étau de précision que lui avait offert Hélène pour leur premier anniversaire de mariage. Il montait des mouches de pêche qu'il n'utilisait jamais. Il y en avait des centaines, rangées par couleur dans des boîtes de fer, sous le lit. Il ne pêchait plus depuis 1991. Il ne savait pas très bien pourquoi il continuait. Il aimait la patience du geste, la façon dont un petit tas de plumes et de fil devenait, sous ses doigts, quelque chose qui avait l'air vivant. Au fond de la boîte, sous les plumes de coq, il y avait eu longtemps une boîte d'allumettes vide, avec dedans une aiguille rouge qu'il avait trouvée dans la poche de sa salopette, en octobre 1980, et qu'il n'avait jamais jetée. L'aiguille avait disparu il y a trois ans. Il ne l'avait pas cherchée.
+C'était son seul plaisir et son seul vice. Sur la table, il avait une petite boîte de bois à compartiments, des plumes de coq, de la soie, des fils de cuivre, des hameçons minuscules, et un étau de précision offert par Hélène pour leur premier anniversaire de mariage. Il montait des mouches de pêche dont il ne se servait jamais. Il y en avait des centaines sous le lit, rangées par couleur dans des boîtes en fer. Il ne pêchait plus depuis 1991. Pourquoi continuait-il ? Il ne le savait pas très bien. Il aimait la patience du geste, ce petit tas de plumes et de fil qui devenait, sous ses doigts, une chose qui avait l'air vivante. Longtemps, au fond de la boîte, sous les plumes de coq, il avait gardé une boîte d'allumettes vide. Dedans, une aiguille rouge, trouvée dans la poche de sa salopette en octobre 1980 et jamais jetée. L'aiguille avait disparu trois ans plus tôt. Il ne l'avait pas cherchée.
 
-Vers onze heures, il s'endormait sur sa chaise. Il dormait par morceaux, toute la journée, comme les vieux chats. Vingt minutes, une demi-heure. Quand il se réveillait, il y avait parfois une mouche de plus dans l'étau, finie, parfaite, d'une couleur qu'il n'aurait jamais choisie : rouge rouille, avec un fil de cuivre enroulé en spirale. Il la rangeait avec les autres sans la regarder.
+Vers onze heures, il s'endormait sur sa chaise. Il dormait par morceaux toute la journée, comme les vieux chats, vingt minutes, une demi-heure. Parfois, au réveil, une mouche de plus attendait dans l'étau, finie, parfaite, d'une couleur qu'il n'aurait jamais choisie : rouge rouille, avec un fil de cuivre enroulé en spirale. Il la rangeait avec les autres sans la regarder.
 
 ---
 
 Il voyait sa fille de loin.
 
-De sa fenêtre, avec les jumelles d'exploitant posées sur le rebord, il voyait le bout de la rue des Fontaines, et la maison au bout de la rue, la sienne, celle de son mariage, qu'il louait depuis trente ans à des gens de passage et que Sophia avait louée en juin sans savoir à qui. L'agence lui avait envoyé le nom de la locataire par courrier. *Mme S. Varenne.* Il avait gardé la lettre trois jours sur la table, debout contre la casserole, avant d'oser la jeter.
+De sa fenêtre, avec les jumelles d'exploitant posées sur le rebord, il apercevait le bout de la rue des Fontaines et la dernière maison de la rue. La sienne, celle de son mariage. Il la louait depuis trente ans à des gens de passage, et Sophia l'avait louée en juin sans savoir à qui. L'agence lui avait envoyé le nom de la locataire par courrier : *Mme S. Varenne.* La lettre était restée trois jours debout contre la casserole avant qu'il ose la jeter.
 
-Il n'espionnait pas sa fille. Il la regardait partir le matin, à sept heures moins le quart, dans sa voiture blanche, et rentrer le soir, à des heures de plus en plus tardives. Il regardait la lumière de la cuisine s'allumer, puis celle de la chambre. Il regardait la lumière de la chambre s'éteindre.
+Il n'espionnait pas sa fille. Il la regardait partir le matin, à sept heures moins le quart, dans sa voiture blanche, et rentrer le soir, de plus en plus tard. Il regardait s'allumer la lumière de la cuisine, puis celle de la chambre. Puis il regardait s'éteindre celle de la chambre.
 
-Les matins de septembre, il avait remarqué que les jumelles n'étaient plus à leur place. On les avait posées sur la table, tournées vers la grève. Il ne se souvenait pas de l'avoir fait.
+Depuis quelques matins de septembre, les jumelles n'étaient plus à leur place. Il les retrouvait sur la table, tournées vers la grève. Il ne se souvenait pas de les avoir déplacées.
 
 ---
 
 Le dimanche, il se préparait comme pour une fête.
 
-Il se rasait de près, mettait la chemise à carreaux qui n'était pas trouée, rangeait les mouches sous le lit, passait un coup de balai, et mettait l'eau à chauffer avant même que Sophia ait garé sa voiture. Il ne savait pas qu'elle se demandait chaque dimanche pourquoi il faisait chauffer de l'eau pour personne. Il aurait pu le lui dire. C'était simple. Hélène buvait du thé. Du thé noir, très fort, sans sucre, à toute heure du jour. Pendant cinq ans, il avait fait chauffer l'eau pour elle sans qu'elle ait à demander. Il avait continué après son départ, d'abord par habitude, puis parce que l'arrêter aurait voulu dire qu'elle ne reviendrait pas.
+Il se rasait de près, mettait la chemise à carreaux qui n'était pas trouée, rangeait les mouches sous le lit, passait un coup de balai, et mettait l'eau à chauffer avant même que Sophia ait garé sa voiture. Il ne savait pas qu'elle se demandait chaque dimanche pourquoi il faisait chauffer de l'eau pour personne. Il aurait pu le lui dire, c'était simple. Hélène buvait du thé, du thé noir très fort, sans sucre, à toute heure. Pendant cinq ans, il avait fait chauffer l'eau pour elle sans qu'elle ait à demander. Après son départ, il avait continué. Par habitude d'abord. Puis parce qu'arrêter aurait voulu dire qu'elle ne reviendrait pas.
 
-Il ne le dit jamais à Sophia. Il ne savait pas dire ce genre de choses. Il la regardait boire son café en silence sur la terrasse, le profil tourné vers le lac, si semblable à sa mère et si semblable à lui, et il cherchait une phrase, une seule, qui aurait pu traverser les trente-cinq ans entre eux.
+Il ne le dit jamais à Sophia. Il ne savait pas dire ce genre de choses. Il la regardait boire son café en silence sur la terrasse, de profil, tournée vers le lac, si semblable à sa mère et si semblable à lui, et il cherchait une phrase, une seule, capable de franchir les trente-cinq ans qui les séparaient.
 
-Il trouvait toujours la même, et il la disait toujours trop tard, au moment où elle était déjà debout, les clés à la main :
+Il trouvait toujours la même, et toujours trop tard, quand elle était déjà debout, les clés à la main :
 
 — Fais attention au lac.
 
-Elle souriait vaguement. Elle croyait qu'il parlait de la vase, des sables mouvants, des chiens qui s'y étaient noyés. Il ne savait pas lui-même de quoi il parlait.
+Elle souriait vaguement. Elle pensait qu'il parlait de la vase, des sables mouvants, des chiens qui s'y étaient noyés. Lui-même ne savait pas de quoi il parlait.
 
 ---
 
-Le soir, quand elle était partie, il sortait son portefeuille.
+Le soir, une fois qu'elle était partie, il sortait son portefeuille.
 
-Derrière sa carte d'identité, plié en quatre, cassé aux plis, il y avait un dessin d'enfant sur une page de carnet de chantier. Une maison, un soleil aux rayons trop longs, une femme aux longs cheveux avec un petit point au coin de l'œil. Et en dessous, un seul mot, au crayon de menuisier : *Iris.*
+Derrière sa carte d'identité, plié en quatre, cassé aux plis, il gardait un dessin d'enfant sur une page de carnet de chantier. Une maison, un soleil aux rayons trop longs, une femme aux longs cheveux avec un petit point au coin de l'œil. En dessous, un seul mot, au crayon de menuisier : *Iris.*
 
-Il l'avait trouvé dans son carnet le 14 octobre 1980, au réveil, dans le baraquement de la vidange. Il n'en avait jamais parlé à personne, sauf une fois, à Hélène, qui avait pâli. Il ne connaissait aucune Iris. Il n'en avait jamais connu. Il dépliait le dessin chaque dimanche soir, depuis quarante-six ans, comme on relit une lettre dont on ne comprend pas la langue, en espérant qu'un jour, à force, les mots finiront par vouloir dire quelque chose.
+Il l'avait trouvé dans son carnet le 14 octobre 1980, au réveil, dans le baraquement de la vidange. Il n'en avait parlé qu'une fois, à Hélène, qui avait pâli. Il ne connaissait aucune Iris. Il n'en avait jamais connu. Depuis quarante-six ans, il dépliait le dessin chaque dimanche soir, comme on relit une lettre écrite dans une langue inconnue, en espérant qu'à force les mots finiront par vouloir dire quelque chose.
 
 Ce dimanche-là, le dernier de septembre, il le déplia, le contempla, et pour la première fois depuis 1980, il eut l'impression qu'il allait comprendre.
 
@@ -66,12 +66,12 @@ Il le replia très vite.
 
 ---
 
-Le lundi matin, en ouvrant le registre de l'ouvrage pour noter la cote de sept heures douze, il trouva sous la ligne de la veille, celle du dimanche, écrite de sa main mais pas de son écriture, une ligne à l'encre noire.
+Le lundi matin, en ouvrant le registre de l'ouvrage pour noter la cote de sept heures douze, il trouva sous la ligne du dimanche une ligne à l'encre noire. Tracée de sa main, mais pas de son écriture.
 
 Une écriture lente, ronde, qui n'était pas une écriture d'homme.
 
 > *15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*
 
-Anselme Roch resta un long moment devant le registre, le stylo à la main. Puis il nota la cote, *411,71*, à l'encre violette, juste en dessous, sans trembler cette fois. Il referma le registre. Il mit l'eau à chauffer.
+Anselme Roch resta longtemps devant le registre, le stylo à la main. Puis il nota la cote juste en dessous, *411,71*, à l'encre violette, sans trembler cette fois. Il referma le registre et mit l'eau à chauffer.
 
 Il ne regarda pas le mur.
