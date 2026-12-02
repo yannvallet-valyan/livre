@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, automne 2061
+
 Après l'enterrement de Léon, Sacha cessa de manger le pain.
 
 Il mangeait le reste : la soupe, les pommes de terre, la viande quand on en avait, les pommes du verger qu'Étienne laissait dans un cageot devant la porte. Mais il laissait le pain. Il le prenait, le rompait en deux, posait les moitiés de part et d'autre de son assiette, bien alignées, et n'y touchait plus. À la fin du repas, il les rangeait dans sa poche.
@@ -36,7 +38,7 @@ Théo serra le serre-joint. Il ne leva pas la tête.
 
 — Rien, répéta-t-il, plus doucement. Il arrêtera quand il aura fini de compter.
 
-Elle s'assit sur l'établi, les mains entre les genoux. La lampe tirait des ombres longues sur les murs de planches. Il y avait des copeaux par terre, une odeur de colle chaude, et au fond, sur une étagère, une rangée de cahiers noirs qu'elle n'avait jamais ouverts. Elle les regarda. Elle regarda son homme, penché sur une chaise qui n'était à personne.
+Elle s'assit sur l'établi, les mains entre les genoux. La lampe tirait des ombres longues sur les murs de planches. Des copeaux jonchaient le sol, avec une odeur de colle chaude, et au fond, sur une étagère, une rangée de cahiers noirs qu'elle n'avait jamais ouverts. Elle les regarda. Elle regarda son homme, penché sur une chaise qui n'était à personne.
 
 — Compter jusqu'où ? dit-elle.
 
@@ -128,11 +130,11 @@ Sacha eut un petit rire, bref, incrédule, un rire d'enfant à qui l'on fait une
 
 — Tu sais flotter, dit Théo. Ce n'est pas pareil. Nager, c'est savoir revenir au bord quand on ne le voit plus.
 
-— Et si je n'apprends pas ?
+— Et si j'apprends pas ?
 
 — Tu apprendras.
 
-— Et si je fais exprès de ne pas apprendre ?
+— Et si je fais exprès de pas apprendre ?
 
 Il n'y eut pas de réponse. Iris, dans l'escalier, entendit un bruit qu'elle mit du temps à reconnaître : celui d'un homme qui se retient de pleurer et qui n'y parvient qu'à moitié, une respiration qui accroche, deux fois, puis se reprend.
 

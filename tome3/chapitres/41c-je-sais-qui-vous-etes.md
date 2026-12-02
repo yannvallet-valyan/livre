@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Même nuit, un peu avant deux heures.*
+#### Vallorce, nuit du 16 au 17 octobre 2026, un peu avant deux heures. Premier tour
 
 Ils arrivèrent du barrage, côte à côte, à un mètre l'un de l'autre, gelés jusqu'aux os.
 
@@ -18,7 +18,7 @@ Ils s'arrêtèrent sur le seuil.
 
 Ils virent la lumière qu'ils n'avaient pas allumée. Ils virent l'homme assis. Ils virent la casserole, sur le feu. Ils virent le costume anthracite, la politesse de façade, le sourire. Ils reconnurent le directeur de Léthé.
 
-Elle ne cria pas. Elle ne bougea pas. Elle dit, d'une voix très égale, qui n'était pas celle de Sophia :
+Elle ne cria pas. Elle ne fit pas un geste. Elle dit, d'une voix très égale, qui n'était pas celle de Sophia :
 
 — Il y a quelqu'un chez nous.
 
@@ -118,7 +118,7 @@ Elle s'arrêta. Elle porta les mains à sa bouche. Noé, derrière elle, posa se
 
 — Alors pourquoi venez-vous ?
 
-Kerr posa ses deux mains à plat sur la table. Il regarda ses doigts. Il dit :
+Kerr croisa les mains sur la table. Il regarda ses doigts. Il dit :
 
 — Parce que cette nuit est la dernière où vous pouvez choisir.
 

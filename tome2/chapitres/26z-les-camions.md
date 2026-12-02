@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 4-13 novembre 1958
+
 On déménagea le village pendant la semaine de la Toussaint ; le grand convoi, du mardi 4 au jeudi 6 novembre, vida les dernières maisons.
 
 Les camions arrivèrent à l'aube, des GMC kaki que la Compagnie avait loués à l'armée, avec des bâches trouées et des ridelles rouillées. Ils s'alignèrent sur la place de l'église, moteurs au ralenti, en soufflant des nuages de gasoil dans le brouillard. Les chauffeurs sautaient des cabines, les mains dans les poches, et attendaient, sans savoir où poser leur regard. Ils étaient dix. Ils venaient de Grenoble, de Chambéry, de Turin. Ils parlaient à voix basse, comme des croque-morts.

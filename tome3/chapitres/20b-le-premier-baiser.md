@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 4 février 2047.*
+#### Vallorce, 4 février 2047
 
 Trois semaines après ses dix-huit ans, il s'arrêta au milieu du chemin de halage, et il ne sut plus rien dire.
 
@@ -20,7 +20,7 @@ Il en avait eu des milliers. Il les avait apprises, recopiées, raturées. Il sa
 
 Il pensa : *elle va me trouver idiot.*
 
-Il pensa : *elle a raison.*
+Et puis : *elle a raison.*
 
 Il respirait vite. Il avait les lèvres entrouvertes. Il la regardait, et il ne pouvait plus faire que cela.
 
@@ -28,7 +28,7 @@ Elle fit le premier pas.
 
 Il sut aussitôt, avec une précision d'horloger, ce que ce baiser n'était pas. Les carnets disaient *février, le chemin*. Ils ne disaient pas qu'elle aurait les lèvres gercées, qu'elle sentirait la neige et la laine mouillée, qu'elle y mettrait trop de force, comme quelqu'un qui pousse une porte qu'il croit fermée. Il ne répondit pas d'abord. Il se figea, comme un homme qui ne sait plus dans quel siècle il se trouve. Puis il leva les mains, très lentement, et il lui prit le visage, avec une précaution qu'il n'avait jamais eue pour rien, comme on prend un vase fêlé, et il l'embrassa à son tour.
 
-Il pensa, pendant ce temps-là, à une seule chose, et c'était presque une prière : *elle l'a choisi.*
+Pendant ce temps-là, une seule phrase lui tournait dans la tête, presque une prière : *elle l'a choisi.*
 
 C'était la seule chose qui comptait. Que ce soit elle. Qu'elle ne l'ait lu nulle part. Qu'il n'y ait, dans ce geste, ni registre, ni carnet, ni boucle : seulement une jeune femme qui en avait assez d'attendre un garçon trop poli.
 
@@ -46,7 +46,7 @@ Il y eut un moment où les nuages s'ouvrirent, très haut, sur un morceau de cie
 
 — Regarde.
 
-Il y avait, dans la déchirure, une étoile, la première du soir. Elle brillait, solitaire.
+Dans la déchirure brillait une étoile, la première du soir. Elle brillait, solitaire.
 
 — Comment elle s'appelle ?
 
@@ -62,7 +62,7 @@ Il réfléchit.
 
 — Biscotte.
 
-Elle éclata de rire. Elle riait de tout son corps, à gorge déployée, avec cette joie sans retenue qu'elle ne montrait à personne. Il se dit que c'était le plus beau son du monde. Il se dit qu'il le garderait, dans la poche de sa mémoire, avec les cailloux.
+Elle éclata de rire. Elle riait de tout son corps, à gorge déployée, avec cette joie sans retenue qu'elle ne montrait à personne. C'était le plus beau son du monde. Il le garderait, dans la poche de sa mémoire, avec les cailloux.
 
 Il ne lui expliqua pas pourquoi *Biscotte*. Elle ne le sut jamais.
 

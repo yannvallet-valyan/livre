@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 2 novembre 1958
+
 Le cimetière du Bas était plus beau que jamais.
 
 On l'avait nettoyé la semaine précédente, à la serpe, avec une fureur de ménagères avant une noce. On avait arraché les ronces, redressé les croix, rebouché les trous creusés par les taupes. On avait lavé les stèles au savon noir. On avait apporté des chrysanthèmes : des blancs, des jaunes, des bronze, des gros comme des têtes d'enfants, qu'on avait cultivés tout l'été sur les talus en prévision de cette fête. Le dimanche 2 novembre, de huit heures du matin à la nuit, il y eut de la fleur partout, jusque sur les tombes que personne n'avait visitées depuis des années.
@@ -22,13 +24,13 @@ Il n'y avait pas de réponse. Elle n'en attendait pas. Elle ajouta, plus bas :
 
 ---
 
-Il y avait des gens partout.
+Les gens étaient partout.
 
 On se saluait d'un signe de tête, avec cette gravité nouvelle que prennent les voisins quand ils se disent adieu. On s'embrassait sans se parler. On se demandait des nouvelles de la famille, des enfants, de la santé, des bêtes. Le curé passait de tombe en tombe, l'étole sur l'épaule, le goupillon à la main, et murmurait les prières, d'un ton las et plein de bonté. Le fossoyeur, assis sur une pierre, fumait une cigarette en regardant ses sabots.
 
 La Marie des Combes pleurait en public, avec ses cinq enfants autour d'elle. Madame Pellissier, toute seule, parlait à une tombe sans nom. Les frères Peyret avaient apporté leur accordéon, qu'ils ne sortirent pas. Un vieil homme, qu'on appelait le Grand Louis, était venu à genoux, sur ses mains, de l'entrée jusqu'à une stèle du fond. Personne ne l'avait aidé. Il avait quatre-vingt-sept ans.
 
-Rose s'assit un instant sur le muret de pierre. Anselme jouait avec une pomme de pin, par terre, à ses pieds. Elle le regarda. Elle pensa à l'autre enfant, sous son carré de lauze, dans le coin des petits. Elle n'osa pas aller le voir. Elle ne trouvait pas comment lui dire qu'on le déplacerait aussi.
+Rose s'assit un instant sur le muret de pierre. Anselme jouait avec une pomme de pin, par terre, à ses pieds. Elle le regarda. Elle revit l'autre enfant, sous son carré de lauze, dans le coin des petits. Elle n'osa pas aller le voir. Elle ne trouvait pas comment lui dire qu'on le déplacerait aussi.
 
 — Tu veux que j'y aille ? dit Jean, qui avait suivi son regard.
 

@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Genève et Vallorce, 2029-2046. Premier tour.*
+#### Genève et Vallorce, 2029-2046. Premier tour
 
-Il élevait un enfant qui n'était pas le sien, dans un corps qui n'était pas le sien, pour lui voler son corps.
+Kerr élevait un enfant qui n'était pas le sien, dans un corps qui n'était pas le sien, pour lui voler son corps.
 
 C'était la phrase qu'il se répétait, certains soirs, quand le lac prenait la couleur de l'ardoise et que la maison blanche se remplissait de silence. Elle le tenait debout. Il n'avait pas le droit de l'oublier.
 
@@ -36,7 +36,7 @@ Il le savait depuis qu'il avait lu, dans un carnet de K., un tour sans date : *L
 
 Il n'en avait trouvé aucun.
 
-Il y avait cette règle, qu'il avait lui-même écrite : *le sang mène au passé.* Il ne pouvait entrer que dans un descendant, ou un ancêtre. Il y avait Bastien : il y était. Il y avait Théo, le seul garçon de la lignée assez vide pour qu'on y puisse entrer sans forcer. Il y avait aussi une nécessité qu'il n'avait pas écrite, mais qui pesait sur lui comme un plafond bas : s'il restait dans Bastien, il ne pourrait jamais rencontrer Iris, il n'y aurait pas de Sacha, il n'y aurait pas de tour 47, pas d'Élise qui reste, pas de Kerr.
+Il y avait cette règle, qu'il avait lui-même écrite : *le sang mène au passé.* Il ne pouvait entrer que dans un descendant, ou un ancêtre. Il y avait Bastien : il y était. Il y avait Théo, le seul garçon de la lignée assez vide pour qu'on y puisse entrer sans forcer. Il y avait aussi une nécessité qu'il n'avait pas écrite, mais qui pesait sur lui comme un plafond bas. S'il restait dans Bastien, il ne pourrait jamais rencontrer Iris. Il n'y aurait pas de Sacha, il n'y aurait pas de tour 47, pas d'Élise qui reste, pas de Kerr.
 
 Il le savait. Il ne l'acceptait pas.
 
@@ -58,7 +58,7 @@ C'était un petit cachet blanc, de la taille d'une lentille. Il l'avait fait fab
 
 — Alors pourquoi ?
 
-Kerr ne répondit pas. Il resta debout, les mains à plat sur la table. Il pensa à la phrase qu'il avait écrite, un jour, dans le manuel : *On n'habite l'ancêtre que lorsqu'il dort.* L'enfant. La façon dont il lui avait appris à dire merci.
+Kerr ne répondit pas. Il resta debout, les poings appuyés sur la table. La phrase lui revint, celle qu'il avait écrite, un jour, dans le manuel : *On n'habite l'ancêtre que lorsqu'il dort.* L'enfant. La façon dont il lui avait appris à dire merci.
 
 — Tu me fais confiance ? dit-il.
 
@@ -74,7 +74,7 @@ Kerr sortit dans le couloir. Il s'adossa au mur. Il demeura immobile, le front c
 
 Il ne se pardonna jamais ce soir-là. Il le fit pourtant, cent fois, pendant un an.
 
-Quand les pilules eurent fait leur travail, quand le garçon, un matin de janvier 2046, ne reconnut plus personne, qu'il resta assis au bout de la table, une cuillère à la main, les yeux grands ouverts sur un monde où plus personne n'habitait, Kerr s'approcha. Il lui prit la main. Il la tint longtemps.
+Les pilules firent leur travail. Un matin de janvier 2046, le garçon ne reconnut plus personne. Il resta assis au bout de la table, une cuillère à la main, les yeux grands ouverts sur un monde où plus personne n'habitait. Alors Kerr s'approcha. Il lui prit la main. Il la tint longtemps.
 
 — Pardon, dit-il.
 

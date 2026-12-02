@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2170-2172.*
+#### Le refuge, 2170-2172
 
 Tanguy riait avec tout son corps.
 
@@ -140,6 +140,6 @@ Tanguy le regarda. Il essuya son visage d'un revers de manche.
 
 — Je te le dirai, dit Kerr. Quand ce sera le moment.
 
-Il mentait. Il le savait. Il le regarda, avec ses taches de rousseur, ses cheveux de flamme, ses épaules secouées de sanglots, et il se promit une chose qu'il savait ne pas pouvoir tenir : qu'il serait, pour lui, pendant tout le temps qu'il lui restait, un ami sans secret.
+Il mentait. Il le savait. Il le regarda, avec ses taches de rousseur, ses cheveux de flamme, ses épaules secouées de sanglots. Il se promit une chose qu'il savait ne pas pouvoir tenir : qu'il serait, pour lui, pendant tout le temps qu'il lui restait, un ami sans secret.
 
 Il tint huit ans. C'était déjà beaucoup.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 2047-2050
+
 Ils vécurent ensemble quatre ans, dans la maison d'en haut.
 
 Étienne leur avait cédé les deux pièces au-dessus du cabinet, avec le poêle et la vue sur la place. Il n'avait posé aucune condition. Il montait le soir, trois marches à la fois pour un homme de soixante-huit ans, déposer sur la table un pain, un bocal de confiture, un livre qu'il avait aimé. Il disait : « Je ne veux pas déranger. » Puis il restait. Iris faisait du thé. Théo, qui ne mangeait presque pas, regardait le vieux médecin avec un respect étrange, une douceur très ancienne.
@@ -30,7 +32,7 @@ Il était à côté d'elle toutes les nuits. Il lui tenait la main. Il restait l
 
 — Je te regarde.
 
-Elle riait. Elle le crut. Il y avait dans son regard une telle fixité, une telle tendresse sans reste, qu'elle n'imaginait pas qu'on puisse regarder ainsi quelqu'un sans l'aimer.
+Elle riait. Elle le crut. Son regard avait une telle fixité, une telle tendresse sans reste, qu'elle n'imaginait pas qu'on puisse regarder ainsi quelqu'un sans l'aimer.
 
 Il l'aimait. Elle n'en douta jamais. C'est plus tard, bien plus tard, qu'elle se demanda s'il avait choisi de l'aimer ou s'il l'avait trouvé écrit.
 
@@ -66,7 +68,7 @@ Elle le dit à Théo le soir, sur le chemin de halage. Il ne bougea pas. Il ne l
 
 — Depuis toujours, dit-il.
 
-Elle rit, nerveusement. Elle pensa qu'il plaisantait. Il ne plaisantait pas. Il se tourna enfin vers elle. Il avait les yeux humides, la bouche tremblante, l'air d'un enfant qu'on vient de réveiller en pleine nuit. Il la prit contre lui, enfin, avec une force qui lui coupa le souffle. Il lui murmura dans les cheveux, très bas, quelque chose qu'elle ne comprit pas.
+Elle rit, nerveusement. Elle crut qu'il plaisantait. Il ne plaisantait pas. Il se tourna enfin vers elle. Il avait les yeux humides, la bouche tremblante, l'air d'un enfant qu'on vient de réveiller en pleine nuit. Il la prit contre lui, enfin, avec une force qui lui coupa le souffle. Il lui murmura dans les cheveux, très bas, quelque chose qu'elle ne comprit pas.
 
 *Pardon.*
 
@@ -90,7 +92,7 @@ Les douleurs avaient commencé à la tombée du jour, un mercredi, dans la cuisi
 
 — Tout ce qu'il y avait.
 
-Il avait un sourire fragile. Elle le regarda. Il avait peur. Pas de l'accouchement : de quelque chose d'autre, qu'il portait depuis longtemps, comme un homme qui va retirer un sparadrap. Elle posa sa main sur sa joue. Elle dit : « Ça va bien se passer. » Il répondit : « Oui. » Il ferma les yeux contre sa paume. Il ajouta : « Je sais. »
+Il avait un sourire fragile. Elle le regarda. Il avait peur, et l'accouchement n'y était pour rien. C'était une peur qu'il portait depuis longtemps, comme un homme qui va retirer un sparadrap. Elle posa sa main sur sa joue. Elle dit : « Ça va bien se passer. » Il répondit : « Oui. » Il ferma les yeux contre sa paume. Il ajouta : « Je sais. »
 
 Étienne était arrivé à minuit, en robe de chambre, avec sa mallette et une bouteille thermos. Il avait ausculté Iris, puis soupiré. Il s'était assis au pied du lit. Il avait dit : « On va attendre. » Il avait attendu. Il avait parlé de tout et de rien : de la neige qui tombait, du maire qui avait gagné une vache, de l'époque où l'on accouchait à la maison et où l'on ne s'en portait pas plus mal. Elle avait ri, entre deux contractions. Il lui avait tenu la main.
 

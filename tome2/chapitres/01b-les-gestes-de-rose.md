@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juin 1958
+
 Ce fut le petit qui la remit au lit.
 
 Il la prit par un pan de jupe, sur la pente, et la ramena vers la maison avec la fermeté sans méchanceté de ceux qui obéissent à une règle qu'on ne leur a pas apprise : on ne reste pas dehors quand on a les pieds nus. Elle le laissa faire. Elle monta les marches, la main dans la sienne, petite, tiède, collante de sirop. Il ne dit rien d'autre. À la porte, il s'arrêta, la regarda de bas en haut, et dit, avec ce sérieux de vieux sacristain :
@@ -10,7 +12,7 @@ Il la prit par un pan de jupe, sur la pente, et la ramena vers la maison avec la
 
 Elle regarda ses pieds. Ils étaient gris de glaise jusqu'aux chevilles.
 
-Elle les lava dans l'évier, avec l'eau glacée de la pompe, devant l'enfant qui l'observait, assis sur le plancher. Elle ne trouvait pas les gestes. Elle essayait ceux qu'elle connaissait, ceux d'un lavabo à Lyon, d'un robinet qui s'ouvre d'un quart de tour, et ils ne servaient à rien ici : il fallait manœuvrer un levier, attendre, laisser l'eau monter par à-coups, la recevoir dans une cuvette émaillée dont le bord était ébréché. Elle se brûla les doigts au savon de Marseille. Elle sentit qu'on lui rendait, très doucement, par la plante des pieds, une chose qu'elle n'avait pas demandée : la mémoire d'avoir fait ce geste cent fois.
+Elle les lava dans l'évier, avec l'eau glacée de la pompe, devant l'enfant qui l'observait, assis sur le plancher. Elle ne trouvait pas les gestes. Elle essayait ceux qu'elle connaissait, ceux d'un lavabo à Lyon, d'un robinet qui s'ouvre d'un quart de tour. Ils ne servaient à rien ici. Il fallait manœuvrer un levier, attendre, laisser l'eau monter par à-coups, la recevoir dans une cuvette émaillée dont le bord était ébréché. Elle se brûla les doigts au savon de Marseille. Elle sentit qu'on lui rendait, très doucement, par la plante des pieds, une chose qu'elle n'avait pas demandée : la mémoire d'avoir fait ce geste cent fois.
 
 *Rose a lavé ses pieds dans cette cuvette depuis l'enfance.* Le corps le savait. Il fallait seulement le laisser faire, sans le regarder.
 
@@ -26,7 +28,7 @@ Elle eut le temps de coucher l'enfant. Elle eut le temps de regarder, par la luc
 
 Elle y resta tout le jour.
 
-Elle le comprit plus tard : elle n'y avait pas dormi, elle y avait écouté. Il y avait des bruits sourds, comme sous l'eau : un seau qu'on pose, une marmite qu'on frotte, un chant fredonné à voix basse, un patois qu'elle ne comprenait pas et qui venait de la gorge de quelqu'un d'attentif. Il y avait aussi une présence, immense, énergique, têtue : la vie de Rose, qui avançait sans elle. Elle l'écoutait passer, à travers un mur, la vie d'une maison voisine.
+Elle le comprit plus tard : elle n'y avait pas dormi, elle y avait écouté. Des bruits sourds lui parvenaient, comme sous l'eau : un seau qu'on pose, une marmite qu'on frotte, un chant fredonné à voix basse, un patois qu'elle ne comprenait pas et qui venait de la gorge de quelqu'un d'attentif. Il y avait aussi une présence, immense, énergique, têtue : la vie de Rose, qui avançait sans elle. Elle l'écoutait passer, à travers un mur, la vie d'une maison voisine.
 
 *C'est elle qui existe,* pensa-t-elle. *Moi, je suis ce qui reste quand elle ferme les yeux.*
 
@@ -40,7 +42,7 @@ Elle resta à regarder cette phrase.
 
 Elle trouva, dans la chambre, une armoire à deux battants avec trois robes, un châle, un tablier, une paire de souliers du dimanche. Au fond, sous les draps, un coffret de bois peint contenant des lettres, une mèche de cheveux blonds liée d'un fil rouge, un chapelet de verre. Elle ne lut pas les lettres. Elle toucha seulement la mèche. À leur finesse, c'étaient des cheveux d'enfant, d'un enfant qui n'avait pas vécu. Elle remit le coffret à sa place. Elle venait de faire ce qu'elle ne pourrait pas s'avouer.
 
-Elle trouva, sous le lit, une valise de carton, déjà à moitié pleine. Rose préparait le départ depuis des semaines, par petites touches, avec cette obstination des paysans à qui l'on demande de partir et qui ne veulent pas que cela se voie. Elle avait glissé dedans un dé à coudre, deux cuillères, une photographie de mariage. Elle avait plié par-dessus un drap brodé, au monogramme d'une grand-mère. Il y avait aussi, au bord, un petit pot de miel, qu'on avait dû garder pour une occasion.
+Elle trouva, sous le lit, une valise de carton, déjà à moitié pleine. Rose préparait le départ depuis des semaines, par petites touches, avec cette obstination des paysans à qui l'on demande de partir et qui ne veulent pas que cela se voie. Elle avait glissé dedans un dé à coudre, deux cuillères, une photographie de mariage. Elle avait plié par-dessus un drap brodé, au monogramme d'une grand-mère. Au bord attendait aussi un petit pot de miel, qu'on avait dû garder pour une occasion.
 
 Elle ferma la valise. Elle ne la remit pas exactement comme elle l'avait trouvée.
 
@@ -78,7 +80,7 @@ Quand la marée vint, ce matin-là, elle n'eut pas peur. Elle eut le temps de di
 
 Le lendemain, elle trouva le mot.
 
-Elle s'était réveillée au fond de la nuit, au bord du sommeil de Rose, et il lui avait suffi de tendre la main. Sur le mur de la cuisine, à côté du crucifix, tracée au charbon d'une main ronde, appliquée, de celles qu'on apprend à l'école des sœurs, il y avait une ligne. Elle s'approcha de la lampe.
+Elle s'était réveillée au fond de la nuit, au bord du sommeil de Rose, et il lui avait suffi de tendre la main. Sur le mur de la cuisine, à côté du crucifix, courait une ligne, tracée au charbon d'une main ronde, appliquée, de celles qu'on apprend à l'école des sœurs. Elle s'approcha de la lampe.
 
 *Qui a fait ça ?*
 

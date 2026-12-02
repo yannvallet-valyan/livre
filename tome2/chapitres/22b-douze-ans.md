@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 2060-2062
+
 Mathis Delorme tenait un cahier depuis l'âge de neuf ans.
 
 Il l'avait commencé à Vallorce, un soir de pluie, au dos de la carte postale de Marseille que lui avait envoyée son père. Il avait écrit, de sa grosse écriture d'enfant : *Aujourd'hui j'ai vu deux dames dans les yeux de la maîtresse.* Il avait noté ensuite d'autres choses, au fil des années, sans y réfléchir : des rêves, des phrases surprises, des visages. Il notait ce que les autres ne voulaient pas voir. Il disait que c'était une manie. Il avait cinquante cahiers, maintenant, qu'il gardait dans la cave de la mairie, sous un drap, dans une malle de cuir.
@@ -20,7 +22,7 @@ Une silhouette se tenait, à vingt mètres de lui, sur la berge, immobile. Un ho
 
 Il le reconnut. C'était Théo Kerr. C'était le compagnon d'Iris. Un homme qu'il avait toujours trouvé étrange, d'une politesse impeccable, avec cette façon de vous regarder comme s'il vous retrouvait après une longue absence.
 
-Il ne bougea pas. Il resta là, dans l'ombre du ponton, jusqu'à l'aube. Il vit Théo parler une heure, s'asseoir sur un rocher, ouvrir un petit cahier, y écrire. Il le vit lever les yeux vers la lune, comme quelqu'un qui compte.
+Il resta immobile. Il resta là, dans l'ombre du ponton, jusqu'à l'aube. Il vit Théo parler une heure, s'asseoir sur un rocher, ouvrir un petit cahier, y écrire. Il le vit lever les yeux vers la lune, comme quelqu'un qui compte.
 
 Il rentra chez lui à six heures. Il ouvrit son cahier. Il écrivit :
 
@@ -108,7 +110,7 @@ Il regardait son pain. Elle le contempla : le front trop grand, les sourcils dro
 
 — Je suis tombée sur tes dessins.
 
-Il ne bougea pas. Il ne s'excusa pas. Il posa son pain, très lentement, parallèle au bord de l'assiette, et leva vers elle des yeux clairs, qui n'avaient rien de coupable.
+Il ne fit pas un geste. Il ne s'excusa pas. Il posa son pain, très lentement, parallèle au bord de l'assiette, et leva vers elle des yeux clairs, qui n'avaient rien de coupable.
 
 — Je sais, dit-il.
 
@@ -158,7 +160,7 @@ Il ne le dit pas méchamment. Il le dit.
 
 — Il est là maintenant, dit Sacha. Mais il ne sera pas là après.
 
-Elle se leva, d'un coup. Elle alla à l'évier, ouvrit le robinet, se mouilla les mains. Elle les garda sous l'eau très froide, jusqu'à ne plus les sentir. Elle regardait la fenêtre, le jardin, la cabane de bois où Théo passait ses nuits. Elle pensa : *il a douze ans.* Elle pensa : *il invente.* Elle pensa : *tout enfant sensible invente des malheurs.* Elle se le répéta, trois fois, sans y croire.
+Elle se leva, d'un coup. Elle alla à l'évier, ouvrit le robinet, se mouilla les mains. Elle les garda sous l'eau très froide, jusqu'à ne plus les sentir. Elle regardait la fenêtre, le jardin, la cabane de bois où Théo passait ses nuits. *Il a douze ans. Il invente. Tout enfant sensible invente des malheurs.* Elle se le répéta, trois fois, sans y croire.
 
 — Maman.
 

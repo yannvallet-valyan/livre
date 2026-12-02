@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, mai 2180 – décembre 2191.*
+#### Le refuge, mai 2180 – décembre 2191
 
 La lettre arriva au refuge le 19 mai 2180, dans le sac de toile que le porteur montait de la vallée une fois par semaine, entre un catalogue de graines et une circulaire de la préfecture.
 
@@ -74,7 +74,7 @@ C'était sa prière. Il ne la disait à personne. Il la disait au monde, à l'ai
 
 Un soir de décembre, en 2191, il entendit des pas dans le couloir.
 
-Il ne bougea pas. Il crut que c'était un rêve. Les pas s'arrêtèrent devant sa porte. Il y eut un silence. Quelqu'un frappa, deux coups, très légers.
+Il resta immobile. Il crut que c'était un rêve. Les pas s'arrêtèrent devant sa porte. Il y eut un silence. Quelqu'un frappa, deux coups, très légers.
 
 Il se leva. Il alla ouvrir.
 
@@ -110,4 +110,4 @@ Ils restèrent un moment sans bouger, au milieu de la pièce, dans la lueur gris
 
 Dehors, la neige tombait sans bruit sur les toits du refuge.
 
-Il se dit que c'était la plus longue attente qu'un homme ait jamais faite. Il se dit qu'elle n'avait pas été vaine.
+C'était la plus longue attente qu'un homme ait jamais faite, se dit-il, et elle n'avait pas été vaine.

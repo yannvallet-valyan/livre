@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14 septembre 1958
+
 *Vallorce, le 14 septembre 1958*
 
 *Chère Margrit,*

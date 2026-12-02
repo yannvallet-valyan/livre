@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 13 novembre 2026. Quarante-septième tour.*
+#### Vallorce, 13 novembre 2026. Quarante-septième tour
 
 Le cahier noir était ouvert sur la table, le 13 novembre 2026, à neuf heures du soir, et il y avait deux écritures dessus.
 
@@ -10,9 +10,9 @@ Il l'avait vu en rentrant. Il avait posé son manteau, son badge, ses clés ; il
 
 La première écriture, il la connaissait. Fine, droite, typographique. Celle de K. Elle disait :
 
-*13 nov. 21 h.*
+*13 nov., avant l'aube.*
 
-*Dernière mesure avant la dissolution. Le champ est stable. Les Élise d'Anselme dorment. Variable É. (Sophia) : au lit avec la variable N. (Étienne). Ils ne le savent pas, mais ils se disent adieu.*
+*Dernière mesure avant la dissolution. Le champ est stable. Les Élise d'Anselme dorment. Hôtes S.V. et E.M. : seront au lit ensemble ce soir. Ils ne le savent pas encore, mais ils se diront adieu.*
 
 *Je n'interviens pas.*
 
@@ -56,7 +56,7 @@ Ils parlèrent de Tanguy, du caillou, de la table pour cinq. Ils parlèrent d'Ir
 
 Kerr répondit : *Il m'a élevé.*
 
-Ils firent silence. Il y avait, entre eux, un grand espace blanc, qu'aucun des deux ne remplissait.
+Ils firent silence. Entre elles restait un grand espace blanc, qu'aucun des deux ne remplissait.
 
 Vers onze heures, Sacha écrivit :
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 4-13 novembre 1958
+
 L'abbé Perrin avait soixante et onze ans, une sciatique, et une église qu'on allait raser. Il avait reçu la veille, de la préfecture, une lettre de trois lignes qui lui accordait, « à titre gracieux », de déplacer le mobilier du culte avant le 14 novembre. Il l'avait lue deux fois, puis il l'avait glissée dans son bréviaire, à l'endroit des Vêpres, parce qu'il ne savait pas quoi en faire d'autre.
 
 Rose vint le voir le mardi 4 novembre, après la messe de sept heures. Elle attendit que l'église soit vide. Elle s'agenouilla devant le confessionnal, mais n'entra pas. Elle dit à travers la grille, à voix basse :
@@ -50,7 +52,7 @@ Il avait l'habitude des aveux. Il avait entendu, pendant quarante ans, les péch
 
 Il ne savait pas absoudre ce qu'on venait de lui dire. Il ne savait même pas si cela s'appelait un péché.
 
-Il pensa aux livres de la sacristie. Il y avait là, dans une armoire de chêne, une édition du *Rituale Romanum* de 1614, aux feuillets jaunis, qu'on ne consultait plus. Il l'ouvrit, ce soir-là, à la page des exorcismes. Il lut les formules, une à une, à la lueur d'une bougie. Il y avait des mots durs, des mots d'une violence ancienne, qui l'effrayèrent. *Exorcizo te, immundissime spiritus.* Il les relut. Il les referma. Il pensa : *non.*
+Les livres de la sacristie lui revinrent. Il gardait là, dans une armoire de chêne, une édition du *Rituale Romanum* de 1614, aux feuillets jaunis, qu'on ne consultait plus. Il l'ouvrit, ce soir-là, à la page des exorcismes. Il lut les formules, une à une, à la lueur d'une bougie. Elles avaient des mots durs, d'une violence ancienne, qui l'effrayèrent. *Exorcizo te, immundissime spiritus.* Il les relut. Il les referma. Il pensa : *non.*
 
 Il avait toujours cru que le diable était moins fin. Qu'il ne demandait pas pardon. Qu'il ne tenait pas, dans un corps de lavandière, la main d'un enfant endormi.
 

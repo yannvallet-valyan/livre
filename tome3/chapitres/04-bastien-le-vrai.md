@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, septembre 2026. Premier tour.*
+#### Vallorce, septembre 2026. Premier tour
 
 Bastien Kerr rêvait qu'il écrivait.
 
@@ -10,7 +10,7 @@ Il ne rêvait pas d'ordinaire. Depuis la mort de son fils, il avait cessé de cr
 
 Cette nuit-là, il rêva.
 
-Il était dans son bureau, dans le fauteuil de cuir, devant la baie vitrée qui donnait sur le lac. Il y avait une lampe allumée. Il y avait une feuille blanche, un stylo, la main droite qui tenait le stylo. Ce n'était pas sa main. Elle était plus fine, plus assurée, d'une propreté presque inhumaine. Elle écrivait sans trembler. Elle traçait des lignes régulières, sans rature, d'une encre noire qui séchait en brillant.
+Il était dans son bureau, dans le fauteuil de cuir, devant la baie vitrée qui donnait sur le lac. Une lampe était allumée. Devant lui, une feuille blanche, un stylo, et la main droite qui tenait le stylo. Ce n'était pas sa main. Elle était plus fine, plus assurée, d'une propreté presque inhumaine. Elle écrivait sans trembler. Elle traçait des lignes régulières, sans rature, d'une encre noire qui séchait en brillant.
 
 Il voulut lire. Il ne le put pas. Les mots glissaient. Il se rendit compte que cette main n'écrivait pas pour lui.
 
@@ -24,7 +24,7 @@ Personne ne répondit. La main continua d'écrire.
 
 Il se réveilla en sursaut, à six heures, la bouche sèche, le front mouillé. Il s'assit au bord du lit de camp, les pieds nus sur le lino froid, et regarda le bac numéro sept. Les aiguilles rouges, dans la vase, s'étaient redressées. Elles pointaient toutes dans sa direction.
 
-Il alla au bureau. Il y trouva des choses qu'il n'avait pas laissées. Le cahier noir était ouvert à la page du jour, rempli d'une écriture qui n'était pas la sienne. La lampe était tournée vers le fauteuil. Sur le coin du buvard, il y avait un verre de thé, froid, avec une rondelle de citron qu'il n'aimait pas.
+Il alla au bureau. Il y trouva des choses qu'il n'avait pas laissées. Le cahier noir était ouvert à la page du jour, rempli d'une écriture qui n'était pas la sienne. La lampe était tournée vers le fauteuil. Sur le coin du buvard refroidissait un verre de thé, froid, avec une rondelle de citron qu'il n'aimait pas.
 
 Il ne dit rien à personne. Il ne savait pas quoi dire.
 

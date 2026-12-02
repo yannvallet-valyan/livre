@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, janvier 2066
+
 Elle rentra à Lyon le 2 janvier 2066, par le train de nuit, avec un sac de toile et un sac de cahiers.
 
 L'appartement de la Croix-Rousse n'avait pas bougé depuis la mort de sa mère. Les mêmes rideaux jaunis, la même théière sur le même rond de liège, la même étagère de fioles, sauf une, que personne n'avait jamais retrouvée. Il sentait le thé froid et la poussière. Elle ouvrit les fenêtres, malgré le gel. Elle fit du feu. Elle s'assit à la table de la cuisine, devant la lampe, et ouvrit le deuxième cahier à la page encadrée de deux traits.
@@ -86,7 +88,7 @@ Elle s'allongea sur le lit de sa mère, dans la chambre au papier peint à fleur
 
 — Un peu.
 
-Il ne dit rien. Il resserra ses doigts. Elle regarda le plafond, les moulures, la tache d'humidité en forme de carte. Elle pensa à Théo. Elle pensa à Sacha, qui n'avait plus de nom. Elle pensa à la craie qu'elle tenait entre le pouce et le majeur, quand elle avait trois ans, et à une femme qui lui chantait quelque chose qu'elle ne comprenait pas.
+Il ne dit rien. Il resserra ses doigts. Elle regarda le plafond, les moulures, la tache d'humidité en forme de carte. Théo. Sacha, qui n'avait plus de nom. La craie qu'elle tenait entre le pouce et le majeur, quand elle avait trois ans, et à une femme qui lui chantait quelque chose qu'elle ne comprenait pas.
 
 — Étienne.
 

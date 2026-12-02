@@ -2,9 +2,11 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, mi-juin 1958
+
 On les convoqua à la mairie un samedi soir de la mi-juin, à huit heures, après les travaux.
 
-La mairie de Vallorce-le-Bas était une pièce unique, en rez-de-chaussée, au-dessus de laquelle on avait peint à la chaux *LIBERTÉ ÉGALITÉ FRATERNITÉ*, avec une faute à *fraternité* que personne n'avait jamais osé corriger. Il y avait un poêle, un buste de Marianne en plâtre aux joues écaillées, une table recouverte de feutre vert, et vingt-trois chaises de paille, une par famille, que le secrétaire avait alignées en demi-cercle avec la solennité d'un chef d'orchestre. Il en vint dix-neuf. Les quatre absents avaient envoyé leurs fils.
+La mairie de Vallorce-le-Bas était une pièce unique, en rez-de-chaussée, au-dessus de laquelle on avait peint à la chaux *LIBERTÉ ÉGALITÉ FRATERNITÉ*, avec une faute à *fraternité* que personne n'avait jamais osé corriger. La salle contenait un poêle, un buste de Marianne en plâtre aux joues écaillées, une table recouverte de feutre vert, et vingt-trois chaises de paille, une par famille, que le secrétaire avait alignées en demi-cercle avec la solennité d'un chef d'orchestre. Il en vint dix-neuf. Les quatre absents avaient envoyé leurs fils.
 
 Rose s'assit au troisième rang, à gauche, comme à l'église. Jean était à côté d'elle, le béret sur les genoux, les mains jointes entre ses cuisses, le dos droit de ceux qui ne se sentent pas à leur place. Elle ne le regardait pas. Elle regardait les visages. Elle les connaissait tous, depuis l'enfance : le père Combe, le fossoyeur, avec sa casquette de cuir ; la Marie des Combes, qui tenait un nourrisson sur son sein sans plus de pudeur qu'une vache ; Madame Pellissier, déjà assoupie ; Odette Girard, au premier rang, très droite, qui ne s'était pas retournée en entrant ; le gendarme Fabre, à l'arrière, debout, les bras croisés, qui avait l'air de faire de la figuration dans sa propre vie.
 
@@ -90,7 +92,7 @@ Il y eut un rire, bref, de gêne. Elle ne cilla pas.
 
 — Je ne partirai pas, dit-elle. Vous aurez beau noyer le village, vous me trouverez dedans.
 
-Il y eut un silence si total qu'on entendit le poêle craquer. Le maire se leva à demi, puis se rassit. Le gendarme, au fond, décroisa les bras. Walther ne bougea pas. Il la regardait, lui aussi, avec une expression que Rose ne sut pas lire, à laquelle elle ne chercha pas de nom : une gravité claire, immensément triste, d'homme qui regarde au loin un navire en train de couler.
+Il y eut un silence si total qu'on entendit le poêle craquer. Le maire se leva à demi, puis se rassit. Le gendarme, au fond, décroisa les bras. Walther ne fit pas un geste. Il la regardait, lui aussi, avec une expression que Rose ne sut pas lire, à laquelle elle ne chercha pas de nom : une gravité claire, immensément triste, d'homme qui regarde au loin un navire en train de couler.
 
 — Je ne vous en veux pas, dit-il enfin. Je ferais comme vous.
 
@@ -100,7 +102,7 @@ Il y eut un silence si total qu'on entendit le poêle craquer. Le maire se leva 
 
 — Alors ne me dites pas que vous me comprenez.
 
-Elle se rassit. Elle avait les genoux qui tremblaient. Jean posa sa main sur la sienne, sans rien dire, et il y eut dans son geste une telle maladresse, une telle tendresse effrayée, qu'elle se mit à pleurer sans bruit, les yeux grands ouverts, comme les gens de sa famille avaient toujours pleuré : en regardant devant soi.
+Elle se rassit. Elle avait les genoux qui tremblaient. Jean posa sa main sur la sienne, sans rien dire. Il y eut dans son geste une telle maladresse, une telle tendresse effrayée, qu'elle se mit à pleurer sans bruit, les yeux grands ouverts, comme les gens de sa famille avaient toujours pleuré : en regardant devant soi.
 
 ---
 

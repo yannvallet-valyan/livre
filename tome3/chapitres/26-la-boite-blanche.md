@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Vallorce, septembre 2063.*
+#### Vallorce, septembre 2063
 
-Il avait vu venir cette visite pendant quarante ans.
+Kerr avait vu venir cette visite pendant quarante ans.
 
 Elle arriva un mardi de septembre 2063, en voiture de société, avec une mallette de cuir et un chemisier sans un pli. Il l'attendait, debout près de la fenêtre, dans la cabane du jardin, avec un cahier ouvert dont il ne lisait rien. Il vit la voiture s'arrêter devant la maison. Il vit la jeune femme en descendre. Elle avait trente-six ans, un sourire réglé, un parfum de vanille et de métal qui lui revint, d'un seul coup, d'une cuisine de la Croix-Rousse, d'un casque posé sur une table, d'un fichier d'enregistrement qu'il avait lu, un jour, dans une marge.
 
@@ -32,7 +32,7 @@ C'était cela qu'il ne voulait pas se dire : il n'avait pas de raison à donner.
 
 — Non, dit Iris.
 
-Elle avait dit cela d'une voix nette, un peu dure. Lise sourit, mit les mains à plat sur la table. Il vit sa lèvre trembler.
+Elle avait dit cela d'une voix nette, un peu dure. Lise sourit, croisa les bras sur la table. Il vit sa lèvre trembler.
 
 — Je te le demande comme une amie.
 
@@ -110,7 +110,7 @@ Elle se retourna. Elle le regarda longuement. Elle eut un sourire, un petit sour
 
 Elle vint vers lui. Elle posa sa main sur sa joue, froide, un peu moite. Elle l'embrassa sur le front, ainsi qu'on embrasse un enfant malade. Elle sortit. Elle laissa la porte entrouverte.
 
-Il se tint debout au milieu de la cabane, les yeux sur les cahiers noirs. Il pensa à ce qu'il venait de faire : il avait dit la vérité, une fois, par maladresse, et elle l'avait reçue comme un cadeau. C'était le plus cruel des cadeaux.
+Il se tint debout au milieu de la cabane, les yeux sur les cahiers noirs. Il venait de dire la vérité, une fois, par maladresse, et elle l'avait reçue comme un cadeau. C'était le plus cruel des cadeaux.
 
 Il écrivit, cette nuit-là, dans un cahier :
 

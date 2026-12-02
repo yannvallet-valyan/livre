@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, juillet 2036
+
 Hélène l'emmena voir le fleuve le jour de ses neuf ans.
 
 C'était un dimanche de juillet 2036, un de ces dimanches de Lyon où la chaleur monte des pavés comme d'un four. Elles avaient pris le funiculaire jusqu'à Saint-Paul, puis longé la Saône, puis traversé la Presqu'île, en suivant des rues que la vieille femme connaissait par cœur et qu'elle ne nommait jamais. Hélène avait soixante-seize ans. Elle marchait lentement, s'arrêtant à chaque coin de rue pour reprendre son souffle, un cabas de toile à la main, avec la dignité de ceux qui ne se plaignent pas. Elle avait mis sa robe grise, celle des grandes occasions, et un chapeau de paille qu'elle n'avait pas porté depuis Vallorce. Elle disait encore « mon mari », quarante-cinq ans après, pour parler de l'homme qu'elle avait quitté.
@@ -54,7 +56,7 @@ Elle ne s'adressait pas vraiment à l'enfant. Elle parlait au fleuve, aux pénic
 
 Iris ne bougeait pas. Elle serrait son cornet, dont la glace fondait sur ses doigts.
 
-— Et puis, une nuit, dit Hélène, il s'est tourné vers moi. Il m'a regardée. Il m'a dit : « Madame, pardon. Je crois que je me suis trompée de lit. » Avec la voix d'une autre. Je n'ai jamais pu le chasser de mes oreilles. Je suis partie le lendemain. J'avais une petite fille de deux ans. Je l'ai prise sous le bras. J'ai pris le train.
+— Et puis, une nuit, dit Hélène, il s'est tourné vers moi. Il m'a regardée. Il m'a dit : « Il faut que vous partiez. Le lac prend ceux qui dorment près de lui. » Avec la voix d'une autre. Je n'ai jamais pu la chasser de mes oreilles. Je suis partie trois jours plus tard. J'avais une petite fille de deux ans. Je l'ai prise sous le bras. J'ai pris le train.
 
 — Avant de l'épouser, dit-elle, je suis allée voir sa mère. À Vallorce-le-Haut, au printemps de 1986. Une vieille femme aux cheveux blancs coupés ras, dans un trois-pièces au-dessus d'une boulangerie. C'était au début de mai, la semaine où l'on parlait partout de la catastrophe de Tchernobyl, en Ukraine, du réacteur qui avait explosé dans la nuit du 26 avril et du nuage dont la télévision disait qu'il s'était arrêté à la frontière. Elle avait la radio allumée, sur le buffet. Elle ne l'écoutait pas : elle regardait le lac, par la fenêtre, comme si c'était de là que venait la nouvelle. Je lui ai demandé si elle était bien la mère d'Anselme. Elle m'a regardée comme si elle me connaissait. Elle m'a dit : « Il chante, la nuit ? » Je n'ai pas compris. Je l'ai épousé quand même.
 
@@ -64,7 +66,7 @@ Elle posa son cornet sur le banc, à côté d'elle, sans l'avoir entamé. Elle s
 
 — Maman le sait ?
 
-— Ta mère sait qu'elle n'a pas de père.
+— Ta mère sait qui est son père. Elle ne sait pas pourquoi je suis partie.
 
 — Elle ne sait pas pourquoi.
 

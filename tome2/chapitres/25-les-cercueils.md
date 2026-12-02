@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 6-11 novembre 1958
+
 Le onze novembre, il fit un temps de vieille fête.
 
 C'était un mardi, sec et clair, d'un gris très doux, avec dans l'air une odeur de feuilles brûlées et de pain chaud. On avait, comme chaque année, fait sonner les cloches à la volée, bien que la sonnerie ne fût plus pour personne. On avait mis des chrysanthèmes sur le monument aux morts. On avait fait, à midi, l'office des anciens combattants, que le maire Fortier, en brassard, avait conduit d'une voix d'ancêtre.
@@ -72,7 +74,7 @@ Elle quitta l'autel. Elle sortit.
 
 ---
 
-Elle rentra par le chemin des écoliers. Dans la cuisine, Jean avait allumé le poêle, que les déménageurs n'avaient pas encore pris. Anselme jouait avec une cuillère de bois, assis par terre, entre les caisses. Elle prit l'enfant. Elle le serra. Elle sentit, contre sa joue, une petite main tiède qui lui tirait les cheveux.
+Rose rentra par le chemin des écoliers. Dans la cuisine, Jean avait allumé le poêle, que les déménageurs n'avaient pas encore pris. Anselme jouait avec une cuillère de bois, assis par terre, entre les caisses. Elle prit l'enfant. Elle le serra. Elle sentit, contre sa joue, une petite main tiède qui lui tirait les cheveux.
 
 Elle fit la soupe. Elle servit. Ils mangèrent, tous les trois, à la lueur d'une lampe, dans le désordre des malles et des paquets. Il n'y eut pas de mots. Jean, à la fin, posa sa cuillère. Il dit :
 
@@ -96,7 +98,7 @@ Il ne retrouvait pas tout.
 
 Cela commença le jeudi 6 novembre, à la sixième tombe : une vieille dame du nom de Pellissier, morte en 1911, dont il ne restait que le linceul et un chapelet de bois. Il remit le chapelet dans le cercueil neuf. Il dit à la famille : « Elle était partie plus vite que les autres. » Personne ne le contredit.
 
-Le vendredi, c'était un enfant de trois ans. Pas d'os. De la terre rouge, très fine, tassée en forme de petit corps. Il resta à genoux au bord de la fosse. Il toucha la terre. Elle était tiède. Il y avait, dedans, de minuscules aiguilles, que la pelle brisa comme du sucre.
+Le vendredi, c'était un enfant de trois ans. Il n'y avait aucun os, seulement de la terre rouge, très fine, tassée en forme de petit corps. Il resta à genoux au bord de la fosse. Il toucha la terre. Elle était tiède. Il y avait, dedans, de minuscules aiguilles, que la pelle brisa comme du sucre.
 
 Il n'en parla à personne.
 
@@ -128,7 +130,7 @@ Marius ouvrit la tombe de l'aïeule, qui s'appelait Eugénie Peyret et qui étai
 
 Il n'y avait rien.
 
-Pas de squelette. Pas de cheveux, pas d'étoffe. Au fond de la fosse, dans la boue, il y avait un seul objet : un petit médaillon d'argent, qui brillait.
+Ni squelette, ni cheveux, ni étoffe. Au fond de la fosse, dans la boue, brillait un seul objet : un petit médaillon d'argent, qui brillait.
 
 Il le ramassa. Il le lui tendit sans un mot. Elle le prit, et il sentit, à la façon dont ses doigts se refermèrent, qu'elle savait.
 
@@ -146,7 +148,7 @@ Et au fond d'elle, très bas, quelqu'un murmura : *Rose.*
 
 ---
 
-Elle rentra à pied, les yeux secs. Le soir, après l'église et la soupe, elle attendit que Jean et l'enfant dorment. Puis elle s'assit à la table, seule, devant la lampe, et dit à voix haute, calmement, comme on parle à une voisine :
+Rose rentra à pied, les yeux secs. Le soir, après l'église et la soupe, elle attendit que Jean et l'enfant dorment. Puis elle s'assit à la table, seule, devant la lampe, et dit à voix haute, calmement, comme on parle à une voisine :
 
 — Je sais ce que tu vas faire.
 

@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Vallorce, 6 novembre 2026. Quarante-septième tour.*
+#### Vallorce, 6 novembre 2026. Quarante-septième tour
 
-Il avait répété cette scène quarante-six fois, et chaque fois elle lui faisait mal au même endroit.
+Kerr avait répété cette scène quarante-six fois, et chaque fois elle lui faisait mal au même endroit.
 
 Le vendredi 6 novembre 2026, à neuf heures, Sophia Varenne entra dans le bureau vitré de Bastien Kerr. Elle avait mis son manteau gris, celui des jours d'examen. Elle avait les cheveux tirés en arrière, très serrés, le visage de quelqu'un qui n'a pas dormi, et dans les yeux une obstination sèche qui lui allait bien. Elle ne s'assit pas tout de suite. Elle regarda la baie, le lac réduit à une flaque noire, le barrage au bout de la vallée comme une paume tendue.
 
@@ -12,7 +12,7 @@ Il avait posé sur le bureau une feuille imprimée. Une ligne surlignée en jaun
 
 — Asseyez-vous, Sophia.
 
-Il savait ce qu'elle allait dire. Il savait chaque mot, chaque pause, la façon dont elle croiserait les mains sur ses genoux pour qu'elles ne tremblent pas. Il l'avait entendu quarante-six fois. Il pouvait réciter la scène à voix haute, à l'envers, ainsi qu'on récite une poésie d'enfance. Et pourtant il se tenait là, avec ses mains posées à plat sur le buvard, très droit, le sourire ajusté, et il sentait son cœur battre d'une manière qui n'avait rien à voir avec la répétition.
+Il savait ce qu'elle allait dire. Il savait chaque mot, chaque pause, la façon dont elle croiserait les mains sur ses genoux pour qu'elles ne tremblent pas. Il l'avait entendu quarante-six fois. Il pouvait réciter la scène à voix haute, à l'envers, ainsi qu'on récite une poésie d'enfance. Et pourtant il se tenait là, avec ses mains croisées sur le buvard, très droit, le sourire ajusté, et il sentait son cœur battre d'une manière qui n'avait rien à voir avec la répétition.
 
 *Tu ne l'as pas choisie,* pensa-t-il.
 

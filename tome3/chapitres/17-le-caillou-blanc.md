@@ -2,15 +2,15 @@
 
 *(premier jet)*
 
-*Vallorce, 9 juillet 2046.*
+#### Vallorce, 9 juillet 2046
 
-Elle eut dix-neuf ans le 9 juillet 2046, et personne ne le savait que lui.
+Iris eut dix-neuf ans le 9 juillet 2046, et personne ne le savait que lui.
 
 Elle ne l'avait dit à personne. Elle n'avait pas de raison de le dire. Elle vivait depuis sept mois dans la chambre mansardée au-dessus du cabinet, avec un lavabo, un réchaud, une fenêtre sur le clocher. Elle travaillait chez Étienne, le médecin du bourg, qui l'avait engagée sans trop poser de questions, parce qu'elle savait faire un pansement, que sa mère venait de mourir, et qu'elle avait l'air d'une enfant qui n'aurait pas supporté d'être refusée. Elle soignait des genoux, des grippes, des vieux. Elle gardait les yeux baissés. Elle n'avait presque pas d'amis.
 
 Elle avait Théo.
 
-Il ne l'avait jamais dit non plus. Il y avait, entre eux, de ces choses qu'on ne dit pas et qu'on dépose, comme des objets, sur le rebord d'une fenêtre, en espérant que l'autre les voie. Il venait, le dimanche, au muret du lac. Elle apportait du pain, lui un thermos. Ils parlaient peu. Elle lui racontait ses malades. Il lui demandait des nouvelles de sa tension, de son sommeil, de la façon dont elle tenait. Il l'écoutait avec une patience étrange, qui n'était pas de son âge.
+Il ne l'avait jamais dit non plus. Entre eux passaient de ces choses qu'on ne dit pas et qu'on dépose, comme des objets, sur le rebord d'une fenêtre, en espérant que l'autre les voie. Il venait, le dimanche, au muret du lac. Elle apportait du pain, lui un thermos. Ils parlaient peu. Elle lui racontait ses malades. Il lui demandait des nouvelles de sa tension, de son sommeil, de la façon dont elle tenait. Il l'écoutait avec une patience étrange, qui n'était pas de son âge.
 
 Elle disait : « Tu parles comme un vieux. »
 
@@ -100,7 +100,7 @@ Elle lâcha. Elle dit, d'une voix qui se voulait légère :
 
 — Oui, dit-il.
 
-Elle le servit. Ils burent en silence, côte à côte, face à la fenêtre, regardant les toits. Elle ne dit rien. Il ne dit rien. Il pensait : *dix-sept ans.* Il pensait : *six mois.* Il pensait : *je pourrai tenir.*
+Elle le servit. Ils burent en silence, côte à côte, face à la fenêtre, regardant les toits. Elle ne dit rien. Il ne dit rien. Dans sa tête, ça comptait : *dix-sept ans. Six mois. Je pourrai tenir.*
 
 Il tenait déjà.
 

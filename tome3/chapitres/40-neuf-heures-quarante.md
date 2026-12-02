@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 14 novembre 2026, 9 h 40. Quarante-septième tour.*
+#### Vallorce, 14 novembre 2026, 9 h 40. Quarante-septième tour
 
 À neuf heures quarante, le 14 novembre 2026, il y eut deux Iris dans le même cristal, et un seul homme pour le voir.
 
@@ -22,11 +22,11 @@ Il ne la vit pas longtemps. Un autre lieu s'ouvrait en lui.
 
 C'était une salle sans murs, d'un blanc de lait. Il n'y avait ni sol ni plafond, seulement une lumière uniforme et, au centre, posé sur rien, un bloc de verre rouge, taillé en pointe. Le cristal. Il le connaissait. Il l'avait vu en rêve. Il l'avait vu sous la forme d'une voix. Il l'avait vu, une fois, à travers les yeux d'un autre.
 
-Il y avait deux femmes devant le cristal.
+Deux femmes se tenaient devant le cristal.
 
-La première était petite, brune, vêtue de gris, un grain de beauté au coin de la paupière gauche. Elle avait trente-quatre ans, et le visage de quelqu'un qui a traversé quelque chose. Elle tenait dans sa main une craie. Elle se tenait droite, calme, les yeux fixés sur l'autre.
+La première était petite, brune, vêtue de gris, un grain de beauté au coin de la paupière gauche. Elle avait trente-quatre ans, et le visage de quelqu'un qui a traversé quelque chose. Elle tenait dans sa main une craie. Elle se tenait droite, calme, les yeux fixés sur l'autre. C'était sa mère, l'Iris du refuge, telle qu'elle était partie en 2164.
 
-L'autre lui ressemblait, et ne lui ressemblait pas. Elle avait le même front trop grand, la même courbe de bouche. Mais ses cheveux étaient longs, noirs, attachés d'un ruban. Elle paraissait plus fragile. Elle serrait ses bras contre elle, comme quelqu'un qui a froid. Elle regardait la première avec une expression stupéfaite, pleine d'une peur qu'elle ne comprenait pas.
+L'autre lui ressemblait, et ne lui ressemblait pas. Elle avait le même front trop grand, la même courbe de bouche. Mais ses cheveux étaient longs, noirs, attachés d'un ruban. Elle paraissait plus fragile. Elle serrait ses bras contre elle, comme quelqu'un qui a froid. Elle regardait la première avec une expression stupéfaite, pleine d'une peur qu'elle ne comprenait pas. Celle-là, Kerr ne l'avait vue que dans les carnets : l'Iris de Lyon, née en 2027, la mère de Sacha, en route vers 1958.
 
 Kerr s'arrêta. Il n'avait pas besoin de bouger : il était là, sans corps, spectateur invisible, appuyé à rien.
 

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2152-2153.*
+#### Le refuge, 2152-2153
 
 Ce fut un an où il ne se passa rien, et où elle apprit tout.
 
@@ -26,13 +26,13 @@ Elle se demanda aussi, plus longtemps, pour quelle raison elle n'avait pas pu en
 
 *Je ne suis pas un chiffre*, pensa-t-elle.
 
-Elle pensa à sa mère. À une femme aux cheveux ras qui lui avait chanté deux couplets, et qui était partie devant quand elle avait sept ans. À un grain de beauté, au coin d'une paupière, qu'elle partageait avec une autre qu'elle n'avait jamais vue. Elle se demanda si elle était libre de sa vie. Elle se rendit compte qu'elle n'en avait jamais rien su.
+Sa mère lui revint. Une femme aux cheveux ras qui lui avait chanté deux couplets, et qui était partie devant quand elle avait sept ans. À un grain de beauté, au coin d'une paupière, qu'elle partageait avec une autre qu'elle n'avait jamais vue. Elle se demanda si elle était libre de sa vie. Elle se rendit compte qu'elle n'en avait jamais rien su.
 
 ---
 
 En mars 2153, elle descendit à la salle du fond sans s'être décidée.
 
-Elle ne cherchait pas à le voir. Elle cherchait une chose précise : un registre. Elle poussa la porte. La pièce était vide. Le lit était fait. Sur la table, il y avait un bol de lentilles, trop salées, qu'on avait laissé refroidir. Et à côté, dans un carré de lumière, un petit tas de papiers : des feuilles volantes, couvertes d'une écriture fine, régulière, presque typographique.
+Elle ne cherchait pas à le voir. Elle cherchait une chose précise : un registre. Elle poussa la porte. La pièce était vide. Le lit était fait. Sur la table attendait un bol de lentilles, trop salées, qu'on avait laissé refroidir. Et à côté, dans un carré de lumière, un petit tas de papiers : des feuilles volantes, couvertes d'une écriture fine, régulière, presque typographique.
 
 Elle n'aurait pas dû les lire. Elle les lut.
 
@@ -52,7 +52,7 @@ Elle sortit sans rien prendre. Elle monta à l'étage. Elle s'assit sur le palie
 
 Il lui fallut encore trois mois pour retourner le voir.
 
-Pas pour renouer. Elle y alla pour poser des questions. Elle y alla en robe grise, les cheveux ras, une liste à la main, comme à un entretien d'embauche. Elle le trouva assis sur le lit, les mains sur les genoux, le regard droit devant lui. Il ne se leva pas. Il ne dit pas : *tu es venue.* Il resta immobile.
+Elle y alla pour poser des questions, sans chercher à renouer. Elle y alla en robe grise, les cheveux ras, une liste à la main, comme à un entretien d'embauche. Elle le trouva assis sur le lit, les mains sur les genoux, le regard droit devant lui. Il ne se leva pas. Il ne dit pas : *tu es venue.* Il resta immobile.
 
 — Je voudrais comprendre, dit-elle.
 

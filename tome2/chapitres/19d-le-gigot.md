@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 12 octobre 2059
+
 Le dimanche 12 octobre 2059, le gigot fut raté.
 
 Ce n'était la faute de personne. Iris l'avait acheté chez le boucher de la place, un gigot de deux kilos, dans lequel elle avait planté trois gousses d'ail. Elle l'avait enfourné à onze heures. Étienne, qui passait à midi, avait ouvert le four « pour voir », et l'avait refermé trop vite. Théo, qui lisait dans le salon, n'avait pas pensé à surveiller la sauce. Sacha, neuf ans, avait demandé si on pouvait mettre du chocolat dedans. À une heure, le gigot était gris, dur, entouré de sa graisse figée. À une heure et quart, la sauce avait collé. À une heure et demie, on se mettait à table.
@@ -102,6 +104,6 @@ Elle sourit. Elle ne sut pas pourquoi cela lui fit du bien.
 
 Le soir, quand tout le monde fut couché, elle descendit dans la cuisine. Elle ouvrit le placard, sortit le reste du gigot, qu'on avait laissé sur le plat. Elle le coupa en tranches fines, pour le lendemain. Elle les rangea dans un bol. Elle s'assit à la table, devant la lampe, sans penser à rien. Elle écouta la pluie.
 
-Elle pensa que c'était peut-être ça, être heureux : un gigot raté, un vieux médecin qui ment mal, un enfant qui lit sa viande, un homme qui ne se trompe pas.
+C'était peut-être ça, être heureux : un gigot raté, un vieux médecin qui ment mal, un enfant qui lit sa viande, un homme qui ne se trompe pas.
 
 Elle ne le pensa pas longtemps. Elle ne se le pardonna pas.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, nuit du 13 au 14 novembre 1958
+
 La nuit du 13 au 14 novembre, il n'y avait plus de lune.
 
 Elle marchait sans lampe, par le chemin de halage, sur la berge de ciment qui longeait le canal. Le chantier dormait. Pour la première fois depuis juin, les camions s'étaient tus, les pelles mécaniques se tenaient au repos sur leurs chenilles, comme des bêtes fatiguées. On attendait l'aube. On attendait six heures. Au bout de la vallée, le mur montait, noir, immense, plus haut que tout, et fermait le ciel comme une main.

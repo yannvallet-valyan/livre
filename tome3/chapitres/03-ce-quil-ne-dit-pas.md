@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2150.*
+#### Le refuge, 2150
 
 Ruben apprit, le troisième soir, que l'homme dans le corps de Tobie ne dormait pas.
 
@@ -36,11 +36,11 @@ L'homme baissa les yeux. Dans ses mains, qu'il avait appris à contrôler en tro
 
 Iris vint le voir le lendemain.
 
-Elle avait vingt ans, des cheveux ras qu'elle coupait elle-même avec les ciseaux de la cuisine, de travers, et une façon de se tenir droite qui vous faisait penser qu'on la jugeait. Elle avait de la craie sur les doigts. Elle posa sur la table un bol de lentilles, trop salées, qu'elle avait apporté elle-même, et resta debout.
+C'était la fille d'Élise, la petite à la craie que sa mère avait laissée au refuge, à sept ans, en 2137. Ruben l'avait vue grandir. Elle avait vingt ans, des cheveux ras qu'elle coupait elle-même avec les ciseaux de la cuisine, de travers, et une façon de se tenir droite qui vous faisait penser qu'on la jugeait. Elle avait de la craie sur les doigts. Elle posa sur la table un bol de lentilles, trop salées, qu'elle avait apporté elle-même, et resta debout.
 
 L'homme la regarda.
 
-Ruben vit alors une chose qu'il n'avait jamais vue : le visage de Tobie, qui n'avait pas bougé depuis cinq ans, se défit. Pas comme se défait un rouillé, par effacement. Comme se défait un visage qui retient quelque chose depuis trop longtemps, et qui, pour la première fois, s'autorise à ne plus le retenir.
+Ruben vit alors une chose qu'il n'avait jamais vue : le visage de Tobie, qui n'avait pas bougé depuis cinq ans, se défit. Ce n'était pas l'effacement d'un rouillé. C'était un visage qui retenait quelque chose depuis trop longtemps, et qui, pour la première fois, s'autorisait à ne plus le retenir.
 
 — Bonjour, dit-il.
 
@@ -50,7 +50,7 @@ Ruben vit alors une chose qu'il n'avait jamais vue : le visage de Tobie, qui n'a
 
 — Oui.
 
-— Vous avez le front de… Il s'arrêta. Vous avez le front de quelqu'un que je connais.
+— Vous avez le front de ma… Il s'arrêta. Vous avez le front de quelqu'un que je connais.
 
 — Qui ?
 

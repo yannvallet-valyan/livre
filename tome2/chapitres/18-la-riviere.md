@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 13 octobre 1958
+
 Rose ne comprit pas, d'abord, pourquoi elle courait.
 
 Elle se réveilla, si l'on peut dire, au bas de la côte, dans une jupe de toile bleue qui n'était pas celle de la veille, les souliers pleins de poussière, le cœur battant à se rompre. Elle n'avait aucun souvenir de la journée. Elle avait un vide dans la bouche, comme après un très long sommeil. Elle sut une chose, une seule, avec la précision d'un cri : son fils.
@@ -24,7 +26,7 @@ L'eau, c'était la rivière détournée, que les ingénieurs avaient jetée, dep
 
 Elle le vit.
 
-Il y avait, au bord du canal, à trois cents mètres de là, sur la berge de ciment, un homme penché, à genoux, en pardessus sombre trempé jusqu'à la poitrine. Il tenait contre lui un petit corps qui ne bougeait pas. Il lui frappait le dos, du plat de la main, avec une régularité d'horloger. Il le retourna. Il lui souffla dans la bouche, avec cette patience maladroite de ceux qui l'ont lu et jamais fait.
+Au bord du canal, à trois cents mètres de là, sur la berge de ciment, un homme était penché, à genoux, en pardessus sombre trempé jusqu'à la poitrine. Il tenait contre lui un petit corps qui ne bougeait pas. Il lui frappait le dos, du plat de la main, avec une régularité d'horloger. Il le retourna. Il lui souffla dans la bouche, avec cette patience maladroite de ceux qui l'ont lu et jamais fait.
 
 Elle ne cria pas. Elle ne put pas.
 
@@ -34,7 +36,7 @@ Elle prit son fils.
 
 ---
 
-Elle le serra contre elle, trempé, glacé, hurlant. Elle sentit son cœur à lui, dans sa poitrine, qui battait comme une bête prise au piège. Elle l'embrassa partout, sur les joues, les paupières, les cheveux. Elle dit des mots qu'elle n'avait pas pensés. Elle dit : « Maman est là. » Elle dit : « Je ne le referai plus. » Elle dit : « Pardon. Pardon. »
+Iris le serra contre elle, ce fils qui n'était pas le sien, trempé, glacé, hurlant. Elle sentit son cœur à lui, dans sa poitrine, qui battait comme une bête prise au piège. Elle l'embrassa partout, sur les joues, les paupières, les cheveux. Elle dit des mots qu'elle n'avait pas pensés. Elle dit : « Maman est là. » Elle dit : « Je ne le referai plus. » Elle dit : « Pardon. Pardon. »
 
 Elle ne sut combien de temps passa.
 
@@ -42,7 +44,7 @@ Quand elle releva la tête, l'homme était toujours là, à genoux dans la boue,
 
 — Je passais pour ma tournée, dit Walther Kerr. Je n'ai pas pu le laisser.
 
-Il parlait français avec un accent lourd, tout en consonnes. Il ne bougea pas. Elle regarda ses mains, qui avaient saigné sur les parois du canal. Elle regarda sa bouche, qui tremblait. Il avait couru pour son fils comme il aurait couru pour le sien.
+Il parlait français avec un accent lourd, tout en consonnes. Il resta immobile. Elle regarda ses mains, qui avaient saigné sur les parois du canal. Elle regarda sa bouche, qui tremblait. Il avait couru pour son fils comme il aurait couru pour le sien.
 
 Elle ne sut pas pourquoi elle fit ce qu'elle fit. Ce n'était pas une pensée. C'était un geste d'avant la pensée, qui venait de plus bas que la raison, de ce lieu où les corps se souviennent des dettes. Elle se pencha. Elle l'embrassa.
 
@@ -76,7 +78,7 @@ Elle ne leva pas la voix. Elle n'avait pas de colère. Elle n'avait que cette fr
 
 — Rentre.
 
-Odette ne bougea pas. Elle ouvrit la bouche, comme pour dire quelque chose, puis la referma. Elle fit un pas en arrière. Elle regarda l'enfant, qui dormait déjà, la joue contre l'épaule de sa mère, les cheveux collés, un peu bleu autour des lèvres. Elle dit seulement :
+Odette ne fit pas un geste. Elle ouvrit la bouche, comme pour dire quelque chose, puis la referma. Elle fit un pas en arrière. Elle regarda l'enfant, qui dormait déjà, la joue contre l'épaule de sa mère, les cheveux collés, un peu bleu autour des lèvres. Elle dit seulement :
 
 — Réchauffe-le vite.
 

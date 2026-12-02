@@ -2,15 +2,15 @@
 
 *(premier jet)*
 
-*Le refuge, 2150-2152.*
+#### Le refuge, 2150-2152
 
 Il fallut deux ans à Iris pour apprendre son nom.
 
-Ce ne fut pas lui qui le lui dit. Ce fut Ruben, un soir de l'hiver 2152, à la lueur d'une lampe à huile, dans la salle du fond, alors qu'elle lisait à voix haute un registre de naissances et que l'homme dans le corps de Tobie, assis au bord du lit, les mains sur les genoux, écoutait ainsi qu'on écoute la mer. Ruben posa sa tasse. Il dit, sans la regarder :
+Ce ne fut pas lui qui le lui dit. Ce fut Ruben, un soir de l'hiver 2152, à la lueur d'une lampe à huile, dans la salle du fond. Elle lisait à voix haute un registre de naissances. L'homme dans le corps de Tobie, assis au bord du lit, les mains sur les genoux, écoutait ainsi qu'on écoute la mer. Ruben posa sa tasse. Il dit, sans la regarder :
 
 — Il s'appelle Sacha.
 
-Elle leva la tête. L'homme, en face d'elle, avait les yeux fermés. Il ne bougea pas.
+Elle leva la tête. L'homme, en face d'elle, avait les yeux fermés. Il ne fit pas un geste.
 
 — Comment tu le sais ?
 
@@ -50,7 +50,7 @@ Il le dit avec une honnêteté qui la désarma. Il regardait ses mains, celles d
 
 — Je sais.
 
-Il se tut. Elle comprit qu'il se tenait, comme chaque fois, à la lisière d'une phrase plus difficile que les autres. Elle comprit aussi qu'elle n'avait pas envie de l'entendre. Elle ne bougea pas.
+Il se tut. Elle comprit qu'il se tenait, comme chaque fois, à la lisière d'une phrase plus difficile que les autres. Elle comprit aussi qu'elle n'avait pas envie de l'entendre. Elle resta immobile.
 
 — Il y a autre chose, dit-il.
 
@@ -132,4 +132,4 @@ Il ne dit rien. Il resta assis, les mains sur les genoux, avec une expression qu
 
 Elle sortit sans répondre. Elle passa devant Ruben, qui ne leva pas les yeux, dans le couloir. Elle monta à la salle des archives, ferma la porte, s'assit dans le noir, la craie entre les doigts. Elle compta, toute la nuit, jusqu'à cinquante-neuf, et elle recommença.
 
-Elle ne retourna pas dans la salle du fond. Pas ce soir-là. Pas le suivant. Pas pendant onze mois.
+Elle ne retourna pas dans la salle du fond. Elle n'y remit pas les pieds de onze mois.

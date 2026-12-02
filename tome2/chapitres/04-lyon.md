@@ -2,19 +2,21 @@
 
 *(premier jet)*
 
+#### Lyon, octobre-décembre 2026. Premier tour
+
 Hélène Varenne avait soixante-six ans, un deux-pièces au quatrième étage d'un immeuble de la Croix-Rousse, et une théière qu'elle ne quittait pas.
 
 Elle ouvrit la porte à sa fille un mardi d'octobre, à onze heures du soir, sans qu'on ait téléphoné. Elle regarda le manteau mal boutonné, la valise qui n'était pas une valise mais un sac de sport, les cernes violets, et elle ne posa aucune question. Elle s'effaça pour la laisser entrer. Elle dit :
 
 — Il y a du thé.
 
-C'était un thé noir très fort, sans sucre, qu'elle buvait à toute heure du jour, comme elle l'avait toujours fait. L'appartement en sentait la fumée, un parfum de tabac mouillé, de tanin, de papier ancien. Il y avait dans le couloir une rangée de manteaux d'hiver, que personne n'avait sortis depuis dix ans, et au bout, une cuisine étroite où deux chaises faisaient face à une fenêtre ouverte sur une cour. Sur le rebord, des géraniums rougeoyaient dans des pots de conserve. Il y avait une radio posée sur le frigo, éteinte. Il y avait un chat, gris, qui ne bougea pas.
+C'était un thé noir très fort, sans sucre, qu'elle buvait à toute heure du jour, comme elle l'avait toujours fait. L'appartement en sentait la fumée, un parfum de tabac mouillé, de tanin, de papier ancien. Le couloir alignait une rangée de manteaux d'hiver, que personne n'avait sortis depuis dix ans, et au bout, une cuisine étroite où deux chaises faisaient face à une fenêtre ouverte sur une cour. Sur le rebord, des géraniums rougeoyaient dans des pots de conserve. Une radio, éteinte, était posée sur le frigo. Un chat gris ne bougea pas.
 
 Sophia en reprit trois tasses. Elle s'endormit assise, la tête contre le montant du canapé, et Hélène la couvrit avec le châle de laine qu'elle gardait pour les nuits où elle n'arrivait pas elle-même à dormir.
 
 ---
 
-Elle ne dit rien pendant onze jours. Elle ne dit pas le nom de l'homme, ni celui de la vallée, ni la raison de son arrivée. Hélène ne le demanda pas. Elle avait appris, trente-cinq ans plus tôt, que les questions ne rendent pas ce qui est parti.
+Sophia ne dit rien pendant onze jours. Elle ne dit pas le nom de l'homme, ni celui de la vallée, ni la raison de son arrivée. Hélène ne le demanda pas. Elle avait appris, trente-cinq ans plus tôt, que les questions ne rendent pas ce qui est parti.
 
 Elles vécurent ainsi, côte à côte, en silence, avec des gestes qui se frôlaient sans se toucher. Hélène se levait à six heures, mettait l'eau à chauffer, faisait du thé. Sophia se levait à sept, s'asseyait en face d'elle, buvait. Hélène lisait le journal, à voix basse, par bribes. Elle disait : « Il y a eu une inondation dans le Gard. » Elle disait : « Ils ont retrouvé la fille. » Elle disait : « Tu veux du pain ? » Sophia répondait par un mot, puis par un autre, puis, le sixième jour, par une phrase entière. Elle dit : « Je n'ai plus de travail. » Hélène dit : « On verra. »
 
@@ -22,7 +24,7 @@ Sophia téléphona à l'agence de l'eau, le huitième jour. Elle prétendit une 
 
 ---
 
-Le onzième matin, Sophia se pencha au-dessus de l'évier et vomit, et Hélène, qui épluchait une carotte, posa son couteau.
+Un matin de la fin novembre, Sophia se pencha au-dessus de l'évier et vomit, et Hélène, qui épluchait une carotte, posa son couteau.
 
 — Quel mois ?
 
@@ -72,7 +74,7 @@ Au fond d'elle, très doucement, Sophia se referma. Elle avait déjà entendu ce
 
 — Je te le promets, dit-elle.
 
-Elle le dit sans y croire. Hélène la serra contre elle, plus fort qu'elle ne l'avait jamais fait, et Sophia ferma les yeux sur son épaule, qui sentait le thé et la laine, et elle pensa, avec une lucidité d'hydrologue, que les promesses sont des digues : elles ne tiennent que contre l'eau qu'on a prévue.
+Elle le dit sans y croire. Hélène la serra contre elle, plus fort qu'elle ne l'avait jamais fait, et Sophia ferma les yeux sur son épaule, qui sentait le thé et la laine. Elle se dit, avec une lucidité d'hydrologue, que les promesses sont des digues : elles ne tiennent que contre l'eau qu'on a prévue.
 
 ---
 
@@ -82,7 +84,7 @@ Il y eut ensuite les rendez-vous. Le médecin, d'abord, un grand type fatigué, 
 
 — Non.
 
-Elle l'entendit quand même. Un bruit rapide, régulier, comme un petit galop. Elle ferma les yeux. Elle pensa à la cote du lac, au niveau qui baissait, aux filaments rouges, à une voix prononçant un mot dans sa bouche. Elle pensa : *tu es à moi.* Elle ne sut pas à qui elle le disait.
+Elle l'entendit quand même. Un bruit rapide, régulier, comme un petit galop. Elle ferma les yeux. La cote du lac lui revint, le niveau qui baissait, les filaments rouges, une voix qui prononçait un mot dans sa bouche. Puis ces mots, qu'elle n'avait pas choisis : *tu es à moi.* Elle ne sut pas à qui elle le disait.
 
 Le soir, elle dîna avec sa mère, en silence. Hélène avait fait une soupe de légumes, qu'elle servit dans les deux bols ébréchés de la cuisine. À la fin du repas, elle dit, sans lever les yeux :
 
@@ -92,8 +94,10 @@ Sophia ne répondit pas. Elle posa sa main à plat sur la table, à côté de ce
 
 ---
 
-Elle écrivit à Étienne en novembre. Quatre pages, à l'encre bleue. Elle les relut. Elle les déchira. Elle en écrivit une, plus courte : *Pardon de ne pas t'avoir attendu. Je ne sais pas ce qui s'est passé. Ne me cherche pas.* Elle la plia, la mit dans une enveloppe, écrivit l'adresse du cabinet de la place de l'église, et la glissa au fond d'un tiroir.
+Sophia écrivit à Étienne en novembre. Quatre pages, à l'encre bleue. Elle les relut. Elle les déchira. Elle en écrivit une, plus courte : *Pardon de ne pas t'avoir attendu. Je ne sais pas ce qui s'est passé. Ne me cherche pas.* Elle la plia, la mit dans une enveloppe, écrivit l'adresse du cabinet de la place de l'église, et la glissa au fond d'un tiroir.
 
 Elle la posterait un jour. Elle ne la posta jamais.
+
+En décembre, un carton arriva de Vallorce, sans un mot : les quarante-trois fioles, emballées une à une dans du papier journal. L'adresse était de l'écriture d'Étienne. Sophia les rangea sur une étagère, par date, et ne lui écrivit pas pour le remercier.
 
 Le 14 novembre, elle apprit par la radio qu'un laboratoire suisse venait d'extraire, « dans des conditions de sécurité exemplaires », un gisement minéral d'un lac des Alpes. Elle éteignit le poste. Elle resta debout dans la cuisine, la main sur le ventre, qu'elle ne retira pas cette fois.

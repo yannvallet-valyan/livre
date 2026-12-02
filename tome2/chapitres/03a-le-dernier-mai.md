@@ -2,11 +2,13 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, dernier dimanche de mai 1958
+
 Le dernier dimanche de mai 1958, Rose fit le pain comme les autres dimanches, et ne pensa pas une seule fois qu'elle était seule dans son corps.
 
 Elle se leva à quatre heures, avant le coq, avant l'enfant. Elle alluma le poêle avec les sarments de la veille. Elle sortit la pâte du pétrin, où elle avait levé toute la nuit sous un linge, et la retourna sur la table de noyer, d'un coup de reins, comme sa mère le lui avait appris. Elle la travailla en silence. Elle avait les avant-bras blancs jusqu'au coude. Elle aimait cette heure-là : la maison qui dormait, le feu qui prenait, ses propres mains qui savaient sans qu'elle leur demande.
 
-Jean rentra à cinq heures et demie, du chantier, avec la nuit sur les épaules. C'était un grand garçon maigre de vingt-neuf ans, les épaules rentrées d'avoir porté du bois, le nez fort, le menton un peu fuyant sous la barbe de la nuit, une mèche brune qui lui retombait sur le front et qu'il rejetait d'un coup de menton, faute de mains propres.
+Jean rentra à cinq heures et demie, du chantier, avec la nuit sur les épaules. C'était un grand garçon maigre de vingt-neuf ans, les épaules rentrées d'avoir porté du bois, le nez fort, le menton un peu fuyant sous la barbe de la nuit. Une mèche brune lui retombait sur le front, qu'il rejetait d'un coup de menton, faute de mains propres.
 
 Il ne dit rien. Il ne disait jamais rien en rentrant. Il pendit son béret au clou, ôta ses bottes sur le seuil, les posa dehors, côte à côte, la pointe vers la rue. Il vint à la table. Il posa ses deux mains à plat sur la pâte, à côté de celles de Rose, sans la pétrir, juste pour la sentir.
 
@@ -102,7 +104,7 @@ Elle ne répondit pas. Elle comprit plus tard, à la maison, en remettant le mis
 
 L'après-midi, pendant que Jean dormait, elle ouvrit le coffret.
 
-Elle ne l'ouvrait presque jamais. C'était un petit coffret de bois peint, aux fleurs passées, que sa mère lui avait donné le jour de ses noces et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Il y avait dedans une mèche de cheveux, très fine, très blonde, liée d'un fil rouge. Quelques lettres, qu'elle ne relisait pas. Un chapelet de verre, bleu, dont il manquait deux grains.
+Elle ne l'ouvrait presque jamais. C'était un petit coffret de bois peint, aux fleurs passées, que sa mère lui avait donné le jour de ses noces et qu'elle gardait au fond de l'armoire, sous les draps du dimanche. Dedans dormait une mèche de cheveux, très fine, très blonde, liée d'un fil rouge. Quelques lettres, qu'elle ne relisait pas. Un chapelet de verre, bleu, dont il manquait deux grains.
 
 Paul aurait eu quatre ans.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 9 septembre 1958
+
 Le gendarme s'appelait Fabre. Il avait un cheval, un képi trop petit et le tact des hommes qui n'aiment pas leur métier. Il vint le mardi 9 septembre, vers dix heures, quand Rose pétrissait, les mains dans la pâte jusqu'aux poignets, et qu'elle ne pouvait pas essuyer ses larmes sans laisser de farine sur les joues.
 
 Elle ne pleurait pas pour une raison précise. Depuis la nuit de l'hôpital, sa maison s'était déplacée : un poids, comme un meuble dont on a changé la place. Elle dormait mieux. Elle dormait trop bien. Elle se réveillait avec des heures dans la bouche, des heures qu'elle n'avait pas vécues, et au bas de ses jupes, parfois, de la boue grise qu'elle n'avait pas ramassée.
@@ -28,7 +30,7 @@ Il ne dit pas le nom. Il n'en eut pas besoin. Par la fenêtre ouverte de la cuis
 
 — Elle dit que vous partez vers trois heures, que vous ne faites pas de bruit, que vous revenez à l'aube. Elle dit que vous avez les yeux ouverts, mais que vous ne la voyez pas quand elle vous parle. Elle pense que vous êtes somnambule. Elle pense que vous avez fait ça sans savoir.
 
-Il leva les yeux. Il y avait dans son regard une compassion que Rose détesta aussitôt.
+Il leva les yeux. Son regard portait une compassion que Rose détesta aussitôt.
 
 — Elle ne veut pas de mal, dit-il. Elle dit que c'est par amitié. Qu'une femme qui marche la nuit peut tomber dans un puits. Qu'on peut vous soigner.
 
@@ -44,9 +46,9 @@ Ce n'était pas une pensée de Rose. C'était une phrase à l'envers, étrangèr
 
 ---
 
-Elle aurait voulu pouvoir mentir.
+Rose aurait voulu pouvoir mentir.
 
-Elle ne l'avait jamais su. Elle avait grandi avec la certitude que les mensonges, comme les péchés, laissent des traces sur le visage, qu'on les lit dans les yeux, dans les doigts, dans une certaine façon de tenir ses mains. Elle regarda les siennes. Elles étaient blanches de farine. Elles ne tremblaient pas. Elle pensa : *je suis innocente.* Elle pensa : *non.* Elle avait déjà compris, sans le dire, que quelque chose en elle avait agi sans son aveu, qu'une part d'elle-même, qu'elle ne connaissait pas, avait dévissé des boulons, arpenté la vallée, regardé des hommes dormir.
+Elle ne l'avait jamais su. Elle avait grandi avec la certitude que les mensonges, comme les péchés, laissent des traces sur le visage, qu'on les lit dans les yeux, dans les doigts, dans une certaine façon de tenir ses mains. Elle regarda les siennes. Elles étaient blanches de farine. Elles ne tremblaient pas. *Je suis innocente.* Puis, aussitôt : *non.* Elle avait déjà compris, sans le dire, que quelque chose en elle avait agi sans son aveu, qu'une part d'elle-même, qu'elle ne connaissait pas, avait dévissé des boulons, arpenté la vallée, regardé des hommes dormir.
 
 Elle se souvint des nuits. Elle se rappela des matins où elle s'éveillait avec des genoux écorchés, des chevilles boueuses, des muscles douloureux, des heures d'absence qu'elle n'avait pas voulu compter. Elle ne les avait pas niés. Elle les avait rangés.
 

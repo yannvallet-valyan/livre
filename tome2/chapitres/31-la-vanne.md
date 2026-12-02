@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14 novembre 1958
+
 Jean Roch n'avait pas dormi.
 
 Il avait installé Anselme au Haut, dans l'appartement au-dessus de la boulangerie, parmi les caisses, sous la garde de la Marie des Combes. À cinq heures, il l'avait repris, endormi, dans la cabine du camion : il n'avait pas pu le laisser. Il avait demandé à trois collègues de venir avec lui, vers cinq heures, en camion. Il leur avait dit : « C'est pour ma femme. » Ils n'avaient pas posé de questions. C'étaient des hommes comme lui, des bûcherons, des scieurs, qui avaient perdu des mères, des frères, des maisons. Ils avaient hoché la tête.
@@ -96,7 +98,7 @@ Elle entra dans la première maison, celle de la boulangère, à six heures quar
 
 Iris la sentit monter, à travers Rose, à travers les parois du camion, à travers tout ce qui la séparait d'elle. Elle ne lutta pas. Elle sentit le fil s'éteindre doucement, comme une mèche qu'on étouffe entre deux doigts. Elle ne ressentit pas de peur. Elle ressentit une grande fatigue, une lourdeur, une chaleur de sommeil, comme celle d'un enfant qu'on couche.
 
-Elle pensa à son fils. Elle chercha son nom. Il n'y était pas. Elle ne trouva que le contour, la forme, la première lettre, peut-être. Elle ne le retrouverait pas. Cela n'avait plus d'importance : il le portait quelque part, ailleurs, dans la roche, dans la nuit, avec cette lampe dont elle avait oublié qu'elle l'avait reçue.
+Elle chercha le nom de son fils. Il n'y était pas. Elle ne trouva que le contour, la forme, la première lettre, peut-être. Elle ne le retrouverait pas. Cela n'avait plus d'importance : il le portait quelque part, ailleurs, dans la roche, dans la nuit, avec cette lampe dont elle avait oublié qu'elle l'avait reçue.
 
 *Reste*, avait dit Rose.
 

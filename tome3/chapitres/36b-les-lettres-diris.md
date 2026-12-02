@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Maurville et ailleurs, 2165-2180.*
+#### Maurville et ailleurs, 2165-2180
 
-Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute.
+Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute. Élise était restée parce que Sophia l'avait voulu, par écrit, en sachant. Mathis, lui, avait neuf ans, et personne ne lui avait rien demandé. *Pour rester : un éclat, le sang, un compte, et quelqu'un qui consent.* Personne n'avait consenti. Le corps de l'enfant l'avait rendue.
 
 Elle s'était endormie au fond de Mathis, le 14 novembre, à l'aube, dans une chambre de 2026 où un enfant n'avait plus peur du noir. Onze jours plus tard, sur le lit de camp de la réserve, elle avait rouvert les yeux dans son propre corps, avec la peur du noir d'un autre dans les mains et un automne entier qui ne lui appartenait plus. Walther, qui n'avait pas quitté la pièce d'à côté, l'avait trouvée assise, le front encore rouge. Elle lui avait fait promettre. Personne ne devait savoir, et Kerr moins que personne : elle lui avait déjà dit au revoir, et l'on ne dit pas au revoir deux fois à un enfant de huit ans. Elle était partie avant l'aube, par la porte des citernes.
 
@@ -82,7 +82,7 @@ Elle prit la plume. Elle écrivit :
 
 *Aujourd'hui, tu as vingt-quatre ans. Je ne sais pas où tu es.*
 
-Elle s'arrêta. Elle regarda la page. Elle pensa, pour la première fois depuis seize ans, qu'elle devait l'envoyer. Pas à Kerr : à quelqu'un qui le connaissait. À Walther. Elle n'avait jamais osé lui écrire. Elle avait peur de ce qu'il dirait. Elle avait peur de ne pas supporter qu'il la pardonne.
+Elle s'arrêta. Elle regarda la page. Pour la première fois depuis seize ans, elle se dit qu'elle devait l'envoyer. Pas à Kerr : à quelqu'un qui le connaissait. À Walther. Elle n'avait jamais osé lui écrire. Elle avait peur de ce qu'il dirait. Elle avait peur de ne pas supporter qu'il la pardonne.
 
 Elle reprit :
 
@@ -100,7 +100,7 @@ Elle reprit :
 
 Elle plia la feuille. Elle la glissa dans une enveloppe. Elle écrivit, au dos, l'adresse du refuge, d'une main qui ne tremblait pas.
 
-Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il pleuvait, au dehors, une pluie fine de printemps, qui luisait sur les toits. Elle pensa à un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »
+Elle resta un long moment assise, la lettre à la main, à regarder par la fenêtre. Il pleuvait, au dehors, une pluie fine de printemps, qui luisait sur les toits. Elle revit un petit garçon de huit ans qui lui disait, dans le noir : « Tu pars ? »
 
 Elle dit tout haut, dans la pièce vide :
 

@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Le refuge, 10 mai 2180.*
+#### Le refuge, 10 mai 2180
 
-Il partit à cinq heures du matin, le 10 mai 2180, par la porte de service du dortoir B, en laissant une lampe allumée.
+Kerr partit à cinq heures du matin, le 10 mai 2180, par la porte de service du dortoir B, en laissant une lampe allumée.
 
 Il avait dormi deux heures, assis sur le banc de la cour, la tête contre la pierre. Il s'était réveillé avec le froid. Il avait marché, une dernière fois, à travers le refuge, ainsi qu'on parcourt une maison qu'on va vendre. Il avait traversé le réfectoire, la bibliothèque, la salle des archives. Il avait passé la main sur les dossiers des chaises, sur les tables, sur les rampes d'escalier. Il avait touché le mur du fond, là où, le soir de ses dix ans, Agathe lui avait dit : « Pas encore. »
 
@@ -12,7 +12,7 @@ Il n'avait pris qu'un sac : un carnet de toile, un crayon, un caillou blanc, un 
 
 *Ne cherchez pas. Compte.*
 
-Il descendit par l'escalier de service, jusqu'à la galerie basse, celle qu'on n'utilisait plus depuis la fermeture du puits d'aération. Il y avait là une porte de fer, rouillée, qui menait à une petite salle voûtée, humide, sans fenêtre. Il l'avait trouvée à douze ans, avec Tanguy, en cherchant un endroit où se cacher. C'était leur secret. C'était aussi, il le savait depuis longtemps, l'endroit où la Rouille affleurait.
+Il descendit par l'escalier de service, jusqu'à la galerie basse, celle qu'on n'utilisait plus depuis la fermeture du puits d'aération. Une porte de fer, rouillée, y menait à une petite salle voûtée, humide, sans fenêtre. Il l'avait trouvée à douze ans, avec Tanguy, en cherchant un endroit où se cacher. C'était leur secret. C'était aussi, il le savait depuis longtemps, l'endroit où la Rouille affleurait.
 
 Il poussa la porte.
 
@@ -82,7 +82,7 @@ Ils se turent. La braise battait, à petits coups. Kerr dit, au bout d'un moment
 
 — Je le dirai, dit Walther. Je lui dirai aussi que tu as serré le joint.
 
-Kerr rit. Il rit d'un rire bref, étouffé, qui lui ouvrit la poitrine. *C'est ça, la dernière chose que je dirai à mon père : le joint.* Il pensa que c'était parfait.
+Kerr rit. Il rit d'un rire bref, étouffé, qui lui ouvrit la poitrine. *C'est ça, la dernière chose que je dirai à mon père : le joint.* C'était parfait.
 
 ---
 

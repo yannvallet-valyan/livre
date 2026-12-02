@@ -2,11 +2,11 @@
 
 *(premier jet)*
 
-*Le refuge, 8 mai 2180.*
+#### Le refuge, 8 mai 2180
 
-Il y descendit le 8 mai 2180, à l'heure où l'autre n'y était pas, et l'autre y était.
+Kerr y descendit le 8 mai 2180, à l'heure où l'autre n'y était pas, et l'autre y était.
 
-C'était la salle la plus chaude du refuge, la plus bruyante, la plus vivante. Des pompes de fonte, vertes, énormes, alignées contre un mur de roche, brassaient l'eau des galeries avec un grondement sourd, régulier, comme un cœur de géant. Des manomètres, des vannes, des tuyaux gainés de toile. Une lampe jaune, au plafond, qui se balançait un peu. Il y avait une odeur de graisse, de métal chaud, de pierre mouillée. Kerr y avait grandi. Il y avait appris à lire un cadran, à purger un circuit, à serrer un boulon d'une demi-clé. Il y avait dit « papa » à six ans, devant une machine.
+C'était la salle la plus chaude du refuge, la plus bruyante, la plus vivante. Des pompes de fonte, vertes, énormes, alignées contre un mur de roche, brassaient l'eau des galeries avec un grondement sourd, régulier, comme un cœur de géant. Des manomètres, des vannes, des tuyaux gainés de toile. Une lampe jaune, au plafond, qui se balançait un peu. Ça sentait la graisse, le métal chaud, la pierre mouillée. Kerr y avait grandi. Il y avait appris à lire un cadran, à purger un circuit, à serrer un boulon d'une demi-clé. Il y avait dit « papa » à six ans, devant une machine.
 
 Walther était accroupi devant la troisième pompe, un tournevis à la main, le dos courbé. Il portait sa veste de travail graisseuse, un bonnet de laine. Il ne se retourna pas. Il dit :
 
@@ -122,7 +122,7 @@ Kerr hésita. Il regarda la pompe, qui tournait. Il regarda la lampe jaune. Il r
 
 — Papa, dit Kerr.
 
-Il le dit sans hésiter. Il le dit comme on dit « merci », ou « bonjour », ou « je suis là ». Le mot tomba dans le bruit des machines et y resta suspendu, très doux, très simple. Walther ne bougea pas. Il tenait toujours la clé, serrée contre sa poitrine. Il ne répondit pas. Il ne répondit pas parce qu'il ne le pouvait pas.
+Il le dit sans hésiter. Il le dit comme on dit « merci », ou « bonjour », ou « je suis là ». Le mot tomba dans le bruit des machines et y resta suspendu, très doux, très simple. Walther resta immobile. Il tenait toujours la clé, serrée contre sa poitrine. Il ne répondit pas. Il ne répondit pas parce qu'il ne le pouvait pas.
 
 Il tendit le bras. Il attira la tête de Kerr contre son épaule, d'un geste maladroit, brusque, très tendre. Il la tint là, un long moment, la joue de l'un contre la laine de l'autre. Ils ne dirent rien. On n'entendait que le souffle des pompes.
 

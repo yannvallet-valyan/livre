@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, sous la montagne, 2150.*
+#### Le refuge, sous la montagne, 2150
 
 On ne le remarqua pas tout de suite. C'est ce que Ruben se dirait plus tard, quand il aurait compris : qu'on avait laissé passer trois jours.
 

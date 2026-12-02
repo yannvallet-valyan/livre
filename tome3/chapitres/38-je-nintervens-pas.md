@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, nuit du 10 au 11 novembre 2026. Quarante-septième tour.*
+#### Vallorce, nuit du 10 au 11 novembre 2026. Quarante-septième tour
 
 Il s'appelait K. pour tout le monde, et pour lui-même depuis si longtemps qu'il avait presque cessé de se demander à qui appartenait l'autre nom.
 
@@ -16,9 +16,9 @@ Là-haut, accrochée au flanc du barrage, la petite fenêtre jaune de la cabine 
 
 Il savait ce qui se passait dans la cabine.
 
-Une femme y était montée, vers trois heures, au lieu de rentrer chez elle. Elle avait attendu un homme qui n'était pas venu. Elle avait dit à voix haute, dans le noir, la phrase qu'on dit à la fin des attentes : « Tant pis. » Elle avait allumé la lampe. Elle avait regardé les murs, couverts de dessins qu'elle n'avait pas faits : une maison, un soleil, un bonhomme aux cheveux courts, tracés par un autre qu'elle, chaque nuit, depuis quarante-six ans.
+Une femme y était montée, vers quatre heures, au lieu de rentrer chez elle. Elle avait attendu un homme qui n'était pas venu. Elle avait dit à voix haute, dans le noir, la phrase qu'on dit à la fin des attentes : « Tant pis. » Elle avait allumé la lampe. Elle avait regardé les murs, couverts de dessins qu'elle n'avait pas faits : une maison, un soleil, un bonhomme aux cheveux courts, tracés par un autre qu'elle, chaque nuit, depuis quarante-six ans.
 
-Et il y avait, en même temps, dans le même corps — celui d'un gardien de barrage, Anselme —, une autre femme. Elle ne dormait pas, elle. C'était la seule à veiller : la plus ancienne. Elle avait trente-huit ans, les cheveux longs, un nom que le garçon du jour ne connaissait pas. Elle avait peur depuis si longtemps qu'elle n'en parlait plus. Elle s'était assise sur le lit, les mains sur les genoux, et elle avait regardé la femme entrer.
+Et il y avait, en même temps, dans le même corps — celui d'un gardien de barrage, Anselme —, une autre femme. Elle ne dormait pas, elle. C'était la seule à veiller : la plus ancienne. Elle avait trente-quatre ans, les cheveux longs, un nom que le garçon du jour ne connaissait pas. Elle avait peur depuis si longtemps qu'elle n'en parlait plus. Elle s'était assise sur le lit, les mains sur les genoux, et elle avait regardé la femme entrer.
 
 K. ne voyait rien. Il n'avait pas besoin de voir. Il avait les mesures. Le champ montait, sur son écran, par à-coups : deux présences dans un seul lieu, deux courbes qui se frôlaient, se croisaient, se mêlaient. *C'est la rencontre.*
 
@@ -30,7 +30,7 @@ Il n'avait pas le droit de savoir ce qu'elles se disaient. Il le savait pourtant
 
 Il serra le boîtier.
 
-Il pensa à une femme de trente-huit ans, assise sur un lit de Lyon, en janvier 2066, qui disait à un homme de quatre-vingt-cinq ans : « Il faut que je parte. » Il pensa à elle, à sa voix, à la façon dont elle avait posé la main sur son front. *Elle ne m'a jamais reconnu.* Il pensa : *moi non plus, quand je l'ai revue.*
+Une femme de trente-huit ans lui revint, assise sur un lit de Lyon, en janvier 2066, qui disait à un homme de quatre-vingt-cinq ans : « Il faut que je parte. » Il entendait encore sa voix, et revoyait la façon dont elle avait posé la main sur son front. *Elle ne m'a jamais reconnu.* Il pensa : *moi non plus, quand je l'ai revue.*
 
 Il écrivit, sous la ligne :
 
@@ -44,7 +44,7 @@ Il regarda les mots. Il eut une envie violente de les raturer. Il ne le fit pas.
 
 Il resta jusqu'à six heures.
 
-La lumière jaune de la cabine s'éteignit une fois, puis une autre, puis une troisième, puis se ralluma. C'était le signal : celui que, dans quarante-six ans, une autre femme verrait de sa fenêtre sans comprendre. Il le connaissait. Il l'avait vu naître, ce signal, dans un tour qui n'était déjà plus le sien.
+La lumière jaune de la cabine s'éteignit une fois, puis une autre, puis une troisième, puis se ralluma. C'était le signal : celui qu'une autre femme, au début de chaque tour, verrait de sa fenêtre sans comprendre. Il le connaissait. Il l'avait vu naître, ce signal, dans un tour qui n'était déjà plus le sien.
 
 Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui. Elle regarda la boue, et plus loin l'eau noire. Elle ne bougea plus.
 
@@ -58,7 +58,7 @@ Il ferma les yeux.
 
 C'était la phrase. Celle qu'une femme devait confier à une autre, une nuit, au fond d'un corps, et qu'une troisième écrirait un jour sur une page. Une phrase sans auteur. Il l'avait lue cent fois, dans les carnets, et il avait cru l'avoir entendue. Il n'avait rien entendu : il la recevait, ce soir, pour la première fois, dans la bouche de celle qui l'avait donnée.
 
-Elle repartit. Il la regarda s'éloigner, de dos, les épaules rentrées, vers la route. *Elle ne le saura jamais.* *Elle a donné ce qu'elle avait, et elle ne sait pas à qui.* Il pensa : *c'est comme ça que tout commence.*
+Elle repartit. Il la regarda s'éloigner, de dos, les épaules rentrées, vers l'escalier du couronnement, où elle attendrait le jour. *Elle ne le saura jamais.* *Elle a donné ce qu'elle avait, et elle ne sait pas à qui.* Il pensa : *c'est comme ça que tout commence.*
 
 Il faillit courir derrière elle. Il fit un pas.
 

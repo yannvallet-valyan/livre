@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 3 mai 2156.*
+#### Le refuge, 3 mai 2156
 
 La nuit où Kerr naquit, les lampes s'éteignirent.
 
@@ -76,7 +76,7 @@ Les lampes se rallumèrent d'un coup, avec un petit gémissement de moteur. Il y
 
 La porte s'ouvrit.
 
-Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se tenait Tobie. Il avait sa blouse grise de rouillé, ses cheveux en désordre, ses yeux d'un brun très doux. Il avait le souffle court. Il avait couru. Il les regarda, tous les trois, la mère, l'enfant, le technicien, avec une expression que Ruben n'avait jamais vue chez ce corps vidé : une pâleur de condamné qui apprend sa grâce.
+Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se tenait Tobie. Il avait sa blouse grise de rouillé, ses cheveux en désordre, ses yeux gris, d'une douceur qui n'était pas celle de Sacha. Il avait le souffle court. Il avait couru. Il les regarda, tous les trois, la mère, l'enfant, le technicien, avec une expression que Ruben n'avait jamais vue chez ce corps vidé : une pâleur de condamné qui apprend sa grâce.
 
 — Je suis désolé, dit-il. Il était trop tôt, je n'ai pas pu.
 
@@ -148,6 +148,6 @@ Après son départ, elle ne dormit pas.
 
 Elle regardait le plafond de pierre, la bougie qui achevait de se consumer, le petit visage endormi contre sa poitrine. Elle sentait qu'elle aurait dû être heureuse. Elle l'était. Elle était aussi épuisée, déchirée, glacée de peur. Elle était en colère contre Walther, qui n'était pas venu à temps. Elle avait honte de sa colère. Elle était en colère contre Sacha, qui venait d'écrire *père : moi* sur un carnet, avec un sourire d'enfant qu'on dispense de punition. Elle était en colère contre elle-même, qui n'avait pas eu le courage de le détromper.
 
-Elle pensa à ce qu'elle dirait à l'enfant, un jour. Elle ne trouva pas. Elle chercha des mots : *ton père n'a pas pu venir*, *ton père est un homme bon qui n'a pas le droit de te le dire*, *ton père n'est pas celui que tu crois*. Chaque phrase la blessait. Elle se dit qu'elle mentirait, sans doute, comme tout le monde. Elle se dit qu'elle mentirait mal.
+Ce qu'elle dirait à l'enfant, un jour, elle ne le trouva pas. Elle chercha des mots : *ton père n'a pas pu venir*, *ton père est un homme bon qui n'a pas le droit de te le dire*, *ton père n'est pas celui que tu crois*. Chaque phrase la blessait. Elle se dit qu'elle mentirait, sans doute, comme tout le monde. Elle se dit qu'elle mentirait mal.
 
 Elle ne savait pas à qui elle le disait. À Sacha, d'abord, qu'elle laissait croire. À Walther, ensuite, qui avait manqué la première heure. À Kerr, surtout, à qui elle faisait déjà un cadeau empoisonné. Elle se dit qu'elle le dirait à chacun, au bon moment. Elle ne le fit jamais tout à fait.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 2052
+
 Le lundi, c'étaient les genoux.
 
 Ils arrivaient à huit heures, par séries, en chaussons de feutre, avec leurs ordonnances pliées dans des mouchoirs : Madame Combe et son genou gauche, le père Tissot et les deux, la vieille Paulette, qui n'avait plus de genou du tout et le disait sans honte. Ils s'asseyaient en rang sur les chaises dépareillées de la salle d'attente, devant une pile de *Pèlerin* périmés, et se racontaient leurs opérations avec la gravité de vétérans.
@@ -48,7 +50,7 @@ Ils rirent. C'était un rire bref, de collègues, qui les surprit tous les deux.
 
 À midi, il fit des œufs au plat.
 
-Ils mangèrent debout, dans la petite cuisine derrière le cabinet, devant la fenêtre qui donnait sur la place. Il y avait un pain entamé, du beurre dans une soucoupe, un reste de fromage. Étienne coupait son œuf avec méthode, en quadrillant le jaune. Il dit, la bouche pleine :
+Ils mangèrent debout, dans la petite cuisine derrière le cabinet, devant la fenêtre qui donnait sur la place. Sur la table attendaient un pain entamé, du beurre dans une soucoupe, un reste de fromage. Étienne coupait son œuf avec méthode, en quadrillant le jaune. Il dit, la bouche pleine :
 
 — Hier, la femme du maire m'a dit que tu étais « une fille bien ».
 
@@ -64,7 +66,7 @@ Ils mangèrent debout, dans la petite cuisine derrière le cabinet, devant la fe
 
 — Pour qu'elle ne t'envie pas.
 
-Iris mordit dans son pain. Elle regarda la place : un chien qui traversait, un enfant en cartable, le facteur qui s'arrêtait devant la maison blanche des Kerr. Elle ne pensait à rien de précis. Elle pensait à la tension de Madame Combe. Elle découvrait que c'était délicieux, de penser à des choses précises.
+Iris mordit dans son pain. Elle regarda la place : un chien qui traversait, un enfant en cartable, le facteur qui s'arrêtait devant la maison blanche des Kerr. Elle n'avait en tête que la tension de Madame Combe. Elle découvrait que c'était délicieux, de penser à des choses précises.
 
 — Je n'ai jamais vu quelqu'un aimer autant les genoux des autres, dit-elle.
 
@@ -84,7 +86,7 @@ Il posa sa fourchette. Il la regarda, par-dessus ses lunettes. Il avait ses peti
 
 — Toi, par exemple. Il y a des dimanches.
 
-Elle ne répondit pas. Elle pensa : *ne dis pas ça.* Elle l'entendit le dire quand même, avec une douceur de vieux pull : « C'est idiot, n'est-ce pas ? » Elle dit : « Non. » Il dit : « Alors tant pis. » Il reprit son œuf.
+Elle ne répondit pas. *Ne dis pas ça.* Elle l'entendit le dire quand même, avec une douceur de vieux pull : « C'est idiot, n'est-ce pas ? » Elle dit : « Non. » Il dit : « Alors tant pis. » Il reprit son œuf.
 
 ---
 
@@ -98,6 +100,6 @@ L'après-midi fut plus calme. Une grippe, un abcès, une jeune mère qui voulait
 
 — Ils ont servi à couper un cordon. Celui de ton fils.
 
-Il referma le placard. Il dit : « Rentre. Théo t'attend. » Elle prit son manteau. Dans la salle d'attente, il y avait encore une chaise de travers. Elle la redressa. Elle sortit.
+Il referma le placard. Il dit : « Rentre. Théo t'attend. » Elle prit son manteau. Dans la salle d'attente, une chaise restait de travers. Elle la redressa. Elle sortit.
 
 Dehors, il faisait presque nuit. Le lac, au bout de la rue, avait pris la couleur de l'ardoise. Elle se retourna. Dans la fenêtre du cabinet, le vieux médecin se tenait debout, la lampe allumée derrière lui, les mains dans le dos, et il la regardait partir avec un air d'étonnement poli, comme on regarde un cadeau qu'on n'a pas demandé.

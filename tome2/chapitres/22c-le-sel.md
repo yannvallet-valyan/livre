@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, octobre 2062
+
 Ils se disputèrent pour la première fois à propos du sel, un samedi d'octobre 2062, et ce n'était pas du sel qu'il s'agissait.
 
 Elle avait fait des lentilles. Elle en faisait souvent, l'automne, avec un oignon, une carotte, une feuille de laurier, parce que Sacha les aimait et que le boucher de la place avait encore augmenté ses prix. Elle les avait goûtées à midi. Elle les avait trouvées justes. Quand elle revint du cabinet, à sept heures, la casserole était sur le coin du poêle, le couvercle de travers, et la cuillère en bois posée à côté, parallèle au bord de la cuisinière.
@@ -64,7 +66,7 @@ Il ne nia pas. Il la regardait, de l'autre côté de la table, avec ces yeux gri
 
 Il baissa les yeux.
 
-Elle attendit qu'il dise non. Il ne le dit pas. Il regarda ses mains, posées à plat de part et d'autre du journal plié, et elle vit ses doigts se tendre sur le bois, comme pour s'empêcher de faire un geste.
+Elle attendit qu'il dise non. Il ne le dit pas. Il regarda ses mains, posées de part et d'autre du journal plié, et elle vit ses doigts se tendre sur le bois, comme pour s'empêcher de faire un geste.
 
 — Je ne pouvais rien faire, dit-il enfin.
 
@@ -112,7 +114,7 @@ Il hocha la tête. Il alla à la huche, sortit le pain, en coupa deux tranches, 
 
 — Je sais.
 
-— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages.
+— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages. Et que, quand il était petit, quelqu'un lui laissait tous les midis des lentilles trop salées, et qu'il n'a jamais su faire autrement.
 
 Iris le regarda. Elle ne demanda pas de quel corps il parlait.
 
@@ -194,4 +196,4 @@ Elle ne répondit pas. Elle se leva, prit l'assiette, la lui mit dans les mains.
 
 Il rit. Elle rit aussi, malgré elle, le châle de travers, debout dans l'atelier froid, au milieu des copeaux. Ils rirent jusqu'à ce que la souris, derrière les planches, s'enfuie.
 
-En remontant, elle se retourna sur le seuil. Il avait repris le barreau. Mais il ne le tournait plus. Il regardait l'étagère des cahiers, la main posée à plat sur l'établi, comme pour la tenir fermée.
+En remontant, elle se retourna sur le seuil. Il avait repris le barreau. Mais il ne le tournait plus. Il regardait l'étagère des cahiers, la main posée sur l'établi, comme pour la tenir fermée.

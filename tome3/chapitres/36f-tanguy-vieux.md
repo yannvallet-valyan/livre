@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, juin 2229.*
+#### Le refuge, juin 2229
 
 Tanguy mourut à soixante-douze ans, un matin de juin 2229, sur un banc, devant une maison au toit rouge, avec un arrière-petit-fils sur les genoux.
 

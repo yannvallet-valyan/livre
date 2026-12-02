@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Le refuge, 3 mai 2174.*
+#### Le refuge, 3 mai 2174
 
-Il lut les carnets le jour de ses dix-huit ans, comme il l'avait promis.
+Kerr lut les carnets le jour de ses dix-huit ans, comme il l'avait promis.
 
 Il avait attendu. Il avait compté, depuis le soir de ses dix ans, dans la salle du fond, devant une lampe et une femme qui refermait un cahier noir : *pas encore.* Il avait dit : *je le lirai quand je serai grand.* Il avait dit cela en regardant ses mains. Il l'avait répété pendant huit ans, comme une consigne.
 
@@ -34,7 +34,7 @@ Il lui sembla qu'on lui retirait un poids des épaules.
 
 *Voilà,* pensa-t-il. *C'est lui.*
 
-Il relut la ligne. Il passa le doigt dessous. Il sentit, derrière ses côtes, une chaleur qui montait. Il se dit qu'il avait gagné. Il se dit qu'il avait raison, qu'il avait toujours eu raison, qu'il avait choisi le bon père, celui qui écrit comme lui, qui ne rature pas. Il se dit qu'il avait tout fait pour mériter cette phrase.
+Il relut la ligne. Il passa le doigt dessous. Il sentit, derrière ses côtes, une chaleur qui montait. Il avait gagné, se dit-il. Il avait raison, qu'il avait toujours eu raison, qu'il avait choisi le bon père, celui qui écrit comme lui, qui ne rature pas. Il se dit qu'il avait tout fait pour mériter cette phrase.
 
 Il eut honte. Il ne sut pas pourquoi.
 
@@ -50,7 +50,7 @@ Et dessous, d'une autre main, ronde, un peu inclinée vers la droite, au crayon,
 
 *Moi.*
 
-Le matin le trouva à la même place. Il ne pleura pas. Il n'eut pas mal, d'abord. Il eut froid. Il pensa à un tournevis, à une vis gardée dans une poche, à un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Il pensa au mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi.
+Le matin le trouva à la même place. Il ne pleura pas. Il n'eut pas mal, d'abord. Il eut froid. Il revit un tournevis, une vis gardée dans une poche, un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Et le mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi.
 
 *Je savais,* pensa-t-il. *Je ne voulais pas le savoir.*
 

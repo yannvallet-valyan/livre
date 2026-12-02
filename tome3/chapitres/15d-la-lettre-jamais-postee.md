@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 12 décembre 2045.*
+#### Vallorce, 12 décembre 2045
 
 Étienne Marle avait soixante-cinq ans, et il ne recevait plus personne après six heures.
 
@@ -22,7 +22,7 @@ Elle avait dix-huit ans, ou peut-être un peu plus. Un manteau noir trop grand, 
 
 Il le vit.
 
-Il ne sut jamais pourquoi il le vit tout de suite. Il savait seulement que, de tous les visages qu'il avait regardés en quarante ans de cabinet, il n'en avait jamais connu aucun aussi vite. Il sentit ses mains devenir froides. Il pensa, absurdement : *elle a pris le train.*
+Il ne sut jamais pourquoi il le vit tout de suite. Il savait seulement que, de tous les visages qu'il avait regardés en quarante ans de cabinet, il n'en avait jamais connu aucun aussi vite. Il sentit ses mains devenir froides. Une idée absurde lui vint : *elle a pris le train.*
 
 — Je suis… commença-t-elle.
 
@@ -44,7 +44,7 @@ Il la prit. Il en tira une feuille, une seule.
 
 Et en bas : *novembre 2026.*
 
-Il lut les trois lignes. Il les relut. La feuille entre les doigts, il ne dit rien. Il pensait à un automne dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois. Il avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose. Il ne savait pas quoi.
+Il lut les trois lignes. Il les relut. La feuille entre les doigts, il ne dit rien. Un automne lui revenait, dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois. Il avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose. Il ne savait pas quoi.
 
 *Je ne sais pas ce qui s'est passé.*
 
@@ -58,9 +58,9 @@ Il eut, d'un coup, un rire très bref, qui lui fit mal à la poitrine. Il porta 
 
 — Je ne savais pas.
 
-— Personne ne savait. Il y avait onze personnes à l'enterrement.
+— Personne ne savait. Onze personnes étaient venues à l'enterrement.
 
-Il hocha la tête. Il replia la feuille, très lentement, sur ses plis anciens. Il la remit dans l'enveloppe. Il ne la rendit pas tout de suite. Il la garda sur ses genoux, sous sa main à plat.
+Il hocha la tête. Il replia la feuille, très lentement, sur ses plis anciens. Il la remit dans l'enveloppe. Il ne la rendit pas tout de suite. Il la garda sur ses genoux, sous sa main ouverte.
 
 — Elle ne me l'a jamais envoyée, dit-il.
 
@@ -94,7 +94,7 @@ Il fit le calcul sans le vouloir. Il était médecin. Il le fit de la façon la 
 
 Il aurait pu dire : *c'est peut-être moi.* Il aurait pu dire : *je ne sais pas non plus.* Il aurait pu lui raconter le mois troué, les nuits, une maternité de Lyon où il s'était réveillé pieds nus, un matin de juillet, avec un nouveau-né dans les bras, sans savoir comment il y était venu. Il ne l'avait jamais raconté à personne. Il avait fini par croire qu'il l'avait rêvé.
 
-Il ne dit rien de tout cela. Il pensa que cette enfant venait d'enterrer sa mère, qu'elle avait pris un train dans la neige pour rapporter trois lignes à un inconnu, et qu'on ne dépose pas, sur une jeune fille de dix-huit ans, le poids d'un rêve.
+Il ne dit rien de tout cela. Cette enfant venait d'enterrer sa mère, qu'elle avait pris un train dans la neige pour rapporter trois lignes à un inconnu, et qu'on ne dépose pas, sur une jeune fille de dix-huit ans, le poids d'un rêve.
 
 — Je ne sais pas ce que je suis pour vous, dit-il.
 
@@ -114,7 +114,7 @@ Elle eut un sourire, minuscule, de travers, qui ne dura pas.
 
 — Parce qu'elle m'a dit aussi, en mourant, de venir quand il le faudrait.
 
-Étienne la regarda. Il pensa à une femme qui, dix-neuf ans plus tôt, avait écrit *ne me cherche pas* et ne l'avait pas envoyé. On n'écrit pas une phrase pareille à quelqu'un qu'on ne veut plus voir. On l'écrit à quelqu'un dont on a peur d'être retrouvé.
+Étienne la regarda. Il revoyait une femme qui, dix-neuf ans plus tôt, avait écrit *ne me cherche pas* et ne l'avait pas envoyé. On n'écrit pas une phrase pareille à quelqu'un qu'on ne veut plus voir. On l'écrit à quelqu'un dont on a peur d'être retrouvé.
 
 — Il y a une chambre, sous le toit, au-dessus du cabinet, dit-il. Elle est vide. Et j'ai besoin de quelqu'un, au cabinet. Mon infirmière est partie à la retraite en septembre. Vous savez faire un pansement ?
 

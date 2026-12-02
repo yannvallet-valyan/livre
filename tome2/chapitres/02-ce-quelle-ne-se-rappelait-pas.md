@@ -2,9 +2,13 @@
 
 *(premier jet)*
 
+#### Vallorce, puis Lyon, 17-20 octobre 2026. Premier tour
+
 *Cahier noir. Tour 1, J + 31.*
 
 *Ce n'est pas le tour que je mesurerai le plus souvent. Dans celui-là, les variables É. et N. se cherchent à la loyale ; S. leur offre une nuit, par écrit, en sachant ; il en naît une fille, le 3 août, qu'on appellera Anne. Dans celui-ci, ils ont franchi le mètre la nuit du 16 octobre, sans réveiller personne. Il n'y aura pas d'Anne. Il y aura une autre enfant.*
+
+*Sa mère l'appellera Iris, sans savoir d'où lui vient ce nom. Moi, je le sais : il vient d'É., qui a laissé au refuge, en 2137, une fille de sept ans qui s'appelle Iris. Il y aura donc deux Iris, à cent trois ans de distance. Elles ne sont pas sœurs. Elles ont le même front.*
 
 *Je n'interviens pas. — K.*
 
@@ -14,9 +18,9 @@ Sophia Varenne se réveilla à six heures quarante, comme tous les jours, sans r
 
 Il était sur la table de la cuisine, fermé, les deux stylos posés en croix dessus comme deux couverts. Elle ne l'avait pas ouvert depuis le samedi. Elle ne l'ouvrirait pas. Elle savait ce qu'elle y trouverait : une page blanche à droite, et à gauche sa propre écriture, bleue, penchée, qui s'arrêtait au soir du 16 sur une phrase sans verbe. *Cote : 409,80. Froid.*
 
-Elle avait toujours noté tout. C'était la première fois qu'une nuit entière manquait à ses relevés. Elle avait noté, pendant quinze ans, des niveaux de lacs, des températures de l'eau, des cotes de barrages et des jours de crue, dans une série de carnets qu'elle gardait dans une valise, par ordre de date, avec l'espoir confus qu'un jour quelqu'un voudrait les lire. Elle avait noté la mort de son père, sans le connaître, dans la marge d'un relevé de Chambéry. Elle avait noté les jours d'après sa séparation d'avec Julien, en trois colonnes : *dormi, mangé, pleuré.* Il n'y avait rien, pour la nuit du 16.
+Elle avait toujours noté tout. C'était la première fois qu'une nuit entière manquait à ses relevés. Elle avait noté, pendant quinze ans, des niveaux de lacs, des températures de l'eau, des cotes de barrages et des jours de crue, dans une série de carnets. Elle les gardait dans une valise, par ordre de date, avec l'espoir confus qu'un jour quelqu'un voudrait les lire. Elle avait noté la mort de sa grand-mère, qu'elle n'avait pas connue, dans la marge d'un relevé de Chambéry. Elle avait noté les jours d'après sa séparation d'avec Julien, en trois colonnes : *dormi, mangé, pleuré.* Il n'y avait rien, pour la nuit du 16.
 
-Elle se leva, but un verre d'eau debout, et refit, comme chaque matin, l'inventaire de ce qui lui restait. Un plafond à poutres qui n'était pas celui de sa chambre. Un drap qui sentait la lavande et le médicament. Une main d'homme, large, chaude, posée sur sa hanche gauche à l'endroit exact du bleu de septembre. Et, dans sa propre bouche, la nuit, une phrase prononcée par quelqu'un d'autre, d'une voix qui avait ses consonnes et pas sa façon de les poser.
+Elle se leva, but un verre d'eau debout, et refit, comme chaque matin depuis le samedi, l'inventaire de ce qui lui restait de ce matin-là. Un plafond à poutres qui n'était pas celui de sa chambre. Un drap qui sentait la lavande et le médicament. Une main d'homme, large, chaude, posée sur sa hanche gauche à l'endroit exact du bleu de septembre. Et, dans sa propre bouche, la nuit, une phrase prononcée par quelqu'un d'autre, d'une voix qui avait ses consonnes et pas sa façon de les poser.
 
 *Pardon.*
 
@@ -58,9 +62,9 @@ Elle laissa sur la table le carnet gris, les deux stylos, sa carte de lecteur de
 
 La voiture démarra du premier coup. Elle prit la route du tunnel sans regarder le barrage. Dans le rétroviseur, la petite cabine était allumée, comme chaque matin, et dans la fenêtre une silhouette immobile, droite, qui la regardait partir. Elle ne leva pas la main.
 
-À la sortie de la vallée, elle croisa une camionnette de la poste qui montait. Le conducteur la salua. Elle ne rendit pas le salut. Elle roulait trop vite, les mains crispées sur le volant, les yeux sur la ligne, avec ce calme exagéré des gens qui se disent qu'il suffit de ne pas penser. Elle écoutait la radio, sans l'entendre. Une voix parlait de météo, d'un front froid sur les Alpes, d'une première neige attendue au-dessus de mille huit cents mètres. Elle pensa à la cote du lac. Elle pensa : *409,52.* Elle pensa que, dans six jours, on aurait baissé le niveau de trente centimètres de plus, et qu'elle ne serait pas là pour le noter.
+À la sortie de la vallée, elle croisa une camionnette de la poste qui montait. Le conducteur la salua. Elle ne rendit pas le salut. Elle roulait trop vite, les mains crispées sur le volant, les yeux sur la ligne, avec ce calme exagéré des gens qui se disent qu'il suffit de ne pas penser. Elle écoutait la radio, sans l'entendre. Une voix parlait de météo, d'un front froid sur les Alpes, d'une première neige attendue au-dessus de mille huit cents mètres. La cote du lac lui revint d'elle-même : *409,52.* Dans six jours, on aurait baissé le niveau de trente centimètres de plus, et qu'elle ne serait pas là pour le noter.
 
-À quarante kilomètres, sur une aire d'autoroute déserte, elle s'arrêta, ouvrit la portière, et vomit dans l'herbe humide, jusqu'à ce que son corps cesse de lui demander des comptes. Elle s'essuya la bouche. Elle resta penchée un moment, une main sur le ventre. Elle la retira très vite, sans savoir pourquoi.
+À quarante kilomètres, sur une aire d'autoroute déserte, elle s'arrêta, ouvrit la portière, et vomit dans l'herbe humide, jusqu'à ce que son corps cesse de lui demander des comptes. Elle s'essuya la bouche. Elle resta penchée un moment, les mains sur les genoux. Elle vomissait sa peur, se dit-elle.
 
 Elle se redressa. Elle se dit que c'était la fatigue, la peur, le café du matin, tout ce qu'une hydrologue peut se dire pour ne pas lire la courbe.
 

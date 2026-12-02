@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 20 août 1958
+
 Elle prépara le sabotage pendant onze nuits.
 
 C'est ce qu'elle se dirait ensuite, pour se pardonner : qu'elle avait pris le temps, qu'elle n'avait pas cédé à un coup de tête. Elle avait observé, vérifié, noté. Elle s'était fait un petit carnet, dans le fond de la huche, où elle consignait à la mine de plomb les heures de ronde, les tours de garde, les habitudes de chacun. Elle l'avait déchiré à l'aube du dixième jour, de peur qu'on le trouve. Elle l'avait appris par cœur.
@@ -30,7 +32,7 @@ Elle chanta.
 
 *Dors, la rivière, dors sous le pont.*
 
-Il se rendormit au bout de deux couplets. Elle resta ainsi, la joue contre ses cheveux, qui sentaient le lait et le savon noir. Elle écoutait son souffle. Elle pensait qu'elle ne le reverrait pas, dans une autre vie, avec ce menton-là, cette façon de serrer les poings, cette petite sueur au front. Elle pensait qu'elle ferait n'importe quoi pour que cet enfant devienne un homme, et qu'elle venait de décider de risquer, pour y parvenir, la seule chose qu'elle ne pouvait pas lui donner : sa certitude.
+Il se rendormit au bout de deux couplets. Elle resta ainsi, la joue contre ses cheveux, qui sentaient le lait et le savon noir. Elle écoutait son souffle. Elle ne le reverrait pas, dans une autre vie, avec ce menton-là, cette façon de serrer les poings, cette petite sueur au front. Elle ferait n'importe quoi pour que cet enfant devienne un homme, et qu'elle venait de décider de risquer, pour y parvenir, la seule chose qu'elle ne pouvait pas lui donner : sa certitude.
 
 Elle ne sut pas dire si c'était de l'amour ou de l'orgueil.
 

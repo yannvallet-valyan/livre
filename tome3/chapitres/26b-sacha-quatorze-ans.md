@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Vallorce, février 2064.*
+#### Vallorce, février 2064
 
-Il prit sa première pastille un mardi de février, à dix-huit heures douze, à l'infirmerie de l'école, avant l'étude.
+Sacha prit sa première pastille un mardi de février, à dix-huit heures douze, à l'infirmerie de l'école, avant l'étude.
 
 Il ne le dirait à personne. Il avait quatorze ans, en février 2064, et il savait depuis longtemps que ce qu'on voulait lui cacher était précisément ce qu'il devait connaître. La directrice avait fait une annonce, le lundi, dans la cour : un complément, pour le sommeil, offert par un laboratoire, distribué le soir à l'infirmerie, à qui voulait. Tout le monde en prenait. On les appelait « les douces », comme on dit les vitamines ; les parents des autres les achetaient déjà en pharmacie, et personne, dans la file, ne trouvait étrange qu'on donne aux enfants quelque chose pour mieux oublier leurs rêves. L'infirmière tendait une petite boîte blanche, avec un logo en forme de feuille, et une pastille ronde, qu'on mettait sous la langue. Il avait reconnu la boîte. Il l'avait déjà vue une fois, posée sur une table de salon, entre deux tasses de thé.
 
@@ -18,7 +18,7 @@ Il n'en avait pas voulu à Théo. Il avait seulement pensé : *il sait quelque c
 
 Pourquoi la prit-il ?
 
-Il ne le sut jamais bien. Il crut, plus tard, qu'il l'avait fait pour savoir. Pour savoir ce que c'était, de ne plus entendre cette voix dans sa tête, ce murmure qui lui répétait, depuis l'enfance, des phrases qu'il n'avait pas écrites : *Compte. Je n'interviens pas. Le sang mène au passé.* Il les entendait la nuit, le jour, à l'école, dans son sommeil. Il pensait être fou. Il n'en parlait à personne.
+Il ne le sut jamais bien. Il crut, plus tard, qu'il l'avait fait pour savoir. Pour savoir ce que c'était, de ne plus entendre cette voix dans sa tête, ce murmure qui lui répétait, depuis l'enfance, des phrases qu'il n'avait pas écrites : *Compte. Je n'interviens pas. Le sang mène au passé.* Il les entendait la nuit, le jour, à l'école, dans son sommeil. Il se croyait fou. Il n'en parlait à personne.
 
 Il savait que ce n'était pas une folie. C'était une présence. Une mémoire qui n'était pas la sienne, qui lui venait d'un autre âge, d'un autre corps, d'une autre vie. Il la sentait grandir. Il la sentait s'approcher, de mois en mois, comme une marée.
 

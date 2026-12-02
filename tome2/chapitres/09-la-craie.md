@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, 2030-2039
+
 Elle apprit à lire avant de savoir marcher droit.
 
 C'était la légende familiale, que racontait Hélène aux voisines, avec ce ton de fierté un peu effrayée des grands-mères qui n'ont pas compris leur petite-fille. On avait trouvé Iris, à trois ans, assise dans la cuisine, un morceau de craie à la main, en train de recopier sur le carrelage les lettres d'un paquet de sucre. Elle ne les copiait pas : elle les *traçait*, d'un geste lent et sûr, comme si ses doigts les avaient toujours connues. Elle tenait la craie entre le pouce et le majeur. Hélène lui avait montré l'autre façon, la bonne, celle qu'on apprend à l'école. Iris l'avait regardée avec une patience polie, et avait recommencé comme avant.
@@ -16,7 +18,7 @@ Elle l'élevait seule, et elle l'élevait mal : par excès de silence. Elle trav
 
 Les nuits étaient difficiles.
 
-Iris ne dormait pas comme les autres enfants. Elle dormait en deux temps : un premier sommeil lourd, profond, d'où il était impossible de la tirer, puis, vers trois heures, quelqu'un se redressait en elle. Elle s'asseyait dans son lit, les yeux ouverts, et parlait. Pas des mots d'enfant. Des phrases entières, claires, posées, dans une voix qui n'était pas la sienne. Une voix de femme, grave, fatiguée.
+Iris ne dormait pas comme les autres enfants. Elle dormait en deux temps : un premier sommeil lourd, profond, d'où il était impossible de la tirer, puis, vers trois heures, quelqu'un se redressait en elle. Elle s'asseyait dans son lit, les yeux ouverts, et parlait, par phrases entières, claires, posées, dans une voix qui n'était pas la sienne. Une voix de femme, grave, fatiguée.
 
 Elle disait : « Ne bouge pas. Je compte. »
 

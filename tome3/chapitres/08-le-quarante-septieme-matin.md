@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Vallorce, septembre 2026. Quarante-septième tour.*
+#### Vallorce, septembre 2026. Quarante-septième tour
 
-Il ouvrit les yeux dans le bureau de Bastien pour la quarante-septième fois.
+Kerr ouvrit les yeux dans le bureau de Bastien pour la quarante-septième fois.
 
 Il n'eut pas à compter. Il avait cessé de compter les tours. Il savait seulement que la lumière était celle de la mi-septembre, que le lac était bas, que l'odeur de moquette et de café refroidi était la même qu'à chaque fois. Il connaissait la couleur exacte de la poussière sur le rebord de la baie. Il avait appris, au fil des siècles, à reconnaître son arrivée à ces détails : un store à demi baissé, un agenda ouvert sur le jeudi 17, un verre de thé dont la rondelle de citron avait tourné.
 
@@ -22,13 +22,13 @@ Il avait été un directeur affable, un directeur froid, un directeur ivre. Il a
 
 Il avait adopté la politesse comme un manteau. Elle lui allait bien. Elle avait cet avantage, qu'on lui avait vite fait remarquer, de ressembler à une forme d'absence.
 
-Dans le tiroir de droite, il y avait toujours la même enveloppe. *Ce qui efface.* Il ne l'ouvrit pas. Il connaissait chaque mot, il l'avait écrit quarante-six fois. Il la retourna simplement, pour voir l'encre. Elle était fraîche. Elle l'était toujours.
+Le tiroir de droite gardait toujours la même enveloppe. *Ce qui efface.* Il ne l'ouvrit pas. Il connaissait chaque mot, il l'avait écrit quarante-six fois. Il la retourna simplement, pour voir l'encre. Elle était fraîche. Elle l'était toujours.
 
 Il ouvrit le cahier noir.
 
 Il le faisait chaque matin, avec la même lenteur, à la façon dont on ouvre une lettre dont on connaît d'avance le contenu. Le cahier avait un rythme : une page par nuit, parfois deux. Il commençait toujours par la même ligne : *Tour 47. J + n.* Puis des mesures, des notes, des phrases sèches, que l'écriture fine alignait sans une rature.
 
-*J + 0. Hôte B.K. : stable.*
+*J + 2. Hôte B.K. : stable.*
 
 *Piézomètre 4 : anomalie persistante.*
 
@@ -42,7 +42,7 @@ Il connaissait cette phrase. Il l'avait lue quarante-six fois. Il la lirait une 
 
 Il ne s'en était jamais expliqué. Il savait qui en était l'auteur : K., l'homme des carnets, celui qu'il avait appelé son père jusqu'à dix-huit ans, et qui serait son fils. Il l'avait reconnu au premier tour, à la main qui avait écrit dans son cahier, à la fatigue de l'écriture, à cette douceur qui se glissait dans chaque rapport. Il avait supposé que K. s'inquiétait de Bastien, de cet homme qu'il regardait dormir, depuis tant d'années, sans pouvoir lui parler. Il y avait quelque chose d'insupportable à penser que son fils, du fond d'un corps qu'il ne possédait pas, avait de la pitié pour un étranger.
 
-Il avait envie de lui écrire. Il l'avait fait, parfois, au tour 3, au tour 9, au tour 22. Des mots courts, polis, sans question. *Je vous lis.* *Merci pour la cote.* Le cahier, le lendemain, ne contenait aucune réponse. Il y avait à la place une ligne qu'on n'attendait pas : *Je ne dois pas te parler. Pas encore.*
+Il avait envie de lui écrire. Il l'avait fait, parfois, au tour 3, au tour 9, au tour 22. Des mots courts, polis, sans question. *Je vous lis.* *Merci pour la cote.* Le cahier, le lendemain, ne contenait aucune réponse. À la place se trouvait une ligne qu'on n'attendait pas : *Je ne dois pas te parler. Pas encore.*
 
 Il avait fini par comprendre que c'était la règle. K. lui avait écrit toute sa vie de ne pas lui répondre.
 

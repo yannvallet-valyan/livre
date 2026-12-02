@@ -2,15 +2,17 @@
 
 *(premier jet)*
 
+#### Vallorce, décembre 2045 - mai 2046
+
 Vallorce, en 2046, avait une digue de quatre cents mètres, un lac plein à ras bord et une population de trois cent quarante habitants, dont la moitié travaillait pour un laboratoire qu'on n'appelait jamais par son nom.
 
-Iris y arriva avec une valise et une lettre. Elle ne trouva pas le médecin de la lettre. Elle trouva, un soir de neige, un homme de soixante-cinq ans, aux mains lentes, au sourcil gauche barré d'une cicatrice, qui la fit entrer dans la salle d'attente de son cabinet de la place de l'église, lui prépara un chocolat chaud, puis lut l'enveloppe et resta immobile, la page entre les doigts, sans rien dire. Il ne lui demanda pas son nom. Elle le lui dit le soir, sur le seuil de la chambre, et il répondit : « Je sais. » Il y avait dans son regard une tendresse de vieillard, de celles qu'on réserve aux enfants qu'on n'a pas eus. Il dit : « Elle écrivait bien, votre mère. » Il dit : « Vous resterez ici. J'ai besoin d'une infirmière. » Il ne lui demanda rien d'autre. Elle le crut. Elle eut tort de le croire aussi vite, ou raison.
+Iris y arriva avec une valise et une lettre. Elle ne trouva pas le médecin de la lettre. Elle trouva, un soir de neige, un homme de soixante-cinq ans, aux mains lentes, au sourcil gauche barré d'une cicatrice. Il la fit entrer dans la salle d'attente de son cabinet, sur la place de l'église, et lui prépara un chocolat chaud. Puis il lut l'enveloppe et resta immobile, la page entre les doigts, sans rien dire. Il ne lui demanda pas son nom. Elle le lui dit le soir, sur le seuil de la chambre, et il répondit : « Je sais. » Son regard avait une tendresse de vieillard, de celles qu'on réserve aux enfants qu'on n'a pas eus. Il dit : « Elle écrivait bien, votre mère. » Il dit : « Vous resterez ici. J'ai besoin d'une infirmière. » Il ne lui demanda rien d'autre. Elle le crut. Elle eut tort de le croire aussi vite, ou raison.
 
 ---
 
 Les premières semaines, elle ne parla à personne.
 
-Elle occupait une chambre mansardée, au-dessus du cabinet, avec un lit de fer, une commode, une fenêtre qui donnait sur le clocher. Il y avait, accroché au mur, un portrait de femme au crayon, qui ressemblait à quelqu'un qu'elle ne parvenait pas à situer. Étienne lui avait dit : « C'était la chambre de Claire. » Elle n'avait pas osé demander qui était Claire. Elle l'avait appris au village, par une voisine : l'épouse du docteur, morte d'un anévrisme, un mardi matin, en remplissant le lave-vaisselle.
+Elle occupait une chambre mansardée, au-dessus du cabinet, avec un lit de fer, une commode, une fenêtre qui donnait sur le clocher. Au mur était accroché un portrait de femme au crayon, qui ressemblait à quelqu'un qu'elle ne parvenait pas à situer. Étienne lui avait dit : « C'était la chambre de Claire. » Elle n'avait pas osé demander qui était Claire. Elle l'avait appris au village, par une voisine : l'épouse du docteur, morte d'un anévrisme, un mardi matin, en remplissant le lave-vaisselle.
 
 Elle se levait à six heures. Elle descendait à la cuisine. Étienne était déjà là, en robe de chambre, devant une cafetière italienne qu'il astiquait comme un trophée. Il lui servait du chocolat chaud, qu'il faisait lui-même, avec du vrai chocolat noir râpé dans du lait entier. Ils mangeaient sans parler. Il lisait le journal, qu'il faisait imprimer chaque nuit par la vieille machine du cabinet parce qu'il refusait de lire sur une montre, en le tenant très loin des yeux, avec des grognements qui voulaient dire *tiens* ou *encore*. Elle regardait par la fenêtre le lac gelé, la brume, le chemin de halage. Elle se disait qu'elle avait trouvé un endroit où l'on pouvait ne pas dire.
 
@@ -20,7 +22,7 @@ Le soir, elle marchait. Elle faisait le tour de la place, puis celui du lac. Ell
 
 Elle rencontra Théo Kerr le premier dimanche de mars, au bord du lac.
 
-Elle marchait sur le chemin de halage, les mains dans les poches, sans but, parce qu'à Vallorce on marche pour ne pas penser. Il y avait de la glace sur les bords. L'eau, plus loin, était d'un gris lisse, tendue comme une peau sur un tambour. Elle y cherchait la forme d'un clocher. Elle n'en voyait pas.
+Elle marchait sur le chemin de halage, les mains dans les poches, sans but, parce qu'à Vallorce on marche pour ne pas penser. La glace prenait sur les bords. L'eau, plus loin, était d'un gris lisse, tendue comme une peau sur un tambour. Elle y cherchait la forme d'un clocher. Elle n'en voyait pas.
 
 Un garçon était assis sur le muret, les jambes ballantes, un caillou à la main.
 

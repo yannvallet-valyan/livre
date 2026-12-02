@@ -2,9 +2,11 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, nuit du 13 au 14 novembre 1958
+
 Il se réveilla dans un corps qui ne criait pas.
 
-C'était la première chose qu'il remarqua : le silence. Il avait attendu, la poussée de l'hôte qui hurle, le cognement contre les parois, la plainte. Il n'y avait rien. Il y avait seulement, au fond, une sorte de tiédeur apaisée, de soupir, comme celle d'un homme qui s'endort dans un fauteuil, un soir, devant un feu. Il pensa : *il dort.* Il pensa : *il sait.*
+C'était la première chose qu'il remarqua : le silence. Il avait attendu, la poussée de l'hôte qui hurle, le cognement contre les parois, la plainte. Il n'y avait rien. Il y avait seulement, au fond, une sorte de tiédeur apaisée, de soupir, comme celle d'un homme qui s'endort dans un fauteuil, un soir, devant un feu. *Il dort*, nota-t-il. *Il sait.*
 
 Il ouvrit les yeux. Il était debout, sur la berge de ciment, devant un mur immense, qui montait vers un ciel sans lune. Il avait dans la main gauche un petit boîtier, à écran vert, qui bourdonnait, et sous le bras un cahier noir. Il portait un pardessus sombre, trop chaud, un chapeau. Il ne savait plus où il avait laissé le reste.
 
@@ -16,7 +18,7 @@ Il hésita. Il biffa *Tour 47*. Il écrivit : *Tour ?*
 
 Il ne savait plus. Il avait perdu le compte. Il ne se rappelait pas combien de fois il avait fait cela, dans combien de corps, dans quelles nuits. Il savait seulement qu'il était arrivé quelque part, qu'on l'avait mis là, et qu'il devait regarder.
 
-Il s'accroupit au pied du mur. Il posa la main sur le béton. Il était tiède. Il y avait, dessous, un très léger frémissement, comme la respiration d'une bête endormie. Il pensa : *c'est là.* Il pensa : *c'est ici que tout se fait.*
+Il s'accroupit au pied du mur. Il posa la main sur le béton. Il était tiède. Il y avait, dessous, un très léger frémissement, comme la respiration d'une bête endormie. *C'est là. C'est ici que tout se fait.*
 
 ---
 
@@ -40,7 +42,7 @@ Il l'entendit avant de la voir : un pas de femme, mesuré, qui marchait sur la b
 
 Puis la lueur du boîtier tomba sur elle.
 
-Il resta sans voix. Il ne comprit pas ce qui lui arrivait. Il y avait, dans ce visage de paysanne, quelque chose qu'il connaissait, et qu'il n'aurait pu dire : une façon de tenir le menton, de froncer à peine les sourcils, de se tenir très droite, sans bouger, comme quelqu'un qui retient quelque chose de très lourd. Il y avait un front trop grand pour sa figure. Il y avait, au coin de la paupière gauche, minuscule, presque invisible, un grain de beauté.
+Il resta sans voix. Il ne comprit pas ce qui lui arrivait. Ce visage de paysanne avait quelque chose qu'il connaissait, et qu'il n'aurait pu dire : une façon de tenir le menton, de froncer à peine les sourcils, de se tenir très droite, sans bouger, comme quelqu'un qui retient quelque chose de très lourd. Le front était trop grand pour sa figure. Il crut voir, au coin de la paupière gauche, minuscule, presque invisible, un grain de beauté.
 
 Il sentit son cœur battre, dans la poitrine d'un homme qui n'était pas lui.
 

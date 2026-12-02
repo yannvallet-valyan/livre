@@ -208,3 +208,133 @@ Problème : une ouverture dans le parement amont, au pied, sous ou contre l'eau 
 - **Ce qui marche** : l'idée du carnet à deux encres ; la montée du mystère par indices (registres, dessins, cheveux longs/courts, craie) ; Sophia, Étienne, Anselme, Corinne, Mathis, Kerr sont humains et contradictoires ; les révélations de `30`-`31` et `33`-`36` sont préparées et payées ; la fin (dissolution consentie, Anne, Épilogue-tragédie, Coda-boucle) est forte et cohérente.
 - **Ce qui fragilise** : (1) saturation de termes de boucle à partir de `18`-`19` puis `31` (tours, spirale, ligne B, écart de poussière, variante rester) : le lecteur débutant peut lâcher ; (2) quelques contradictions factuelles (T1-02, T1-16, T1-17, T1-18) ; (3) deux points de crédibilité physique (T1-08 la brèche, T1-11 la propagation jusqu'en 2090) ; (4) la Coda demande au lecteur un saut non balisé (T1-20).
 - **Personnages à surveiller** (analyse complète à l'étape 2) : Élise est presque toujours juste et lucide ; il lui manque une vraie faute assumée ou un moment d'égoïsme visible (elle se le reproche, mais n'agit jamais mal). Noé a, lui, sa part d'ombre (le mensonge, « là-bas elle ne saura pas qu'elle m'a oublié ») : c'est le personnage le plus humain du couple. Sophia est remarquable (jalousie, colère, rature « Et si je ne voulais pas ? »).
+
+
+## Séance 2 — Tome 2 (*La Dame du lac*)
+
+### Constat transversal
+**T2-00** — ✅ *corrigé V3.110 : repères `####` ajoutés aux 67 chapitres du T2 et convertis au même format dans les 70 chapitres du T3.* — Aucun chapitre des tomes 2 et 3 (140 fichiers) n'a de repère `#### Lieu, date`, alors que le T1 en a depuis V3.103. Le T2 alterne 1958 (Iris dans Rose), 2026 (tour brisé), 2027-2070 (Iris du passé, Kerr), 2137-2180 : sans repère, le lecteur doit deviner l'époque à chaque chapitre. Gravité : C (compréhension). Statut : certain. Proposition : ajouter un repère à chaque chapitre (même système que le T1).
+
+### Journal de lecture
+- `01` : Iris (du passé) arrive dans Rose en juin 1958. Ouverture en miroir du T1 (« L'odeur vint avant tout le reste »), efficace. Le lecteur qui sort du T1 doit comprendre seul que cette Iris n'est pas celle du T1 (elle se souvient de Lyon, d'une boîte à chaussures, d'un fils de 15 ans) : à baliser (cf. T2-00).
+- `01b` : apprentissage du corps de Rose, l'enfant Anselme, le pain raté (« Faut pas serrer ») : très beau.
+- `02` : K (« Tour 1 ») puis Sophia du tour brisé, qui fuit. Chapitre fort mais temporellement confus (cf. T2-02).
+- `03` : le mur de la cuisine comme carnet (« J'ai peur. » / « Moi aussi. ») : excellent écho du T1. Jean très humain.
+- `03a` : Rose seule, avant Iris ; Jean qui retire les oignons. Très bon.
+- `03b` Rose : le pain soigné par une autre ; l'enfant mort (Paul, 1954). « Et qu'on ne prenne pas celle qui est avec moi » : très beau.
+- `03c` : la réunion ; Walther Kerr parfaitement campé (« Je ne suis pas ici pour vous convaincre »). Rose magnifique.
+- `04` Lyon : Hélène et Sophia, silences justes, « les promesses sont des digues ».
+- `04b`/`04c` : le bal vu deux fois (Rose, puis Odette). Le doublon est assumé et fonctionne : la seconde version révèle une voyageuse dans Odette (59 dans la farine).
+- `05` : les deux voix à travers le mur, écho direct du T1 (coups au mur). Très bon.
+- `05b` : le lavoir ; Iris du passé (2066) rencontre Iris du présent (2160) dans Odette, sans que ni l'une ni l'autre le sache. Le lecteur attentif le comprend par le portrait d'Élise : construction remarquable. Rose se coupe les cheveux : raccord parfait avec T1 `32`.
+- `05c` : les lettres sans réponse ; ironie juste (écho de l'Épilogue du T1).
+- `06` : l'accouchement (« Je peux ? — Vas-y ») : un des sommets émotionnels.
+- `07` : Étienne somnambule jusqu'à Lyon. « Elle s'appelle Iris. — Pourquoi ? — Ça m'est venu. » Fort.
+- `08` : Walther vu par Iris ; le chantier humain (Orsini, le petit Marcel). « Pardon, Rose. » Bon.
+- `09` : enfance d'Iris (craie, 59 cercles, « Soixante, ça n'existe pas encore ») : excellent.
+- `09a` Sophia : culpabilité d'avoir dit « Vas-y » ; « Je te le promets, Sophia » par la bouche de l'enfant : fort.
+- `09b` (le quai, 2036) : Hélène raconte ; beau, mais contredit le T1 sur la dernière nuit (T2-06).
+- `09c` (le toit, ~2042) : Lise, la dispute mère/fille (« Qui est mon père ? ») : juste. Placé **avant** `09y` (2041) : ordre non chronologique sans repère (T2-00).
+- `09y` : mort d'Hélène ; « Il faudra être deux » pour le troisième couplet : belle graine.
+- `09z` : la nuit du sabotage (1958). « la plus mauvaise prière : celle qu'on espère inexaucée » : très bon.
+- `10` la pompe : le prix humain du sabotage (Moretti). « Elle avait cru déplacer une machine. Elle avait déplacé des hommes. » Très bon.
+- `10b` le marché : Odette (Iris du présent) obtient d'Iris du passé qu'elle laisse venir le lac contre la promesse de sauver son fils. Manipulation tendre ; crédible.
+- `11` l'enregistrement (2040) : trahison de Lise et de son père, Léthé ; chapitre-clef, efficace.
+- `12` la voisine : dénonciation d'Odette, Jean s'accuse. « C'EST TOI » / « Oui. Pardon. » : remarquable.
+- `13` le poêle : Walther brûle le dossier. Excellent portrait (« Je ne le referai pas. » / « Il le referait. »).
+- `13b` lettre de Walther à Margrit : très belle. La retrouvée par Kerr en 2026 relie bien.
+- `13c` le notaire : Rose « Je veux qu'on sache que je n'ai pas dit oui » ; le panier d'œufs. Très bon.
+- `14` (2045) mort de Sophia, la lettre jamais postée, départ d'Iris pour Vallorce : solide.
+- `15` (1958) l'aube : Iris découvre qu'elle peut rester éveillée de jour ; « Théo » a menti. Twist majeur (cf. T2-09). « Reprends ta maison » : beau.
+- `16` (2046) : Iris à Vallorce ; Étienne vieilli, infirmière ; Théo Kerr (17 ans, porte le nom de son frère noyé) : « Vous êtes en avance. » Bon.
+- `16a` : les carnets de Sophia ; « 9 juillet… Je ne l'ai pas choisie. Je la garde. » ; Théo « lit » trop (indice). Très bon.
+- `16b` : dîner chez Bastien Kerr ; « Il y a des jours où je ne sais pas lequel des deux est à table. » Glaçant, juste.
+- `16c` : Iris infirmière ; la fièvre (elle compte) ; premier baiser. Bien.
+- `17` (13 oct. 1958) : la préfecture ; Iris prend un jour, échoue. Bien construit.
+- `18` : Anselme tombe dans le canal, Walther le sauve, Rose l'embrasse. Scène forte ; « Je ne prendrai plus jamais un jour. / Elle en prendrait un autre. »
+- `19` grain de beauté (Sacha naît le 3 févr. 2050) ; `19a` Étienne comprend sans comprendre : très beaux. `19b` années douces, `19c` journée de cabinet (Étienne drôle, humain), `19d` gigot raté : la respiration nécessaire avant la chute ; peut-être un peu longue (trois chapitres de bonheur domestique d'affilée).
+- `20` Rose parle à Iris (« Si vous reprenez un seul jour sans me prévenir, je vous chasserai à coups de chapelet ») : excellent ; `21` Jean : très bon.
+- `22` à `22d` (2056-2063) : Sacha, Léon, le pain gardé, « Tu pars quand ? », nager. Le fil Théo/Sacha est le plus émouvant du tome.
+- `22z`, `23`, `25`, `26z`, `26zz`, `27` (nov. 1958) : la fin du village. Très fort, parfois répétitif (cf. T2-13).
+- `24`, `24c` : Théo est un voyageur (Kerr) dans un corps vidé par la pastille ; Bastien le sait. Révélation bien amenée.
+- `26`, `26b` (2064) : la pastille, Lise. Dur et juste.
+- `28` (déc. 2065) : la dernière nuit de Sacha ; Théo pose l'éclat ; l'adieu à Étienne (« Tout ce que vous aimez ici n'existerait pas »). Très fort.
+- `29`, `29b` (nuit du 13 au 14 nov. 1958) : la rencontre mère/fils (Iris dans Rose, K dans Walther) vue des deux côtés ; raccord exact avec T1 `32`. Sommet du tome.
+- `30` : la cache, les cahiers noirs, l'éclat retiré du crâne de Sacha (« Un donneur. Il ne s'en servait plus. ») : écho bouleversant du T1 `03`.
+- `31` : la vanne ; Jean pose la lampe sur le paillasson (explique T1 `32`) ; Iris se dissout dans Rose. `31b` : Walther s'assoit à la table pour cinq et se laisse noyer. Magnifique.
+- `32` : Iris part (Lyon, janv. 2066), Étienne veille. `33` Épilogue : Malpasset, Jean, 1980, « Et lui. » Fin à la hauteur.
+
+### Bilan du tome 2 (premier lecteur)
+- **Force** : c'est le tome le plus émouvant. Rose, Jean, Walther, Étienne vieux, Sacha et Théo sont des personnages pleinement humains, contradictoires, avec des fautes (Iris sabote et blesse un ouvrier, laisse l'enfant à Odette ; Odette dénonce ; Théo laisse son fils prendre la pastille). Les raccords avec le T1 sont d'une précision remarquable (lampe, table pour cinq, cheveux ras, « Ce n'est pas encore vous », « Un donneur »).
+- **Faiblesses** : (1) **aucun repère de lieu/date** (T2-00) alors que le tome alterne 1958 et 2027-2066 et que plusieurs chapitres ne sont pas dans l'ordre chronologique (`09c` avant `09y`) ; (2) une **règle du T1 renversée** (on peut rester éveillée de jour, T2-09) qui demande un lien explicite avec le manuel ; (3) quelques contradictions factuelles avec le T1 (T2-01, T2-06, T2-07) ; (4) la quinzaine finale de 1958 est racontée en six chapitres avec des redites (T2-13) ; (5) une fausse piste involontaire possible (Théo sale trop, comme Noé, T2-12).
+- **Rythme** : les trois chapitres « années douces » (`19b`, `19c`, `19d`) sont beaux mais longs ; un lecteur de thriller y décrochera. On pourrait fondre `19c` dans `19b`.
+
+### Anomalies
+**T2-01** — ✅ *corrigé V3.110 (« sa grand-mère » ; Hélène : « Ta mère sait qui est son père. Elle ne sait pas pourquoi je suis partie. »).* — (élargi : voir aussi `09b` « Ta mère sait qu'elle n'a pas de père », et `09c` « Qui est mon père ? — Je ne sais pas… il avait une cicatrice » qui, elle, parle d'Étienne et reste juste) `02-ce-quelle-ne-se-rappelait-pas.md` : « Elle avait noté la mort de son père, sans le connaître, dans la marge d'un relevé de Chambéry. » Dans le tour brisé comme dans le T1, Anselme est vivant en 2026 (la silhouette de la cabine la regarde partir, même chapitre). Gravité : I. Statut : certain. Proposition : « la mort de sa grand-mère, qu'elle n'avait pas connue » (Rose, 1999), ou supprimer.
+
+**T2-02** — ✅ *corrigé V3.110 (« comme chaque matin depuis le samedi, l'inventaire de ce qui lui restait de ce matin-là »).* — `02` : l'ouverture mêle le présent (« se réveilla… un plafond à poutres qui n'était pas celui de sa chambre… une main d'homme ») et l'inventaire de souvenirs (« refit, comme chaque matin, l'inventaire »), puis « Dans l'entrée, le téléphone clignotait » (chez elle). Le lecteur ne sait pas si elle se réveille chez Étienne ou chez elle, ni quel jour. Gravité : I. Statut : certain (confusion). Proposition : poser clairement « Le mercredi 21 octobre, chez elle… » et mettre l'inventaire au plus-que-parfait (« le samedi, elle s'était réveillée sous un plafond à poutres… »).
+
+**T2-03** — ✅ *corrigé V3.110 (vomissement d'angoisse en `02` ; scène de l'évier « un matin de la fin novembre »).* — `02`/`04` : Sophia vomit sur l'aire d'autoroute le 20 octobre (quatre jours après la conception du 16) et Hélène devine la grossesse au « onzième matin » (vers le 31 octobre, quinze jours après). Les nausées de grossesse commencent vers la cinquième ou sixième semaine. Gravité : M (crédibilité). Statut : certain médicalement. Proposition : en `02`, garder le malaise mais l'attribuer à l'angoisse (« elle vomit sa peur ») sans la main sur le ventre ; en `04`, placer la scène de l'évier « à la fin novembre » (« le trente-cinquième matin »), ce qui laisse aussi Sophia plus longtemps muette chez sa mère.
+
+**T2-04** — ✅ *corrigé V3.110.* — `08-lingenieur-du-soir.md` : « En août… il y avait trois mois avant la vanne, soixante-dix nuits à peu près ». Trois mois d'août à la mi-novembre font près de quatre-vingt-dix nuits. Gravité : m. Statut : certain. Proposition : « quatre-vingts nuits, à peu près ».
+
+**T2-05** — ✅ *corrigé V3.110.* — `08` : « La mémoire de Rose lui coupait les ponts, par endroits, comme un pont qu'on a laissé brûler » : image redoublée (ponts/pont). Gravité : m (style). Proposition : « La mémoire de Rose recouvrait la sienne, par endroits, comme une eau trouble. »
+
+**T2-06** — ✅ *corrigé V3.110 (version du T1, « trois jours plus tard »).* — `09b-helene.md` : Hélène raconte que la dernière nuit, Anselme lui a dit « Madame, pardon. Je crois que je me suis trompée de lit », et qu'elle est partie « le lendemain ». Dans le T1 (`10`), la voix lui dit « Hélène, il faut que vous partiez… Le lac prend ceux qui dorment près de lui », et elle part « trois jours plus tard ». La phrase « trompée de lit » est celle d'Élise à Noé (T1 `36`). Gravité : M. Statut : certain. Proposition : aligner sur le T1 (« Il m'a dit : *Il faut que vous partiez. Le lac prend ceux qui dorment près de lui.* Avec la voix d'une autre. ») et « trois jours plus tard ».
+
+**T2-07** — ✅ *corrigé V3.110.* — `09y` : Hélène : « Je l'ai entendue cinq ans » (la chanson). T1 `10` et `43` : la femme chante à partir de la naissance de Sophia (nov. 1988) jusqu'au départ (févr. 1991) ; Hélène elle-même dit « plus de deux ans » (T1 `43`). Gravité : m. Statut : certain. Proposition : « Je l'ai entendue deux ans ».
+
+**T2-08** — ✅ *corrigé V3.110 (Étienne renvoie les fioles en décembre, `04`, `06`).* — `14` : Sophia mourante a ses « quarante-quatre fioles » sur l'étagère, à Lyon. Or elle a fui Vallorce en laissant tout (`02` : carnet, clé jetée) et pense à « ses fioles… à Vallorce, qu'elle croyait ne jamais revoir » (`06`). Qui les lui a rapportées ? Gravité : m. Statut : certain (trou). Proposition : une ligne en `04` ou `09a` (Étienne, ou l'agence, lui renvoie un carton : les fioles et rien d'autre, sans mot).
+
+**T2-09** — ✅ *résolu par le T3 (`07-le-manuel.md` : Kerr écrit sciemment la fausse règle dans le manuel).* — `15` : la règle « on n'habite l'hôte que quand il dort » (T1 `03`, règle 2) est révélée fausse : une voyageuse peut rester éveillée de jour. C'est un retournement fort, mais il rétroagit sur tout le T1 (Élise aurait pu agir de jour). Gravité : I. Statut : à vérifier en T3. Le texte du T2 attribue le mensonge à « Théo » ; il faut que le lecteur puisse relier ce mensonge au « vieux protocole sans auteur, sauvé d'une archive suisse » qu'enseigne Ruben (T1 `03`) : le manuel de Kerr contient la fausse règle, donc Élise y a cru aussi. Proposition : si ce lien n'est pas explicite en T3, l'ajouter (une phrase d'Iris : « La même règle que dans le manuel. Il l'avait écrite pour tout le monde. »).
+
+**T2-10** — ✅ *corrigé V3.110.* — `13c` : « trois jours après sa libération » (30 sept. → 2 oct. : deux jours). Gravité : m. Statut : certain. Proposition : « deux jours ».
+
+**T2-11** — ✅ ***retiré** : Iris arrive en décembre 2045 ; Étienne (né début 1980) a bien 65 ans.* — `16-le-garcon-qui-ne-dort-pas.md` : Étienne a « soixante-cinq ans » en 2046 ; il en avait 46 en 2026 (T1 `08`), donc 66. Gravité : m. Statut : certain. Proposition : « soixante-six ans ».
+
+**T2-12** — ✅ *corrigé V3.110 (`22c` : on lui laissait enfant des lentilles trop salées ; cohérent avec Ruben et Iris au refuge, T3).* — `22c` : Théo « sale toujours trop », trait réservé jusqu'ici à Noé (T1, lentilles trop salées) ; Théo est Kerr, pas Noé. Le lecteur peut croire que Théo est Noé. Gravité : M (risque de fausse piste). Statut : interprétation. Si l'écho est voulu (Kerr est petit-fils de Noé par Iris du présent, et a grandi au refuge avec les lentilles de Ruben), il faut le dire une fois (« une habitude du refuge, des lentilles qu'on lui laissait enfant »), sinon changer le trait.
+
+**T2-13** — ✅ *corrigé V3.110 (`26zz` : « vers la cuisine »).* — Fin novembre 1958 : `26zz` (nuit du 12) se termine par un départ (« Elle l'entraîna vers la porte. Elle ne se retourna pas. ») alors que `27` les montre encore dans la maison le 13 à 15 h. Gravité : m. Statut : certain (confusion). Proposition : en `26zz`, « Elle l'entraîna vers la cuisine », ou préciser qu'ils sortent seulement dans la cour. Plus largement, la fin du village est racontée par `22z`, `23`, `25`, `26z`, `26zz`, `27` : six chapitres sur la même quinzaine, avec des redites (déménagement, adieux d'Odette deux fois en `26z` et `27`).
+
+**T2-14** — ~~Lampe de Rose (T1 : trouvée sur le paillasson ; T2 `29` : donnée par l'homme)~~ : **pas d'erreur**, `31` explique que Jean la ramasse et la pose sur le paillasson. Raccord exemplaire.
+
+**T2-15** — ✅ *corrigé V3.110.* — `33-epilogue-la-dame-du-lac.md` : « Rose eut un second enfant en 1961, une fille ». C'est son troisième : Paul (1954, mort à trois jours, `03a`, `03b`), Anselme (1956), puis la fille. Gravité : m. Statut : certain. Proposition : « un autre enfant ».
+
+**T2-16** — ✅ *corrigé V3.110 (`33` : poussière rouge sur une chaise en 1980).* — `31b` : Walther meurt assis à la table, dans la maison noyée. En 1980, le lac est vidé et la troisième maison réapparaît (T1 `00`), avec des ouvriers qui creusent autour : personne ne trouve de restes ? Gravité : m. Statut : interprétation. `25` a montré que le cristal « mange » les morts (la tombe d'Eugénie vide, terre rouge) : l'explication existe, mais elle n'est pas appliquée à Walther. Proposition : une phrase en `31b` (« Le nœud rouge s'approchait de lui avec curiosité » existe déjà) ou dans `33` (1980 : « Dans la cuisine, sur la table, il n'y avait que cinq assiettes et une poussière rouge sur une chaise. »).
+
+**T2-17** — ✅ *corrigé V3.110 (« Il crut voir »).* — `29b` : K voit sur le visage de Rose « au coin de la paupière gauche… un grain de beauté ». C'est le signe d'Iris (et de Sacha) ; Rose ne l'a nulle part ailleurs. Gravité : m. Statut : interprétation (K voit peut-être la mère *à travers* le corps). Proposition : « il crut voir », pour marquer la perception plutôt que le corps.
+
+
+## Séance 3 — Tome 3 (*L'Homme du jour*)
+
+### Trois Iris (rappel, à ne jamais confondre)
+- **Iris du présent** (ligne A, née en 2130, fille d'Élise et de Noé ; enfant au T1 `02` ; archiviste au T3 ; part dans Mathis en 2164 ; mère de Kerr par Walther).
+- **Iris du passé** (née le 9 juillet 2027 à Lyon des corps de Sophia et d'Étienne, premier tour ; héroïne du T2 ; mère de Sacha/K. par Kerr dans Théo ; se dissout dans Rose en 1958).
+- **Iris B** (ligne B, née en 2103, fille de Paul B ; mère d'Élise B ; Épilogue et Coda du T1).
+Les deux premières se rencontrent sans se reconnaître (T2 `05b`, T3 `14`, `40`) ; elles ne sont pas sœurs.
+
+### Bilan de lecture
+Le T3 est le plus architecturé : il explique la boucle (Kerr, K./Sacha, Walther dans Tobie, le manuel et sa fausse règle, l'aiguille du douzième bac, la nuit du 16 octobre du premier tour) et répond aux questions laissées par les T1 et T2. Ses forces : Ruben (`11`, `11a`), Walther (`09`, `09b`), la naissance de Kerr (`12`), le cahier partagé (`11b`, `11c`), les lettres d'Iris (`36b`), « Et lui » (`41a`), la cuisine du 16 octobre (`41b`-`41g`). Ses risques : densité extrême de la mécanique (tours, variables, hôtes), et réécriture, vue par Kerr, de scènes du T1 qui doit coller au mot près.
+
+### Anomalies (toutes corrigées en V3.110)
+- **T3-01** Tobie a les yeux gris (`01`) mais « bruns » quand Walther l'habite (`09`, `12`, `14`) : un corps ne change pas d'yeux. → « les yeux gris de Tobie, mais un regard d'une douceur… ».
+- **T3-02** `11b` : Walther dit avoir été habité « les nuits de septembre à novembre » ; le T2 `29b` fait arriver K. le 13 novembre (« première mesure »). → « des nuits, cet automne-là, et la dernière surtout ».
+- **T3-03** `08` : cahier « J + 0 » le 17 septembre alors que les J du tour 47 partent du 15 (T1 `18`, T3 `13`). → « J + 2 ».
+- **T3-04** `15c` : note de K. « 13 nov. 21 h… au lit » alors que Sophia rentre à 22 h 30 (T1 `40`) et que Kerr lit la note à 21 h. → « avant l'aube… seront au lit ensemble ce soir ».
+- **T3-05** `36b` : Iris du présent revient de Mathis alors qu'Élise se dissout ; aucune raison donnée. → règle du T2 `30` : « Pour rester : …et quelqu'un qui consent » ; Mathis, neuf ans, n'a pas consenti.
+- **T3-06** `38` : « la plus ancienne » (Élise B) a « trente-huit ans » ; elle en a 34 (Coda). → corrigé.
+- **T3-07** `38` : le signal de la cabine verrait « dans quarante-six ans » une autre femme (incohérent, on est en 2026). → « au début de chaque tour ».
+- **T3-08** `38` : Élise monte à la cabine « vers trois heures » ; T1 `37` : elle attend Noé sur le parapet jusqu'à quatre heures puis regarde l'aube. → « vers quatre heures » ; elle repart vers le couronnement.
+- **T3-09** `37d`, `41` : Hugo est à Vallorce le 14 novembre alors qu'il est reparti le 9 (T1 `35`) ; « train » au lieu de sa voiture ; « Sophia l'évitait ». → revenu la veille sans prévenir ; « la route » ; « lui parlait peu ».
+- **T3-10** `39`, `37d` : la fiole « dormirait onze ans dans un tiroir » / retrouvée vers 2037, contre l'Épilogue du T1 (ouverte en 2141). → « cent quinze ans, sur une étagère puis dans une armoire de famille » ; Hugo la voit chez Sophia.
+- **T3-11** `41` : Kerr entrera dans Théo « quarante ans plus tard » ; c'est vingt ans, dans l'autre tour. → corrigé.
+- **T3-12** `41a` : « nouveau cimetière créé en 1958 », tombe au seul nom de Rose ; T1 `25` : cimetière du haut, jamais noyé, dalle de Jean et Rose. → harmonisé (T2 `33` aussi : « sous la même dalle que son mari »).
+- **T3-13** `30` : « Je l'ai lu dans la tête d'Agathe » (télépathie non établie). → « sur la figure ».
+- **T3-14** `14` : retour d'Iris « avec la farine encore sous les ongles » (rien ne voyage). → « lui semblait-il ».
+- (non corrigé, voulu) `10` : la lampe de 1958 retrouvée dans le bureau de Bastien en 2026 : objet de boucle sans origine, comme la page arrachée.
+
+### Repères lieu/date
+Le T3 avait des repères en italique ; ils sont convertis au format `####` du T1, les « Même nuit » sont explicités (`41c`-`41g`), et la Coda `42` reçoit le sien (« Quarante-huitième tour »).
+
+## Séance 4 — Lisibilité des trois Iris et style (V3.111)
+Question de l'auteur : « Le lecteur peut-il suivre ? » Diagnostic : le T3 l'expliquait bien (`06`), mais trois points faibles. (1) T2 `01` s'ouvre sur « Iris » en 1958 : un lecteur du T1 pense à l'enfant à la craie de 2130 ; rien ne disait avant `07` qu'il s'agit d'une autre femme, née en 2027. (2) Le même prénom n'était pas justifié (Sophia : « Ça m'est venu »). (3) Au T3, l'archiviste réapparaît (`03`) juste après la mort de l'Iris du T2, et la scène du cristal (`40`) ne disait pas laquelle était laquelle. Corrections : voir `canon.md` (V3.111). Style : voir `revision-stylistique.md`.

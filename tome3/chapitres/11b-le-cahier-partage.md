@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2159.*
+#### Le refuge, 2159
 
 Iris lut les quarante-trois carnets en neuf nuits, et n'en parla à personne.
 
@@ -100,7 +100,7 @@ Il prit le crayon. Il écrivit, sous la ligne :
 
 La réponse arriva le lendemain, d'une écriture ronde.
 
-*Walther Kerr. Ingénieur de la Compagnie. Mort le 15 novembre 1958, au soir, dans une cuisine, à Vallorce-le-Bas. Vous m'avez habité les nuits de septembre à novembre. Je vous ai senti. Je vous dois peut-être quelque chose. Je ne sais pas quoi.*
+*Walther Kerr. Ingénieur de la Compagnie. Mort le 15 novembre 1958, au soir, dans une cuisine, à Vallorce-le-Bas. Vous m'avez habité des nuits, cet automne-là, et la dernière surtout. Je vous ai senti. Je vous dois peut-être quelque chose. Je ne sais pas quoi.*
 
 Il relut. Il sentit ses jambes se dérober. Il se laissa glisser contre le mur. *Kerr.* Il se répéta le nom. Il l'avait lu cent fois, dans ses propres carnets, sans y penser : *Walther Kerr, ingénieur, ancêtre de Bastien.* Il l'avait occupé. Il lui avait donné une lampe à donner à une femme. Il lui avait écrit, un soir de novembre, dans la marge : *Il aime.*
 
@@ -132,13 +132,13 @@ Il ne reçut pas de réponse le lendemain. Ni le surlendemain. Le troisième jou
 
 *Oui. Je n'ai pas osé vous le dire. Je suis le père de l'enfant. Je vous demande pardon. Je ne vous le demande pas pour que vous me pardonniez.*
 
-Sacha lut la ligne. Il la lut trois fois. Il ne bougea pas.
+Sacha lut la ligne. Il la lut trois fois. Il ne fit pas un geste.
 
 Il ne ressentit pas ce qu'il avait cru ressentir. Il avait imaginé, pendant des semaines, que ce serait de la jalousie, de la colère, de la douleur. Il y eut cela, d'abord, très vite, comme une lame. Puis cela passa. Il se tint un long moment les mains sur les genoux, dans le noir, à regarder un petit rond de lumière que la lampe faisait sur la table.
 
-Il pensa à un enfant de trois ans, aux poings serrés sous le menton. *Il n'a pas mon front.* *Il a le sien.*
+Un enfant de trois ans lui revint, aux poings serrés sous le menton. *Il n'a pas mon front.* *Il a le sien.*
 
-Il fut jaloux. Il le fut avec une netteté qui le surprit, à la façon dont on est surpris par un goût d'enfance. Il eut honte : il se dit qu'un homme qui a vécu un siècle n'a pas le droit de jalouser un garçon sorti d'une cuisine. Il l'était pourtant, de la tête aux pieds. Il pensa : *il l'a eue. Il a été là. Il a eu le jour.* On lui avait volé quelque chose qu'il n'avait jamais possédé, et il n'avait pas même le droit de le réclamer. Il se leva, renversa la lampe, la rattrapa de justesse. Il se tint debout, les poings serrés, au milieu de la salle, à respirer comme un homme qui vient de courir. Il se dit, tout bas : *c'est bien. C'est très bien.* Il ne le crut pas. Il le répéta quand même, trois fois, comme on répète un nom pour s'en souvenir.
+Il fut jaloux. Il le fut avec une netteté qui le surprit, à la façon dont on est surpris par un goût d'enfance. Il eut honte : il se dit qu'un homme qui a vécu un siècle n'a pas le droit de jalouser un garçon sorti d'une cuisine. Il l'était pourtant, de la tête aux pieds. *Il l'a eue. Il a été là. Il a eu le jour.* On lui avait volé quelque chose qu'il n'avait jamais possédé, et il n'avait pas même le droit de le réclamer. Il se leva, renversa la lampe, la rattrapa de justesse. Il se tint debout, les poings serrés, au milieu de la salle, à respirer comme un homme qui vient de courir. Il se dit, tout bas : *c'est bien. C'est très bien.* Il ne le crut pas. Il le répéta quand même, trois fois, comme on répète un nom pour s'en souvenir.
 
 Il prit le crayon. Il écrivit, sans se presser, d'une écriture fine, droite, qui ne tremblait pas :
 

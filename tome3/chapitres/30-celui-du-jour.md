@@ -2,13 +2,13 @@
 
 *(premier jet)*
 
-*Le refuge, novembre 2164.*
+#### Le refuge, novembre 2164
 
 Le lendemain du départ d'Iris, Walther se leva à l'heure habituelle, et ne sut pas quoi faire de ses mains.
 
 Il alla à la salle des pompes. Il regarda la vanne qu'il avait réparée la veille. Il passa le pouce sur le joint, vérifia le serrage, le desserra, le resserra. Il fit trois fois le tour de la machine. Il nota, dans un petit carnet, des chiffres qui n'avaient aucun intérêt. Il se rendit compte, à dix heures, qu'il n'avait rien mangé. Il se rendit compte, à midi, qu'il n'en avait pas envie.
 
-Il y avait, sur l'établi, une petite chose : une cuillère de bois, que Kerr avait taillée l'année précédente, avec un canif, pour sa mère. Elle l'avait oubliée là. Il la prit. Il la regarda longuement. Il la reposa.
+Sur l'établi traînait une petite chose : une cuillère de bois, que Kerr avait taillée l'année précédente, avec un canif, pour sa mère. Elle l'avait oubliée là. Il la prit. Il la regarda longuement. Il la reposa.
 
 Un enfant de huit ans entra, à une heure, sans frapper. Il resta sur le seuil, très droit, les poings propres, les yeux gris. Il regarda l'homme debout devant l'établi. Il dit, avec le sérieux de ceux qui ont préparé leur phrase :
 
@@ -20,7 +20,7 @@ Un enfant de huit ans entra, à une heure, sans frapper. Il resta sur le seuil, 
 
 — Je ne sais pas.
 
-— Si, dit Kerr. Je le sais. Je l'ai lu dans la tête d'Agathe.
+— Si, dit Kerr. Je le sais. Je l'ai lu sur la figure d'Agathe.
 
 Walther ne répondit pas. Il avait envie de s'asseoir. Il s'appuya à l'établi.
 
@@ -106,6 +106,6 @@ Il se mit à tenir un cahier, lui aussi. Il y notait ce qu'il savait de l'enfant
 
 Il se sentit coupable. Il se sentit coupable de tout : d'être un voleur de corps, d'être un père sans nom, d'avoir pris à un autre une femme qui ne l'avait pas aimé. Il se sentit coupable de ne pas se sentir assez coupable. Il se dit qu'il y avait là un paradoxe qu'il laisserait à plus savant que lui.
 
-Il se sentit, aussi, d'une joie qu'il n'osait pas nommer. Il se réveillait le matin avec un enfant dans la tête. Il y pensait en réglant des vannes, en comptant des rations, en soudant des joints. Il pensait : *il a dit papa.* Il pensait : *il le dira encore.* Il pensait que ce bonheur-là, il ne l'avait pas mérité, qu'on le lui avait confié, et qu'il le rendrait.
+Il se sentit, aussi, d'une joie qu'il n'osait pas nommer. Il se réveillait le matin avec un enfant dans la tête. Il y pensait en réglant des vannes, en comptant des rations, en soudant des joints. *Il a dit papa. Il le dira encore.* Ce bonheur-là, il ne l'avait pas mérité, qu'on le lui avait confié, et qu'il le rendrait.
 
 Il le rendit, mais pas tout de suite.

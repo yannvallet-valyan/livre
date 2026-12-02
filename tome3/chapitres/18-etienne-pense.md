@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, octobre 2046.*
+#### Vallorce, octobre 2046
 
 Étienne avait soixante-six ans, et il ne comprenait pas pourquoi il avait mal quand il les voyait ensemble.
 

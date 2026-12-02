@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 12 septembre 1958
+
 Walther Kerr avait trente et un ans, un diplôme de l'École polytechnique de Zurich et une règle qu'il s'était donnée à vingt ans, devant le cercueil de son père : ne jamais signer ce qu'on n'a pas lu.
 
 Il lut. C'était le vendredi 12 septembre, dans la baraque des ingénieurs, un baraquement de planches qui sentait le tabac, l'encre et le poêle à sciure. La pluie battait le toit de tôle. Sur son bureau, entre les épures et la tasse de café froid, le gendarme du chantier avait déposé un dossier gris : trois feuillets dactylographiés, agrafés, dont le premier portait un nom en capitales.
@@ -48,13 +50,13 @@ Il se leva. Il alla à la fenêtre. La pluie avait cessé. Au bas du chantier, t
 
 Il revint au bureau. Il prit le dossier. Il en tira, avec une lenteur de comptable, les trois feuillets, les aveux de Jean, la déposition d'Odette, la note du gendarme. Il les plia en quatre. Il ouvrit la porte du poêle.
 
-Il y avait dans la fonte un reste de braises, d'un orange mourant. Il y glissa les papiers. Un moment, rien ne se passa. Puis le coin d'une feuille se recroquevilla, devint noir, fit une petite flamme, et le tout prit, d'un coup, avec cette soudaineté des choses qui n'attendaient que cela.
+La fonte gardait un reste de braises, d'un orange mourant. Il y glissa les papiers. Un moment, rien ne se passa. Puis le coin d'une feuille se recroquevilla, devint noir, fit une petite flamme, et le tout prit, d'un coup, avec cette soudaineté des choses qui n'attendaient que cela.
 
 Il regarda brûler la phrase *Craint pour sa sécurité.* Elle brûla la dernière.
 
 *Je viens de commettre un délit.*
 
-Il pensa aussi, avec une honnêteté qui le surprit lui-même, qu'il n'en éprouvait aucune honte. Il y avait même dans sa poitrine, très bas, un petit contentement, un peu sale, qu'il connaissait pour l'avoir ressenti enfant, le jour où il avait volé des cerises : le plaisir d'avoir sauvé quelqu'un sans que personne ne le sache.
+Il pensa aussi, avec une honnêteté qui le surprit lui-même, qu'il n'en éprouvait aucune honte. Il sentait même dans sa poitrine un petit contentement, un peu sale, qu'il connaissait pour l'avoir ressenti enfant, le jour où il avait volé des cerises : le plaisir d'avoir sauvé quelqu'un sans que personne ne le sache.
 
 Il referma le poêle. Il alla ouvrir la fenêtre. Il laissa entrer l'air froid, qui sentait la pluie et la terre retournée, et il dit, à voix très basse, en allemand :
 

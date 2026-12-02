@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, automne 2064 - décembre 2065
+
 À quinze ans, Sacha ne comptait plus.
 
 Il avait cessé de le faire à l'automne 2064. Les premières semaines, Iris n'avait pas osé s'en réjouir. Elle l'observait à table, à la dérobée : il mangeait peu, parlait peu, souriait de temps en temps, d'un sourire en retard sur lui-même. Il ne dessinait plus de maison. Il ne chantait plus. Il avait des absences, de plus en plus longues, de plus en plus profondes, où il restait immobile, une cuillère à la main, les yeux dans le vague.
@@ -116,7 +118,7 @@ Il s'effaça. Le jeune homme entra. Il déposa son sac sur le banc de l'entrée.
 
 — Je lui ai laissé un mot, dit Théo. Elle le lira demain.
 
-Étienne le regarda. Il y avait dans ce visage de trente-six ans, lisse et pâle, une immense fatigue. Il y avait aussi une beauté qu'il n'avait jamais remarquée : une beauté de vieille pierre usée par les mains.
+Étienne le regarda. Ce visage de trente-six ans, lisse et pâle, portait une immense fatigue. Il y découvrit aussi une beauté qu'il n'avait jamais remarquée : une beauté de vieille pierre usée par les mains.
 
 — Asseyez-vous, dit-il.
 
@@ -178,7 +180,7 @@ Il se tut. Il ajouta, à mi-voix :
 
 — Elle a mon front.
 
-Théo ne bougea pas. Il regarda le vieil homme avec une attention douloureuse, presque paternelle. Il dit :
+Théo ne fit pas un geste. Il regarda le vieil homme avec une attention douloureuse, presque paternelle. Il dit :
 
 — Je ne peux pas vous le confirmer.
 

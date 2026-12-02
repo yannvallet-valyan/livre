@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Vallorce, nuit du 11 au 12 décembre 2065.*
+#### Vallorce, nuit du 11 au 12 décembre 2065
 
-Il avait décidé de ne pas la faire, cette nuit-là. Il la fit.
+Kerr avait décidé de ne pas la faire, cette nuit-là. Il la fit.
 
 Il se leva à trois heures, dans le noir, sans réveiller Iris. Il avait préparé la tisane la veille, avec le mélange que lui avait donné Étienne pour dormir : trois feuilles de mélisse, un peu de valériane, une pincée de pavot. Il l'avait versée dans la tasse, d'une main égale, et l'avait posée sur la table de nuit, de son côté. Elle avait bu. Elle avait dit : « Merci. » Elle s'était endormie, la tête sur son bras. Il avait senti, sous sa nuque, le poids de sa tête, tiède, absolu.
 
@@ -48,7 +48,7 @@ Il se pencha. Il posa l'éclat sur le front de l'enfant. Il dit, si bas qu'il cr
 
 — Tu te souviens ? Je te l'ai appris. Ton père sait ce qu'il fait. Ton père sait exactement ce qu'il fait.
 
-Il ferma les yeux. Une masse très lourde, très ancienne, se mit à bouger dans sa poitrine. La plage d'Annecy. Un garçon de cinq ans dans un maillot rayé. Un autre, de seize ans, avec un gâteau et une bougie. *Bastien. Théo. Sacha. J'en ai pris trois.* Il eut envie de se lever, de hurler, de briser la fenêtre, de sortir dans la neige. Il ne bougea pas.
+Il ferma les yeux. Une masse très lourde, très ancienne, se mit à bouger dans sa poitrine. La plage d'Annecy. Un garçon de cinq ans dans un maillot rayé. Un autre, de seize ans, avec un gâteau et une bougie. *Bastien. Théo. Sacha. J'en ai pris trois.* Il eut envie de se lever, de hurler, de briser la fenêtre, de sortir dans la neige. Il resta immobile.
 
 Il compta, avec lui. Un. Deux. Trois. Il ne savait pas s'il comptait pour l'enfant ou pour lui. Il sentit la main dans la sienne se réchauffer, très légèrement. Il sentit le petit corps, sous la couverture, se tendre, puis se détendre, très doucement, comme celui d'un enfant qui s'endort.
 
@@ -56,7 +56,7 @@ Il y eut, dans le couloir, un bruit. Un frôlement. Une respiration retenue.
 
 Il ne tourna pas la tête.
 
-Il savait qu'elle était là. Il savait qu'elle avait bu la tisane, et que la tisane ne l'avait pas tout à fait gardée : elle s'était levée, elle avait traversé la chambre à tâtons, elle se tenait maintenant dans l'entrebâillement de la porte, la main sur la bouche, retenue contre le mur par un sommeil qui n'était pas le sien. Il savait qu'elle entendait tout. Il avait lu cela aussi, dans un carnet de K. : *Elle est derrière la porte. Elle ne bouge pas.*
+Il savait qu'elle était là. Il savait qu'elle avait bu la tisane, et que la tisane ne l'avait pas tout à fait gardée. Elle s'était levée, elle avait traversé la chambre à tâtons. Elle se tenait maintenant dans l'entrebâillement de la porte, la main sur la bouche, retenue contre le mur par un sommeil qui n'était pas le sien. Il savait qu'elle entendait tout. Il avait lu cela aussi, dans un carnet de K. : *Elle est derrière la porte. Elle ne bouge pas.*
 
 Il l'avait lu. Il n'avait pas compris, alors, ce que cela voulait dire : *elle ne bouge pas.* Il le comprenait maintenant. Il avait choisi la tisane : il l'avait choisie pour qu'elle ne puisse pas l'arrêter. Il s'était dit que c'était une douceur. C'était une lâcheté. Il avait endormi la femme qu'il aimait pour n'avoir pas à lui dire non.
 

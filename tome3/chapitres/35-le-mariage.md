@@ -2,15 +2,15 @@
 
 *(premier jet)*
 
-*Le refuge, 14 mai 2177.*
+#### Le refuge, 14 mai 2177
 
 Le 14 mai 2177, il fit beau, pour la première fois depuis longtemps.
 
-Les gens du refuge avaient déroulé des nappes sur de grandes tables, dans la cour des citernes, à la surface, sous les tilleuls. On avait sorti la vaisselle des grands jours, des assiettes en faïence fêlées, des verres dépareillés. Il y avait du pain frais, deux jambons, un fromage de la vallée, une tarte aux groseilles que Lucie avait refusé de laisser faire par une autre. On avait cueilli des pivoines, qui sentaient fort, dans des seaux.
+Les gens du refuge avaient déroulé des nappes sur de grandes tables, dans la cour des citernes, à la surface, sous les tilleuls. On avait sorti la vaisselle des grands jours, des assiettes en faïence fêlées, des verres dépareillés. On avait sorti du pain frais, deux jambons, un fromage de la vallée, une tarte aux groseilles que Lucie avait refusé de laisser faire par une autre. On avait cueilli des pivoines, qui sentaient fort, dans des seaux.
 
-Kerr arriva le premier. Il avait vingt et un ans, grand, mince, avec les cheveux noirs de sa mère que Tanguy lui coupait au ciseau, le front large, les sourcils droits, les yeux d'un gris très clair, et cette fossette à la joue gauche qui se creusait quand il fronçait. Il portait une veste bleue, trop courte aux poignets, qu'on avait trouvée dans une malle. Il tenait la bague dans la paume, enveloppée d'un mouchoir. Il s'assit sur un banc. Il regarda la cour se remplir, lentement, de visages qu'il connaissait.
+Kerr arriva le premier. Il avait vingt et un ans, grand, mince, avec les cheveux noirs de sa mère que Tanguy lui coupait au ciseau, le front large, les sourcils droits, les yeux d'un gris très clair. Il avait aussi cette fossette à la joue gauche qui se creusait quand il fronçait. Il portait une veste bleue, trop courte aux poignets, qu'on avait trouvée dans une malle. Il tenait la bague dans la paume, enveloppée d'un mouchoir. Il s'assit sur un banc. Il regarda la cour se remplir, lentement, de visages qu'il connaissait.
 
-Il y avait Agathe, très droite, très vieille, avec sa canne. Elle ne parlait plus guère. Elle le regarda venir, puis détourna les yeux, par pudeur. Il y avait Walther, au fond, près de la fontaine, en veste de travail propre. Il ne s'approchait pas. Il fumait une cigarette qu'il ne finissait pas. Il y avait des enfants, qui couraient entre les jambes ; une vieille, qui pleurait d'avance ; un violoniste, qui accordait son instrument, avec des grimaces.
+Il y avait Agathe, très droite, très vieille, avec sa canne. Elle ne parlait plus guère. Elle le regarda venir, puis détourna les yeux, par pudeur. Il y avait Walther, au fond, près de la fontaine, en veste de travail propre. Il ne s'approchait pas. Il fumait une cigarette qu'il ne finissait pas. Des enfants couraient entre les jambes ; une vieille, qui pleurait d'avance ; un violoniste, qui accordait son instrument, avec des grimaces.
 
 Tanguy sortit de la salle des cartes, au bras de sa mère.
 
@@ -98,7 +98,7 @@ Il n'y avait pas grand monde, une trentaine de personnes qui dansaient sur les d
 
 Kerr ne dansa pas. Il s'assit au bord, sur un muret, un verre à la main. Une jeune fille s'approcha, rousse aussi, une cousine de Lucie. Elle lui dit : « Vous ne dansez pas ? » Il répondit : « Je ne sais pas. » Elle dit : « Moi non plus. » Ils dansèrent. Elle s'appelait Nolwenn. Elle avait de grands yeux verts, des mains sèches. Elle parlait un peu trop vite. Elle lui demanda ce qu'il faisait dans la vie ; il dit : « Je tiens les clés. » Elle dit : « C'est un beau métier. » Il sourit.
 
-*Ce serait possible.* *Une vie comme ça.* Il pensa à une maison, à des enfants, à un matin où l'on se réveille sans compter. Il regarda Nolwenn. Il se dit : *je pourrais.*
+*Ce serait possible.* *Une vie comme ça.* Il imagina une maison, des enfants, un matin où l'on se réveille sans compter. Il regarda Nolwenn. Il se dit : *je pourrais.*
 
 Il se dit aussi, dans le même souffle : *non.*
 

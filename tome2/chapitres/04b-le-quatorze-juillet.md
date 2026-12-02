@@ -2,9 +2,11 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14 juillet 1958
+
 Ils avaient décidé de le faire quand même.
 
-C'était le dernier, tout le monde le savait, et personne ne l'avait dit. On l'avait organisé à la petite semaine, sans comité, sans affiches : le maire avait prêté la place de l'église, la Marie des Combes avait promis des gâteaux, les frères Peyret, qui jouaient de l'accordéon et du violon depuis 1946, avaient dit qu'ils viendraient s'ils n'étaient pas morts. On avait tendu des guirlandes de papier entre les tilleuls. On avait dressé deux tréteaux pour le vin. On avait même, par une sorte d'ironie sans cruauté, accroché au fronton de la mairie une banderole en papier crépon : *VIVE VALLORCE.*
+C'était le dernier, tout le monde le savait, et personne ne l'avait dit. On l'avait organisé à la petite semaine, sans comité, sans affiches : le maire avait prêté la place de l'église, la Marie des Combes avait promis des gâteaux. Les frères Peyret, qui jouaient de l'accordéon et du violon depuis 1946, avaient dit qu'ils viendraient s'ils n'étaient pas morts. On avait tendu des guirlandes de papier entre les tilleuls. On avait dressé deux tréteaux pour le vin. On avait même, par une sorte d'ironie sans cruauté, accroché au fronton de la mairie une banderole en papier crépon : *VIVE VALLORCE.*
 
 Rose y alla en robe du dimanche, la bleue, avec un col blanc. Elle avait repassé la veille le fer chaud sur un torchon. Elle avait mis ses boucles d'oreilles, celles de sa mère, de petites perles de verre qui ne valaient rien. Elle avait peigné ses cheveux, qu'elle portait encore en tresses, pour les enrouler en couronne, avec cette fierté de paysanne qui sait ce qu'elle vaut le jour où elle le montre. Elle s'était regardée dans le miroir fêlé. Elle s'était trouvée belle. Elle ne s'en était pas étonnée, ni réjouie : elle l'avait constaté.
 
