@@ -55,3 +55,11 @@ Les 50 fichiers de `roman/chapitres/` ont été relus et réécrits (sauf `47-an
 
 ### Pour les tomes 2 et 3
 Reprendre exactement la même méthode : un chapitre à la fois, remplacements ciblés (ancien → nouveau, chaque ancien passage unique), puis les commandes de vérification ci-dessus. Voix à surveiller en T2/T3 : les enfants (âge réel), Iris adulte (archiviste, phrases nettes), Kerr (froid, technique). Garder intacts les blocs `> ` et `>> `.
+
+## Règle de clarté (V3.106-3.107) : qui parle, dans quel corps
+Le livre fait partager un même corps à deux personnes (Élise/Sophia, Sacha-Noé/Étienne, Iris/Mathis…). Le lecteur doit toujours savoir qui agit.
+- Début de chapitre ou reprise après `---` : nommer le sujet (« Sophia », « Élise », « Sacha »), jamais un « il / elle » seul.
+- Après un paragraphe où Élise **et** Sophia sont nommées, le paragraphe suivant reprend par le prénom, pas par « Elle ».
+- Un « il » ne doit jamais renvoyer à une chose (le froid, le nœud) quand un personnage masculin peut être compris : répéter le nom de la chose.
+- À chaque arrivée dans un corps, dire tout de suite que ce corps n'est pas le sien (le nom peut venir plus tard).
+- Outils : le script de repérage des débuts de scène et des « Elle » après « Élise + Sophia » (voir journal V3.107) se refait sur `tome2/chapitres` et `tome3/chapitres`.
