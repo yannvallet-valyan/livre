@@ -2,19 +2,21 @@
 
 *(premier jet)*
 
+#### Vallorce, octobre 2026
+
 En octobre, elles avaient leurs habitudes.
 
 Le carnet ne restait plus sous le plancher. Il vivait sur la table de la cuisine, ouvert, avec un stylo bleu et un stylo noir posés en croix dessus, comme deux couverts. Sophia écrivait le soir, avant de se coucher. Élise lisait vers une heure, répondait, et rangeait le stylo noir à gauche, toujours. Elles avaient découvert qu'elles aimaient toutes les deux que les choses restent à leur place.
 
 Elles s'étaient donné des rubriques, sans l'avoir décidé. En haut de page, Sophia notait la jauge, la météo et un événement du jour. En bas, Élise répondait par ce qu'elle avait vu la nuit : un renard sur la route du barrage, une chouette, la façon dont la lune éclairait la vase découverte. Entre les deux, il y avait les questions.
 
-*Comment c'est, 2137 ?*
+> *Comment c'est, 2137 ?*
 
-*Sombre. On vit sous terre, dans une bibliothèque. Il n'y a plus d'électricité, sauf pour deux machines. On lit à voix haute à ceux qui ne savent plus. On fait pousser des champignons et des lentilles sous des lampes. Les enfants jouent dans les rayonnages.*
+> *Sombre. On vit sous terre, dans une bibliothèque. Il n'y a plus d'électricité, sauf pour deux machines. On lit à voix haute à ceux qui ne savent plus. On fait pousser des champignons et des lentilles sous des lampes. Les enfants jouent dans les rayonnages.*
 
-*Et le ciel ?*
+> *Et le ciel ?*
 
-*Je ne l'ai jamais vu. Enfin : avant ta fenêtre.*
+> *Je ne l'ai jamais vu. Enfin : avant ta fenêtre.*
 
 Sophia ne répondit rien à cela, ce soir-là. Le lendemain, Élise trouva sur la table, à côté du carnet, une carte du ciel découpée dans un vieux magazine, avec les constellations entourées au stylo bleu et leurs noms écrits en petites lettres serrées. *Pour cette nuit. Regarde au sud-est vers deux heures. Orion se lève.*
 
@@ -60,9 +62,9 @@ Il y avait une chose qu'Élise n'avait pas écrite, et qui la tenait éveillée 
 
 Dans la bibliothèque, chaque famille de lucides tenait un registre. C'était devenu un rituel, presque une religion : on y recopiait les naissances et les morts aussi loin qu'on pouvait remonter, pour que quelqu'un, quelque part, se souvienne encore de qui venait de qui. Celui des Varenne était un cahier d'écolier à la couverture rouge. Élise l'avait recopié trois fois de sa main, et elle en connaissait chaque ligne. Pour son voyage, elle n'avait gardé que les cinq premières :
 
-*Sophia VARENNE, née en 1988 à Grenoble.*
-*Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé.*
-*Jeanne…*
+>> *Sophia VARENNE, née en 1988 à Grenoble.*
+>> *Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé.*
+>> *Jeanne…*
 
 Trois août 2027. Élise avait compté à rebours sur le calendrier des Postes, la troisième nuit, avec un crayon : neuf mois, quarante semaines. Anne serait conçue vers le début de novembre. Dans cinq semaines.
 
@@ -78,25 +80,25 @@ Elle avait relu la phrase de Ruben cent fois. Chaque trace qu'elle laissait, cha
 
 Un soir, sous la page du ciel, Sophia avait écrit une question qu'elle avait mis des jours à oser.
 
-*Tu as quelqu'un, là-bas ? Je veux dire : quelqu'un qui t'attend. À part ta fille.*
+> *Tu as quelqu'un, là-bas ? Je veux dire : quelqu'un qui t'attend. À part ta fille.*
 
 Élise resta une heure devant la question, le stylo noir à la main, sans écrire.
 
 Elle aurait pu répondre non. C'était la réponse la plus simple, et peut-être la plus vraie. Elle n'avait personne. Elle avait des collègues, des lecteurs, des rouillés à qui elle lisait des recettes, un Conseil, un technicien aux mains propres. Elle avait une fille qui ne la reconnaissait plus. Elle n'avait personne qui l'attende.
 
-Et pourtant, la question avait réveillé quelque chose. Pas un souvenir : une forme. Le lit en trop contre le mur du dortoir. La chemise trop grande dans l'armoire, aux manches retroussées deux fois. Le blanc, dans le registre rouge, à côté du nom d'Iris, *d'Élise Varenne et de*, là où un nom écrit au crayon s'était effacé, un nom qu'elle n'arrivait plus à retrouver.
+Et pourtant, la question avait réveillé une forme, à défaut d'un souvenir. Le lit en trop contre le mur du dortoir. La chemise trop grande dans l'armoire, aux manches retroussées deux fois. Le blanc, dans le registre rouge, à côté du nom d'Iris, *d'Élise Varenne et de*, là où un nom écrit au crayon s'était effacé, un nom qu'elle n'arrivait plus à retrouver.
 
 Elle écrivit, finalement, très lentement :
 
-*Il y a un blanc. Ma fille a un père. Je ne me souviens pas de lui. La Rouille l'a pris en premier. Elle prend toujours d'abord les visages qu'on a le plus regardés.*
+> *Il y a un blanc. Ma fille a un père. Je ne me souviens pas de lui. La Rouille l'a pris en premier. Elle prend toujours d'abord les visages qu'on a le plus regardés.*
 
-*Alors je suppose que je l'ai beaucoup regardé.*
+> *Alors je suppose que je l'ai beaucoup regardé.*
 
-*Je ne sais pas s'il m'attend. Je ne sais pas s'il existe encore. Je ne sais pas s'il sait que je suis partie.*
+> *Je ne sais pas s'il m'attend. Je ne sais pas s'il existe encore. Je ne sais pas s'il sait que je suis partie.*
 
 Le lendemain, il y avait une seule ligne en dessous, à l'encre bleue :
 
-*S'il t'a beaucoup regardée, lui aussi, il ne t'a pas oubliée. C'est toujours celui qui oublie qui part en premier. Celui qui reste, il reste.*
+> *S'il t'a beaucoup regardée, lui aussi, il ne t'a pas oubliée. C'est toujours celui qui oublie qui part en premier. Celui qui reste, il reste.*
 
 Élise relut la phrase toute la nuit. Elle ne savait pas que, trois rues plus haut, dans la cuisine trop propre d'un médecin veuf, un homme qui n'était pas le médecin relisait à la même heure, sur un bloc d'ordonnances, une liste de noms de femmes Varenne, en se demandant laquelle des trois il cherchait.
 
@@ -104,17 +106,17 @@ Le lendemain, il y avait une seule ligne en dessous, à l'encre bleue :
 
 C'est à cause d'Anne qu'Élise lut avec une attention particulière la page du 4 octobre.
 
-*Jauge : 410,88. Couvert, 9 °C.*
+> *Jauge : 410,88. Couvert, 9 °C.*
 
-*Événement du jour : j'ai revu le docteur Marle. Étienne. Pour le dossier, disons. On a comparé nos nuits. Lui, il trouve sa voiture déplacée, garée de l'autre côté de la place. Il a des écorchures aux paumes, comme s'il escaladait des choses. Il dit qu'il commence à aimer ça : ouvrir son tiroir le matin pour voir ce que « l'autre » a écrit. Il dit que c'est la seule chose qui l'étonne encore.*
+> *Événement du jour : j'ai revu le docteur Marle. Étienne. Pour le dossier, disons. On a comparé nos nuits. Lui, il trouve sa voiture déplacée, garée de l'autre côté de la place. Il a des écorchures aux paumes, comme s'il escaladait des choses. Il dit qu'il commence à aimer ça : ouvrir son tiroir le matin pour voir ce que « l'autre » a écrit. Il dit que c'est la seule chose qui l'étonne encore.*
 
-*Il est veuf depuis sept ans. Il a un fils à Grenoble. Il a une cicatrice fine au-dessus du sourcil gauche, qu'il touche quand il réfléchit. Il rit beaucoup, pour un médecin.*
+> *Il est veuf depuis sept ans. Il a un fils à Grenoble. Il a une cicatrice fine au-dessus du sourcil gauche, qu'il touche quand il réfléchit. Il rit beaucoup, pour un médecin.*
 
-*On se revoit jeudi. Pour le dossier.*
+> *On se revoit jeudi. Pour le dossier.*
 
 Élise lut la page trois fois. Elle ne savait pas si elle avait le droit d'être émue, ni de quoi exactement. Elle répondit par une seule ligne, en bas, et la main de Sophia la laissa l'écrire sans résister :
 
-*Pour le dossier, c'est une bonne raison.*
+> *Pour le dossier, c'est une bonne raison.*
 
 ---
 

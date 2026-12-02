@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 8 au 9 novembre 2026
+
 Noé se réveilla dans le corps d'Étienne Marle à minuit vingt, et il sut tout de suite que quelque chose n'allait pas.
 
 Il ne sut pas quoi. C'était une sensation, comme lorsqu'on entre dans une pièce dont on a déplacé un meuble. Il resta immobile dans le lit, à compter, comme il le faisait chaque nuit pour s'installer. À trente, il comprit : la maison était trop silencieuse.
@@ -66,15 +68,15 @@ Il porta Hugo jusqu'à la maison, à moitié sur le dos, à moitié en le traîn
 
 Puis il redescendit à la cuisine, se lava les pieds dans l'évier (ils saignaient), et écrivit sur une feuille d'ordonnance, à l'encre noire, de la main d'Étienne :
 
-*Votre fils a marché en dormant jusqu'au lac cette nuit. Je l'ai ramené. Il va bien. Ne le laissez plus dormir ici. Renvoyez-le à Grenoble dès demain, et ne le laissez pas revenir avant que le lac soit plein.*
+> *Votre fils a marché en dormant jusqu'au lac cette nuit. Je l'ai ramené. Il va bien. Ne le laissez plus dormir ici. Renvoyez-le à Grenoble dès demain, et ne le laissez pas revenir avant que le lac soit plein.*
 
-*Vous avez les pieds coupés. C'est moi. Pardon.*
+> *Vous avez les pieds coupés. C'est moi. Pardon.*
 
-*N.*
+> *N.*
 
 Il hésita, puis ajouta une ligne. Il ne l'avait jamais écrite. Il n'avait jamais signé de son vrai nom.
 
-*Je suis votre descendant. Merci de l'avoir eu.*
+> *Je suis votre descendant. Merci de l'avoir eu.*
 
 ---
 

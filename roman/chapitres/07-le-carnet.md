@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 23 au 24 septembre 2026
+
 L'idée du carnet lui était venue des archives.
 
 Dans la bibliothèque, au rayon des écrits intimes, on gardait des centaines de journaux : des cahiers d'écolier, des agendas, des registres de comptes où l'on avait, entre deux colonnes de chiffres, noté une naissance ou une peine. Élise les avait catalogués pendant deux ans. Elle avait toujours été frappée par la même chose : les gens n'écrivaient presque jamais pour les autres. Ils écrivaient pour la personne qu'ils seraient le lendemain. *Ne pas oublier de. Penser à. Je dois me rappeler que.* Un journal était une lettre qu'on s'envoyait à soi-même à travers le sommeil.
@@ -36,17 +38,17 @@ Elle ouvrit les yeux. Le calendrier des Postes, au mur, disait que demain serait
 
 Elle prit le stylo. Les doigts de Sophia le saisirent d'eux-mêmes, de la main gauche : Sophia était gauchère. Élise ne l'était pas, et elle sentit l'étrangeté du geste comme on sent une chaussure au mauvais pied. Mais la main savait écrire, et elle la laissa faire. Les lettres vinrent lentement, une à une, avec les boucles de Sophia et la patience d'Élise.
 
-*Bonjour.*
+> *Bonjour.*
 
-*Je sais que tu as peur. Je ne te veux aucun mal. Je ne te demande pas de me croire.*
+> *Je sais que tu as peur. Je ne te veux aucun mal. Je ne te demande pas de me croire.*
 
-*Je te demande de vérifier.*
+> *Je te demande de vérifier.*
 
-*Demain, 24 septembre, à 7 h 12, la jauge du barrage affichera 412,60. Note-le quelque part avant d'y aller, pour que personne, pas même toi, ne puisse dire ensuite que tu l'as inventé.*
+> *Demain, 24 septembre, à 7 h 12, la jauge du barrage affichera 412,60. Note-le quelque part avant d'y aller, pour que personne, pas même toi, ne puisse dire ensuite que tu l'as inventé.*
 
-*Si c'est faux, brûle ce carnet et oublie-moi.*
+> *Si c'est faux, brûle ce carnet et oublie-moi.*
 
-*Si c'est juste, réponds-moi. Ici, sur la page de droite.*
+> *Si c'est juste, réponds-moi. Ici, sur la page de droite.*
 
 Elle s'arrêta. Elle avait voulu écrire autre chose : *et ne va pas dans la galerie du laboratoire le 14 novembre*. La phrase était prête, dans sa tête. Mais au moment où la main forma le *1* de 14, quelque chose résista.
 

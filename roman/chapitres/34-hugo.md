@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, samedi 7 novembre 2026
+
 Hugo Marle arriva le samedi 7 novembre, à midi, au volant d'une petite voiture rouge cabossée qui avait appartenu à sa mère.
 
 Étienne ne l'attendait pas. Il ouvrit la porte en robe de chambre, les cheveux en bataille, et resta un moment sur le seuil sans comprendre, comme on reste devant quelqu'un qu'on aime trop pour avoir pensé à l'imaginer là.
@@ -86,6 +88,6 @@ Le soir, Étienne fit le lit de la chambre d'amis avec des draps qui sentaient l
 
 Étienne redescendit à la cuisine. Il prit une feuille d'ordonnance et écrivit, à l'encre bleue, une seule phrase, qu'il laissa sur la table, sous le sucrier, pour celui qui se réveillerait à sa place quelques heures plus tard :
 
-*Mon fils dort dans la chambre d'amis. Il entend le lac chanter. Veille sur lui.*
+> *Mon fils dort dans la chambre d'amis. Il entend le lac chanter. Veille sur lui.*
 
 Puis il monta se coucher, et il s'endormit plus vite qu'il ne l'aurait voulu.

@@ -2,7 +2,9 @@
 
 *(premier jet)*
 
-*Il y a un homme, la nuit, sur le barrage. Il habite le corps de ton docteur.*
+#### Vallorce, octobre 2026
+
+> *Il y a un homme, la nuit, sur le barrage. Il habite le corps de ton docteur.*
 
 Sophia lut la phrase en buvant son café, debout, et le café refroidit dans sa main.
 
@@ -10,11 +12,11 @@ Sophia lut la phrase en buvant son café, debout, et le café refroidit dans sa 
 
 Sophia relut la page deux fois. Puis elle prit son stylo bleu et écrivit, très vite, avant de pouvoir se raviser :
 
-*Non. Va. Mais dis-moi tout.*
+> *Non. Va. Mais dis-moi tout.*
 
 Elle s'arrêta, et ajouta une ligne plus bas, qu'elle faillit barrer :
 
-*Et dis-moi comment il est, la nuit.*
+> *Et dis-moi comment il est, la nuit.*
 
 ---
 
@@ -56,11 +58,11 @@ Dans un classeur ouvert sur la paillasse, il y avait la liste des volontaires. E
 
 Elle prit des photos de tout : les bacs, les lits, le tableau, le classeur. Puis, sur un autre bureau, elle trouva une pochette à l'en-tête de la Fondation Léthé, dont la première page était une plaquette en papier glacé :
 
-*LÉTHÉ — Pour un oubli choisi. Programme de recherche sur l'effacement ciblé des souvenirs traumatiques. Stress post-traumatique, deuil pathologique, violences : et si l'on pouvait enfin oublier ce qui nous détruit ?*
+>> *LÉTHÉ — Pour un oubli choisi. Programme de recherche sur l'effacement ciblé des souvenirs traumatiques. Stress post-traumatique, deuil pathologique, violences : et si l'on pouvait enfin oublier ce qui nous détruit ?*
 
 Sur la dernière page, un calendrier. Une ligne était surlignée en jaune.
 
-*14 novembre 2026 : extraction du gisement principal (galerie technique, niveau –3). Transfert sécurisé vers le site de Genève.*
+>> *14 novembre 2026 : extraction du gisement principal (galerie technique, niveau –3). Transfert sécurisé vers le site de Genève.*
 
 Sophia regarda la date. 1-4-1-1. Le code de la porte.
 
@@ -114,12 +116,12 @@ Elle s'attendait à y trouver Kerr. Elle l'y trouva : une dizaine de passages en
 
 Et puis il y avait un autre nom, qui revenait presque toutes les nuits depuis le mois de juin, toujours entre deux et quatre heures du matin.
 
-*ROCH A. — badge exploitant — galerie niveau –3.*
+>> *ROCH A. — badge exploitant — galerie niveau –3.*
 
 Son père descendait dans la galerie la nuit. Depuis des mois. À l'heure où les autres dorment.
 
 Elle faillit fermer l'historique. Puis une ligne, plus bas, l'arrêta. Celle-là n'apparaissait que depuis septembre, et seulement certaines nuits, à des heures où le laboratoire aurait dû être vide.
 
-*KERR B. — badge direction — galerie niveau –3 — 03:40.*
+>> *KERR B. — badge direction — galerie niveau –3 — 03:40.*
 
 Kerr répétait à qui voulait l'entendre qu'il rentrait chaque soir à Grenoble, à une heure de route. Sophia nota les dates à l'encre bleue. Elle ne sut pas quoi en penser.

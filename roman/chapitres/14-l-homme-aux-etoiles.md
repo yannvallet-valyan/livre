@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, octobre 2026
+
 Il s'appelait Sacha. C'est du moins ce qu'il dit la deuxième nuit.
 
 — Ce n'est pas mon vrai nom, ajouta-t-il aussitôt. Mais celui de mon hôte, je ne vais pas te le prendre aussi. J'en ai déjà pris assez.
@@ -132,17 +134,17 @@ Dans le carnet, elle raconta tout. C'était la règle.
 
 Sophia répondit le lendemain soir. Son écriture était plus irrégulière que d'habitude.
 
-*Il dit qu'il ne veut pas toucher le corps d'Étienne. Je te crois. Je le crois.*
+> *Il dit qu'il ne veut pas toucher le corps d'Étienne. Je te crois. Je le crois.*
 
-*C'est drôle. Hier, au café, Étienne m'a dit qu'il se réveillait le matin avec une sensation bizarre : celle d'avoir passé la nuit à parler avec quelqu'un qui comptait pour lui. Il ne savait pas qui. Il disait que c'était la première fois depuis Claire qu'il se réveillait comme ça.*
+> *C'est drôle. Hier, au café, Étienne m'a dit qu'il se réveillait le matin avec une sensation bizarre : celle d'avoir passé la nuit à parler avec quelqu'un qui comptait pour lui. Il ne savait pas qui. Il disait que c'était la première fois depuis Claire qu'il se réveillait comme ça.*
 
-*Je ne lui ai rien dit.*
+> *Je ne lui ai rien dit.*
 
-*Il ne faut pas que tu te fasses de souci pour moi.*
+> *Il ne faut pas que tu te fasses de souci pour moi.*
 
 Puis, après un blanc, une ligne de plus, plus petite :
 
-*Il est comment, quand il rit ?*
+> *Il est comment, quand il rit ?*
 
 Élise posa le stylo. Elle regarda par la fenêtre. La cabine était allumée. Le barrage ronronnait. Dans moins d'une heure, Sacha serait sur le parapet.
 

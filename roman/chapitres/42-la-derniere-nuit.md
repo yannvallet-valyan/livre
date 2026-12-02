@@ -2,23 +2,25 @@
 
 *(premier jet)*
 
-*Jauge : 407,31. Froid, ciel clair. Il gèlera cette nuit.*
+#### Vallorce, nuit du 13 au 14 novembre 2026
 
-*Événement du jour : Ménard a dit oui.*
+> *Jauge : 407,31. Froid, ciel clair. Il gèlera cette nuit.*
 
-*Le P7 a affiché 3,2 bars à seize heures, comme tu l'avais écrit. Ménard a déclenché l'urgence. L'injection commence demain à six heures, par la galerie. Kerr arrivera trop tard.*
+> *Événement du jour : Ménard a dit oui.*
 
-*Mon père a apporté à Ménard les plans de 1958, annotés de sa main depuis 1980. Personne d'autre ne les avait plus. Il ne sait pas pourquoi il les a gardés.*
+> *Le P7 a affiché 3,2 bars à seize heures, comme tu l'avais écrit. Ménard a déclenché l'urgence. L'injection commence demain à six heures, par la galerie. Kerr arrivera trop tard.*
 
-*Voilà. C'est fait. Tu m'avais dit que tu savais quelle raison donner à Ménard, et tu avais raison.*
+> *Mon père a apporté à Ménard les plans de 1958, annotés de sa main depuis 1980. Personne d'autre ne les avait plus. Il ne sait pas pourquoi il les a gardés.*
 
-*Je ne sais pas comment on écrit le reste.*
+> *Voilà. C'est fait. Tu m'avais dit que tu savais quelle raison donner à Ménard, et tu avais raison.*
 
-*Étienne est là. Il va dormir à côté de moi, dans mon lit. Ne m'écris rien de la suite. Je te l'ai demandé.*
+> *Je ne sais pas comment on écrit le reste.*
 
-*Sous le caillou de Mathis, il y a deux lettres. Une de moi pour toi. Une d'Étienne pour lui. Elles disent la même chose.*
+> *Étienne est là. Il va dormir à côté de moi, dans mon lit. Ne m'écris rien de la suite. Je te l'ai demandé.*
 
-*Je t'ai laissé toutes les pages blanches qui restaient. Et le reste de la nuit.*
+> *Sous le caillou de Mathis, il y a deux lettres. Une de moi pour toi. Une d'Étienne pour lui. Elles disent la même chose.*
+
+> *Je t'ai laissé toutes les pages blanches qui restaient. Et le reste de la nuit.*
 
 ---
 
@@ -62,49 +64,49 @@ Elle écrivit jusqu'à quatre heures.
 
 ---
 
-*Sophia,*
+> *Sophia,*
 
-*Je commence par ce qui est utile, parce que je suis archiviste et qu'on ne se refait pas.*
+> *Je commence par ce qui est utile, parce que je suis archiviste et qu'on ne se refait pas.*
 
-*1. Le cristal. Si la galerie est noyée demain, il faut qu'elle le reste. Pour toujours. Personne ne doit plus jamais percer ce mur. Écris-le partout : aux autorités, à la préfecture, aux journaux s'il le faut. Dis que c'est une question de sûreté du barrage, puisque c'en est une. Ne dis jamais pourquoi, en réalité. Personne ne te croirait, et ceux qui te croiraient voudraient le récupérer.*
+> *1. Le cristal. Si la galerie est noyée demain, il faut qu'elle le reste. Pour toujours. Personne ne doit plus jamais percer ce mur. Écris-le partout : aux autorités, à la préfecture, aux journaux s'il le faut. Dis que c'est une question de sûreté du barrage, puisque c'en est une. Ne dis jamais pourquoi, en réalité. Personne ne te croirait, et ceux qui te croiraient voudraient le récupérer.*
 
-*2. La Fondation Léthé. Les bacs de la salle de culture. Il faut les vider dans le béton, eux aussi, ou les faire saisir. Pas dans l'évier. Jamais dans l'eau. Mon père — ton père — saura où les mettre. Demande-le-lui le jour : il connaît le barrage mieux que personne, même quand ce n'est que lui.*
+> *2. La Fondation Léthé. Les bacs de la salle de culture. Il faut les vider dans le béton, eux aussi, ou les faire saisir. Pas dans l'évier. Jamais dans l'eau. Mon père — ton père — saura où les mettre. Demande-le-lui le jour : il connaît le barrage mieux que personne, même quand ce n'est que lui.*
 
-*Et ne garde rien. Je te connais, maintenant. Tu voudras un témoin, une preuve, un échantillon, quelque chose à mettre en fiole sur ton étagère, entre deux lacs. Pas un grain, Sophia. Promets-le-moi.*
+> *Et ne garde rien. Je te connais, maintenant. Tu voudras un témoin, une preuve, un échantillon, quelque chose à mettre en fiole sur ton étagère, entre deux lacs. Pas un grain, Sophia. Promets-le-moi.*
 
-*3. Les volontaires. Florian et les deux femmes du protocole. Ils iront mieux, je crois, quand le cristal sera loin. Pour Mme Pradel, il est trop tard, et je n'oublie pas que c'est à cause de nous. Corinne ira mieux aussi. Biscotte n'a rien à craindre.*
+> *3. Les volontaires. Florian et les deux femmes du protocole. Ils iront mieux, je crois, quand le cristal sera loin. Pour Mme Pradel, il est trop tard, et je n'oublie pas que c'est à cause de nous. Corinne ira mieux aussi. Biscotte n'a rien à craindre.*
 
-*4. La guerre de 2090. Elle aura peut-être lieu. Je ne sais pas. Personne ne sait ce qu'il y a de l'autre côté de cette porte. J'ai recopié à la fin de ce carnet tout ce dont je me souviens des archives de Noé sur la Guerre du Partage : les dates, les noms, les barrages. Garde-le. Transmets-le. Peut-être qu'un jour, quelqu'un saura en faire quelque chose. Je préfère qu'on se souvienne d'une guerre pour l'empêcher, plutôt qu'on l'oublie pour qu'elle s'arrête.*
+> *4. La guerre de 2090. Elle aura peut-être lieu. Je ne sais pas. Personne ne sait ce qu'il y a de l'autre côté de cette porte. J'ai recopié à la fin de ce carnet tout ce dont je me souviens des archives de Noé sur la Guerre du Partage : les dates, les noms, les barrages. Garde-le. Transmets-le. Peut-être qu'un jour, quelqu'un saura en faire quelque chose. Je préfère qu'on se souvienne d'une guerre pour l'empêcher, plutôt qu'on l'oublie pour qu'elle s'arrête.*
 
-*Voilà pour l'utile.*
-
----
-
-*Maintenant, le reste.*
-
-*Anne. Je t'ai tout dit, je ne le répète pas. Seulement ceci : tu fais ce que tu veux. Le registre ne commande rien. Il se contente de se souvenir. Et je suis heureuse que ce soit Étienne.*
-
-*Je ne sais pas ce que je deviendrai en toi. Peut-être rien. Peut-être une impression de déjà-vu de temps en temps, une chanson dont tu connaîtras enfin les paroles, la sensation d'avoir habité un jour sous une ville. Si c'est ça, ne t'en inquiète pas. C'est moi qui te dis bonjour.*
-
-*Ne m'appelle pas. Je ne pourrai pas répondre. Mais parle-moi si tu veux. La nuit, avant de dormir. J'ai toujours aimé qu'on me lise quelque chose avant de dormir.*
+> *Voilà pour l'utile.*
 
 ---
 
-*À ton père, si tu peux le lui dire un jour, ou à elles, à celles qui sont en lui :*
+> *Maintenant, le reste.*
 
-*Merci d'avoir attendu. Merci d'avoir allumé la lumière trois fois. Merci d'avoir gardé le dessin.*
+> *Anne. Je t'ai tout dit, je ne le répète pas. Seulement ceci : tu fais ce que tu veux. Le registre ne commande rien. Il se contente de se souvenir. Et je suis heureuse que ce soit Étienne.*
 
-*Demain, vous pourrez dormir.*
+> *Je ne sais pas ce que je deviendrai en toi. Peut-être rien. Peut-être une impression de déjà-vu de temps en temps, une chanson dont tu connaîtras enfin les paroles, la sensation d'avoir habité un jour sous une ville. Si c'est ça, ne t'en inquiète pas. C'est moi qui te dis bonjour.*
+
+> *Ne m'appelle pas. Je ne pourrai pas répondre. Mais parle-moi si tu veux. La nuit, avant de dormir. J'ai toujours aimé qu'on me lise quelque chose avant de dormir.*
 
 ---
 
-*Et à Iris.*
+> *À ton père, si tu peux le lui dire un jour, ou à elles, à celles qui sont en lui :*
 
-*Je sais que tu ne liras jamais ceci. Je sais que tu n'existeras peut-être pas. Je l'écris quand même, parce que c'est la dernière chose que je sais faire.*
+> *Merci d'avoir attendu. Merci d'avoir allumé la lumière trois fois. Merci d'avoir gardé le dessin.*
 
-*Tu avais le front trop grand, les sourcils droits, un creux au menton. Tu avais de la craie jusqu'aux poignets. Tu tenais ta craie comme ton père, entre le pouce et le majeur. Tu m'as demandé « c'est qui ? » en montrant un dessin de moi, et je n'ai pas su te répondre.*
+> *Demain, vous pourrez dormir.*
 
-*Il y avait autre chose sur ton visage. Je l'avais appris par cœur la dernière nuit, et le cristal me l'avait pris. Quelqu'un me l'a rendu hier, à travers un mur : un grain de beauté, minuscule, au coin de la paupière gauche. Je ne l'oublierai plus. Je n'en aurai plus le temps.*
+---
+
+> *Et à Iris.*
+
+> *Je sais que tu ne liras jamais ceci. Je sais que tu n'existeras peut-être pas. Je l'écris quand même, parce que c'est la dernière chose que je sais faire.*
+
+> *Tu avais le front trop grand, les sourcils droits, un creux au menton. Tu avais de la craie jusqu'aux poignets. Tu tenais ta craie comme ton père, entre le pouce et le majeur. Tu m'as demandé « c'est qui ? » en montrant un dessin de moi, et je n'ai pas su te répondre.*
+
+> *Il y avait autre chose sur ton visage. Je l'avais appris par cœur la dernière nuit, et le cristal me l'avait pris. Quelqu'un me l'a rendu hier, à travers un mur : un grain de beauté, minuscule, au coin de la paupière gauche. Je ne l'oublierai plus. Je n'en aurai plus le temps.*
 
 ---
 

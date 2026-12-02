@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-## 2137
+## Vallorce, avril 2137
 
 En 2137, la bibliothèque de Vallorce avait des fenêtres.
 
@@ -25,6 +25,8 @@ Les autres enfants éclatèrent de rire. Elle ne rit pas. Elle regardait ses aud
 Elle descendit de la chaise sans finir la recette.
 
 Elle s'appelait Élise.
+
+Ce n'était pas la même. Dans ce monde-là, il n'y avait pas eu de Rouille, pas de refuge, pas de dossier gris. Il y avait seulement une famille, les Varenne, qui gardait un vieux carnet et donnait à ses enfants les noms qu'elle y trouvait. Cette Élise-là avait sept ans. Sa mère, archiviste à la bibliothèque, s'appelait Iris.
 
 ---
 
@@ -98,7 +100,7 @@ Sa mère se pencha par-dessus son épaule. Elle ne savait pas pourquoi ce dessin
 
 ---
 
-## 2141
+## Vallorce, novembre 2141
 
 Quatre ans plus tard, une nuit de novembre, on retrouva Élise dans le lac.
 
@@ -116,7 +118,7 @@ Les médecins parlèrent de l'hospitaliser. On parla de calmants, de sangles, d'
 
 Elle les lut en une journée, assise par terre dans la salle des archives, la porte fermée.
 
-Elle lut une bibliothèque sous une ville, sans fenêtres, où l'on lisait des recettes à des gens qui avaient oublié comment on écoute. Elle lut une enfant qui demandait *c'est qui ?* devant le visage de sa mère. Elle lut un cristal couleur de rouille, qui poussait dans la vase du lac, plus vite à côté des dormeurs. Elle lut une galerie, une masse, une poussière, une chute. Elle lut une femme qui avait choisi de se dissoudre pour que tout cela n'arrive pas.
+Il y avait là une bibliothèque sous une ville, sans fenêtres, où l'on lisait des recettes à des gens qui avaient oublié comment on écoute. Une enfant qui demandait *c'est qui ?* devant le visage de sa mère. Un cristal couleur de rouille, qui poussait dans la vase du lac, plus vite à côté des dormeurs. Une galerie, une masse, une poussière, une chute. Et une femme qui avait choisi de se dissoudre pour que tout cela n'arrive pas.
 
 Elle ne comprit pas tout. Elle comprit assez.
 
@@ -124,9 +126,9 @@ Elle comprit que les nuits de sa fille n'étaient pas des rêves. Que quelqu'un,
 
 Et entre deux pages noires, collée à l'adhésif jauni, elle trouva une plaquette en papier glacé, à l'en-tête d'une fondation qui n'existait plus.
 
-*LÉTHÉ — Pour un oubli choisi. Et si l'on pouvait enfin oublier ce qui nous détruit ?*
+>> *LÉTHÉ — Pour un oubli choisi. Et si l'on pouvait enfin oublier ce qui nous détruit ?*
 
-Elle la relut dix fois. Elle relut la page sur les bacs, les lits de camp, la croissance à proximité des dormeurs. Elle relut, dans les pages bleues qu'elle croyait connaître par cœur, celle où Sophia rapportait les mots d'un certain Kerr : *Les parents qui retrouvent leur enfant mort chaque matin en se réveillant. On pourrait leur enlever ça.*
+Elle la relut dix fois, puis la page sur les bacs, les lits de camp, la croissance à proximité des dormeurs. Elle chercha aussi, dans les pages bleues qu'elle croyait connaître par cœur, celle où Sophia rapportait les mots d'un certain Kerr : *Les parents qui retrouvent leur enfant mort chaque matin en se réveillant. On pourrait leur enlever ça.*
 
 Puis elle leva les yeux vers la boîte de fioles, sur l'étagère du haut.
 
@@ -142,13 +144,13 @@ Elle eut, pour cette arrière-arrière-grand-mère qu'elle n'avait jamais connue
 
 ---
 
-Elle aurait pu la reposer. Elle y pensa longtemps. Elle pensa à la femme des pages noires, à son sacrifice, à sa dernière nuit. Elle pensa à la consigne : *ne gardez rien*. Elle pensa que quelqu'un, un siècle plus tôt, avait désobéi, et elle ne savait pas si elle lui en voulait ou si elle le remerciait.
+Elle aurait pu la reposer. Elle y pensa longtemps : à la femme des pages noires, à son sacrifice, à sa dernière nuit, à la consigne, *ne gardez rien*. Quelqu'un, un siècle plus tôt, avait désobéi, et elle ne savait pas si elle lui en voulait ou si elle le remerciait.
 
 Elle pensa à sa fille dans le lac, la nuit, avec de l'eau jusqu'à la taille.
 
 Elle ouvrit le carnet à la dernière page, celle que personne n'avait jamais osé toucher. Elle prit un stylo. Il était bleu. Elle écrivit un seul mot.
 
-*Pardon.*
+> *Pardon.*
 
 Le soir, quand Élise fut endormie, Iris déboucha la fiole et la posa sur la table de nuit, à moins d'un mètre de l'oreiller.
 

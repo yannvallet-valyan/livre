@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 13 octobre 1980
+
 Le lac avait disparu en douze jours.
 
 Les gens de Vallorce étaient montés le voir partir comme on monte voir un mourant. Chaque soir, après la soupe, ils s'accoudaient au parapet du barrage et regardaient l'eau descendre le long des pierres, laissant derrière elle une bande brune, puis grise, puis noire, de plus en plus large, qui sentait la vase et le poisson crevé. Les enfants comptaient les mètres. Les vieux ne disaient rien. Les plus vieux se souvenaient de ce qu'il y avait en dessous.

@@ -18,6 +18,10 @@ window.BOOK = {
    "title": "Octobre 1980",
    "blocks": [
     {
+     "t": "d",
+     "s": "Vallorce, 13 octobre 1980"
+    },
+    {
      "t": "p",
      "s": "Le lac avait disparu en douze jours."
     },
@@ -190,7 +194,7 @@ window.BOOK = {
      "s": "Il la garda quarante-six ans."
     }
    ],
-   "words": 1383
+   "words": 1387
   },
   {
    "id": "01-le-lac",
@@ -198,6 +202,10 @@ window.BOOK = {
    "label": "Chapitre 1",
    "title": "Le lac",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 15 septembre 2026"
+    },
     {
      "t": "p",
      "s": "Le froid vint avant tout le reste. Avant le nom, avant la peur, avant même l'idée qu'il y eût quelqu'un pour avoir froid."
@@ -288,7 +296,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Élise le sentit à cet instant précis, et ce fut la première véritable terreur de la nuit. Pas le froid, pas le noir. Au fond de ce corps qu'elle habitait comme une locataire, très loin, très bas, il y avait une présence. Une respiration lente, régulière, infiniment calme, qui ne se savait pas observée."
+     "s": "Élise le sentit à cet instant précis, et ce fut la première véritable terreur de la nuit, bien pire que le froid et le noir. Au fond de ce corps qu'elle habitait comme une locataire, très loin, très bas, il y avait une présence. Une respiration lente, régulière, infiniment calme, qui ne se savait pas observée."
     },
     {
      "t": "p",
@@ -363,7 +371,7 @@ window.BOOK = {
      "s": "Pas pour appeler. Pas pour chasser. Une main levée lentement, paume ouverte, comme on salue quelqu'un qu'on attendait."
     }
    ],
-   "words": 1179
+   "words": 1187
   },
   {
    "id": "02-la-bibliotheque",
@@ -371,6 +379,10 @@ window.BOOK = {
    "label": "Chapitre 2",
    "title": "La bibliothèque",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le refuge, septembre 2137"
+    },
     {
      "t": "p",
      "s": "Cent onze ans plus tard, sous une ville dont plus personne ne savait le nom, Élise Varenne lisait à voix haute pour des gens qui avaient oublié comment on écoute."
@@ -526,7 +538,7 @@ window.BOOK = {
      "s": "Et la quatrième, qu'Élise relisait toujours en dernier, parce qu'elle ne ressemblait à rien. Une page arrachée à un carnet, jaunie, le bord déchiré en biais. Quelques lignes à l'encre noire, d'une écriture lente, appliquée, comme celle d'une enfant qui recopie un modèle. L'humidité en avait mangé une partie. Ce qu'on pouvait encore lire disait :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*… cassant comme du sucre. Il faut le briser avant le 14. Galerie, niveau –3. Le no*"
     },
     {
@@ -626,7 +638,7 @@ window.BOOK = {
      "s": "— D'accord, dit-elle."
     }
    ],
-   "words": 2088
+   "words": 2092
   },
   {
    "id": "03-passeuse",
@@ -634,6 +646,10 @@ window.BOOK = {
    "label": "Chapitre 3",
    "title": "Passeuse",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le refuge, septembre 2137"
+    },
     {
      "t": "p",
      "s": "On lui apprit les règles pendant neuf jours."
@@ -880,7 +896,7 @@ window.BOOK = {
      "s": "Le froid vint avant tout le reste."
     }
    ],
-   "words": 1443
+   "words": 1447
   },
   {
    "id": "04-interlude-oriane",
@@ -888,6 +904,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Oriane, 2137",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le refuge, 15 septembre 2137"
+    },
     {
      "t": "p",
      "s": "Quand la porte de la réserve se fut refermée sur le corps endormi d'Élise Varenne, Oriane Sell remonta seule jusqu'à la salle des Cartes et ferma à clé derrière elle."
@@ -916,7 +936,7 @@ window.BOOK = {
      "s": "C'était la suite du rapport d'ingénierie. La page que personne n'avait vue, sauf elle, et l'homme qui la lui avait confiée trente ans plus tôt, avant de rouiller jusqu'au cœur."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Incident du 14/11/2026, galerie niveau –3. Témoignage du gardien de l'ouvrage, M. A. Roch, recueilli le 15/11. Le témoin déclare avoir vu, à 3 h 12, une femme dans la galerie, une masse d'atelier à la main, devant la paroi exposée. Le témoin identifie formellement la femme comme étant sa fille, Mme S. Varenne, hydrologue. Le témoin déclare que sa fille « comptait à voix haute ». Il déclare l'avoir appelée par un autre prénom. Le témoin est très agité. Son témoignage n'a pas été retenu.*"
     },
     {
@@ -994,7 +1014,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Oriane le dévisagea. Elle pensa : *cet homme l'arrêtera peut-être*. Elle pensa : *ou il la retiendra là-bas*. Elle pensa : *ou il fera en sorte que tout se passe comme c'est écrit*. Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :"
+     "s": "Oriane le dévisagea. Trois pensées lui vinrent, l'une après l'autre : *cet homme l'arrêtera peut-être. Ou il la retiendra là-bas. Ou il fera en sorte que tout se passe comme c'est écrit.* Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :"
     },
     {
      "t": "p",
@@ -1010,14 +1030,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ruben partit. Oriane referma la porte, éteignit la lampe et resta assise dans le noir, les mains posées à plat sur la table."
+     "s": "Ruben partit. Oriane referma la porte, éteignit la lampe et resta assise dans le noir, les mains jointes sur la table."
     },
     {
      "t": "p",
      "s": "Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir pourquoi elle avait pris cette habitude, ni de qui elle la tenait."
     }
    ],
-   "words": 999
+   "words": 1001
   },
   {
    "id": "05-le-corps-des-autres",
@@ -1025,6 +1045,10 @@ window.BOOK = {
    "label": "Chapitre 4",
    "title": "Le corps des autres",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, septembre 2026"
+    },
     {
      "t": "p",
      "s": "La deuxième nuit, Élise tomba dans l'escalier."
@@ -1181,35 +1205,35 @@ window.BOOK = {
      "s": "Élise la trouva la septième nuit. Trois feuilles, pliées, l'encre pâlie, l'écriture penchée de la carte postale. Elle était datée de 2009 : Sophia devait avoir vingt et un ans."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ma chérie,*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu m'as demandé l'autre jour pourquoi je suis partie, quand tu avais deux ans. Je t'ai répondu ce que je réponds toujours : que ton père et moi ne nous entendions plus. Ce n'est pas faux. Mais tu es grande maintenant, et tu as le droit de savoir le reste, même si tu vas me trouver folle.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ton père n'était pas méchant. Il n'a jamais levé la main sur moi ni sur toi. Le jour, c'était un homme doux et un peu absent, qui aimait son barrage plus que tout. Mais la nuit, il n'était plus lui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il ne dormait pas, ou alors il dormait autrement. Il se levait. Il marchait dans la maison. Il te prenait dans tes bras et il te berçait en chantant une chanson que je n'avais jamais entendue, que personne ne connaissait, avec des paroles qui n'avaient aucun sens. Et il chantait avec une voix de femme. Pas une imitation, Sophia. Une vraie voix de femme, qui sortait de sa gorge.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Parfois il s'asseyait à la table de la cuisine et il comptait. Jusqu'à soixante, à voix basse, et puis il recommençait, pendant des heures. Il écrivait dans un carnet des noms que je ne connaissais pas. Le matin, il ne se souvenait de rien.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*J'ai eu peur pour toi. Je suis partie. Je ne sais pas si j'ai eu raison.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne t'écris pas cela pour que tu le détestes. Je te l'écris parce que tu me demandes souvent pourquoi tu te réveilles fatiguée. Je voudrais que tu me promettes de ne jamais retourner vivre à Vallorce.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ta maman.*"
     },
     {
@@ -1229,7 +1253,7 @@ window.BOOK = {
      "s": "Elle se surprit à compter, et s'arrêta à onze."
     }
    ],
-   "words": 2099
+   "words": 2102
   },
   {
    "id": "06-sophia-le-jour",
@@ -1237,6 +1261,10 @@ window.BOOK = {
    "label": "Chapitre 5",
    "title": "Sophia, le jour",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, septembre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia Varenne se réveilla à six heures quarante, comme tous les jours, sans réveil, et la première chose qu'elle remarqua fut sa hanche."
@@ -1430,11 +1458,11 @@ window.BOOK = {
      "s": "Sophia n'avait pas d'encre noire. Elle n'en avait jamais eu."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ne t'inquiète pas. Regarde sous le plancher, à gauche du radiateur.*"
     }
    ],
-   "words": 1431
+   "words": 1434
   },
   {
    "id": "07-le-carnet",
@@ -1442,6 +1470,10 @@ window.BOOK = {
    "label": "Chapitre 6",
    "title": "Le carnet",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 23 au 24 septembre 2026"
+    },
     {
      "t": "p",
      "s": "L'idée du carnet lui était venue des archives."
@@ -1509,27 +1541,27 @@ window.BOOK = {
      "s": "Elle prit le stylo. Les doigts de Sophia le saisirent d'eux-mêmes, de la main gauche : Sophia était gauchère. Élise ne l'était pas, et elle sentit l'étrangeté du geste comme on sent une chaussure au mauvais pied. Mais la main savait écrire, et elle la laissa faire. Les lettres vinrent lentement, une à une, avec les boucles de Sophia et la patience d'Élise."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Bonjour.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je sais que tu as peur. Je ne te veux aucun mal. Je ne te demande pas de me croire.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je te demande de vérifier.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Demain, 24 septembre, à 7 h 12, la jauge du barrage affichera 412,60. Note-le quelque part avant d'y aller, pour que personne, pas même toi, ne puisse dire ensuite que tu l'as inventé.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Si c'est faux, brûle ce carnet et oublie-moi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Si c'est juste, réponds-moi. Ici, sur la page de droite.*"
     },
     {
@@ -1608,7 +1640,7 @@ window.BOOK = {
      "s": "*Il sait que je suis réveillée.*"
     }
    ],
-   "words": 1320
+   "words": 1328
   },
   {
    "id": "08-les-mots-de-la-main",
@@ -1616,6 +1648,10 @@ window.BOOK = {
    "label": "Chapitre 7",
    "title": "Les mots de la main",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 24 septembre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia lut le carnet debout, dans le séjour, la lame de plancher encore à la main."
@@ -1625,7 +1661,7 @@ window.BOOK = {
      "s": "Elle le lut une fois, très vite, puis une seconde fois lentement, en cherchant la faille comme on cherche une erreur dans un tableau de mesures. Il n'y en avait pas. C'était son écriture, de la main gauche, elle en aurait juré devant un tribunal. Mais une écriture ralentie, appliquée, comme si on l'avait dictée à quelqu'un qui découvrait l'alphabet. Et l'encre était noire."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Demain, 24 septembre, à 7 h 12, la jauge du barrage affichera 412,60.*"
     },
     {
@@ -1807,7 +1843,7 @@ window.BOOK = {
      "s": "Il ouvrit un tiroir de son bureau, en sortit une chemise cartonnée et la posa devant elle, ouverte. Des feuilles d'ordonnance, une dizaine, couvertes d'une écriture serrée. Celle du docteur Marle, sans aucun doute, avec les mêmes jambages que sur l'ordonnance qu'il venait de commencer. Mais à l'encre noire."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Chercher une femme. Lignée Varenne. Somnambulisme récent, depuis septembre. Questions à poser : écrit-elle la nuit ? Avec quelle main ? Elle aura peur. Ne pas la brusquer.*"
     },
     {
@@ -1862,7 +1898,7 @@ window.BOOK = {
      "s": "— Moi non plus, dit-il."
     }
    ],
-   "words": 1284
+   "words": 1288
   },
   {
    "id": "09-reponse",
@@ -1870,6 +1906,10 @@ window.BOOK = {
    "label": "Chapitre 8",
    "title": "Réponse",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, fin septembre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia répondit le soir même. Elle n'avait jamais rien fait à moitié."
@@ -1883,19 +1923,19 @@ window.BOOK = {
      "s": "Puis elle écrivit."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*412,60. À 7 h 12. Je l'ai vu. Je ne sais pas comment tu as fait.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je m'appelle Sophia, mais tu le sais. Moi, je ne sais rien de toi. Tu signes É.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je vais te poser des questions, et je veux des réponses vérifiables. Je suis hydrologue. Je ne crois que ce qui se mesure.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*1. Qui es-tu ?* *2. Pourquoi moi ?* *3. Prouve-le encore.*"
     },
     {
@@ -1918,15 +1958,15 @@ window.BOOK = {
      "s": "Elle répondit dans l'ordre. Elle avait compris que Sophia aimait l'ordre."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*1. Je m'appelle Élise Varenne. Je suis née en 2103. Je suis ta descendante : tu es mon arrière-arrière-grand-mère. Je sais que cette phrase n'a aucun sens. Je te demande seulement de la garder dans un coin, comme une hypothèse.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*2. Parce que je ne peux voyager que dans mon propre sang, et seulement quand tu dors, et seulement ici. Je n'ai pas choisi. Ou plutôt : je n'avais que toi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*3. Lundi, à 7 h 12 : 411,71. Jeudi, à 7 h 12 : 411,52. Je connais une colonne de chiffres jusqu'au 14 novembre. Je te les donnerai un par un, la veille, jusqu'à ce que tu me croies.*"
     },
     {
@@ -1934,7 +1974,7 @@ window.BOOK = {
      "s": "Elle s'arrêta, puis ajouta, parce que c'était vrai :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas grand-chose sur toi. Les archives sont presque vides. Je sais ton nom, ton métier, cette maison. Le reste, je le découvre en même temps que toi, à travers tes objets. Pardonne-moi si j'en ai trop regardé.*"
     },
     {
@@ -1957,7 +1997,7 @@ window.BOOK = {
      "s": "Elle écrivit :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Quand j'avais sept ans, j'avais un chat. Comment s'appelait-il ?*"
     },
     {
@@ -1969,11 +2009,11 @@ window.BOOK = {
      "s": "La réponse vint au matin."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas. Je ne sais rien de toi que les archives n'aient gardé. Ton nom, ton métier, cette maison, et une date. Je ne vois pas tes souvenirs. Je ne vois que ce que tu laisses traîner. Si je savais le nom de ton chat, tu aurais raison d'avoir peur de moi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mais si tu veux me le dire, je le garderai.*"
     },
     {
@@ -1993,7 +2033,7 @@ window.BOOK = {
      "s": "Les jours suivants, le carnet se remplit. Il y eut des questions et des réponses, des refus, des colères. *Pourquoi tu ne me dis pas ce qui arrive ? — Parce que chaque fois que j'essaie d'écrire certaines choses, ta main refuse.* Il y eut des règles, proposées par Sophia et acceptées par Élise :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu ne sors pas au-delà du pont.* *Tu rentres avant cinq heures.* *Tu ne bois pas.* *Tu ne fouilles plus dans mes boîtes.* *Tu me dis tout ce que tu fais de mon corps.*"
     },
     {
@@ -2005,15 +2045,15 @@ window.BOOK = {
      "s": "*Oui*, écrivit Élise."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Alors tu sais ce que je crains.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Oui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et c'est ça ? C'est ce qui est arrivé à mon père ? Quelqu'un comme toi ?*"
     },
     {
@@ -2032,7 +2072,7 @@ window.BOOK = {
      "s": "Un soir, Sophia écrivit seulement :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Parle-moi de toi. Pas de 2137. De toi.*"
     },
     {
@@ -2040,15 +2080,15 @@ window.BOOK = {
      "s": "Élise tarda à répondre. Personne ne lui avait demandé cela depuis des années."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mon père réparait les lampes. Il disait qu'une fenêtre allumée voulait dire : tu peux frapper. Ma mère lisait des recettes à ceux qui avaient oublié. Elle m'a appris à lire sur un livre de cuisine. Mon premier mot a été ail. Elle comptait jusqu'à soixante dans le noir pour m'endormir, en tapant sur le bois du lit. Je ne suis jamais arrivée au bout : je dormais avant.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*J'ai une fille. Elle a sept ans. Elle dessine toujours la même maison.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je mange des lentilles tous les jours. Quelqu'un me les laisse. Je ne sais pas qui.*"
     },
     {
@@ -2056,11 +2096,11 @@ window.BOOK = {
      "s": "Le lendemain, à l'encre bleue :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*J'ai une cicatrice au pouce. Tu l'as vue, forcément. J'avais seize ans, j'ai voulu rattraper une éprouvette. Depuis, je ne rattrape plus rien. Je mesure.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*J'ai été mariée. Il voulait un enfant. Je n'ai pas voulu. Je crois que j'avais peur que ce soit toi.*"
     },
     {
@@ -2068,7 +2108,7 @@ window.BOOK = {
      "s": "Élise relut la dernière phrase plusieurs fois. Elle ne savait pas si Sophia avait voulu dire *toi* au sens de quelqu'un comme elle, de cette chose dans la nuit, ou au sens propre : une descendante, cent ans plus tard, qui viendrait lui emprunter son corps. Elle ne posa pas la question. Elle écrivit seulement :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu as bien fait d'avoir peur. Mais tu as eu tort de dire non pour ça.*"
     },
     {
@@ -2084,23 +2124,23 @@ window.BOOK = {
      "s": "Élise ouvrit le carnet et trouva une seule page, écrite avec moins de soin que d'habitude, comme si Sophia l'avait rédigée tard et vite, avant de changer d'avis."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je suis allée voir un médecin. Il s'appelle Étienne Marle. Il a les mêmes problèmes que moi : des notes à l'encre noire, la nuit. Quelqu'un comme toi est en lui. Quelqu'un qui cherche une femme de ma famille. Je ne sais pas si c'est un ami à toi. S'il te cherche, je ne sais pas si c'est pour t'aider.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Fais attention.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et autre chose. Ça m'a pris du temps, ne te moque pas.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas qui tu es, ni d'où tu viens, ni si tu existes. Mais depuis que tu es là, je ne me réveille plus en ayant peur d'être folle. Je me réveille en me demandant ce que tu as écrit.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Merci.*"
     },
     {
@@ -2116,11 +2156,11 @@ window.BOOK = {
      "s": "Elle prit le stylo noir et écrivit en dessous, si lentement que chaque lettre lui coûta :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Merci à toi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il y a quelqu'un dans le docteur, dis-tu. Je ne savais pas. Je croyais être seule.*"
     },
     {
@@ -2128,11 +2168,11 @@ window.BOOK = {
      "s": "Elle s'arrêta. Puis elle ajouta, et la main de Sophia ne résista pas :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je n'aime pas être seule.*"
     }
    ],
-   "words": 1563
+   "words": 1567
   },
   {
    "id": "09a-les-petites-choses",
@@ -2140,6 +2180,10 @@ window.BOOK = {
    "label": "Chapitre 9",
    "title": "Les petites choses",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, octobre 2026"
+    },
     {
      "t": "p",
      "s": "Ce ne furent pas les grandes choses qui convainquirent Sophia qu'elle n'était plus seule. Ce furent les petites."
@@ -2153,7 +2197,7 @@ window.BOOK = {
      "s": "Elle écrivit dans le carnet, le soir, en capitales :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*LE DENTIFRICE SE PRESSE PAR LE BAS.*"
     },
     {
@@ -2161,7 +2205,7 @@ window.BOOK = {
      "s": "Le matin, sous sa ligne, d'une écriture penchée, appliquée, qui ressemblait à celle d'une enfant qui recopie un modèle :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pourquoi ?*"
     },
     {
@@ -2188,7 +2232,7 @@ window.BOOK = {
      "s": "La réponse vint d'une ligne :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Le bruit entre les voix. Chez moi, il n'y en a pas.*"
     },
     {
@@ -2223,7 +2267,7 @@ window.BOOK = {
      "s": "Le lendemain matin, une pomme manquait dans la coupe. Il n'y avait pas de trognon dans la poubelle, pas un pépin sur la table. Il n'y avait rien. Et dans le carnet, une seule ligne :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Merci pour les pommes. Je ne savais pas que tu savais.*"
     },
     {
@@ -2254,7 +2298,7 @@ window.BOOK = {
      "s": "Elle les remit dans l'ordre. Une à une, en vérifiant les dates. Elle écrivit dans le carnet, en appuyant si fort que la pointe du stylo creva le papier :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*NE TOUCHE PAS AUX FIOLES. C'est la seule chose ici qui est à moi.*"
     },
     {
@@ -2266,11 +2310,11 @@ window.BOOK = {
      "s": "Elle trouva, le matin, les fioles à leur place, par date, intactes. Et dans le carnet, sous sa phrase, une réponse plus longue que d'habitude, d'une écriture lente, qui s'était reprise plusieurs fois :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pardon. Je ne savais pas. Je les ai rangées par couleur parce que chez moi on range tout par date, les morts, les naissances, les partis, et je voulais que quelque chose ici ne soit pas rangé par date. C'est ton étagère. Je ne toucherai plus.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mais la dernière, la très claire, je l'ai tenue longtemps contre la lampe. Elle vient d'où ?*"
     },
     {
@@ -2278,7 +2322,7 @@ window.BOOK = {
      "s": "Sophia relut la question trois fois. Elle eut envie de ne pas répondre. Elle répondit."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Lac Blanc. 2 352 mètres. Juillet 2023. J'y suis montée le lendemain du jour où j'ai signé les papiers. Au café, je n'avais pas pleuré. J'ai pleuré tout le long de la montée. En haut, je n'ai plus pleuré. Je ne sais pas pourquoi.*"
     },
     {
@@ -2286,7 +2330,7 @@ window.BOOK = {
      "s": "Elle hésita. Elle ajouta :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu peux la tenir contre la lampe. Celle-là seulement.*"
     },
     {
@@ -2298,7 +2342,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce n'était pas un don. C'était de l'observation, comme pour une courbe de crue : à force de relever les traces, on voit venir la suivante. Elle savait, en se couchant, si l'autre aurait faim, aux tiraillements de son propre ventre vers minuit. Elle savait si l'autre serait triste, à une lourdeur dans la gorge qu'elle n'avait aucune raison d'avoir. Elle laissait la lampe du séjour allumée les soirs de lourdeur, sans l'écrire. Elle laissait un pull sur la chaise les soirs de froid. Elle se surprit un soir à poser deux tasses sur la table avant de se rappeler qu'il n'y aurait jamais qu'une bouche pour les boire."
+     "s": "Elle n'y voyait aucun don, seulement de l'observation, comme pour une courbe de crue : à force de relever les traces, on voit venir la suivante. Elle savait, en se couchant, si l'autre aurait faim, aux tiraillements de son propre ventre vers minuit. Elle savait si l'autre serait triste, à une lourdeur dans la gorge qu'elle n'avait aucune raison d'avoir. Elle laissait la lampe du séjour allumée les soirs de lourdeur, sans l'écrire. Elle laissait un pull sur la chaise les soirs de froid. Elle se surprit un soir à poser deux tasses sur la table avant de se rappeler qu'il n'y aurait jamais qu'une bouche pour les boire."
     },
     {
      "t": "p",
@@ -2348,7 +2392,7 @@ window.BOOK = {
      "s": "Le soir, elle écrivit dans le carnet, avant d'éteindre :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Bonne nuit.*"
     },
     {
@@ -2360,11 +2404,11 @@ window.BOOK = {
      "s": "Au matin, dessous, en noir, d'une écriture d'enfant :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Bonne journée. Tu chantes faux.*"
     }
    ],
-   "words": 1326
+   "words": 1329
   },
   {
    "id": "10-interlude-helene",
@@ -2372,6 +2416,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Hélène, 1988-1991",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 1985-1991"
+    },
     {
      "t": "p",
      "s": "Hélène Varenne avait épousé l'homme du jour."
@@ -2452,7 +2500,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce n'était pas une imitation. Ce n'était pas un homme qui prend une voix aiguë pour faire rire un enfant. C'était une voix de femme, claire, un peu voilée, avec un accent qu'Hélène ne savait pas situer, qui sortait de la gorge de son mari comme d'une pièce voisine."
+     "s": "Rien à voir avec un homme qui prend une voix aiguë pour faire rire un enfant : c'était une vraie voix de femme, claire, un peu voilée, avec un accent qu'Hélène ne savait pas situer, qui sortait de la gorge de son mari comme d'une pièce voisine."
     },
     {
      "t": "p",
@@ -2538,6 +2586,10 @@ window.BOOK = {
    "title": "Anselme, le jour",
    "blocks": [
     {
+     "t": "d",
+     "s": "Le barrage de Vallorce, fin septembre 2026"
+    },
+    {
      "t": "p",
      "s": "Anselme Roch se réveillait tous les matins à six heures, dans le fauteuil, avec de la poussière de crayon sous les ongles."
     },
@@ -2561,7 +2613,7 @@ window.BOOK = {
      "s": "À six heures vingt, il mettait l'eau à chauffer. À six heures trente, il faisait sa première ronde sur le couronnement, avec la lampe frontale, même l'été, même quand il faisait déjà jour : il vérifiait les garde-corps, les joints, les drains, la petite plaque de fonte qui disait *Barrage de Vallorce, 1955-1958* et qu'il essuyait d'un revers de manche. À sept heures douze, il relevait la cote du lac sur la vieille échelle limnimétrique peinte sur le mur, au feutre, la même que lisaient les capteurs électroniques depuis vingt ans et que personne ne lui demandait plus de lire. Il la notait quand même dans le registre de l'ouvrage, d'une écriture parfaite, penchée, à l'encre violette, comme on le lui avait appris à l'école de Vallorce-le-Haut en 1963."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*24 septembre 2026. 7 h 12. Cote : 412,60. Temps couvert. Rien à signaler.*"
     },
     {
@@ -2664,7 +2716,7 @@ window.BOOK = {
      "s": "Une écriture lente, ronde, qui n'était pas une écriture d'homme."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*"
     },
     {
@@ -2676,7 +2728,7 @@ window.BOOK = {
      "s": "Il ne regarda pas le mur."
     }
    ],
-   "words": 1306
+   "words": 1313
   },
   {
    "id": "12-deux-encres",
@@ -2684,6 +2736,10 @@ window.BOOK = {
    "label": "Chapitre 11",
    "title": "Deux encres",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, octobre 2026"
+    },
     {
      "t": "p",
      "s": "En octobre, elles avaient leurs habitudes."
@@ -2697,19 +2753,19 @@ window.BOOK = {
      "s": "Elles s'étaient donné des rubriques, sans l'avoir décidé. En haut de page, Sophia notait la jauge, la météo et un événement du jour. En bas, Élise répondait par ce qu'elle avait vu la nuit : un renard sur la route du barrage, une chouette, la façon dont la lune éclairait la vase découverte. Entre les deux, il y avait les questions."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Comment c'est, 2137 ?*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Sombre. On vit sous terre, dans une bibliothèque. Il n'y a plus d'électricité, sauf pour deux machines. On lit à voix haute à ceux qui ne savent plus. On fait pousser des champignons et des lentilles sous des lampes. Les enfants jouent dans les rayonnages.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et le ciel ?*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne l'ai jamais vu. Enfin : avant ta fenêtre.*"
     },
     {
@@ -2799,7 +2855,7 @@ window.BOOK = {
      "s": "Dans la bibliothèque, chaque famille de lucides tenait un registre. C'était devenu un rituel, presque une religion : on y recopiait les naissances et les morts aussi loin qu'on pouvait remonter, pour que quelqu'un, quelque part, se souvienne encore de qui venait de qui. Celui des Varenne était un cahier d'écolier à la couverture rouge. Élise l'avait recopié trois fois de sa main, et elle en connaissait chaque ligne. Pour son voyage, elle n'avait gardé que les cinq premières :"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Sophia VARENNE, née en 1988 à Grenoble.* *Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé.* *Jeanne…*"
     },
     {
@@ -2830,7 +2886,7 @@ window.BOOK = {
      "s": "Un soir, sous la page du ciel, Sophia avait écrit une question qu'elle avait mis des jours à oser."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu as quelqu'un, là-bas ? Je veux dire : quelqu'un qui t'attend. À part ta fille.*"
     },
     {
@@ -2843,22 +2899,22 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Et pourtant, la question avait réveillé quelque chose. Pas un souvenir : une forme. Le lit en trop contre le mur du dortoir. La chemise trop grande dans l'armoire, aux manches retroussées deux fois. Le blanc, dans le registre rouge, à côté du nom d'Iris, *d'Élise Varenne et de*, là où un nom écrit au crayon s'était effacé, un nom qu'elle n'arrivait plus à retrouver."
+     "s": "Et pourtant, la question avait réveillé une forme, à défaut d'un souvenir. Le lit en trop contre le mur du dortoir. La chemise trop grande dans l'armoire, aux manches retroussées deux fois. Le blanc, dans le registre rouge, à côté du nom d'Iris, *d'Élise Varenne et de*, là où un nom écrit au crayon s'était effacé, un nom qu'elle n'arrivait plus à retrouver."
     },
     {
      "t": "p",
      "s": "Elle écrivit, finalement, très lentement :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il y a un blanc. Ma fille a un père. Je ne me souviens pas de lui. La Rouille l'a pris en premier. Elle prend toujours d'abord les visages qu'on a le plus regardés.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Alors je suppose que je l'ai beaucoup regardé.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas s'il m'attend. Je ne sais pas s'il existe encore. Je ne sais pas s'il sait que je suis partie.*"
     },
     {
@@ -2866,7 +2922,7 @@ window.BOOK = {
      "s": "Le lendemain, il y avait une seule ligne en dessous, à l'encre bleue :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*S'il t'a beaucoup regardée, lui aussi, il ne t'a pas oubliée. C'est toujours celui qui oublie qui part en premier. Celui qui reste, il reste.*"
     },
     {
@@ -2881,19 +2937,19 @@ window.BOOK = {
      "s": "C'est à cause d'Anne qu'Élise lut avec une attention particulière la page du 4 octobre."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Jauge : 410,88. Couvert, 9 °C.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Événement du jour : j'ai revu le docteur Marle. Étienne. Pour le dossier, disons. On a comparé nos nuits. Lui, il trouve sa voiture déplacée, garée de l'autre côté de la place. Il a des écorchures aux paumes, comme s'il escaladait des choses. Il dit qu'il commence à aimer ça : ouvrir son tiroir le matin pour voir ce que « l'autre » a écrit. Il dit que c'est la seule chose qui l'étonne encore.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il est veuf depuis sept ans. Il a un fils à Grenoble. Il a une cicatrice fine au-dessus du sourcil gauche, qu'il touche quand il réfléchit. Il rit beaucoup, pour un médecin.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*On se revoit jeudi. Pour le dossier.*"
     },
     {
@@ -2901,7 +2957,7 @@ window.BOOK = {
      "s": "Élise lut la page trois fois. Elle ne savait pas si elle avait le droit d'être émue, ni de quoi exactement. Elle répondit par une seule ligne, en bas, et la main de Sophia la laissa l'écrire sans résister :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pour le dossier, c'est une bonne raison.*"
     },
     {
@@ -2996,7 +3052,7 @@ window.BOOK = {
      "s": "Élise regarda l'homme s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue à l'encre bleue, le soir même, dans le carnet de Sophia."
     }
    ],
-   "words": 2156
+   "words": 2157
   },
   {
    "id": "13-le-laboratoire",
@@ -3005,7 +3061,11 @@ window.BOOK = {
    "title": "Le laboratoire",
    "blocks": [
     {
-     "t": "p",
+     "t": "d",
+     "s": "Vallorce, octobre 2026"
+    },
+    {
+     "t": "q",
      "s": "*Il y a un homme, la nuit, sur le barrage. Il habite le corps de ton docteur.*"
     },
     {
@@ -3021,7 +3081,7 @@ window.BOOK = {
      "s": "Sophia relut la page deux fois. Puis elle prit son stylo bleu et écrivit, très vite, avant de pouvoir se raviser :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Non. Va. Mais dis-moi tout.*"
     },
     {
@@ -3029,7 +3089,7 @@ window.BOOK = {
      "s": "Elle s'arrêta, et ajouta une ligne plus bas, qu'elle faillit barrer :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et dis-moi comment il est, la nuit.*"
     },
     {
@@ -3111,7 +3171,7 @@ window.BOOK = {
      "s": "Elle prit des photos de tout : les bacs, les lits, le tableau, le classeur. Puis, sur un autre bureau, elle trouva une pochette à l'en-tête de la Fondation Léthé, dont la première page était une plaquette en papier glacé :"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*LÉTHÉ — Pour un oubli choisi. Programme de recherche sur l'effacement ciblé des souvenirs traumatiques. Stress post-traumatique, deuil pathologique, violences : et si l'on pouvait enfin oublier ce qui nous détruit ?*"
     },
     {
@@ -3119,7 +3179,7 @@ window.BOOK = {
      "s": "Sur la dernière page, un calendrier. Une ligne était surlignée en jaune."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*14 novembre 2026 : extraction du gisement principal (galerie technique, niveau –3). Transfert sécurisé vers le site de Genève.*"
     },
     {
@@ -3224,7 +3284,7 @@ window.BOOK = {
      "s": "Et puis il y avait un autre nom, qui revenait presque toutes les nuits depuis le mois de juin, toujours entre deux et quatre heures du matin."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*ROCH A. — badge exploitant — galerie niveau –3.*"
     },
     {
@@ -3236,7 +3296,7 @@ window.BOOK = {
      "s": "Elle faillit fermer l'historique. Puis une ligne, plus bas, l'arrêta. Celle-là n'apparaissait que depuis septembre, et seulement certaines nuits, à des heures où le laboratoire aurait dû être vide."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*KERR B. — badge direction — galerie niveau –3 — 03:40.*"
     },
     {
@@ -3244,7 +3304,7 @@ window.BOOK = {
      "s": "Kerr répétait à qui voulait l'entendre qu'il rentrait chaque soir à Grenoble, à une heure de route. Sophia nota les dates à l'encre bleue. Elle ne sut pas quoi en penser."
     }
    ],
-   "words": 1665
+   "words": 1668
   },
   {
    "id": "14-l-homme-aux-etoiles",
@@ -3252,6 +3312,10 @@ window.BOOK = {
    "label": "Chapitre 13",
    "title": "L'homme aux étoiles",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, octobre 2026"
+    },
     {
      "t": "p",
      "s": "Il s'appelait Sacha. C'est du moins ce qu'il dit la deuxième nuit."
@@ -3510,19 +3574,19 @@ window.BOOK = {
      "s": "Sophia répondit le lendemain soir. Son écriture était plus irrégulière que d'habitude."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il dit qu'il ne veut pas toucher le corps d'Étienne. Je te crois. Je le crois.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*C'est drôle. Hier, au café, Étienne m'a dit qu'il se réveillait le matin avec une sensation bizarre : celle d'avoir passé la nuit à parler avec quelqu'un qui comptait pour lui. Il ne savait pas qui. Il disait que c'était la première fois depuis Claire qu'il se réveillait comme ça.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne lui ai rien dit.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il ne faut pas que tu te fasses de souci pour moi.*"
     },
     {
@@ -3530,7 +3594,7 @@ window.BOOK = {
      "s": "Puis, après un blanc, une ligne de plus, plus petite :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il est comment, quand il rit ?*"
     },
     {
@@ -3546,7 +3610,7 @@ window.BOOK = {
      "s": "Elle eut honte, et elle sortit quand même."
     }
    ],
-   "words": 1403
+   "words": 1406
   },
   {
    "id": "15-les-lentilles",
@@ -3554,6 +3618,10 @@ window.BOOK = {
    "label": "Chapitre 14",
    "title": "Les lentilles",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 16 octobre 2026"
+    },
     {
      "t": "p",
      "s": "Ce fut Sacha qui brisa la première règle, et ce fut pour une raison très bête : il faisait trop froid."
@@ -3626,7 +3694,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle reposa la cuillère. Elle sentit monter dans sa gorge une chose sans nom, sans souvenir, une chose qui venait de beaucoup plus bas que la mémoire, et elle se mit à pleurer. Pas un sanglot. Juste des larmes qui coulaient toutes seules sur les joues de Sophia, sans bruit, pendant qu'elle restait assise, le dos droit, immobile."
+     "s": "Elle reposa la cuillère. Elle sentit monter dans sa gorge une chose sans nom, sans souvenir, une chose qui venait de beaucoup plus bas que la mémoire, et elle se mit à pleurer, sans un sanglot, des larmes qui coulaient toutes seules sur les joues de Sophia, sans bruit, pendant qu'elle restait assise, le dos droit, immobile."
     },
     {
      "t": "p",
@@ -3798,7 +3866,7 @@ window.BOOK = {
      "s": "Et en bas, d'une écriture plus petite :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pour quand il fera froid et que je ne serai pas là.*"
     },
     {
@@ -3806,7 +3874,7 @@ window.BOOK = {
      "s": "Elle la glissa dans la poche intérieure de la parka de Sophia, contre sa poitrine. Elle oublia de la sortir. Sophia la trouverait dix jours plus tard, en cherchant ses clés, et ce serait le début d'autre chose."
     }
    ],
-   "words": 1443
+   "words": 1448
   },
   {
    "id": "16-interlude-ruben",
@@ -3814,6 +3882,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Ruben, 2137",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le refuge, automne 2137"
+    },
     {
      "t": "p",
      "s": "Après les deux départs, il n'y avait plus personne pour Iris."
@@ -3945,7 +4017,7 @@ window.BOOK = {
      "s": "Puis il écrivit, de son écriture de technicien, appliquée, avec des lettres bien détachées :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Noé.*"
     },
     {
@@ -3953,7 +4025,7 @@ window.BOOK = {
      "s": "Et sous le nom d'Élise, au bout de la ligne restée ouverte, il ajouta trois mots, et il les souligna."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pas encore revenue.*"
     },
     {
@@ -3965,7 +4037,7 @@ window.BOOK = {
      "s": "Il le fit chaque soir, pendant des années."
     }
    ],
-   "words": 934
+   "words": 938
   },
   {
    "id": "17-la-galerie",
@@ -3973,6 +4045,10 @@ window.BOOK = {
    "label": "Chapitre 15",
    "title": "La galerie",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 19 octobre 2026"
+    },
     {
      "t": "p",
      "s": "Ils descendirent le 19 octobre, à deux heures du matin, avec le badge de Sophia et une lampe frontale qu'Élise avait trouvée dans la voiture."
@@ -4213,7 +4289,7 @@ window.BOOK = {
      "s": "Elle rangea le carnet, éteignit la lampe et alla dormir, et elle n'y pensa plus."
     }
    ],
-   "words": 1414
+   "words": 1420
   },
   {
    "id": "18-interlude-kerr",
@@ -4221,6 +4297,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Kerr",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, le laboratoire, octobre 2026"
+    },
     {
      "t": "p",
      "s": "Bastien Kerr dormait à côté du bac numéro sept."
@@ -4276,7 +4356,7 @@ window.BOOK = {
      "s": "Sur la page de droite, quelqu'un avait écrit, à l'encre, d'une écriture qu'il ne reconnut pas. Une écriture fine, régulière, presque typographique, comme celle d'un ingénieur qui a appris à écrire sur des plans."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Tour 47. J + 33.* *Variable É. : greffe stable (hôte S.V.). Mémoire en érosion lente. Contact établi avec variable N. (hôte E.M.), conforme.* *Anomalie : variable I. (hôte M.D.). Non observée lors des tours précédents. À surveiller.* *Écart de la poussière : – 94 jours (attendu : – 91). La spirale se resserre.* *Chaque tour recouvre le précédent. Ne survit que ce qui sort avant que la fenêtre se referme.* *Ne pas intervenir sur la structure. Protéger É. jusqu'au choix. Mesurer.*"
     },
     {
@@ -4284,7 +4364,7 @@ window.BOOK = {
      "s": "Et en bas de la page, plus petit, comme une note qu'on se laisse à soi-même :"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Il dort mieux. Bien.*"
     },
     {
@@ -4304,7 +4384,7 @@ window.BOOK = {
      "s": "Sur l'une d'elles, il n'y avait qu'une phrase, écrite au milieu de la page, sans date :"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Monsieur Kerr, ne cherchez pas qui écrit. Dormez.*"
     },
     {
@@ -4312,7 +4392,7 @@ window.BOOK = {
      "s": "Elle était signée d'une seule lettre."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*K.*"
     },
     {
@@ -4347,7 +4427,7 @@ window.BOOK = {
      "s": "À vingt-trois heures douze, quelqu'un d'autre ouvrit les yeux, regarda le plafond un long moment, puis se leva, mit la blouse de Bastien Kerr, prit son badge, et alla chercher une lampe torche pour la poser sur la première marche de l'escalier de la galerie."
     }
    ],
-   "words": 871
+   "words": 876
   },
   {
    "id": "19-le-cahier-noir",
@@ -4355,6 +4435,10 @@ window.BOOK = {
    "label": "Chapitre 16",
    "title": "Le cahier noir",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, fin octobre 2026"
+    },
     {
      "t": "p",
      "s": "Élise retourna au laboratoire seule, une nuit d'octobre, quelques jours après la galerie, parce qu'elle voulait comprendre qui avait posé la lampe sur la marche."
@@ -4422,11 +4506,11 @@ window.BOOK = {
      "s": "L'écriture était fine, régulière, presque typographique. Une écriture d'ingénieur, de cartographe."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Tour 47. J + 37.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Variable É. : seule cette nuit. Écart de comportement : elle revient sans N. Probabilité qu'elle lise ce cahier : élevée. Laisser ouvert.*"
     },
     {
@@ -4446,7 +4530,7 @@ window.BOOK = {
      "s": "Et, au milieu d'une page, seule, une phrase qui n'était pas une mesure."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Elle a mangé une pomme, la sixième nuit, et elle a pleuré. Je n'ai rien noté. C'est noté maintenant.*"
     },
     {
@@ -4564,11 +4648,11 @@ window.BOOK = {
      "s": "Elle rentra en courant, par le chemin du lac, sans lampe. Elle ne raconta pas tout dans le carnet. Elle écrivit seulement :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il y a quelqu'un dans Kerr, la nuit. Il ne me veut pas de mal, je crois. Il dit qu'il mesure. Il dit qu'il n'intervient pas.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il m'a appelée madame Varenne. Comme toi.*"
     },
     {
@@ -4576,7 +4660,7 @@ window.BOOK = {
      "s": "Puis elle s'assit sur le lit, contre le mur mitoyen, et attendit les coups. Ils vinrent à trois heures. Elle compta avec eux jusqu'à cinquante-neuf, et elle se demanda si celui qui frappait, de l'autre côté, était lui aussi noté quelque part, dans un cahier noir, sous une initiale."
     }
    ],
-   "words": 1393
+   "words": 1397
   },
   {
    "id": "20-le-nom-du-chien",
@@ -4584,6 +4668,10 @@ window.BOOK = {
    "label": "Chapitre 17",
    "title": "Le nom du chien",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 24 octobre 2026"
+    },
     {
      "t": "p",
      "s": "Corinne Delorme frappa chez Sophia un samedi matin, en robe de chambre, avec son chien dans les bras."
@@ -4641,7 +4729,7 @@ window.BOOK = {
      "s": "Puis Sophia rouvrit le carnet à la page où, trois semaines plus tôt, Élise avait recopié ce qu'elle savait des premiers symptômes."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Note médicale, archives : premiers cas d'amnésie progressive signalés dans la vallée de Vallorce en janvier 2027. Symptômes initiaux bénins : oubli de noms propres familiers (animaux, proches), codes, dates.*"
     },
     {
@@ -4660,7 +4748,7 @@ window.BOOK = {
      "s": "Étienne avait déjà commencé une liste. Il la lui montra le soir même, dans son cabinet, à la lumière d'une seule lampe : une feuille de papier quadrillé, des noms, des dates, des symptômes. Il avait écrit la liste à l'encre bleue. Il précisa que c'était lui, le jour."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Florian Besson, 22 ans : oubli du prénom de sa sœur, ~1 h. 6 oct.* *Martine Pradel, 71 ans : oubli du trajet pour rentrer chez elle (40 ans au même endroit). 11 oct.* *Jean-Luc Ferrand, boulanger : oubli du code de sa carte bancaire. 15 oct.* *Élodie Matras, 9 ans : ne reconnaît plus sa maîtresse pendant une matinée. 16 oct.* *Corinne Delorme : nom du chien. 24 oct.*"
     },
     {
@@ -4766,19 +4854,19 @@ window.BOOK = {
      "s": "Elle écrivit le soir, d'une écriture qui partait dans tous les sens."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je l'ai embrassé.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pas lui, ton Sacha : moi, Étienne. Sur le chemin du lac. Je te le dis parce que c'est la règle. Et parce que je n'ai personne d'autre à qui le dire.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*J'ai trente-sept ans et j'écris ça comme une adolescente dans son journal. Ne te moque pas.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Corinne a oublié le nom de Biscotte. Ça commence. Tu avais trois mois de retard.*"
     },
     {
@@ -4790,11 +4878,11 @@ window.BOOK = {
      "s": "Elle prit le stylo noir."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne me moque pas.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Sois heureuse. Je crois que c'est ce que tu peux faire de plus important, pour toi, pour moi, pour quelqu'un qui n'est pas encore né.*"
     },
     {
@@ -4802,7 +4890,7 @@ window.BOOK = {
      "s": "Elle s'arrêta. Puis elle écrivit une ligne de plus, la regarda, et la barra si fort que le stylo creva le papier. Sophia, le lendemain, eut beau tenir la page devant la fenêtre, elle ne put en lire que les trois premiers mots."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Moi aussi, je*"
     },
     {
@@ -4841,7 +4929,7 @@ window.BOOK = {
      "s": "Deux jours plus tard, Sophia ne put toujours rien écrire dans le carnet. Elle colla seulement, sur la page de droite, l'avis de décès découpé dans le journal, et elle laissa la page blanche autour."
     }
    ],
-   "words": 1537
+   "words": 1541
   },
   {
    "id": "21-mathis",
@@ -4849,6 +4937,10 @@ window.BOOK = {
    "label": "Chapitre 18",
    "title": "Mathis",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, fin octobre 2026"
+    },
     {
      "t": "p",
      "s": "Mathis Delorme avait neuf ans, des lunettes rafistolées au scotch sur un nez couvert de taches de son, des cheveux bruns en épis que sa mère renonçait à coiffer, des genoux de bagarreur, et la conviction tranquille que les adultes ne voyaient pas la moitié de ce qu'il y avait à voir."
@@ -4939,7 +5031,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— C'est pour elle, dit-il. L'autre dame. Je ramasse des cailloux sur la grève. Chacun a une histoire, il faut juste attendre qu'il la raconte. Celui-là, il attend depuis longtemps."
+     "s": "— C'est pour elle, dit-il. L'autre dame. Je ramasse des cailloux sur la grève. Ils ont tous une histoire, mais faut attendre qu'ils la racontent. Lui, ça fait super longtemps qu'il attend."
     },
     {
      "t": "p",
@@ -4982,7 +5074,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Il faut qu'ils aient une histoire, dit-il sans lever les yeux. Ceux qui n'en ont pas, je les laisse. Ils en auront une plus tard. On n'est pas pressés."
+     "s": "— Faut qu'ils aient une histoire, dit-il sans lever les yeux. Ceux qui en ont pas, je les laisse. Ils en auront une plus tard. C'est pas grave."
     },
     {
      "t": "p",
@@ -5139,7 +5231,7 @@ window.BOOK = {
      "s": "En rentrant, elle imprima la photo au format d'une page de carnet, sur la vieille imprimante du séjour. Elle la posa sur la table, à côté du carnet fermé, et n'osa pas la coller."
     }
    ],
-   "words": 1819
+   "words": 1823
   },
   {
    "id": "22-le-registre-de-l-ouvrage",
@@ -5147,6 +5239,10 @@ window.BOOK = {
    "label": "Chapitre 19",
    "title": "Le registre de l'ouvrage",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, fin octobre 2026"
+    },
     {
      "t": "p",
      "s": "Ce soir-là, avant de redescendre, Sophia demanda les registres à son père comme on demande une faveur administrative."
@@ -5179,15 +5275,15 @@ window.BOOK = {
      "s": "Il y avait parfois, dans la colonne des observations, une phrase qui n'était pas technique."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*14 juillet 1985. Bal. Une fille en robe à fleurs. Hélène.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*12 novembre 1988. Brouillard. Une fille. Sophia.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*17 février 1991. Rien à signaler.*"
     },
     {
@@ -5207,14 +5303,14 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle était dans le cahier numéro 7, 1986. Pas dans les colonnes : dans les marges. Une écriture lente, ronde, appliquée, comme celle d'une enfant qui recopie un modèle, à l'encre noire, qui courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire."
+     "s": "Elle était dans le cahier numéro 7, l'année 1986, et seulement dans les marges. Une écriture lente, ronde, appliquée, comme celle d'une enfant qui recopie un modèle, à l'encre noire, qui courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire."
     },
     {
      "t": "p",
      "s": "Ce n'étaient pas des phrases. C'étaient des chiffres."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*24/09/2026 — 412,60* *01/10/2026 — 411,52* *04/10/2026 — 410,88* *14/11/2026 — 407,20*"
     },
     {
@@ -5242,7 +5338,7 @@ window.BOOK = {
      "s": "Puis, dans le cahier numéro 9, en juin 1988, cinq mois avant sa naissance, une ligne seule, au milieu d'une page de relevés de crue :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Elle s'appellera Sophia. Elle reviendra à trente-sept ans. Elle louera la maison sans savoir. Il ne faudra pas l'empêcher.*"
     },
     {
@@ -5262,10 +5358,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Non. Pas tout à fait la même. Plus tremblante. Plus vieille."
+     "s": "Presque la même. Plus tremblante. Plus vieille."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*"
     },
     {
@@ -5280,7 +5376,7 @@ window.BOOK = {
      "s": "Elle écrivit seulement :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Est-ce que tu as déjà été ici ? Avant ? Est-ce que tu es déjà venue, il y a longtemps, dans quelqu'un d'autre ?*"
     },
     {
@@ -5288,7 +5384,7 @@ window.BOOK = {
      "s": "La réponse vint la nuit suivante, en noir, très courte, d'une écriture qui hésitait."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Non. Jamais. Pourquoi ?*"
     },
     {
@@ -5311,7 +5407,7 @@ window.BOOK = {
      "s": "Le lendemain soir, elle prit la photo sur la table et la colla sur la page de droite, à côté de sa propre écriture. Elle n'écrivit qu'une ligne en dessous :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ce dessin est sur tous les murs de mon père. Il en fait un chaque nuit depuis quarante-six ans. Est-ce que tu sais ce que c'est ?*"
     },
     {
@@ -5319,11 +5415,11 @@ window.BOOK = {
      "s": "Puis elle hésita, la main au-dessus du papier. Elle ajouta :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il m'a appelée Élise.*"
     }
    ],
-   "words": 1026
+   "words": 1024
   },
   {
    "id": "23-tu-reviens-toujours",
@@ -5331,6 +5427,10 @@ window.BOOK = {
    "label": "Chapitre 20",
    "title": "Tu reviens toujours",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 31 octobre 2026"
+    },
     {
      "t": "p",
      "s": "Élise ouvrit le carnet, vit le dessin et cessa de respirer."
@@ -5372,10 +5472,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce n'était pas l'écriture de Sophia. Ce n'était pas la sienne. C'était une troisième main, tremblante, très penchée, aux lettres hautes et fines, de celles qu'on apprenait autrefois à l'école à la plume. Le crayon gris avait été appuyé si fort qu'il avait marqué la page suivante en relief."
+     "s": "Ni l'écriture de Sophia ni la sienne : une troisième main, tremblante, très penchée, aux lettres hautes et fines, de celles qu'on apprenait autrefois à l'école à la plume. Le crayon gris avait été appuyé si fort qu'il avait marqué la page suivante en relief."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu es déjà venue.* *Tu reviens toujours.*"
     },
     {
@@ -5392,7 +5492,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle pensa à la facture d'électricité au nom d'Anselme Roch. Elle pensa : *la maison est à lui. Il a toujours eu la clé.* Elle pensa à la lettre d'Hélène, *il écrivait dans un carnet des noms que personne ne connaissait*. Elle pensa à la lumière qui s'éteignait trois fois. *Élise, tu es en avance, cette fois.*"
+     "s": "Elle se rappela la facture d'électricité au nom d'Anselme Roch : *la maison est à lui. Il a toujours eu la clé.* Puis la lettre d'Hélène, *il écrivait dans un carnet des noms que personne ne connaissait*. Et la lumière qui s'éteignait trois fois. *Élise, tu es en avance, cette fois.*"
     },
     {
      "t": "p",
@@ -5412,7 +5512,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle eut alors une sensation qu'elle ne sut pas nommer, et qui la poursuivit jusqu'à la cabine. Pas une reconnaissance : une familiarité. Comme lorsqu'on entend sa propre voix enregistrée et qu'on se dit à la fois *ce n'est pas moi* et *c'est forcément moi*. Il y avait dans la façon de barrer les *t*, dans la petite boucle du *j*, dans l'inclinaison des majuscules, une manière qu'elle avait vue cent fois. Dans le registre rouge, peut-être. Dans ses propres fiches de catalogue, au refuge."
+     "s": "Elle eut alors une sensation qu'elle ne sut pas nommer, et qui la poursuivit jusqu'à la cabine. Moins une reconnaissance qu'une familiarité. Comme lorsqu'on entend sa propre voix enregistrée et qu'on se dit à la fois *ce n'est pas moi* et *c'est forcément moi*. Il y avait dans la façon de barrer les *t*, dans la petite boucle du *j*, dans l'inclinaison des majuscules, une manière qu'elle avait vue cent fois. Dans le registre rouge, peut-être. Dans ses propres fiches de catalogue, au refuge."
     },
     {
      "t": "p",
@@ -5436,7 +5536,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle pensa : *personne, au refuge, ne me croirait*. Puis elle pensa que personne, au refuge, ne la croirait jamais pour rien de ce qu'elle voyait ici, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue."
+     "s": "*Personne, au refuge, ne me croira.* Ni pour la neige, ni pour rien de ce qu'elle voyait ici. Elle le savait, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue."
     },
     {
      "t": "hr"
@@ -5606,7 +5706,7 @@ window.BOOK = {
      "s": "— C'est pour ça qu'il arrive toujours trop tard."
     }
    ],
-   "words": 1509
+   "words": 1498
   },
   {
    "id": "24-quatre",
@@ -5614,6 +5714,10 @@ window.BOOK = {
    "label": "Chapitre 21",
    "title": "Quatre",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, fin octobre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia trouva la recette un lundi, en cherchant ses clés dans la poche intérieure de sa parka."
@@ -5623,11 +5727,11 @@ window.BOOK = {
      "s": "Une feuille d'ordonnance pliée en quatre, à l'en-tête du cabinet de la place de l'église. *Dr Étienne Marle, médecine générale.* Elle la déplia debout dans l'entrée, la porte encore ouverte sur le froid. L'écriture était celle d'Étienne. Sophia la connaissait maintenant, elle l'avait vue sur des ordonnances, sur des mots glissés sous sa porte, sur le dos d'un ticket de cinéma. Mais l'encre était noire, et le tracé plus serré, plus ancien, comme si la main d'Étienne avait appris à écrire dans une autre école."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Lentilles vertes, 200 g. Un oignon. Cumin, une pincée, puis une deuxième pincée quand personne ne regarde. Sel : trop. Laisser frémir.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pour quand il fera froid et que je ne serai pas là.*"
     },
     {
@@ -5654,23 +5758,23 @@ window.BOOK = {
      "s": "Elle les nota, comme elle notait tout, dans le carnet à spirale de la table de nuit, à l'encre bleue, sous une rubrique qu'elle intitula *Habitudes non attribuées*, parce qu'elle avait besoin d'un titre scientifique pour ne pas devenir folle."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je compte. Dans l'ascenseur de la préfecture, à Grenoble, j'ai compté jusqu'à 60 sans m'en rendre compte. Je n'ai jamais compté de ma vie.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je regarde le ciel la nuit, en rentrant de la voiture. Je cherche Orion. Je sais où il est. Je n'ai jamais su où était Orion.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je dis « aubépine ». J'ai dit « aubépine » à Inès en parlant d'une haie. Elle m'a regardée bizarrement. Moi aussi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je pose les mains à plat sur mes cuisses quand j'ai peur.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Hier, au café, Étienne a ri, et j'ai tendu la main vers la sienne avant de réfléchir. Pas comme moi. Comme quelqu'un qui en a l'habitude. Comme quelqu'un qui le fait depuis des semaines.*"
     },
     {
@@ -5779,7 +5883,7 @@ window.BOOK = {
      "s": "Le soir, Sophia écrivit dans le carnet, à l'encre bleue, d'une main qui tremblait."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Est-ce que tu l'aimes ?*"
     },
     {
@@ -5787,7 +5891,7 @@ window.BOOK = {
      "s": "Elle hésita. Elle ajouta :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pas Étienne. L'autre. Celui de la nuit.*"
     },
     {
@@ -5795,7 +5899,7 @@ window.BOOK = {
      "s": "La réponse vint au matin. Elle était courte, et l'écriture noire, d'ordinaire si appliquée, était penchée, irrégulière, comme écrite très vite ou les yeux fermés."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Oui.*"
     },
     {
@@ -5803,11 +5907,11 @@ window.BOOK = {
      "s": "Puis, après un blanc :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne savais pas que ça se voyait. Je ne savais pas que ça passait de mon côté au tien. Je te demande pardon. Je n'ai rien fait avec ton corps. Je te le jure sur tout ce qui me reste. Nous avons des règles. Pas les maisons, pas les mains, pas les visages. Je n'ai brisé que la première, une fois, parce qu'il faisait froid. Je ne la briserai plus.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mais il y a des choses qui traversent quand même. Je ne savais pas. Je suis désolée.*"
     },
     {
@@ -5815,7 +5919,7 @@ window.BOOK = {
      "s": "Sophia relut la réponse plusieurs fois, assise au bord du lit. Puis elle écrivit la question qui l'empêchait de dormir depuis la veille, et elle eut honte en l'écrivant."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Est-ce que c'est toi qui me fais l'aimer, lui ? Étienne ?*"
     },
     {
@@ -5830,19 +5934,19 @@ window.BOOK = {
      "s": "La deuxième nuit, la page était pleine."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas. Je ne crois pas. Je fais tout pour que non. Quand je suis avec lui, la nuit, je pense à toi. Je pense à tes mains, qui ne sont pas les miennes. Je fais attention. Nous faisons attention tous les deux, plus que tu ne peux l'imaginer.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il y a une chose que je ne peux pas te dire. Elle te concerne. Elle concerne Étienne aussi. Si je te la dis, elle n'arrivera pas comme elle doit arriver. Je sais que c'est injuste. Je sais que je te demande de me faire confiance sans preuve, toi qui ne crois que ce qui se mesure.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Alors je te demande seulement ceci : le jour est à toi. Il a toujours été à toi. Si tu choisis Étienne, choisis-le pour toi. Pour son rire, pour ses chocolats, pour la façon dont il pose la main sur la tienne pendant deux battements de cœur. Si tu ne le choisis pas, ne le choisis pas pour toi aussi. Mais jamais pour moi. Jamais à cause de moi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne veux pas t'aimer à ta place. Je veux que tu aimes à ta place.*"
     },
     {
@@ -5862,7 +5966,7 @@ window.BOOK = {
      "s": "Ils se fixèrent une règle, eux aussi, ce soir-là. Une seule."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Le jour, on ne parle pas d'eux.*"
     },
     {
@@ -5870,7 +5974,7 @@ window.BOOK = {
      "s": "Ils ne la respectèrent jamais."
     }
    ],
-   "words": 1490
+   "words": 1494
   },
   {
    "id": "25-la-toussaint",
@@ -5878,6 +5982,10 @@ window.BOOK = {
    "label": "Chapitre 22",
    "title": "La Toussaint",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 1er novembre 2026"
+    },
     {
      "t": "p",
      "s": "Le 1er novembre, tout Vallorce monta au cimetière du haut."
@@ -5948,7 +6056,7 @@ window.BOOK = {
      "s": "Elle ne l'avait jamais vu au cimetière. Elle s'approcha. C'était une tombe modeste, une dalle de granit gris, deux noms gravés, le second plus récent que le premier."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Jean ROCH, 1929-1971.* *Rose ROCH, née PEYRET, 1932-1999.*"
     },
     {
@@ -6000,7 +6108,7 @@ window.BOOK = {
      "s": "Il se baissa pour ramasser le vieux pot fané. Sophia vit, en bas de la dalle, presque effacée par la mousse, une troisième ligne, gravée plus tard, plus petite, de travers, d'une main d'amateur, au burin."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Et la maison.*"
     },
     {
@@ -6039,7 +6147,7 @@ window.BOOK = {
      "s": "Anselme ne répondit pas. Sophia vit ses mains, le long de son corps, se poser à plat sur ses cuisses, comme pour se tenir."
     }
    ],
-   "words": 1279
+   "words": 1283
   },
   {
    "id": "26-le-veilleur",
@@ -6047,6 +6155,10 @@ window.BOOK = {
    "label": "Chapitre 23",
    "title": "Le Veilleur",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit de la Toussaint 2026"
+    },
     {
      "t": "p",
      "s": "La nuit de la Toussaint, Sophia ne dormit pas."
@@ -6241,15 +6353,15 @@ window.BOOK = {
      "s": "L'écriture était la sienne, à l'encre noire, mais plus nerveuse que d'habitude, comme si la main avait écrit à la hâte, à la lumière d'un téléphone."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Rester près d'elle. Ne rien lui dire.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Le 14, l'empêcher. Coûte que coûte.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*La boucle doit tourner.*"
     },
     {
@@ -6280,19 +6392,19 @@ window.BOOK = {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il y a quelqu'un dans Étienne qui veut que la Rouille arrive. Il veut t'empêcher de faire ce que tu es venue faire, le 14. Il a écrit « la boucle doit tourner ».*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je recopie mot pour mot ce qu'il y avait sur la feuille.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je suis désolée.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Fais attention à toi, Élise. Je ne sais pas ce qui t'arrive si quelqu'un te fait du mal dans mon corps. Je ne sais pas ce qui m'arrive à moi.*"
     },
     {
@@ -6518,7 +6630,7 @@ window.BOOK = {
      "s": "Elle attendit le soixantième, comme chaque nuit. Comme chaque nuit, il ne vint pas."
     }
    ],
-   "words": 2249
+   "words": 2255
   },
   {
    "id": "27-corinne",
@@ -6526,6 +6638,10 @@ window.BOOK = {
    "label": "Chapitre 24",
    "title": "Corinne",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 4 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Le 4 novembre, à sept heures du matin, Corinne Delorme frappa chez Sophia, et ce n'était pas pour le chien."
@@ -6672,7 +6788,7 @@ window.BOOK = {
      "s": "Mais elle sentit, au creux de la main gauche, autour de la cicatrice en anneau, une démangeaison très légère, comme lorsqu'on se rappelle avoir agité la main, autrefois, pour répondre à quelqu'un, très loin."
     }
    ],
-   "words": 1019
+   "words": 1023
   },
   {
    "id": "28-l-eau",
@@ -6680,6 +6796,10 @@ window.BOOK = {
    "label": "Chapitre 25",
    "title": "L'eau",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, novembre 2026"
+    },
     {
      "t": "p",
      "s": "Le jour de la fontaine, l'après-midi même, Sophia fit une chose qu'Élise ne lui avait pas demandée, et qu'elle ne raconta dans le carnet que trois jours plus tard, quand c'était déjà fait."
@@ -6798,7 +6918,7 @@ window.BOOK = {
      "s": "Elle acheta à la supérette de la route de Grenoble six packs d'eau en bouteille, les chargea dans sa voiture, et en déposa trois devant la porte de Corinne, avec un mot : *Pour Mathis. Ne lui donne pas l'eau du robinet. Je t'expliquerai. S.* Elle remonta trois fois à la source du lavoir avec des jerrycans, pour elle, pour Corinne, pour la boulangère, qui la regarda faire en haussant les sourcils et qui accepta quand même. Elle imprima vingt feuilles à la bibliothèque municipale, sans signature, avec une seule phrase en gros caractères :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Si vous habitez sous la place de l'église, ne buvez plus l'eau du robinet. Buvez celle de la source du lavoir.*"
     },
     {
@@ -6817,11 +6937,11 @@ window.BOOK = {
      "s": "Ce n'est qu'au bout de trois jours qu'elle l'écrivit dans le carnet. Elle avait voulu le faire seule. Elle avait voulu que quelque chose, dans toute cette histoire, soit à elle : une mesure, un comptage, une décision prise le jour, avec ses mains, sans personne au fond d'elle pour lui souffler quoi faire."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*J'ai trouvé ton cristal dans l'eau du robinet. Pas beaucoup. Il vient des bacs de Kerr, par le lac. Je ne peux pas l'arrêter. Personne ne me croit. J'ai mis des affiches. Je fais boire de l'eau de source à Mathis.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne te demande pas ton avis. Je te le dis, c'est tout. C'est la règle.*"
     },
     {
@@ -6829,11 +6949,11 @@ window.BOOK = {
      "s": "La réponse d'Élise, au matin, était très courte."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu as fait ce que je n'aurais pas su faire. Moi, je sais lire. Toi, tu sais mesurer.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pas dans l'évier. Jamais dans l'eau. Je m'en souviendrai.*"
     },
     {
@@ -6841,7 +6961,7 @@ window.BOOK = {
      "s": "Sophia relut la dernière ligne sans la comprendre tout à fait. Elle la comprit quelques jours plus tard, dans le carnet, de la main d'Élise, sous une autre forme, dans une liste de consignes pour un monde où elle ne serait plus là."
     }
    ],
-   "words": 1193
+   "words": 1196
   },
   {
    "id": "29-le-financeur",
@@ -6849,6 +6969,10 @@ window.BOOK = {
    "label": "Chapitre 26",
    "title": "Le financeur",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 6 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Bastien Kerr la convoqua le 6 novembre, à neuf heures, dans son bureau vitré."
@@ -7088,11 +7212,11 @@ window.BOOK = {
      "s": "Elle rit encore, contre sa peau. Puis elle se leva, sans allumer, chercha son sac dans le noir et en sortit un stylo et un bout de papier. Elle écrivit quelques mots à tâtons et glissa le papier dans la poche de poitrine du pull trop grand, qu'elle posa sur la chaise."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Si tu te réveilles ici : c'est moi qui l'ai voulu. Tout va bien. Je suis heureuse. Rentre doucement.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*S.*"
     },
     {
@@ -7104,7 +7228,7 @@ window.BOOK = {
      "s": "Elle eut le temps de penser, juste avant que le sommeil ne la prenne : *Dans une minute, ce ne sera plus moi.*"
     }
    ],
-   "words": 1513
+   "words": 1517
   },
   {
    "id": "30-le-cycle",
@@ -7112,6 +7236,10 @@ window.BOOK = {
    "label": "Chapitre 27",
    "title": "Le cycle",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 6 au 7 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Élise se réveilla dans un lit qu'elle ne connaissait pas, contre un corps qui respirait."
@@ -7189,11 +7317,11 @@ window.BOOK = {
      "s": "Il se leva. Il chercha à tâtons de quoi se couvrir, trouva une robe de chambre, l'enfila en tournant le dos. Elle trouva sur une chaise le pull trop grand, l'enfila aussi, et sentit un papier craquer dans la poche de poitrine. Elle le déplia à la lumière de la fenêtre."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Si tu te réveilles ici : c'est moi qui l'ai voulu. Tout va bien. Je suis heureuse. Rentre doucement.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*S.*"
     },
     {
@@ -7359,7 +7487,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le nœud éclata. Pas comme une pierre : comme du sucre, comme le Conseil l'avait dit, comme un morceau de sucre écrasé d'un coup de poing. Il y eut un nuage, une poussière rouge, très fine, qui jaillit de la paroi et remplit la galerie en un instant. Et derrière la paroi, libérée par la brèche, l'eau du lac s'engouffra : un filet d'abord, puis un jet, puis une gerbe grise qui emporta la poussière, la vase, les éclats, vers l'escalier, vers le drain, vers la rivière, vers la vallée, vers le monde."
+     "s": "Le nœud éclata comme du sucre, comme le Conseil l'avait dit, comme un morceau de sucre écrasé d'un coup de poing. Il y eut un nuage, une poussière rouge, très fine, qui jaillit de la paroi et remplit la galerie en un instant. Et derrière la paroi, libérée par la brèche, l'eau du lac s'engouffra : un filet d'abord, puis un jet, puis une gerbe grise qui emporta la poussière, la vase, les éclats, vers l'escalier, vers le drain, vers la rivière, vers la vallée, vers le monde."
     },
     {
      "t": "p",
@@ -7455,7 +7583,7 @@ window.BOOK = {
      "s": "— Elle n'a pas d'origine, dit Anselme. Elle a seulement toi."
     }
    ],
-   "words": 1738
+   "words": 1741
   },
   {
    "id": "31-le-premier-passeur",
@@ -7463,6 +7591,10 @@ window.BOOK = {
    "label": "Chapitre 28",
    "title": "Le premier Passeur",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le barrage de Vallorce, aube du 7 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Anselme la ramena à la cabine comme on ramène un blessé, en la tenant par le coude, à petits pas. Elle ne se souvint pas d'avoir remonté les cent douze marches."
@@ -7536,6 +7668,18 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Élise reposa sa tasse. Ses mains tremblaient."
+    },
+    {
+     "t": "p",
+     "s": "— Je ne rentre jamais, dit-elle."
+    },
+    {
+     "t": "p",
+     "s": "— Jamais. Tu restes ici. Dans lui."
+    },
+    {
+     "t": "p",
      "s": "La voyageuse vivait les nuits d'Anselme. Elle apprenait ce corps-là comme elle avait appris celui de Sophia : des jambes plus longues encore, une voix grave dont il fallait se méfier, des mains qui savaient manier des vannes. Le jour, Anselme vivait sa vie sans rien savoir : il épousait Hélène, il devenait gardien du barrage, il avait une fille. La nuit, elle se levait, elle marchait dans la maison, elle comptait. Elle prenait le bébé dans ses bras quand il pleurait et elle chantait la seule chanson qu'elle connaissait par cœur, celle de sa mère, celle d'Iris."
     },
     {
@@ -7595,7 +7739,15 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Il y a un tour dont nous nous souvenons à peine. Comme d'un rêve qu'on aurait fait quelqu'un d'autre. Un tour où vous n'avez pas tenu, l'homme aux étoiles et toi. Une nuit d'octobre trop froide. Une cuisine. Les règles, toutes, l'une après l'autre. Au matin, Sophia s'est réveillée dans un lit qu'elle n'avait pas choisi. Elle a eu peur. Elle a quitté le docteur, la vallée, tout. Il n'y a pas eu d'Anne. Ce n'est pas d'avoir été aimée à sa place qui l'a fait fuir. C'est de ne pas avoir été consultée. Elle est partie avec quelque chose. Nous ne savons pas quoi."
+     "s": "— Il y a un tour dont nous nous souvenons à peine. Comme d'un rêve qu'aurait fait quelqu'un d'autre. Un tour où vous n'avez pas tenu, l'homme aux étoiles et toi. Une nuit d'octobre trop froide. Une cuisine."
+    },
+    {
+     "t": "p",
+     "s": "— Les règles ? dit Élise. Celles qu'on s'est données ?"
+    },
+    {
+     "t": "p",
+     "s": "— Toutes. La maison, les mains, le lit. En une seule nuit. Au matin, Sophia s'est réveillée dans un lit qu'elle n'avait pas choisi. Elle a eu peur. Elle a quitté le docteur, la vallée, tout. Il n'y a pas eu d'Anne. Ce n'est pas d'avoir été aimée à sa place qui l'a fait fuir. C'est de ne pas avoir été consultée. Elle est partie avec quelque chose. Nous ne savons pas quoi."
     },
     {
      "t": "p",
@@ -7607,7 +7759,15 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Et alors, au tour suivant, personne n'est venu de 2137. Pas de Passeuse. Personne pour tomber en nous. Le cristal a attendu seul, et la Rouille est venue quand même, plus tard, autrement. Ce tour-là, nous ne l'avons pas vécu : nous l'avons reçu du cristal. Elle était descendue dans la galerie, cette autre toi, en octobre, et la paroi avait gardé ce qu'elle portait. C'est tout ce qui reste d'elle. Nous ne savons pas ce que deviennent ceux qui n'ont pas existé."
+     "s": "— Et alors, au tour suivant, personne n'est venu de 2137. Pas de Passeuse. Personne pour tomber en nous. Le cristal a attendu seul, et la Rouille est venue quand même, plus tard, autrement."
+    },
+    {
+     "t": "p",
+     "s": "— Comment vous le savez, si personne n'est tombé en vous ?"
+    },
+    {
+     "t": "p",
+     "s": "— Ce tour-là, nous ne l'avons pas vécu : nous l'avons reçu du cristal. Elle était descendue dans la galerie, cette autre toi, en octobre, et la paroi avait gardé ce qu'elle portait. C'est tout ce qui reste d'elle. Nous ne savons pas ce que deviennent ceux qui n'ont pas existé."
     },
     {
      "t": "p",
@@ -7675,7 +7835,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Et le vieil homme se mit à pleurer. Pas comme pleurent les vieux, en silence, avec des larmes qui coulent toutes seules. Il pleura comme pleure une femme de trente-quatre ans qui a perdu son enfant : avec tout le corps, la bouche ouverte, les épaules secouées, les mains sur le visage. Élise s'agenouilla devant lui et, pour la première fois, elle le prit dans ses bras. Elle tint contre elle ce grand corps maigre d'homme qui contenait elle ne savait combien d'elle-même, et elle le berça, et elle chanta, et il chanta avec elle, d'une voix qui n'était plus que celle d'une femme."
+     "s": "Et le vieil homme se mit à pleurer, non pas en silence, comme les vieux, mais comme pleure une femme de trente-quatre ans qui a perdu son enfant : avec tout le corps, la bouche ouverte, les épaules secouées, les mains sur le visage. Élise s'agenouilla devant lui et, pour la première fois, elle le prit dans ses bras. Elle tint contre elle ce grand corps maigre d'homme qui contenait elle ne savait combien d'elle-même, et elle le berça, et elle chanta, et il chanta avec elle, d'une voix qui n'était plus que celle d'une femme."
     },
     {
      "t": "p",
@@ -7731,6 +7891,18 @@ window.BOOK = {
     {
      "t": "p",
      "s": "— Il y a autre chose, dit-il. Il y a trois ans, la nuit, nous avons ouvert la boîte d'allumettes, au fond de sa boîte à mouches. L'aiguille qu'il avait cassée dans la vase en 1980, le jour où nous sommes tombées, et qu'il avait gardée quarante-trois ans sans savoir pourquoi. Le lac était plein, le gisement hors d'atteinte : c'était le seul morceau du monde qu'on pouvait encore toucher. Nous l'avons mise dans un bocal, avec de la vase de la grève, et nous l'avons envoyée par la poste à un homme qui avait écrit dans un journal, après la mort de son fils, qu'il donnerait tout pour oublier. Nous avons écrit : *ce qui efface*."
+    },
+    {
+     "t": "p",
+     "s": "Élise mit un moment à comprendre."
+    },
+    {
+     "t": "p",
+     "s": "— Le colis de Kerr, dit-elle. C'était vous ?"
+    },
+    {
+     "t": "p",
+     "s": "— C'était nous."
     },
     {
      "t": "p",
@@ -7831,7 +8003,7 @@ window.BOOK = {
      "s": "Elle rentra dormir."
     }
    ],
-   "words": 2414
+   "words": 2482
   },
   {
    "id": "32-interlude-rose",
@@ -7839,6 +8011,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Rose, 1958",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, novembre 1958"
+    },
     {
      "t": "p",
      "s": "La dernière nuit, Rose Roch refusa de partir."
@@ -7923,7 +8099,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Dans la terre retournée, devant lui, à l'endroit où il braquait son boîtier, Rose vit quelque chose briller. Pas briller : retenir la lumière. Un filament rouge, sombre, presque brun, qui courait dans la glaise grise comme une veine sous la peau."
+     "s": "Dans la terre retournée, devant lui, à l'endroit où il braquait son boîtier, Rose vit quelque chose qui semblait briller, ou plutôt retenir la lumière. Un filament rouge, sombre, presque brun, qui courait dans la glaise grise comme une veine sous la peau."
     },
     {
      "t": "p",
@@ -7989,7 +8165,7 @@ window.BOOK = {
      "s": "Elle la garda dans un tiroir de la cuisine jusqu'à sa mort. La pile ne s'usa jamais. Personne ne savait comment c'était possible, et elle ne le demanda jamais."
     }
    ],
-   "words": 1282
+   "words": 1286
   },
   {
    "id": "33-le-lit-vide",
@@ -7997,6 +8173,10 @@ window.BOOK = {
    "label": "Chapitre 29",
    "title": "Le lit vide",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 7 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia trouva le carnet ouvert sur la table de la cuisine, et douze pages couvertes d'encre noire."
@@ -8270,11 +8450,11 @@ window.BOOK = {
      "s": "Elle prit le carnet et écrivit, très vite, avant que le corps ne la reprenne :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il s'appelle Noé. C'est le père de ma fille. Je ne me souviens pas de lui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je crois que je l'aime quand même. Je ne sais pas si c'est de nouveau ou encore.*"
     },
     {
@@ -8302,7 +8482,7 @@ window.BOOK = {
      "s": "Il s'essuya de nouveau. Elle ne lui dit pas qu'il y avait en lui, la nuit, le père d'une enfant de 2137 qui avait de la craie jusqu'aux poignets. Elle le lui dirait plus tard. Pour l'instant, elle avait seulement envie de lui prendre la main, et elle le fit, au-dessus des tasses, devant Nadia, devant tout le monde, pendant beaucoup plus de deux battements de cœur."
     }
    ],
-   "words": 1988
+   "words": 1992
   },
   {
    "id": "34-hugo",
@@ -8310,6 +8490,10 @@ window.BOOK = {
    "label": "Chapitre 30",
    "title": "Hugo",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, samedi 7 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Hugo Marle arriva le samedi 7 novembre, à midi, au volant d'une petite voiture rouge cabossée qui avait appartenu à sa mère."
@@ -8476,7 +8660,7 @@ window.BOOK = {
      "s": "Étienne redescendit à la cuisine. Il prit une feuille d'ordonnance et écrivit, à l'encre bleue, une seule phrase, qu'il laissa sur la table, sous le sucrier, pour celui qui se réveillerait à sa place quelques heures plus tard :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mon fils dort dans la chambre d'amis. Il entend le lac chanter. Veille sur lui.*"
     },
     {
@@ -8484,7 +8668,7 @@ window.BOOK = {
      "s": "Puis il monta se coucher, et il s'endormit plus vite qu'il ne l'aurait voulu."
     }
    ],
-   "words": 971
+   "words": 976
   },
   {
    "id": "35-la-nuit-de-noe",
@@ -8492,6 +8676,10 @@ window.BOOK = {
    "label": "Chapitre 31",
    "title": "La nuit de Noé",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 8 au 9 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Noé se réveilla dans le corps d'Étienne Marle à minuit vingt, et il sut tout de suite que quelque chose n'allait pas."
@@ -8617,15 +8805,15 @@ window.BOOK = {
      "s": "Puis il redescendit à la cuisine, se lava les pieds dans l'évier (ils saignaient), et écrivit sur une feuille d'ordonnance, à l'encre noire, de la main d'Étienne :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Votre fils a marché en dormant jusqu'au lac cette nuit. Je l'ai ramené. Il va bien. Ne le laissez plus dormir ici. Renvoyez-le à Grenoble dès demain, et ne le laissez pas revenir avant que le lac soit plein.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Vous avez les pieds coupés. C'est moi. Pardon.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*N.*"
     },
     {
@@ -8633,7 +8821,7 @@ window.BOOK = {
      "s": "Il hésita, puis ajouta une ligne. Il ne l'avait jamais écrite. Il n'avait jamais signé de son vrai nom."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je suis votre descendant. Merci de l'avoir eu.*"
     },
     {
@@ -8664,7 +8852,7 @@ window.BOOK = {
      "s": "Il ne pensa pas qu'à cette heure-là, Bastien Kerr dormait."
     }
    ],
-   "words": 1225
+   "words": 1233
   },
   {
    "id": "36-huit-ans",
@@ -8672,6 +8860,10 @@ window.BOOK = {
    "label": "Chapitre 32",
    "title": "Huit ans",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 9 au 10 novembre 2026"
+    },
     {
      "t": "p",
      "s": "— Raconte-moi, dit Élise. Depuis le début. Comme si je ne savais rien."
@@ -9071,7 +9263,7 @@ window.BOOK = {
      "s": "À trente-sept, elle pensa que sa main aurait trouvé la sienne, autrefois, dans le noir. Elle garda les siennes sur ses cuisses."
     }
    ],
-   "words": 2164
+   "words": 2172
   },
   {
    "id": "36a-interlude-noe",
@@ -9079,6 +9271,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Noé, septembre 2137",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le refuge, septembre 2137"
+    },
     {
      "t": "p",
      "s": "Les derniers jours, il fit les lentilles tous les jours."
@@ -9379,7 +9575,7 @@ window.BOOK = {
      "s": "Il le regarda. Il l'effaça du pouce, avant qu'elle ne se réveille, et descendit à la réserve en gardant, sur le bout du doigt, la poussière blanche de son propre nom."
     }
    ],
-   "words": 1508
+   "words": 1512
   },
   {
    "id": "37-trois-portes",
@@ -9387,6 +9583,10 @@ window.BOOK = {
    "label": "Chapitre 33",
    "title": "Trois portes",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, novembre 2026"
+    },
     {
      "t": "p",
      "s": "Avant d'écrire, Élise monta au cimetière du haut."
@@ -9427,15 +9627,15 @@ window.BOOK = {
      "s": "Elle écrivit les trois portes dans le carnet, en trois colonnes, comme un inventaire, à l'encre noire, parce que c'était ainsi qu'on l'avait formée et que c'était la seule façon qu'elle connaissait de regarder une chose trop grande."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*PREMIÈRE PORTE. Briser le cristal.* *C'est ce que le Conseil m'a demandé. C'est ce que j'ai toujours fait. La poussière part dans l'eau. La Rouille commence, un peu plus tôt que la fois précédente. Je tombe en 1980, dans ton père. Je passe quarante-six ans à dessiner une maison avec un soleil. Une autre moi arrive, la prochaine fois, et elle fait la même chose. Iris naît, oublie mon visage, et je repars. Pour toujours.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*DEUXIÈME PORTE. Ne rien faire, et rentrer.* *C'est ce que Noé me demande. Le cristal reste entier. Kerr l'extrait, le transporte, le cultive. Peut-être qu'il ne casse rien. Peut-être que la Rouille vient plus tard, plus lentement, par les comprimés, par les gens qui voudront oublier. Peut-être qu'elle ne vient pas du tout. Personne ne sait. Je rentre en 2137, dans une bibliothèque où ma fille ne me reconnaît pas. Ou dans une autre bibliothèque, où elle n'est jamais née.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*TROISIÈME PORTE.*"
     },
     {
@@ -9447,31 +9647,31 @@ window.BOOK = {
      "s": "Puis elle écrivit."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*TROISIÈME PORTE. Rester.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ne pas briser le cristal. Le noyer. Entier, intact, sans poussière, sous le béton du barrage, là où personne ne pourra plus jamais l'atteindre. Ménard a du coulis. Il lui faut une raison pour commencer par la galerie, et la commencer le 14 avant que Kerr descende. Je crois que je sais laquelle.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Si le cristal est noyé, le fil se coupe. Pas d'un coup, comme quand on le brise, mais doucement, comme une lampe dont on baisse la mèche. Je ne tombe pas. Je ne rentre pas non plus. Je reste là où je suis quand ça arrive.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*En toi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas ce que ça veut dire exactement. Je crois que je me défais. Je crois que je deviens quelque chose comme un souvenir à toi. Pas une voix, pas quelqu'un, pas une autre femme qui se lève la nuit : seulement des choses que tu sauras sans les avoir apprises. Une bibliothèque sous une ville. Une chanson. Un visage d'enfant.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*C'est ce que la Rouille fait aux gens, mais à l'envers. Au lieu d'effacer, ça ajoute.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il faudra qu'il n'en reste rien. Pas un grain, pas un bac, pas une trace. Parce que si quelqu'un, un jour, en retrouve un morceau…*"
     },
     {
@@ -9479,15 +9679,15 @@ window.BOOK = {
      "s": "Elle s'arrêta. Elle relut la phrase. Elle ne la finit pas."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je n'ai pas le droit de te le demander. C'est ton corps, ta tête, ta vie. Tu ne m'as jamais rien demandé, et je suis entrée chez toi par effraction, il y a deux mois, une nuit, au bord du lac.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Alors je te le demande quand même.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Est-ce que tu veux bien de moi ?*"
     },
     {
@@ -9518,15 +9718,15 @@ window.BOOK = {
      "s": "Elle prit le stylo bleu. Elle écrivit, effaça, recommença. Elle mit une heure à écrire trois lignes, elle qui écrivait d'habitude si vite."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu m'as appris le nom des étoiles que je ne regardais pas. Tu m'as rendu mon père. Tu m'as poussée vers un homme que je n'aurais pas osé aimer.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu n'es pas entrée par effraction. Je crois que j'avais laissé la porte ouverte depuis très longtemps.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Oui.*"
     },
     {
@@ -9534,7 +9734,7 @@ window.BOOK = {
      "s": "Elle ferma le carnet. Puis elle le rouvrit et ajouta, plus bas, d'une écriture qui tremblait un peu :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et Noé ? Et Iris ?*"
     },
     {
@@ -9553,11 +9753,11 @@ window.BOOK = {
      "s": "En rentrant, à l'aube, elle trouva un mot glissé sous la porte. L'écriture d'Étienne, à l'encre noire. Le papier était humide de pluie."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je réfléchis. Pardonne-moi. J'ai besoin de savoir ce que je laisse.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*N.*"
     },
     {
@@ -9565,7 +9765,7 @@ window.BOOK = {
      "s": "Et en dessous, d'une autre encre, bleue, de la même main mais plus ronde, plus calme, une autre phrase :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je suis d'accord. S'il le veut, il peut rester. — Étienne.*"
     },
     {
@@ -9589,7 +9789,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle n'était pas rentrée tout de suite, cette nuit-là. Elle avait laissé passer l'heure. Elle était restée sur le parapet, les mains sous les cuisses, et elle avait regardé le ciel changer au-dessus de la crête, à l'est. Ce n'était pas encore de la lumière. C'était une couleur qu'elle ne connaissait que par les mots, *l'aube*, *le point du jour*, et les mots s'étaient trompés : ce n'était ni blanc ni rose, c'était une couleur de peau sous laquelle passe du sang. Un oiseau avait chanté dans les aulnes, en bas, une seule phrase, recommencée. Elle ne savait pas son nom. Au refuge, les oiseaux étaient des planches en couleurs dans un vieux livre de la salle des Périodiques, rangés par familles, avec leurs œufs dessinés à côté, et aucun d'eux n'avait jamais fait de bruit. La crête s'était allumée par le haut, un fil d'or sur la pierre, puis la neige des sommets, au loin, comme une chose qu'on rallume. Il avait fallu partir. Elle était rentrée en courant, s'était couchée tout habillée dans le lit de Sophia, le visage tourné vers la fenêtre, et elle avait compté, lentement, plus lentement qu'il ne fallait. À cinquante-neuf, la lumière touchait le bord de la crête, et elle s'était endormie une seconde avant."
+     "s": "Elle n'était pas rentrée tout de suite, cette nuit-là. Elle avait laissé passer l'heure. Elle était restée sur le parapet, les mains sous les cuisses, et elle avait regardé le ciel changer au-dessus de la crête, à l'est. Ce n'était pas encore de la lumière, plutôt une couleur qu'elle ne connaissait que par les mots, *l'aube*, *le point du jour*, et les mots s'étaient trompés : une couleur de peau sous laquelle passe du sang. Un oiseau avait chanté dans les aulnes, en bas, une seule phrase, recommencée. Elle ne savait pas son nom. Au refuge, les oiseaux étaient des planches en couleurs dans un vieux livre de la salle des Périodiques, rangés par familles, avec leurs œufs dessinés à côté, et aucun d'eux n'avait jamais fait de bruit. La crête s'était allumée par le haut, un fil d'or sur la pierre, puis la neige des sommets, au loin, comme une chose qu'on rallume. Il avait fallu partir. Elle était rentrée en courant, s'était couchée tout habillée dans le lit de Sophia, le visage tourné vers la fenêtre, et elle avait compté, lentement, plus lentement qu'il ne fallait. À cinquante-neuf, la lumière touchait le bord de la crête, et elle s'était endormie une seconde avant."
     },
     {
      "t": "p",
@@ -9720,7 +9920,7 @@ window.BOOK = {
      "s": "— Personne, dit-il. C'est ça, rester. Je reste aussi, Élise. Je ne rentrerai pas dans un monde où tu n'es pas."
     }
    ],
-   "words": 2365
+   "words": 2361
   },
   {
    "id": "38-ce-que-je-ne-pouvais-pas-te-dire",
@@ -9729,43 +9929,47 @@ window.BOOK = {
    "title": "Ce que je ne pouvais pas te dire",
    "blocks": [
     {
+     "t": "d",
+     "s": "Vallorce, 10 novembre 2026"
+    },
+    {
      "t": "p",
      "s": "La page était datée du 10 novembre. L'écriture noire avait tremblé du début à la fin, comme si la main de Sophia avait résisté à chaque mot, et qu'Élise avait insisté quand même."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Sophia,*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je t'ai demandé de bien vouloir de moi. Tu as dit oui. Tu as dit oui sans savoir tout, et je ne peux pas accepter un oui comme celui-là. Je suis archiviste. Je sais ce que vaut un document signé sans avoir été lu.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Alors voici la chose que je ne pouvais pas te dire.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu auras une fille.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Elle naîtra le 3 août prochain, à Lyon. Elle s'appellera Anne. C'est écrit dans le registre rouge de ma famille, à la deuxième ligne, juste sous ton nom. Je l'ai appris par cœur à dix ans. Je n'ai jamais su qui était son père : le registre dit « père non dénommé ». Mais je te lis depuis deux mois, et je crois que je sais.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne te l'ai pas dit parce que j'avais peur. Peur que le savoir change tout. Que tu fasses autrement, ou plus tôt, ou plus tard, ou jamais, et qu'Anne ne soit plus Anne. Que tout ce qui descend d'elle s'efface : sa fille, la fille de sa fille, moi, Iris. Je t'ai caché ta propre fille pour protéger la mienne. Je te demande pardon.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mais je ne peux pas te demander ton corps, ta tête, ce qui restera de moi en toi, sans te dire pour quoi tu les donnes. Tu les donnes aussi pour elle. Anne grandira avec quelque chose de moi dedans. Peut-être une chanson. Peut-être une façon de compter. Peut-être des nuits difficiles. Tu as eu peur toute ta vie de transmettre quelque chose. Tu avais raison. Tu vas transmettre quelque chose. Tu vas me transmettre.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu peux encore dire non. À tout. Je le comprendrais.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*É.*"
     },
     {
@@ -9959,7 +10163,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle eut peur, enfin. Pas pour elle. Pour l'enfant. Elle pensa à ce qu'elle lui transmettrait sans le vouloir : une chanson, un compte, un mot qu'on ne retient pas, une manière de s'arrêter à cinquante-neuf. Elle pensa à la Rouille. Elle pensa : *je lui donne ce que j'ai, et je ne sais pas ce que j'ai.*"
+     "s": "Elle eut peur, enfin, pour l'enfant plus que pour elle. Elle pensa à ce qu'elle lui transmettrait sans le vouloir : une chanson, un compte, un mot qu'on ne retient pas, une manière de s'arrêter à cinquante-neuf. Elle pensa à la Rouille. Elle pensa : *je lui donne ce que j'ai, et je ne sais pas ce que j'ai.*"
     },
     {
      "t": "p",
@@ -9994,7 +10198,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle pensa à ce qu'elle-même avait eu, depuis l'automne, et qu'ils n'avaient pas eu. Un café, une main posée sur la sienne pendant deux battements de cœur, un baiser sur le chemin du lac, une nuit sous un toit où la pluie tambourinait. Tout cela, elle l'avait eu dans un corps qui était le sien, et ils le lui avaient laissé. Ils s'étaient tenus à un mètre, toutes ces nuits, sur un parapet gelé, pour qu'elle puisse ne pas se tenir à un mètre d'Étienne, le jour. Elle ne s'en était pas aperçue. Elle s'en apercevait maintenant, allongée dans le noir, et cela lui faisait l'effet d'une dette immense qu'on vous révèle d'un coup, avec la certitude qu'on ne pourra jamais la rembourser."
+     "s": "Et puis il y avait ce qu'elle-même avait eu, depuis l'automne, et qu'ils n'avaient pas eu. Un café, une main posée sur la sienne pendant deux battements de cœur, un baiser sur le chemin du lac, une nuit sous un toit où la pluie tambourinait. Tout cela, elle l'avait eu dans un corps qui était le sien, et ils le lui avaient laissé. Ils s'étaient tenus à un mètre, toutes ces nuits, sur un parapet gelé, pour qu'elle puisse ne pas se tenir à un mètre d'Étienne, le jour. Elle ne s'en était pas aperçue. Elle s'en apercevait maintenant, allongée dans le noir, et cela lui faisait l'effet d'une dette immense qu'on vous révèle d'un coup, avec la certitude qu'on ne pourra jamais la rembourser."
     },
     {
      "t": "p",
@@ -10008,47 +10212,47 @@ window.BOOK = {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Élise,*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Merci de me l'avoir dit. Tu as eu raison, et tu as eu tort d'attendre. Les deux.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je vais te demander quelque chose. Ce n'est pas toi qui demandes : c'est moi. Écoute-moi jusqu'au bout avant de répondre, comme tu me l'as appris.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Depuis six semaines, vous vous aimez sans vous toucher. Vous vous êtes interdit nos maisons, nos mains, nos visages, nos lits, pour que nous puissions, nous, nous aimer à notre place. Vous avez eu raison. Je ne l'aurais pas supporté autrement. Si je m'étais réveillée un matin dans son lit sans l'avoir choisi, je serais partie. Je le sais. Tu le sais aussi, je crois.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mais je l'ai choisi. Je le choisis. Le jour, avec mes raisons à moi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et la dernière nuit, je voudrais vous la donner.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Vous vous êtes tenus à un mètre pendant six semaines pour nous laisser la place. La dernière nuit, prenez ce mètre. Pas en cachette, pas par effraction : nos corps vous le prêtent. Chez moi, dans mon lit, si vous le voulez. Étienne est d'accord, il te l'écrira lui-même. Nous serons là, le soir, nous aussi, avant de dormir. Et quand nous dormirons, ce sera votre tour. Pour la première et la dernière fois.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne veux rien savoir de cette nuit. C'est ma seule condition. Pas un mot dans le carnet, pas une ligne, rien. Elle sera à vous. Le matin, nous reprendrons nos corps, et nous ne poserons pas de questions.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je sais ce que je te donne. Je sais aussi ce que tu m'as donné. Ce n'est pas un échange. C'est une demande.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Dis oui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*S.*"
     },
     {
@@ -10059,23 +10263,23 @@ window.BOOK = {
      "s": "La réponse arriva le matin du 12. Elle tenait en quelques lignes, au bas de la page, et l'écriture noire n'était plus appliquée du tout. Elle penchait, elle courait, elle débordait, comme celle de quelqu'un qui écrit en pleurant et qui ne s'arrête pas pour essuyer."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je n'aurais jamais osé te le demander. Je ne te l'aurais jamais demandé. Je voulais que tu le saches avant de lire la suite.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Oui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne lui dirai rien. Je veux qu'il le lise de ta main, et de celle d'Étienne, la dernière nuit, sur la table. Je veux voir son visage. Celui d'Étienne, je veux dire. Je veux voir ce que ça fait au visage de quelqu'un, d'apprendre qu'on lui fait un cadeau pareil.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Merci n'est pas un mot assez grand. Je n'en connais pas d'autre. J'ai perdu les autres en chemin.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*É.*"
     },
     {
@@ -10083,7 +10287,7 @@ window.BOOK = {
      "s": "Sophia referma le carnet. Elle le posa sur la table, contre le caillou de Mathis, à côté des deux stylos croisés. Puis elle alla sous la douche, et resta sous l'eau chaude jusqu'à ce qu'il n'y en ait plus."
     }
    ],
-   "words": 2371
+   "words": 2378
   },
   {
    "id": "39-le-mur",
@@ -10091,6 +10295,10 @@ window.BOOK = {
    "label": "Chapitre 35",
    "title": "Le mur",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, nuit du 12 au 13 novembre 2026"
+    },
     {
      "t": "p",
      "s": "La veille de la dernière nuit, Élise ne sortit pas."
@@ -10140,7 +10348,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne se passa rien pendant si longtemps qu'elle crut s'être trompée. Puis, de l'autre côté, il y eut un bruit qu'elle n'avait jamais entendu. Pas un coup. Une respiration. Une respiration courte, saccadée, d'enfant qui a couru. Puis une voix, étouffée par la pierre, une voix de petit garçon de neuf ans, aiguë, encore pleine de sommeil."
+     "s": "Il ne se passa rien pendant si longtemps qu'elle crut s'être trompée. Puis, de l'autre côté, il y eut un bruit qu'elle n'avait jamais entendu : une respiration. Une respiration courte, saccadée, d'enfant qui a couru. Puis une voix, étouffée par la pierre, une voix de petit garçon de neuf ans, aiguë, encore pleine de sommeil."
     },
     {
      "t": "p",
@@ -10298,7 +10506,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le visage revint d'un coup. Pas morceau par morceau : d'un seul coup, entier, comme une lampe qu'on allume. Le front trop grand, les sourcils droits, le creux au menton, la tache de craie sur la narine. Et, au coin de l'œil gauche, le point minuscule que le cristal lui avait pris. Élise le tint. Elle le serra contre elle comme on serre un enfant qui tombe."
+     "s": "Le visage revint d'un seul coup, entier, comme une lampe qu'on allume. Le front trop grand, les sourcils droits, le creux au menton, la tache de craie sur la narine. Et, au coin de l'œil gauche, le point minuscule que le cristal lui avait pris. Élise le tint. Elle le serra contre elle comme on serre un enfant qui tombe."
     },
     {
      "t": "p",
@@ -10317,7 +10525,7 @@ window.BOOK = {
      "s": "Elle resta seule, le front contre la pierre froide, jusqu'à ce que le corps de Sophia la reprenne."
     }
    ],
-   "words": 1148
+   "words": 1147
   },
   {
    "id": "40-le-13-novembre",
@@ -10325,6 +10533,10 @@ window.BOOK = {
    "label": "Chapitre 36",
    "title": "Le 13 novembre",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 13 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia avait eu trente-huit ans la veille, et personne ne le savait, sauf deux hommes et une femme qui n'existait pas."
@@ -10338,7 +10550,7 @@ window.BOOK = {
      "s": "Et dans le carnet, à l'encre noire, en bas de la page de la nuit, il y avait trois lignes qu'Élise avait ajoutées à la fin d'un long paragraphe sur les piézomètres :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Bon anniversaire. Je l'ai lu dans le registre de ton père. Je ne sais pas ce qu'on offre à quelqu'un dont on habite le corps. Alors je t'offre la journée de demain. Elle t'appartiendra entièrement.*"
     },
     {
@@ -10585,7 +10797,7 @@ window.BOOK = {
      "s": "Ménard appela sa direction, puis la préfecture, puis le service de contrôle des ouvrages hydrauliques, puis de nouveau la préfecture. Kerr appela Genève, puis Genève, puis Genève. Sophia, assise dans le préfabriqué avec une tasse de café qu'on lui avait mise dans les mains, n'appela personne. Elle écoutait les deux hommes parler en même temps, de deux côtés du parking, l'un de sûreté, l'autre de contrats, et elle savait déjà lequel l'emporterait, parce qu'Élise le lui avait écrit."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Une sous-pression pareille, au pied d'un mur de 1958, il n'a besoin de l'autorisation de personne.*"
     },
     {
@@ -10699,7 +10911,7 @@ window.BOOK = {
      "s": "À vingt-neuf, elle dormait."
     }
    ],
-   "words": 2151
+   "words": 2155
   },
   {
    "id": "41-interlude-iris",
@@ -10708,12 +10920,16 @@ window.BOOK = {
    "title": "Iris",
    "blocks": [
     {
+     "t": "d",
+     "s": "Vallorce, nuit du 13 au 14 novembre 2026"
+    },
+    {
      "t": "p",
      "s": "Elle ne vivait qu'entre une heure et six heures du matin, dans un corps qui mesurait un mètre trente et qui avait peur du noir."
     },
     {
      "t": "p",
-     "s": "C'était la première chose qu'elle avait apprise, en arrivant dans Mathis : il avait peur du noir. Pas la peur raisonnable des adultes, celle qui se raisonne. Une peur d'enfant, profonde, physique, qui faisait battre le cœur trop vite dans la petite poitrine et que rien ne calmait, sauf de regarder par la fenêtre une lumière allumée. Alors il regardait. Chaque nuit, de minuit à une heure, il regardait la cuisine de la voisine. Et quand il s'endormait enfin, la tête contre la vitre, c'est elle qui se réveillait, avec la peur de l'enfant encore dans le ventre, et les yeux fixés sur la même lumière."
+     "s": "C'était la première chose qu'elle avait apprise, en arrivant dans Mathis : il avait peur du noir, d'une peur d'enfant que rien ne raisonne, profonde, physique, qui faisait battre le cœur trop vite dans la petite poitrine et que rien ne calmait, sauf de regarder par la fenêtre une lumière allumée. Alors il regardait. Chaque nuit, de minuit à une heure, il regardait la cuisine de la voisine. Et quand il s'endormait enfin, la tête contre la vitre, c'est elle qui se réveillait, avec la peur de l'enfant encore dans le ventre, et les yeux fixés sur la même lumière."
     },
     {
      "t": "p",
@@ -10871,7 +11087,7 @@ window.BOOK = {
      "s": "*Il fait jour. Il n'a plus peur.*"
     }
    ],
-   "words": 1595
+   "words": 1597
   },
   {
    "id": "42-la-derniere-nuit",
@@ -10880,39 +11096,43 @@ window.BOOK = {
    "title": "La dernière nuit",
    "blocks": [
     {
-     "t": "p",
+     "t": "d",
+     "s": "Vallorce, nuit du 13 au 14 novembre 2026"
+    },
+    {
+     "t": "q",
      "s": "*Jauge : 407,31. Froid, ciel clair. Il gèlera cette nuit.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Événement du jour : Ménard a dit oui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Le P7 a affiché 3,2 bars à seize heures, comme tu l'avais écrit. Ménard a déclenché l'urgence. L'injection commence demain à six heures, par la galerie. Kerr arrivera trop tard.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Mon père a apporté à Ménard les plans de 1958, annotés de sa main depuis 1980. Personne d'autre ne les avait plus. Il ne sait pas pourquoi il les a gardés.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Voilà. C'est fait. Tu m'avais dit que tu savais quelle raison donner à Ménard, et tu avais raison.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas comment on écrit le reste.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Étienne est là. Il va dormir à côté de moi, dans mon lit. Ne m'écris rien de la suite. Je te l'ai demandé.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Sous le caillou de Mathis, il y a deux lettres. Une de moi pour toi. Une d'Étienne pour lui. Elles disent la même chose.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je t'ai laissé toutes les pages blanches qui restaient. Et le reste de la nuit.*"
     },
     {
@@ -10998,88 +11218,88 @@ window.BOOK = {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Sophia,*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je commence par ce qui est utile, parce que je suis archiviste et qu'on ne se refait pas.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*1. Le cristal. Si la galerie est noyée demain, il faut qu'elle le reste. Pour toujours. Personne ne doit plus jamais percer ce mur. Écris-le partout : aux autorités, à la préfecture, aux journaux s'il le faut. Dis que c'est une question de sûreté du barrage, puisque c'en est une. Ne dis jamais pourquoi, en réalité. Personne ne te croirait, et ceux qui te croiraient voudraient le récupérer.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*2. La Fondation Léthé. Les bacs de la salle de culture. Il faut les vider dans le béton, eux aussi, ou les faire saisir. Pas dans l'évier. Jamais dans l'eau. Mon père — ton père — saura où les mettre. Demande-le-lui le jour : il connaît le barrage mieux que personne, même quand ce n'est que lui.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et ne garde rien. Je te connais, maintenant. Tu voudras un témoin, une preuve, un échantillon, quelque chose à mettre en fiole sur ton étagère, entre deux lacs. Pas un grain, Sophia. Promets-le-moi.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*3. Les volontaires. Florian et les deux femmes du protocole. Ils iront mieux, je crois, quand le cristal sera loin. Pour Mme Pradel, il est trop tard, et je n'oublie pas que c'est à cause de nous. Corinne ira mieux aussi. Biscotte n'a rien à craindre.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*4. La guerre de 2090. Elle aura peut-être lieu. Je ne sais pas. Personne ne sait ce qu'il y a de l'autre côté de cette porte. J'ai recopié à la fin de ce carnet tout ce dont je me souviens des archives de Noé sur la Guerre du Partage : les dates, les noms, les barrages. Garde-le. Transmets-le. Peut-être qu'un jour, quelqu'un saura en faire quelque chose. Je préfère qu'on se souvienne d'une guerre pour l'empêcher, plutôt qu'on l'oublie pour qu'elle s'arrête.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Voilà pour l'utile.*"
     },
     {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Maintenant, le reste.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Anne. Je t'ai tout dit, je ne le répète pas. Seulement ceci : tu fais ce que tu veux. Le registre ne commande rien. Il se contente de se souvenir. Et je suis heureuse que ce soit Étienne.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je ne sais pas ce que je deviendrai en toi. Peut-être rien. Peut-être une impression de déjà-vu de temps en temps, une chanson dont tu connaîtras enfin les paroles, la sensation d'avoir habité un jour sous une ville. Si c'est ça, ne t'en inquiète pas. C'est moi qui te dis bonjour.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Ne m'appelle pas. Je ne pourrai pas répondre. Mais parle-moi si tu veux. La nuit, avant de dormir. J'ai toujours aimé qu'on me lise quelque chose avant de dormir.*"
     },
     {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*À ton père, si tu peux le lui dire un jour, ou à elles, à celles qui sont en lui :*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Merci d'avoir attendu. Merci d'avoir allumé la lumière trois fois. Merci d'avoir gardé le dessin.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Demain, vous pourrez dormir.*"
     },
     {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Et à Iris.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Je sais que tu ne liras jamais ceci. Je sais que tu n'existeras peut-être pas. Je l'écris quand même, parce que c'est la dernière chose que je sais faire.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Tu avais le front trop grand, les sourcils droits, un creux au menton. Tu avais de la craie jusqu'aux poignets. Tu tenais ta craie comme ton père, entre le pouce et le majeur. Tu m'as demandé « c'est qui ? » en montrant un dessin de moi, et je n'ai pas su te répondre.*"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Il y avait autre chose sur ton visage. Je l'avais appris par cœur la dernière nuit, et le cristal me l'avait pris. Quelqu'un me l'a rendu hier, à travers un mur : un grain de beauté, minuscule, au coin de la paupière gauche. Je ne l'oublierai plus. Je n'en aurai plus le temps.*"
     },
     {
@@ -11294,7 +11514,7 @@ window.BOOK = {
      "s": "Elle ne dit pas soixante."
     }
    ],
-   "words": 2289
+   "words": 2297
   },
   {
    "id": "43-le-matin",
@@ -11302,6 +11522,10 @@ window.BOOK = {
    "label": "Chapitre 38",
    "title": "Le matin",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 14 novembre 2026"
+    },
     {
      "t": "p",
      "s": "Sophia se réveilla dans son lit, contre le mur mitoyen, sous une couverture qui n'était pas la sienne et qui sentait le givre, la tête sur l'épaule d'un homme, et elle sut avant d'ouvrir les yeux que c'était Étienne."
@@ -11336,7 +11560,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Sophia ferma les yeux. Elle chercha au fond d'elle, à tâtons. Il y avait quelque chose. Pas quelqu'un : quelque chose. Une chaleur. Une fatigue immense et douce, comme après une très longue marche. Et sous la chaleur, encore éveillée, à peine, une présence qui attendait."
+     "s": "Sophia ferma les yeux. Elle chercha au fond d'elle, à tâtons. Il restait quelque chose, plus tout à fait quelqu'un. Une chaleur. Une fatigue immense et douce, comme après une très longue marche. Et sous la chaleur, encore éveillée, à peine, une présence qui attendait."
     },
     {
      "t": "p",
@@ -11371,7 +11595,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce ne fut ni une douleur, ni un choc, ni une voix. Ce fut comme lorsqu'on s'endort dans un train et qu'on se réveille parce que le train s'est arrêté : une absence de mouvement soudaine, au fond d'elle, là où quelque chose avait bougé, très doucement, depuis deux mois sans qu'elle le sache."
+     "s": "Ce fut comme lorsqu'on s'endort dans un train et qu'on se réveille parce que le train s'est arrêté : une absence de mouvement soudaine, au fond d'elle, là où quelque chose avait bougé, très doucement, depuis deux mois sans qu'elle le sache."
     },
     {
      "t": "p",
@@ -11609,7 +11833,7 @@ window.BOOK = {
      "s": "Puis elle retourna au tout début du carnet, à la première page, celle où Élise avait écrit *Bonjour*, et, au-dessus, dans la marge, d'une petite écriture serrée, elle ajouta une ligne à l'encre bleue :"
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Les pages noires ne sont pas pour vous. Gardez-les. Ne les lisez pas.*"
     },
     {
@@ -11771,7 +11995,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je ne vais pas les brûler, dit-il. On ne brûle pas ce que quelqu'un a mis quarante-six ans à faire."
+     "s": "— Je ne vais pas les brûler, dit-il. Quelqu'un a passé quarante-six ans à les faire. Je ne peux pas."
     },
     {
      "t": "hr"
@@ -11857,7 +12081,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Ce n'est pas le registre qui commande. C'est moi qui veux."
+     "s": "— C'est pas le registre qui décide. C'est moi."
     },
     {
      "t": "p",
@@ -11868,7 +12092,7 @@ window.BOOK = {
      "s": "Il leva la main. Pas pour appeler. Pas pour retenir. Lentement, paume ouverte, comme on salue quelqu'un qu'on reverra."
     }
    ],
-   "words": 3620
+   "words": 3607
   },
   {
    "id": "44-interlude-anne",
@@ -11876,6 +12100,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Lyon, hiver 2033",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, décembre 2033"
+    },
     {
      "t": "p",
      "s": "Il avait neigé sur Lyon, ce soir de décembre, pour la première fois depuis quatre ans, et Anne ne voulait pas se coucher."
@@ -12026,7 +12254,7 @@ window.BOOK = {
      "s": "Elle n'oublia jamais la question."
     }
    ],
-   "words": 1134
+   "words": 1137
   },
   {
    "id": "45-epilogue-la-page-blanche",
@@ -12036,7 +12264,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "h",
-     "s": "2137"
+     "s": "Vallorce, avril 2137"
     },
     {
      "t": "p",
@@ -12080,6 +12308,10 @@ window.BOOK = {
     {
      "t": "p",
      "s": "Elle s'appelait Élise."
+    },
+    {
+     "t": "p",
+     "s": "Ce n'était pas la même. Dans ce monde-là, il n'y avait pas eu de Rouille, pas de refuge, pas de dossier gris. Il y avait seulement une famille, les Varenne, qui gardait un vieux carnet et donnait à ses enfants les noms qu'elle y trouvait. Cette Élise-là avait sept ans. Sa mère, archiviste à la bibliothèque, s'appelait Iris."
     },
     {
      "t": "hr"
@@ -12221,7 +12453,7 @@ window.BOOK = {
     },
     {
      "t": "h",
-     "s": "2141"
+     "s": "Vallorce, novembre 2141"
     },
     {
      "t": "p",
@@ -12256,7 +12488,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle lut une bibliothèque sous une ville, sans fenêtres, où l'on lisait des recettes à des gens qui avaient oublié comment on écoute. Elle lut une enfant qui demandait *c'est qui ?* devant le visage de sa mère. Elle lut un cristal couleur de rouille, qui poussait dans la vase du lac, plus vite à côté des dormeurs. Elle lut une galerie, une masse, une poussière, une chute. Elle lut une femme qui avait choisi de se dissoudre pour que tout cela n'arrive pas."
+     "s": "Il y avait là une bibliothèque sous une ville, sans fenêtres, où l'on lisait des recettes à des gens qui avaient oublié comment on écoute. Une enfant qui demandait *c'est qui ?* devant le visage de sa mère. Un cristal couleur de rouille, qui poussait dans la vase du lac, plus vite à côté des dormeurs. Une galerie, une masse, une poussière, une chute. Et une femme qui avait choisi de se dissoudre pour que tout cela n'arrive pas."
     },
     {
      "t": "p",
@@ -12271,12 +12503,12 @@ window.BOOK = {
      "s": "Et entre deux pages noires, collée à l'adhésif jauni, elle trouva une plaquette en papier glacé, à l'en-tête d'une fondation qui n'existait plus."
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*LÉTHÉ — Pour un oubli choisi. Et si l'on pouvait enfin oublier ce qui nous détruit ?*"
     },
     {
      "t": "p",
-     "s": "Elle la relut dix fois. Elle relut la page sur les bacs, les lits de camp, la croissance à proximité des dormeurs. Elle relut, dans les pages bleues qu'elle croyait connaître par cœur, celle où Sophia rapportait les mots d'un certain Kerr : *Les parents qui retrouvent leur enfant mort chaque matin en se réveillant. On pourrait leur enlever ça.*"
+     "s": "Elle la relut dix fois, puis la page sur les bacs, les lits de camp, la croissance à proximité des dormeurs. Elle chercha aussi, dans les pages bleues qu'elle croyait connaître par cœur, celle où Sophia rapportait les mots d'un certain Kerr : *Les parents qui retrouvent leur enfant mort chaque matin en se réveillant. On pourrait leur enlever ça.*"
     },
     {
      "t": "p",
@@ -12306,7 +12538,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle aurait pu la reposer. Elle y pensa longtemps. Elle pensa à la femme des pages noires, à son sacrifice, à sa dernière nuit. Elle pensa à la consigne : *ne gardez rien*. Elle pensa que quelqu'un, un siècle plus tôt, avait désobéi, et elle ne savait pas si elle lui en voulait ou si elle le remerciait."
+     "s": "Elle aurait pu la reposer. Elle y pensa longtemps : à la femme des pages noires, à son sacrifice, à sa dernière nuit, à la consigne, *ne gardez rien*. Quelqu'un, un siècle plus tôt, avait désobéi, et elle ne savait pas si elle lui en voulait ou si elle le remerciait."
     },
     {
      "t": "p",
@@ -12317,7 +12549,7 @@ window.BOOK = {
      "s": "Elle ouvrit le carnet à la dernière page, celle que personne n'avait jamais osé toucher. Elle prit un stylo. Il était bleu. Elle écrivit un seul mot."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Pardon.*"
     },
     {
@@ -12379,7 +12611,7 @@ window.BOOK = {
      "s": "Ceux qui oubliaient avaient pris l'habitude de sortir la nuit, et de descendre vers le lac."
     }
    ],
-   "words": 2793
+   "words": 2843
   },
   {
    "id": "46-coda",
@@ -12389,7 +12621,7 @@ window.BOOK = {
    "blocks": [
     {
      "t": "h",
-     "s": "2164"
+     "s": "Le refuge de Vallorce, 2164"
     },
     {
      "t": "p",
@@ -12502,7 +12734,7 @@ window.BOOK = {
     },
     {
      "t": "h",
-     "s": "2026"
+     "s": "Vallorce, septembre 2026"
     },
     {
      "t": "p",
@@ -12571,7 +12803,7 @@ window.BOOK = {
      "s": "Elle s'assit à la table de la cuisine. Les doigts de son hôte saisirent le stylo d'eux-mêmes, de la main gauche, et elle les laissa faire. Les lettres vinrent lentement, une à une, appliquées, comme celles d'une enfant qui recopie un modèle."
     },
     {
-     "t": "p",
+     "t": "q",
      "s": "*Le cristal est cassant comme du sucre. Il faut le briser avant le 14. Galerie, niveau –3. Le noyer ne suffit pas.*"
     },
     {
@@ -12627,7 +12859,7 @@ window.BOOK = {
      "s": "Elle reviendrait toujours."
     }
    ],
-   "words": 1640
+   "words": 1646
   },
   {
    "id": "47-annexe",
@@ -12636,80 +12868,80 @@ window.BOOK = {
    "title": "Le cahier noir",
    "blocks": [
     {
-     "t": "p",
+     "t": "a",
      "s": "*Archives cantonales de Genève. Fonds « Fondation Léthé », dissoute en décembre 2026. Carton 14, pièce 3 : cahier de laboratoire à couverture noire, attribué à B. Kerr. Dernière page écrite. Écriture non identifiée.*"
     },
     {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Tour 47. J + 61. Clôture.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Variable É. : dissoute dans l'hôte S.V. à 9 h 40 (coulis au niveau 3). Pas de chute. Variante « rester », troisième occurrence.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Variable N. : dissoute dans l'hôte E.M.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Variable I. (hôte M.D.) : dissoute. Elle a rendu à É. le grain de beauté. Première fois en 47 tours que la mère et la fille se parlent. Effet sur la suite : inconnu.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Nuit du 13 au 14 : rapprochement des deux variables, consenti par écrit par les deux hôtes. Non observé.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Les Élise de l'hôte A.R. : éteintes à 9 h 40. Cette nuit, par la fenêtre de la cabine, j'ai vu le vieil homme pleurer, seul. C'était lui, cette fois, plus elles.*"
     },
     {
-     "t": "p",
-     "s": "*Hôte W. (1958) : n'est pas remonté avec les autres. Il est resté à la table. Je n'ai pas su quoi écrire en marge.*"
+     "t": "a",
+     "s": "*Hôte W. (mon hôte de 1958, sur le chantier, la nuit où la femme au châle m'a vu) : n'est pas remonté avec les autres. Il est resté à la table. Je n'ai pas su quoi écrire en marge.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*S.V. a gardé un témoin. Fiole, étiquette bleue, « Vallorce, 14/11/2026 ». Je l'ai vue sur son étagère, par la fenêtre. J'aurais pu entrer. La lui prendre aurait été une intervention.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Je ne l'ai pas fait. Je ne sais plus très bien pourquoi.*"
     },
     {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*B.K. dort mieux. Il oubliera Théo presque entièrement. En 2029, il aura un enfant. Selon les tours, une fille ou un garçon. C'est de l'un d'eux que je descends.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*J'ai cru que tout commençait en 1958, à ma première mesure, devant une femme en châle aux cheveux ras qui m'a regardé comme si elle me connaissait. Je n'en suis plus sûr.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Je n'ai pas observé la nuit du 13. Je commence à croire que c'était la seule chose qu'il fallait observer.*"
     },
     {
      "t": "hr"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*Tour 48 : préparer l'entrée par la ligne B.*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*qui, de nous tous, a commencé ?*"
     },
     {
-     "t": "p",
+     "t": "a",
      "s": "*— K.*"
     }
    ],
-   "words": 322
+   "words": 337
   },
   {
    "id": "99-note-de-lauteur",

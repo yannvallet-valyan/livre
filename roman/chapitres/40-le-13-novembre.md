@@ -2,13 +2,15 @@
 
 *(premier jet)*
 
+#### Vallorce, 13 novembre 2026
+
 Sophia avait eu trente-huit ans la veille, et personne ne le savait, sauf deux hommes et une femme qui n'existait pas.
 
 Étienne lui avait offert, au café de la place, un chocolat chaud avec une bougie plantée dedans, qui avait fondu dans la crème avant qu'elle ait pu la souffler. Son père, lui, n'avait rien dit. Mais le matin du 13, en ouvrant sa porte, elle trouva sur le paillasson une petite boîte en fer, et dans la boîte, sur un lit de coton, une mouche de pêche. Une seule. Une mouche minuscule, parfaite, montée avec un soin infini, d'une couleur qu'aucun pêcheur n'aurait choisie : rouge rouille, avec un fil de cuivre enroulé en spirale autour du corps. Il n'y avait pas de mot.
 
 Et dans le carnet, à l'encre noire, en bas de la page de la nuit, il y avait trois lignes qu'Élise avait ajoutées à la fin d'un long paragraphe sur les piézomètres :
 
-*Bon anniversaire. Je l'ai lu dans le registre de ton père. Je ne sais pas ce qu'on offre à quelqu'un dont on habite le corps. Alors je t'offre la journée de demain. Elle t'appartiendra entièrement.*
+> *Bon anniversaire. Je l'ai lu dans le registre de ton père. Je ne sais pas ce qu'on offre à quelqu'un dont on habite le corps. Alors je t'offre la journée de demain. Elle t'appartiendra entièrement.*
 
 Sophia rangea la mouche dans sa poche, le carnet dans son sac, et sortit dans le froid.
 
@@ -134,7 +136,7 @@ Ce fut une soirée de téléphones.
 
 Ménard appela sa direction, puis la préfecture, puis le service de contrôle des ouvrages hydrauliques, puis de nouveau la préfecture. Kerr appela Genève, puis Genève, puis Genève. Sophia, assise dans le préfabriqué avec une tasse de café qu'on lui avait mise dans les mains, n'appela personne. Elle écoutait les deux hommes parler en même temps, de deux côtés du parking, l'un de sûreté, l'autre de contrats, et elle savait déjà lequel l'emporterait, parce qu'Élise le lui avait écrit.
 
-*Une sous-pression pareille, au pied d'un mur de 1958, il n'a besoin de l'autorisation de personne.*
+> *Une sous-pression pareille, au pied d'un mur de 1958, il n'a besoin de l'autorisation de personne.*
 
 À dix-neuf heures, son père frappa à la porte du préfabriqué.
 

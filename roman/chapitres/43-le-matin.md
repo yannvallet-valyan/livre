@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 14 novembre 2026
+
 Sophia se réveilla dans son lit, contre le mur mitoyen, sous une couverture qui n'était pas la sienne et qui sentait le givre, la tête sur l'épaule d'un homme, et elle sut avant d'ouvrir les yeux que c'était Étienne.
 
 Il dormait encore. Ou plutôt, il se réveillait en même temps qu'elle : elle sentit sa respiration changer, sa main bouger dans la sienne. Leurs doigts étaient mêlés. Ils avaient dû se tenir la main toute la fin de la nuit, ou en tout cas les deux qui les habitaient l'avaient fait. Elle ne chercha pas à savoir le reste. Elle l'avait demandé.
@@ -18,7 +20,7 @@ Ils ne bougèrent pas. Ils restèrent allongés là, à se regarder, avec la sen
 
 — C'est fini ? demanda-t-il.
 
-Sophia ferma les yeux. Elle chercha au fond d'elle, à tâtons. Il y avait quelque chose. Pas quelqu'un : quelque chose. Une chaleur. Une fatigue immense et douce, comme après une très longue marche. Et sous la chaleur, encore éveillée, à peine, une présence qui attendait.
+Sophia ferma les yeux. Elle chercha au fond d'elle, à tâtons. Il restait quelque chose, plus tout à fait quelqu'un. Une chaleur. Une fatigue immense et douce, comme après une très longue marche. Et sous la chaleur, encore éveillée, à peine, une présence qui attendait.
 
 — Pas encore, dit-elle.
 
@@ -36,7 +38,7 @@ Il était gris, épais, lisse, avec la consistance d'une crème. Sophia le regar
 
 Ce fut à ce moment-là.
 
-Ce ne fut ni une douleur, ni un choc, ni une voix. Ce fut comme lorsqu'on s'endort dans un train et qu'on se réveille parce que le train s'est arrêté : une absence de mouvement soudaine, au fond d'elle, là où quelque chose avait bougé, très doucement, depuis deux mois sans qu'elle le sache.
+Ce fut comme lorsqu'on s'endort dans un train et qu'on se réveille parce que le train s'est arrêté : une absence de mouvement soudaine, au fond d'elle, là où quelque chose avait bougé, très doucement, depuis deux mois sans qu'elle le sache.
 
 Puis une vague.
 
@@ -159,7 +161,7 @@ Elle prit le stylo bleu. Elle l'approcha de la page. Elle le reposa.
 
 Puis elle retourna au tout début du carnet, à la première page, celle où Élise avait écrit *Bonjour*, et, au-dessus, dans la marge, d'une petite écriture serrée, elle ajouta une ligne à l'encre bleue :
 
-*Les pages noires ne sont pas pour vous. Gardez-les. Ne les lisez pas.*
+> *Les pages noires ne sont pas pour vous. Gardez-les. Ne les lisez pas.*
 
 Entre deux pages noires, elle colla la plaquette de la Fondation Léthé, avec du ruban adhésif. Comme preuve, se dit-elle.
 
@@ -241,7 +243,7 @@ Il leva les yeux vers elle. Il ne demanda rien. Il sortit son portefeuille et ti
 
 Sophia regarda le dessin. Elle ne comprit pas pourquoi celui-là. Elle ne comprit pas pourquoi les cheveux étaient longs, ni à qui appartenait ce point minuscule au coin de l'œil. Elle le plia et le mit dans sa poche.
 
-— Je ne vais pas les brûler, dit-il. On ne brûle pas ce que quelqu'un a mis quarante-six ans à faire.
+— Je ne vais pas les brûler, dit-il. Quelqu'un a passé quarante-six ans à les faire. Je ne peux pas.
 
 ---
 
@@ -285,7 +287,7 @@ Le test, Sophia l'avait fait la veille, dans la salle de bains de la maison vide
 
 Puis, après un silence :
 
-— Ce n'est pas le registre qui commande. C'est moi qui veux.
+— C'est pas le registre qui décide. C'est moi.
 
 Dans le rétroviseur, au moment où la voiture passa le pont, elle vit la cabine, accrochée au flanc du barrage, et la silhouette de son père à la fenêtre.
 

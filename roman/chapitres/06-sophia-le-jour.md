@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, septembre 2026
+
 Sophia Varenne se réveilla à six heures quarante, comme tous les jours, sans réveil, et la première chose qu'elle remarqua fut sa hanche.
 
 Elle souleva le drap. Un bleu, large comme une paume, violacé au centre, jaunissant déjà sur les bords. Elle appuya dessus du bout des doigts : ça faisait mal. Elle n'avait aucun souvenir de s'être cognée.
@@ -100,4 +102,4 @@ C'était son écriture. Les mêmes boucles, la même pente, la même façon de b
 
 Sophia n'avait pas d'encre noire. Elle n'en avait jamais eu.
 
-*Ne t'inquiète pas. Regarde sous le plancher, à gauche du radiateur.*
+> *Ne t'inquiète pas. Regarde sous le plancher, à gauche du radiateur.*

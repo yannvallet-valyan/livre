@@ -2,13 +2,15 @@
 
 *(premier jet)*
 
+#### Vallorce, fin octobre 2026
+
 Sophia trouva la recette un lundi, en cherchant ses clés dans la poche intérieure de sa parka.
 
 Une feuille d'ordonnance pliée en quatre, à l'en-tête du cabinet de la place de l'église. *Dr Étienne Marle, médecine générale.* Elle la déplia debout dans l'entrée, la porte encore ouverte sur le froid. L'écriture était celle d'Étienne. Sophia la connaissait maintenant, elle l'avait vue sur des ordonnances, sur des mots glissés sous sa porte, sur le dos d'un ticket de cinéma. Mais l'encre était noire, et le tracé plus serré, plus ancien, comme si la main d'Étienne avait appris à écrire dans une autre école.
 
-*Lentilles vertes, 200 g. Un oignon. Cumin, une pincée, puis une deuxième pincée quand personne ne regarde. Sel : trop. Laisser frémir.*
+> *Lentilles vertes, 200 g. Un oignon. Cumin, une pincée, puis une deuxième pincée quand personne ne regarde. Sel : trop. Laisser frémir.*
 
-*Pour quand il fera froid et que je ne serai pas là.*
+> *Pour quand il fera froid et que je ne serai pas là.*
 
 Elle ne bougea pas de l'entrée. Elle referma la porte. Elle s'assit sur une marche de l'escalier, la feuille sur les genoux.
 
@@ -22,15 +24,15 @@ Elle commença à remarquer des choses.
 
 Elle les nota, comme elle notait tout, dans le carnet à spirale de la table de nuit, à l'encre bleue, sous une rubrique qu'elle intitula *Habitudes non attribuées*, parce qu'elle avait besoin d'un titre scientifique pour ne pas devenir folle.
 
-*Je compte. Dans l'ascenseur de la préfecture, à Grenoble, j'ai compté jusqu'à 60 sans m'en rendre compte. Je n'ai jamais compté de ma vie.*
+> *Je compte. Dans l'ascenseur de la préfecture, à Grenoble, j'ai compté jusqu'à 60 sans m'en rendre compte. Je n'ai jamais compté de ma vie.*
 
-*Je regarde le ciel la nuit, en rentrant de la voiture. Je cherche Orion. Je sais où il est. Je n'ai jamais su où était Orion.*
+> *Je regarde le ciel la nuit, en rentrant de la voiture. Je cherche Orion. Je sais où il est. Je n'ai jamais su où était Orion.*
 
-*Je dis « aubépine ». J'ai dit « aubépine » à Inès en parlant d'une haie. Elle m'a regardée bizarrement. Moi aussi.*
+> *Je dis « aubépine ». J'ai dit « aubépine » à Inès en parlant d'une haie. Elle m'a regardée bizarrement. Moi aussi.*
 
-*Je pose les mains à plat sur mes cuisses quand j'ai peur.*
+> *Je pose les mains à plat sur mes cuisses quand j'ai peur.*
 
-*Hier, au café, Étienne a ri, et j'ai tendu la main vers la sienne avant de réfléchir. Pas comme moi. Comme quelqu'un qui en a l'habitude. Comme quelqu'un qui le fait depuis des semaines.*
+> *Hier, au café, Étienne a ri, et j'ai tendu la main vers la sienne avant de réfléchir. Pas comme moi. Comme quelqu'un qui en a l'habitude. Comme quelqu'un qui le fait depuis des semaines.*
 
 Elle relut la dernière ligne plusieurs fois. Puis elle referma le carnet à spirale et alla se laver le visage à l'eau froide.
 
@@ -86,25 +88,25 @@ Ils rirent tous les trois. Nadia remit la bouteille sous le comptoir. On parla d
 
 Le soir, Sophia écrivit dans le carnet, à l'encre bleue, d'une main qui tremblait.
 
-*Est-ce que tu l'aimes ?*
+> *Est-ce que tu l'aimes ?*
 
 Elle hésita. Elle ajouta :
 
-*Pas Étienne. L'autre. Celui de la nuit.*
+> *Pas Étienne. L'autre. Celui de la nuit.*
 
 La réponse vint au matin. Elle était courte, et l'écriture noire, d'ordinaire si appliquée, était penchée, irrégulière, comme écrite très vite ou les yeux fermés.
 
-*Oui.*
+> *Oui.*
 
 Puis, après un blanc :
 
-*Je ne savais pas que ça se voyait. Je ne savais pas que ça passait de mon côté au tien. Je te demande pardon. Je n'ai rien fait avec ton corps. Je te le jure sur tout ce qui me reste. Nous avons des règles. Pas les maisons, pas les mains, pas les visages. Je n'ai brisé que la première, une fois, parce qu'il faisait froid. Je ne la briserai plus.*
+> *Je ne savais pas que ça se voyait. Je ne savais pas que ça passait de mon côté au tien. Je te demande pardon. Je n'ai rien fait avec ton corps. Je te le jure sur tout ce qui me reste. Nous avons des règles. Pas les maisons, pas les mains, pas les visages. Je n'ai brisé que la première, une fois, parce qu'il faisait froid. Je ne la briserai plus.*
 
-*Mais il y a des choses qui traversent quand même. Je ne savais pas. Je suis désolée.*
+> *Mais il y a des choses qui traversent quand même. Je ne savais pas. Je suis désolée.*
 
 Sophia relut la réponse plusieurs fois, assise au bord du lit. Puis elle écrivit la question qui l'empêchait de dormir depuis la veille, et elle eut honte en l'écrivant.
 
-*Est-ce que c'est toi qui me fais l'aimer, lui ? Étienne ?*
+> *Est-ce que c'est toi qui me fais l'aimer, lui ? Étienne ?*
 
 ---
 
@@ -112,13 +114,13 @@ Cette fois, la réponse mit deux nuits à venir. La première nuit, il n'y eut r
 
 La deuxième nuit, la page était pleine.
 
-*Je ne sais pas. Je ne crois pas. Je fais tout pour que non. Quand je suis avec lui, la nuit, je pense à toi. Je pense à tes mains, qui ne sont pas les miennes. Je fais attention. Nous faisons attention tous les deux, plus que tu ne peux l'imaginer.*
+> *Je ne sais pas. Je ne crois pas. Je fais tout pour que non. Quand je suis avec lui, la nuit, je pense à toi. Je pense à tes mains, qui ne sont pas les miennes. Je fais attention. Nous faisons attention tous les deux, plus que tu ne peux l'imaginer.*
 
-*Il y a une chose que je ne peux pas te dire. Elle te concerne. Elle concerne Étienne aussi. Si je te la dis, elle n'arrivera pas comme elle doit arriver. Je sais que c'est injuste. Je sais que je te demande de me faire confiance sans preuve, toi qui ne crois que ce qui se mesure.*
+> *Il y a une chose que je ne peux pas te dire. Elle te concerne. Elle concerne Étienne aussi. Si je te la dis, elle n'arrivera pas comme elle doit arriver. Je sais que c'est injuste. Je sais que je te demande de me faire confiance sans preuve, toi qui ne crois que ce qui se mesure.*
 
-*Alors je te demande seulement ceci : le jour est à toi. Il a toujours été à toi. Si tu choisis Étienne, choisis-le pour toi. Pour son rire, pour ses chocolats, pour la façon dont il pose la main sur la tienne pendant deux battements de cœur. Si tu ne le choisis pas, ne le choisis pas pour toi aussi. Mais jamais pour moi. Jamais à cause de moi.*
+> *Alors je te demande seulement ceci : le jour est à toi. Il a toujours été à toi. Si tu choisis Étienne, choisis-le pour toi. Pour son rire, pour ses chocolats, pour la façon dont il pose la main sur la tienne pendant deux battements de cœur. Si tu ne le choisis pas, ne le choisis pas pour toi aussi. Mais jamais pour moi. Jamais à cause de moi.*
 
-*Je ne veux pas t'aimer à ta place. Je veux que tu aimes à ta place.*
+> *Je ne veux pas t'aimer à ta place. Je veux que tu aimes à ta place.*
 
 Sophia posa le carnet sur ses genoux. Dehors, il commençait à pleuvoir. Elle regarda tomber la pluie, sans penser à rien.
 
@@ -128,6 +130,6 @@ C'était trop salé. Ils le mangèrent quand même, dans la cuisine de Sophia, �
 
 Ils se fixèrent une règle, eux aussi, ce soir-là. Une seule.
 
-*Le jour, on ne parle pas d'eux.*
+> *Le jour, on ne parle pas d'eux.*
 
 Ils ne la respectèrent jamais.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Le refuge, automne 2137
+
 Après les deux départs, il n'y avait plus personne pour Iris.
 
 Ruben s'en aperçut le troisième jour, en passant par le dortoir B pour aller réviser la lampe du couloir. La petite était assise par terre, entre deux lits, comme toujours, avec son ardoise et sa craie. Personne n'était assis à un mètre d'elle. La place où Élise s'asseyait était vide. Le lit en trop, contre le mur, celui que personne n'avait jamais attribué, était vide aussi, et il le resterait.
@@ -68,11 +70,11 @@ Il prit la plume et l'encre du Conseil. Il hésita, la plume au-dessus du blanc,
 
 Puis il écrivit, de son écriture de technicien, appliquée, avec des lettres bien détachées :
 
-*Noé.*
+> *Noé.*
 
 Et sous le nom d'Élise, au bout de la ligne restée ouverte, il ajouta trois mots, et il les souligna.
 
-*Pas encore revenue.*
+> *Pas encore revenue.*
 
 Il referma le registre. Il rendit la clé à Oriane, qui ne lui demanda pas ce qu'il avait écrit. Le soir, il alla au dortoir B et compta jusqu'à cinquante-neuf.
 

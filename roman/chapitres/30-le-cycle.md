@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 6 au 7 novembre 2026
+
 Élise se réveilla dans un lit qu'elle ne connaissait pas, contre un corps qui respirait.
 
 Elle ne bougea pas. Elle compta. À vingt, elle sut où elle était, ou plutôt elle sut qu'elle ne le savait pas. Il y avait la pluie sur un toit en pente, juste au-dessus. Il y avait une odeur de lessive et de peau tiède. Il y avait sa tête, celle de Sophia, posée sur une épaule d'homme, et sa main, celle de Sophia, posée sur une poitrine qui se soulevait lentement.
@@ -40,9 +42,9 @@ Peut-être que c'était cette nuit. Peut-être qu'Anne avait commencé, là, que
 
 Il se leva. Il chercha à tâtons de quoi se couvrir, trouva une robe de chambre, l'enfila en tournant le dos. Elle trouva sur une chaise le pull trop grand, l'enfila aussi, et sentit un papier craquer dans la poche de poitrine. Elle le déplia à la lumière de la fenêtre.
 
-*Si tu te réveilles ici : c'est moi qui l'ai voulu. Tout va bien. Je suis heureuse. Rentre doucement.*
+> *Si tu te réveilles ici : c'est moi qui l'ai voulu. Tout va bien. Je suis heureuse. Rentre doucement.*
 
-*S.*
+> *S.*
 
 Elle relut le mot. Puis elle s'assit au bord du lit et se mit à rire, d'un rire qui tournait aux larmes, et elle ne savait plus si c'était de soulagement ou de chagrin.
 
@@ -126,7 +128,7 @@ Elle était là. Dans la galerie. La même. Il faisait nuit, ou bien c'était to
 
 À soixante, elle frappa.
 
-Le nœud éclata. Pas comme une pierre : comme du sucre, comme le Conseil l'avait dit, comme un morceau de sucre écrasé d'un coup de poing. Il y eut un nuage, une poussière rouge, très fine, qui jaillit de la paroi et remplit la galerie en un instant. Et derrière la paroi, libérée par la brèche, l'eau du lac s'engouffra : un filet d'abord, puis un jet, puis une gerbe grise qui emporta la poussière, la vase, les éclats, vers l'escalier, vers le drain, vers la rivière, vers la vallée, vers le monde.
+Le nœud éclata comme du sucre, comme le Conseil l'avait dit, comme un morceau de sucre écrasé d'un coup de poing. Il y eut un nuage, une poussière rouge, très fine, qui jaillit de la paroi et remplit la galerie en un instant. Et derrière la paroi, libérée par la brèche, l'eau du lac s'engouffra : un filet d'abord, puis un jet, puis une gerbe grise qui emporta la poussière, la vase, les éclats, vers l'escalier, vers le drain, vers la rivière, vers la vallée, vers le monde.
 
 Quelque part, en haut des marches, une voix d'homme cria son nom.
 

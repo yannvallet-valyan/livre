@@ -2,6 +2,8 @@
 
 *(premier jet — ~1 500 mots)*
 
+#### Vallorce, nuit du 15 septembre 2026
+
 Le froid vint avant tout le reste. Avant le nom, avant la peur, avant même l'idée qu'il y eût quelqu'un pour avoir froid.
 
 Il monta par la plante des pieds, une morsure nette, minérale, et Élise comprit, dans le désordre où comprendre s'apprend de nouveau, qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle ne l'avait pas décidé. Le corps se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise.
@@ -46,7 +48,7 @@ Elle s'accroupit. Ses genoux craquèrent, des genoux de quelqu'un qui n'en avait
 
 *Quelqu'un dort, là-dessous.*
 
-Élise le sentit à cet instant précis, et ce fut la première véritable terreur de la nuit. Pas le froid, pas le noir. Au fond de ce corps qu'elle habitait comme une locataire, très loin, très bas, il y avait une présence. Une respiration lente, régulière, infiniment calme, qui ne se savait pas observée.
+Élise le sentit à cet instant précis, et ce fut la première véritable terreur de la nuit, bien pire que le froid et le noir. Au fond de ce corps qu'elle habitait comme une locataire, très loin, très bas, il y avait une présence. Une respiration lente, régulière, infiniment calme, qui ne se savait pas observée.
 
 *Sophia.*
 

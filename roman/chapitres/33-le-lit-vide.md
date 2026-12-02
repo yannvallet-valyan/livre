@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 7 novembre 2026
+
 Sophia trouva le carnet ouvert sur la table de la cuisine, et douze pages couvertes d'encre noire.
 
 Élise n'avait rien omis. La masse, la poussière, l'eau, la chute. Le jeune homme en bottes au milieu de la boue. Les tours, les calques, les dessins. *Ton père n'est pas fou, Sophia. Ton père, la nuit, c'est moi.*
@@ -140,9 +142,9 @@ Elle ne savait même pas si c'était un souvenir ou un désir.
 
 Elle prit le carnet et écrivit, très vite, avant que le corps ne la reprenne :
 
-*Il s'appelle Noé. C'est le père de ma fille. Je ne me souviens pas de lui.*
+> *Il s'appelle Noé. C'est le père de ma fille. Je ne me souviens pas de lui.*
 
-*Je crois que je l'aime quand même. Je ne sais pas si c'est de nouveau ou encore.*
+> *Je crois que je l'aime quand même. Je ne sais pas si c'est de nouveau ou encore.*
 
 Puis elle se coucha, et Sophia se réveilla une heure plus tard avec les cheveux mouillés, les pieds sales, et sur la table de nuit trois lignes à l'encre noire qu'elle lut assise au bord du lit, sans bouger.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Le refuge, 15 septembre 2137
+
 Quand la porte de la réserve se fut refermée sur le corps endormi d'Élise Varenne, Oriane Sell remonta seule jusqu'à la salle des Cartes et ferma à clé derrière elle.
 
 Elle avait quatre-vingts ans, et les yeux les plus clairs du refuge. Elle était minuscule, droite comme une règle, avec des cheveux blancs tirés en un chignon de fer et une peau si fine qu'on voyait battre la tempe quand elle réfléchissait. On disait qu'il y avait si peu de cristal dans sa tête qu'elle était presque intacte. On le disait avec respect, et un peu de crainte. On disait aussi qu'elle ne dormait jamais. C'était presque vrai. Elle avait remarqué, il y a longtemps, que ceux qui dormaient beaucoup rouillaient plus vite.
@@ -16,7 +18,7 @@ Il y avait dedans une cinquième feuille.
 
 C'était la suite du rapport d'ingénierie. La page que personne n'avait vue, sauf elle, et l'homme qui la lui avait confiée trente ans plus tôt, avant de rouiller jusqu'au cœur.
 
-*Incident du 14/11/2026, galerie niveau –3. Témoignage du gardien de l'ouvrage, M. A. Roch, recueilli le 15/11. Le témoin déclare avoir vu, à 3 h 12, une femme dans la galerie, une masse d'atelier à la main, devant la paroi exposée. Le témoin identifie formellement la femme comme étant sa fille, Mme S. Varenne, hydrologue. Le témoin déclare que sa fille « comptait à voix haute ». Il déclare l'avoir appelée par un autre prénom. Le témoin est très agité. Son témoignage n'a pas été retenu.*
+>> *Incident du 14/11/2026, galerie niveau –3. Témoignage du gardien de l'ouvrage, M. A. Roch, recueilli le 15/11. Le témoin déclare avoir vu, à 3 h 12, une femme dans la galerie, une masse d'atelier à la main, devant la paroi exposée. Le témoin identifie formellement la femme comme étant sa fille, Mme S. Varenne, hydrologue. Le témoin déclare que sa fille « comptait à voix haute ». Il déclare l'avoir appelée par un autre prénom. Le témoin est très agité. Son témoignage n'a pas été retenu.*
 
 Oriane relut la feuille, comme elle l'avait relue chaque soir depuis trois semaines.
 
@@ -56,7 +58,7 @@ C'était Ruben. Il avait les yeux rouges.
 
 — L'homme, dit-il. Celui qui pleurait à la porte. Il veut partir derrière elle. Il dit qu'il a une branche qui passe par Vallorce, lui aussi. Il m'a demandé un éclat.
 
-Oriane le dévisagea. Elle pensa : *cet homme l'arrêtera peut-être*. Elle pensa : *ou il la retiendra là-bas*. Elle pensa : *ou il fera en sorte que tout se passe comme c'est écrit*. Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :
+Oriane le dévisagea. Trois pensées lui vinrent, l'une après l'autre : *cet homme l'arrêtera peut-être. Ou il la retiendra là-bas. Ou il fera en sorte que tout se passe comme c'est écrit.* Elle n'avait aucun moyen de savoir laquelle de ces pensées était vraie, et c'est précisément pour cela qu'elle répondit :
 
 — Donne-le-lui.
 
@@ -64,6 +66,6 @@ Oriane le dévisagea. Elle pensa : *cet homme l'arrêtera peut-être*. Elle pens
 
 — Le Conseil, c'est moi, ce soir. Donne-le-lui, Ruben. Et oublie que je te l'ai dit.
 
-Ruben partit. Oriane referma la porte, éteignit la lampe et resta assise dans le noir, les mains posées à plat sur la table.
+Ruben partit. Oriane referma la porte, éteignit la lampe et resta assise dans le noir, les mains jointes sur la table.
 
 Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir pourquoi elle avait pris cette habitude, ni de qui elle la tenait.

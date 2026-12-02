@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, septembre 2026
+
 La deuxième nuit, Élise tomba dans l'escalier.
 
 Elle avait voulu descendre trop vite, comme elle descendait les marches de fer de la bibliothèque. Mais les jambes de Sophia étaient plus longues que les siennes, son centre de gravité plus haut, et elle avait oublié qu'il y avait des cheveux. Ils lui tombèrent devant les yeux à la troisième marche. Elle rata la quatrième et se retrouva assise en bas, une douleur sourde dans la hanche. Elle pensa aussitôt : *ce n'est pas mon bleu. Elle va le trouver demain.*
@@ -82,21 +84,21 @@ Et, tout au fond de la boîte à chaussures, une lettre.
 
 Élise la trouva la septième nuit. Trois feuilles, pliées, l'encre pâlie, l'écriture penchée de la carte postale. Elle était datée de 2009 : Sophia devait avoir vingt et un ans.
 
-*Ma chérie,*
+> *Ma chérie,*
 
-*Tu m'as demandé l'autre jour pourquoi je suis partie, quand tu avais deux ans. Je t'ai répondu ce que je réponds toujours : que ton père et moi ne nous entendions plus. Ce n'est pas faux. Mais tu es grande maintenant, et tu as le droit de savoir le reste, même si tu vas me trouver folle.*
+> *Tu m'as demandé l'autre jour pourquoi je suis partie, quand tu avais deux ans. Je t'ai répondu ce que je réponds toujours : que ton père et moi ne nous entendions plus. Ce n'est pas faux. Mais tu es grande maintenant, et tu as le droit de savoir le reste, même si tu vas me trouver folle.*
 
-*Ton père n'était pas méchant. Il n'a jamais levé la main sur moi ni sur toi. Le jour, c'était un homme doux et un peu absent, qui aimait son barrage plus que tout. Mais la nuit, il n'était plus lui.*
+> *Ton père n'était pas méchant. Il n'a jamais levé la main sur moi ni sur toi. Le jour, c'était un homme doux et un peu absent, qui aimait son barrage plus que tout. Mais la nuit, il n'était plus lui.*
 
-*Il ne dormait pas, ou alors il dormait autrement. Il se levait. Il marchait dans la maison. Il te prenait dans tes bras et il te berçait en chantant une chanson que je n'avais jamais entendue, que personne ne connaissait, avec des paroles qui n'avaient aucun sens. Et il chantait avec une voix de femme. Pas une imitation, Sophia. Une vraie voix de femme, qui sortait de sa gorge.*
+> *Il ne dormait pas, ou alors il dormait autrement. Il se levait. Il marchait dans la maison. Il te prenait dans tes bras et il te berçait en chantant une chanson que je n'avais jamais entendue, que personne ne connaissait, avec des paroles qui n'avaient aucun sens. Et il chantait avec une voix de femme. Pas une imitation, Sophia. Une vraie voix de femme, qui sortait de sa gorge.*
 
-*Parfois il s'asseyait à la table de la cuisine et il comptait. Jusqu'à soixante, à voix basse, et puis il recommençait, pendant des heures. Il écrivait dans un carnet des noms que je ne connaissais pas. Le matin, il ne se souvenait de rien.*
+> *Parfois il s'asseyait à la table de la cuisine et il comptait. Jusqu'à soixante, à voix basse, et puis il recommençait, pendant des heures. Il écrivait dans un carnet des noms que je ne connaissais pas. Le matin, il ne se souvenait de rien.*
 
-*J'ai eu peur pour toi. Je suis partie. Je ne sais pas si j'ai eu raison.*
+> *J'ai eu peur pour toi. Je suis partie. Je ne sais pas si j'ai eu raison.*
 
-*Je ne t'écris pas cela pour que tu le détestes. Je te l'écris parce que tu me demandes souvent pourquoi tu te réveilles fatiguée. Je voudrais que tu me promettes de ne jamais retourner vivre à Vallorce.*
+> *Je ne t'écris pas cela pour que tu le détestes. Je te l'écris parce que tu me demandes souvent pourquoi tu te réveilles fatiguée. Je voudrais que tu me promettes de ne jamais retourner vivre à Vallorce.*
 
-*Ta maman.*
+> *Ta maman.*
 
 Élise relut la lettre deux fois. Puis une troisième, en suivant les mots du doigt, comme elle le faisait autrefois avec les textes trop anciens.
 

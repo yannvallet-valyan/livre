@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, fin octobre 2026
+
 Ce soir-là, avant de redescendre, Sophia demanda les registres à son père comme on demande une faveur administrative.
 
 — Pour mes séries, dit-elle sur la terrasse, en évitant de le regarder. Les capteurs électroniques ne remontent qu'à 2006. Toi, tu notes la cote à la main depuis 1980. Si je pouvais avoir tes registres, j'aurais quarante-six ans de données. Pour l'étude des sédiments, ce serait… utile.
@@ -18,11 +20,11 @@ Elle les lut pendant trois soirs, à la table de la cuisine, en relevant les cot
 
 Il y avait parfois, dans la colonne des observations, une phrase qui n'était pas technique.
 
-*14 juillet 1985. Bal. Une fille en robe à fleurs. Hélène.*
+>> *14 juillet 1985. Bal. Une fille en robe à fleurs. Hélène.*
 
-*12 novembre 1988. Brouillard. Une fille. Sophia.*
+>> *12 novembre 1988. Brouillard. Une fille. Sophia.*
 
-*17 février 1991. Rien à signaler.*
+>> *17 février 1991. Rien à signaler.*
 
 Sophia s'arrêta sur cette dernière ligne. Le 17 février 1991, c'était le jour où sa mère était partie avec elle dans les bras. *Rien à signaler.*
 
@@ -32,14 +34,14 @@ Elle referma le cahier et alla se coucher.
 
 Le troisième soir, elle trouva l'autre écriture.
 
-Elle était dans le cahier numéro 7, 1986. Pas dans les colonnes : dans les marges. Une écriture lente, ronde, appliquée, comme celle d'une enfant qui recopie un modèle, à l'encre noire, qui courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire.
+Elle était dans le cahier numéro 7, l'année 1986, et seulement dans les marges. Une écriture lente, ronde, appliquée, comme celle d'une enfant qui recopie un modèle, à l'encre noire, qui courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire.
 
 Ce n'étaient pas des phrases. C'étaient des chiffres.
 
-*24/09/2026 — 412,60*
-*01/10/2026 — 411,52*
-*04/10/2026 — 410,88*
-*14/11/2026 — 407,20*
+>> *24/09/2026 — 412,60*
+>> *01/10/2026 — 411,52*
+>> *04/10/2026 — 410,88*
+>> *14/11/2026 — 407,20*
 
 Sophia sentit son cœur cesser de battre une seconde, puis repartir trop vite.
 
@@ -53,7 +55,7 @@ Une seule ligne ne parlait pas de 2026. On la trouvait dans le cahier 7, à la d
 
 Puis, dans le cahier numéro 9, en juin 1988, cinq mois avant sa naissance, une ligne seule, au milieu d'une page de relevés de crue :
 
-*Elle s'appellera Sophia. Elle reviendra à trente-sept ans. Elle louera la maison sans savoir. Il ne faudra pas l'empêcher.*
+> *Elle s'appellera Sophia. Elle reviendra à trente-sept ans. Elle louera la maison sans savoir. Il ne faudra pas l'empêcher.*
 
 Sophia posa le cahier sur la table. Elle ne pouvait plus le tenir.
 
@@ -63,9 +65,9 @@ Elle chercha la dernière occurrence. Elle la trouva dans le cahier 47, celui de
 
 Sous la cote du dimanche 27 septembre, à l'encre violette, de l'écriture parfaite de son père, il y avait une ligne à l'encre noire, d'une écriture qu'elle connaissait mieux que la sienne à présent, puisque c'était la sienne, ralentie : la même que celle du carnet sous son plancher.
 
-Non. Pas tout à fait la même. Plus tremblante. Plus vieille.
+Presque la même. Plus tremblante. Plus vieille.
 
-*15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*
+> *15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*
 
 ---
 
@@ -73,11 +75,11 @@ Elle n'écrivit pas tout dans le carnet, ce soir-là. Pour la première fois dep
 
 Elle écrivit seulement :
 
-*Est-ce que tu as déjà été ici ? Avant ? Est-ce que tu es déjà venue, il y a longtemps, dans quelqu'un d'autre ?*
+> *Est-ce que tu as déjà été ici ? Avant ? Est-ce que tu es déjà venue, il y a longtemps, dans quelqu'un d'autre ?*
 
 La réponse vint la nuit suivante, en noir, très courte, d'une écriture qui hésitait.
 
-*Non. Jamais. Pourquoi ?*
+> *Non. Jamais. Pourquoi ?*
 
 Sophia relut la réponse dix fois. Elle la crut. C'est ce qui la terrifia le plus : elle la crut entièrement. Élise ne savait pas. Élise n'avait jamais été là avant. Et pourtant, depuis 1986, quelqu'un avait recopié, dans les marges des registres de son père, les chiffres qu'Élise lui donnerait en 2026, et avait choisi le prénom de Sophia avant qu'elle naisse.
 
@@ -89,8 +91,8 @@ Elle ne put pas dormir. Ce qui, pour une fois, voulait dire qu'Élise non plus.
 
 Le lendemain soir, elle prit la photo sur la table et la colla sur la page de droite, à côté de sa propre écriture. Elle n'écrivit qu'une ligne en dessous :
 
-*Ce dessin est sur tous les murs de mon père. Il en fait un chaque nuit depuis quarante-six ans. Est-ce que tu sais ce que c'est ?*
+> *Ce dessin est sur tous les murs de mon père. Il en fait un chaque nuit depuis quarante-six ans. Est-ce que tu sais ce que c'est ?*
 
 Puis elle hésita, la main au-dessus du papier. Elle ajouta :
 
-*Il m'a appelée Élise.*
+> *Il m'a appelée Élise.*

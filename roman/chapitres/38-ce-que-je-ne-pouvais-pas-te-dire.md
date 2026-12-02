@@ -2,25 +2,27 @@
 
 *(premier jet)*
 
+#### Vallorce, 10 novembre 2026
+
 La page était datée du 10 novembre. L'écriture noire avait tremblé du début à la fin, comme si la main de Sophia avait résisté à chaque mot, et qu'Élise avait insisté quand même.
 
-*Sophia,*
+> *Sophia,*
 
-*Je t'ai demandé de bien vouloir de moi. Tu as dit oui. Tu as dit oui sans savoir tout, et je ne peux pas accepter un oui comme celui-là. Je suis archiviste. Je sais ce que vaut un document signé sans avoir été lu.*
+> *Je t'ai demandé de bien vouloir de moi. Tu as dit oui. Tu as dit oui sans savoir tout, et je ne peux pas accepter un oui comme celui-là. Je suis archiviste. Je sais ce que vaut un document signé sans avoir été lu.*
 
-*Alors voici la chose que je ne pouvais pas te dire.*
+> *Alors voici la chose que je ne pouvais pas te dire.*
 
-*Tu auras une fille.*
+> *Tu auras une fille.*
 
-*Elle naîtra le 3 août prochain, à Lyon. Elle s'appellera Anne. C'est écrit dans le registre rouge de ma famille, à la deuxième ligne, juste sous ton nom. Je l'ai appris par cœur à dix ans. Je n'ai jamais su qui était son père : le registre dit « père non dénommé ». Mais je te lis depuis deux mois, et je crois que je sais.*
+> *Elle naîtra le 3 août prochain, à Lyon. Elle s'appellera Anne. C'est écrit dans le registre rouge de ma famille, à la deuxième ligne, juste sous ton nom. Je l'ai appris par cœur à dix ans. Je n'ai jamais su qui était son père : le registre dit « père non dénommé ». Mais je te lis depuis deux mois, et je crois que je sais.*
 
-*Je ne te l'ai pas dit parce que j'avais peur. Peur que le savoir change tout. Que tu fasses autrement, ou plus tôt, ou plus tard, ou jamais, et qu'Anne ne soit plus Anne. Que tout ce qui descend d'elle s'efface : sa fille, la fille de sa fille, moi, Iris. Je t'ai caché ta propre fille pour protéger la mienne. Je te demande pardon.*
+> *Je ne te l'ai pas dit parce que j'avais peur. Peur que le savoir change tout. Que tu fasses autrement, ou plus tôt, ou plus tard, ou jamais, et qu'Anne ne soit plus Anne. Que tout ce qui descend d'elle s'efface : sa fille, la fille de sa fille, moi, Iris. Je t'ai caché ta propre fille pour protéger la mienne. Je te demande pardon.*
 
-*Mais je ne peux pas te demander ton corps, ta tête, ce qui restera de moi en toi, sans te dire pour quoi tu les donnes. Tu les donnes aussi pour elle. Anne grandira avec quelque chose de moi dedans. Peut-être une chanson. Peut-être une façon de compter. Peut-être des nuits difficiles. Tu as eu peur toute ta vie de transmettre quelque chose. Tu avais raison. Tu vas transmettre quelque chose. Tu vas me transmettre.*
+> *Mais je ne peux pas te demander ton corps, ta tête, ce qui restera de moi en toi, sans te dire pour quoi tu les donnes. Tu les donnes aussi pour elle. Anne grandira avec quelque chose de moi dedans. Peut-être une chanson. Peut-être une façon de compter. Peut-être des nuits difficiles. Tu as eu peur toute ta vie de transmettre quelque chose. Tu avais raison. Tu vas transmettre quelque chose. Tu vas me transmettre.*
 
-*Tu peux encore dire non. À tout. Je le comprendrais.*
+> *Tu peux encore dire non. À tout. Je le comprendrais.*
 
-*É.*
+> *É.*
 
 ---
 
@@ -118,7 +120,7 @@ Elle eut honte de la jalousie. Elle l'eut quand même. Sophia verrait grandir An
 
 Elle eut honte de la joie. Elle l'eut aussi. Une enfant allait exister. Quelque chose de vivant, de têtu, de brun, allait naître d'un geste qu'elle n'avait pas encore fait, d'une nuit, d'un ventre, d'une main dans le noir. Elle y avait contribué. Elle n'y serait pas.
 
-Elle eut peur, enfin. Pas pour elle. Pour l'enfant. Elle pensa à ce qu'elle lui transmettrait sans le vouloir : une chanson, un compte, un mot qu'on ne retient pas, une manière de s'arrêter à cinquante-neuf. Elle pensa à la Rouille. Elle pensa : *je lui donne ce que j'ai, et je ne sais pas ce que j'ai.*
+Elle eut peur, enfin, pour l'enfant plus que pour elle. Elle pensa à ce qu'elle lui transmettrait sans le vouloir : une chanson, un compte, un mot qu'on ne retient pas, une manière de s'arrêter à cinquante-neuf. Elle pensa à la Rouille. Elle pensa : *je lui donne ce que j'ai, et je ne sais pas ce que j'ai.*
 
 Et elle pensa, tout à coup, quelque chose qu'elle n'avait pas encore pensé.
 
@@ -136,7 +138,7 @@ Sophia mit longtemps à s'endormir, cette nuit-là, et la suivante. Elle restait
 
 Elle pensa aux deux voyageurs. À ce qu'Élise avait écrit d'eux, sans tout dire, par fragments, de nuit en nuit. Un homme qui lui laissait des lentilles depuis deux ans sans signer. Une femme qui avait oublié son visage et qui l'avait aimé de nouveau sans le reconnaître. Des règles d'archivistes. Un mètre entre leurs mains, gardé pendant six semaines sur un parapet gelé. Une petite fille, au bout de tout ça, à l'autre bout du temps, qu'ils avaient faite ensemble et qu'ils avaient perdue tous les deux : Iris.
 
-Elle pensa à ce qu'elle-même avait eu, depuis l'automne, et qu'ils n'avaient pas eu. Un café, une main posée sur la sienne pendant deux battements de cœur, un baiser sur le chemin du lac, une nuit sous un toit où la pluie tambourinait. Tout cela, elle l'avait eu dans un corps qui était le sien, et ils le lui avaient laissé. Ils s'étaient tenus à un mètre, toutes ces nuits, sur un parapet gelé, pour qu'elle puisse ne pas se tenir à un mètre d'Étienne, le jour. Elle ne s'en était pas aperçue. Elle s'en apercevait maintenant, allongée dans le noir, et cela lui faisait l'effet d'une dette immense qu'on vous révèle d'un coup, avec la certitude qu'on ne pourra jamais la rembourser.
+Et puis il y avait ce qu'elle-même avait eu, depuis l'automne, et qu'ils n'avaient pas eu. Un café, une main posée sur la sienne pendant deux battements de cœur, un baiser sur le chemin du lac, une nuit sous un toit où la pluie tambourinait. Tout cela, elle l'avait eu dans un corps qui était le sien, et ils le lui avaient laissé. Ils s'étaient tenus à un mètre, toutes ces nuits, sur un parapet gelé, pour qu'elle puisse ne pas se tenir à un mètre d'Étienne, le jour. Elle ne s'en était pas aperçue. Elle s'en apercevait maintenant, allongée dans le noir, et cela lui faisait l'effet d'une dette immense qu'on vous révèle d'un coup, avec la certitude qu'on ne pourra jamais la rembourser.
 
 Elle avait été jalouse de ça. Elle ne l'était plus.
 
@@ -144,40 +146,40 @@ Le soir du 11, avant de se coucher, elle alluma la lampe verte de la cuisine, ou
 
 ---
 
-*Élise,*
+> *Élise,*
 
-*Merci de me l'avoir dit. Tu as eu raison, et tu as eu tort d'attendre. Les deux.*
+> *Merci de me l'avoir dit. Tu as eu raison, et tu as eu tort d'attendre. Les deux.*
 
-*Je vais te demander quelque chose. Ce n'est pas toi qui demandes : c'est moi. Écoute-moi jusqu'au bout avant de répondre, comme tu me l'as appris.*
+> *Je vais te demander quelque chose. Ce n'est pas toi qui demandes : c'est moi. Écoute-moi jusqu'au bout avant de répondre, comme tu me l'as appris.*
 
-*Depuis six semaines, vous vous aimez sans vous toucher. Vous vous êtes interdit nos maisons, nos mains, nos visages, nos lits, pour que nous puissions, nous, nous aimer à notre place. Vous avez eu raison. Je ne l'aurais pas supporté autrement. Si je m'étais réveillée un matin dans son lit sans l'avoir choisi, je serais partie. Je le sais. Tu le sais aussi, je crois.*
+> *Depuis six semaines, vous vous aimez sans vous toucher. Vous vous êtes interdit nos maisons, nos mains, nos visages, nos lits, pour que nous puissions, nous, nous aimer à notre place. Vous avez eu raison. Je ne l'aurais pas supporté autrement. Si je m'étais réveillée un matin dans son lit sans l'avoir choisi, je serais partie. Je le sais. Tu le sais aussi, je crois.*
 
-*Mais je l'ai choisi. Je le choisis. Le jour, avec mes raisons à moi.*
+> *Mais je l'ai choisi. Je le choisis. Le jour, avec mes raisons à moi.*
 
-*Et la dernière nuit, je voudrais vous la donner.*
+> *Et la dernière nuit, je voudrais vous la donner.*
 
-*Vous vous êtes tenus à un mètre pendant six semaines pour nous laisser la place. La dernière nuit, prenez ce mètre. Pas en cachette, pas par effraction : nos corps vous le prêtent. Chez moi, dans mon lit, si vous le voulez. Étienne est d'accord, il te l'écrira lui-même. Nous serons là, le soir, nous aussi, avant de dormir. Et quand nous dormirons, ce sera votre tour. Pour la première et la dernière fois.*
+> *Vous vous êtes tenus à un mètre pendant six semaines pour nous laisser la place. La dernière nuit, prenez ce mètre. Pas en cachette, pas par effraction : nos corps vous le prêtent. Chez moi, dans mon lit, si vous le voulez. Étienne est d'accord, il te l'écrira lui-même. Nous serons là, le soir, nous aussi, avant de dormir. Et quand nous dormirons, ce sera votre tour. Pour la première et la dernière fois.*
 
-*Je ne veux rien savoir de cette nuit. C'est ma seule condition. Pas un mot dans le carnet, pas une ligne, rien. Elle sera à vous. Le matin, nous reprendrons nos corps, et nous ne poserons pas de questions.*
+> *Je ne veux rien savoir de cette nuit. C'est ma seule condition. Pas un mot dans le carnet, pas une ligne, rien. Elle sera à vous. Le matin, nous reprendrons nos corps, et nous ne poserons pas de questions.*
 
-*Je sais ce que je te donne. Je sais aussi ce que tu m'as donné. Ce n'est pas un échange. C'est une demande.*
+> *Je sais ce que je te donne. Je sais aussi ce que tu m'as donné. Ce n'est pas un échange. C'est une demande.*
 
-*Dis oui.*
+> *Dis oui.*
 
-*S.*
+> *S.*
 
 ---
 
 La réponse arriva le matin du 12. Elle tenait en quelques lignes, au bas de la page, et l'écriture noire n'était plus appliquée du tout. Elle penchait, elle courait, elle débordait, comme celle de quelqu'un qui écrit en pleurant et qui ne s'arrête pas pour essuyer.
 
-*Je n'aurais jamais osé te le demander. Je ne te l'aurais jamais demandé. Je voulais que tu le saches avant de lire la suite.*
+> *Je n'aurais jamais osé te le demander. Je ne te l'aurais jamais demandé. Je voulais que tu le saches avant de lire la suite.*
 
-*Oui.*
+> *Oui.*
 
-*Je ne lui dirai rien. Je veux qu'il le lise de ta main, et de celle d'Étienne, la dernière nuit, sur la table. Je veux voir son visage. Celui d'Étienne, je veux dire. Je veux voir ce que ça fait au visage de quelqu'un, d'apprendre qu'on lui fait un cadeau pareil.*
+> *Je ne lui dirai rien. Je veux qu'il le lise de ta main, et de celle d'Étienne, la dernière nuit, sur la table. Je veux voir son visage. Celui d'Étienne, je veux dire. Je veux voir ce que ça fait au visage de quelqu'un, d'apprendre qu'on lui fait un cadeau pareil.*
 
-*Merci n'est pas un mot assez grand. Je n'en connais pas d'autre. J'ai perdu les autres en chemin.*
+> *Merci n'est pas un mot assez grand. Je n'en connais pas d'autre. J'ai perdu les autres en chemin.*
 
-*É.*
+> *É.*
 
 Sophia referma le carnet. Elle le posa sur la table, contre le caillou de Mathis, à côté des deux stylos croisés. Puis elle alla sous la douche, et resta sous l'eau chaude jusqu'à ce qu'il n'y en ait plus.

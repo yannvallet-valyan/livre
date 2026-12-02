@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 6 novembre 2026
+
 Bastien Kerr la convoqua le 6 novembre, à neuf heures, dans son bureau vitré.
 
 Il avait posé sur la table une feuille imprimée : l'historique du terminal d'accès à la galerie. Une ligne était surlignée en jaune. *VARENNE S. — 19/10 — 02:07 — galerie niveau –3.*
@@ -122,9 +124,9 @@ Après, ils restèrent allongés dans le noir, la tête de Sophia sur son épaul
 
 Elle rit encore, contre sa peau. Puis elle se leva, sans allumer, chercha son sac dans le noir et en sortit un stylo et un bout de papier. Elle écrivit quelques mots à tâtons et glissa le papier dans la poche de poitrine du pull trop grand, qu'elle posa sur la chaise.
 
-*Si tu te réveilles ici : c'est moi qui l'ai voulu. Tout va bien. Je suis heureuse. Rentre doucement.*
+> *Si tu te réveilles ici : c'est moi qui l'ai voulu. Tout va bien. Je suis heureuse. Rentre doucement.*
 
-*S.*
+> *S.*
 
 Elle revint se coucher. Elle s'endormit la première, la main posée sur la poitrine d'Étienne.
 

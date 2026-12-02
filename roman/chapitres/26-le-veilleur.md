@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit de la Toussaint 2026
+
 La nuit de la Toussaint, Sophia ne dormit pas.
 
 C'était Étienne qui le lui avait demandé, en redescendant du cimetière, d'une voix qu'il essayait de rendre légère. *Tu voudrais bien me regarder dormir ? Une fois. Pour savoir. Je ne peux pas me regarder moi-même.* Elle avait dit oui avant de réfléchir. Elle s'était dit que c'était une expérience, une observation comme une autre : elle notait bien la jauge du barrage à sept heures douze, elle pouvait bien noter ce que devenait un homme à une heure du matin.
@@ -100,11 +102,11 @@ Il la montra à Sophia le soir même, dans sa cuisine à lui cette fois, une cui
 
 L'écriture était la sienne, à l'encre noire, mais plus nerveuse que d'habitude, comme si la main avait écrit à la hâte, à la lumière d'un téléphone.
 
-*Rester près d'elle. Ne rien lui dire.*
+> *Rester près d'elle. Ne rien lui dire.*
 
-*Le 14, l'empêcher. Coûte que coûte.*
+> *Le 14, l'empêcher. Coûte que coûte.*
 
-*La boucle doit tourner.*
+> *La boucle doit tourner.*
 
 Sophia la relut trois fois. Puis elle leva les yeux vers Étienne, qui lui tournait toujours le dos.
 
@@ -120,13 +122,13 @@ Sophia la relut trois fois. Puis elle leva les yeux vers Étienne, qui lui tourn
 
 ---
 
-*Il y a quelqu'un dans Étienne qui veut que la Rouille arrive. Il veut t'empêcher de faire ce que tu es venue faire, le 14. Il a écrit « la boucle doit tourner ».*
+> *Il y a quelqu'un dans Étienne qui veut que la Rouille arrive. Il veut t'empêcher de faire ce que tu es venue faire, le 14. Il a écrit « la boucle doit tourner ».*
 
-*Je recopie mot pour mot ce qu'il y avait sur la feuille.*
+> *Je recopie mot pour mot ce qu'il y avait sur la feuille.*
 
-*Je suis désolée.*
+> *Je suis désolée.*
 
-*Fais attention à toi, Élise. Je ne sais pas ce qui t'arrive si quelqu'un te fait du mal dans mon corps. Je ne sais pas ce qui m'arrive à moi.*
+> *Fais attention à toi, Élise. Je ne sais pas ce qui t'arrive si quelqu'un te fait du mal dans mon corps. Je ne sais pas ce qui m'arrive à moi.*
 
 Élise lut ces lignes à une heure dix.
 

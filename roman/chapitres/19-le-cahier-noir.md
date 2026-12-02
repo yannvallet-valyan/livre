@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, fin octobre 2026
+
 Élise retourna au laboratoire seule, une nuit d'octobre, quelques jours après la galerie, parce qu'elle voulait comprendre qui avait posé la lampe sur la marche.
 
 Elle n'en parla pas à Sacha. Elle ne savait pas très bien pourquoi. Peut-être parce que, depuis la galerie, depuis les mains sur ses épaules et la craie, elle avait besoin d'une nuit qui ne soit qu'à elle. Peut-être parce qu'Anselme, dans la galerie, avait regardé Sacha d'une façon qu'elle n'avait pas su lire. *Et toi. Toujours toi.*
@@ -36,9 +38,9 @@ Elle s'approcha. Elle ne voulait pas lire. Elle lut. Elle avait passé sa vie à
 
 L'écriture était fine, régulière, presque typographique. Une écriture d'ingénieur, de cartographe.
 
-*Tour 47. J + 37.*
+>> *Tour 47. J + 37.*
 
-*Variable É. : seule cette nuit. Écart de comportement : elle revient sans N. Probabilité qu'elle lise ce cahier : élevée. Laisser ouvert.*
+>> *Variable É. : seule cette nuit. Écart de comportement : elle revient sans N. Probabilité qu'elle lise ce cahier : élevée. Laisser ouvert.*
 
 Élise s'arrêta de respirer.
 
@@ -48,7 +50,7 @@ Des colonnes de chiffres. Des dates. Des initiales. *É. (hôte S.V.).* *N. (hô
 
 Et, au milieu d'une page, seule, une phrase qui n'était pas une mesure.
 
-*Elle a mangé une pomme, la sixième nuit, et elle a pleuré. Je n'ai rien noté. C'est noté maintenant.*
+>> *Elle a mangé une pomme, la sixième nuit, et elle a pleuré. Je n'ai rien noté. C'est noté maintenant.*
 
 ---
 
@@ -108,8 +110,8 @@ Il y en avait un autre. Encore un. Et celui-là savait ce qu'elle avait mangé l
 
 Elle rentra en courant, par le chemin du lac, sans lampe. Elle ne raconta pas tout dans le carnet. Elle écrivit seulement :
 
-*Il y a quelqu'un dans Kerr, la nuit. Il ne me veut pas de mal, je crois. Il dit qu'il mesure. Il dit qu'il n'intervient pas.*
+> *Il y a quelqu'un dans Kerr, la nuit. Il ne me veut pas de mal, je crois. Il dit qu'il mesure. Il dit qu'il n'intervient pas.*
 
-*Il m'a appelée madame Varenne. Comme toi.*
+> *Il m'a appelée madame Varenne. Comme toi.*
 
 Puis elle s'assit sur le lit, contre le mur mitoyen, et attendit les coups. Ils vinrent à trois heures. Elle compta avec eux jusqu'à cinquante-neuf, et elle se demanda si celui qui frappait, de l'autre côté, était lui aussi noté quelque part, dans un cahier noir, sous une initiale.

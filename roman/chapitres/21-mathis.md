@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, fin octobre 2026
+
 Mathis Delorme avait neuf ans, des lunettes rafistolées au scotch sur un nez couvert de taches de son, des cheveux bruns en épis que sa mère renonçait à coiffer, des genoux de bagarreur, et la conviction tranquille que les adultes ne voyaient pas la moitié de ce qu'il y avait à voir.
 
 Il ne dormait pas beaucoup. Il n'avait plus jamais bien dormi depuis ses trois ans, depuis l'après-midi d'été où il avait échappé à sa mère sur la grève et où on l'avait repêché, bleu et souriant, au pied du barrage, dans une eau qui ne lui arrivait pas aux genoux. Sa mère avait consulté trois médecins quand il était petit, puis elle avait renoncé : Mathis se couchait à neuf heures, se réveillait vers minuit, et passait deux ou trois heures assis devant la fenêtre de sa chambre, sous la couette, à regarder le village dormir. Il ne faisait pas de bruit. Il ne se plaignait pas. Puis, vers une heure, il se rendormait, et le matin sa mère le retrouvait parfois roulé en boule au pied du lit, contre le mur mitoyen, les jointures des doigts rouges et écorchées, sans qu'il sache dire pourquoi.
@@ -46,7 +48,7 @@ Sophia sentit le froid lui monter dans le dos.
 
 Il descendit de sa chaise et reprit sa boîte sous le bras. Puis il fouilla dans la poche de son anorak et posa sur la table un caillou. Un galet du lac, gris, parfaitement rond, traversé d'une veine blanche.
 
-— C'est pour elle, dit-il. L'autre dame. Je ramasse des cailloux sur la grève. Chacun a une histoire, il faut juste attendre qu'il la raconte. Celui-là, il attend depuis longtemps.
+— C'est pour elle, dit-il. L'autre dame. Je ramasse des cailloux sur la grève. Ils ont tous une histoire, mais faut attendre qu'ils la racontent. Lui, ça fait super longtemps qu'il attend.
 
 Sur le seuil, il se retourna.
 
@@ -68,7 +70,7 @@ Ils descendirent sur la grève par le chemin du lac. Mathis marchait devant, son
 
 — Comment tu choisis ? demanda Sophia.
 
-— Il faut qu'ils aient une histoire, dit-il sans lever les yeux. Ceux qui n'en ont pas, je les laisse. Ils en auront une plus tard. On n'est pas pressés.
+— Faut qu'ils aient une histoire, dit-il sans lever les yeux. Ceux qui en ont pas, je les laisse. Ils en auront une plus tard. C'est pas grave.
 
 Elle s'accroupit à côté de lui. Elle ramassa un galet, au hasard, gris, rond, banal. Elle le lui tendit. Il l'examina, le retourna, le soupesa.
 

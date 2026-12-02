@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, le laboratoire, octobre 2026
+
 Bastien Kerr dormait à côté du bac numéro sept.
 
 Il l'avait choisi parce que c'était celui où le cristal poussait le plus vite. Il avait installé un lit de camp derrière le rideau, à l'écart de ceux des volontaires, et il y venait deux ou trois nuits par semaine, après vingt-trois heures, quand le bâtiment était vide. Il ne mettait pas d'électrodes. Il n'avait pas besoin de mesures. Il savait ce qu'il venait chercher.
@@ -30,16 +32,16 @@ Il le trouva un matin de la mi-octobre, sur la paillasse, à côté du bac sept.
 
 Sur la page de droite, quelqu'un avait écrit, à l'encre, d'une écriture qu'il ne reconnut pas. Une écriture fine, régulière, presque typographique, comme celle d'un ingénieur qui a appris à écrire sur des plans.
 
-*Tour 47. J + 33.*
-*Variable É. : greffe stable (hôte S.V.). Mémoire en érosion lente. Contact établi avec variable N. (hôte E.M.), conforme.*
-*Anomalie : variable I. (hôte M.D.). Non observée lors des tours précédents. À surveiller.*
-*Écart de la poussière : – 94 jours (attendu : – 91). La spirale se resserre.*
-*Chaque tour recouvre le précédent. Ne survit que ce qui sort avant que la fenêtre se referme.*
-*Ne pas intervenir sur la structure. Protéger É. jusqu'au choix. Mesurer.*
+>> *Tour 47. J + 33.*
+>> *Variable É. : greffe stable (hôte S.V.). Mémoire en érosion lente. Contact établi avec variable N. (hôte E.M.), conforme.*
+>> *Anomalie : variable I. (hôte M.D.). Non observée lors des tours précédents. À surveiller.*
+>> *Écart de la poussière : – 94 jours (attendu : – 91). La spirale se resserre.*
+>> *Chaque tour recouvre le précédent. Ne survit que ce qui sort avant que la fenêtre se referme.*
+>> *Ne pas intervenir sur la structure. Protéger É. jusqu'au choix. Mesurer.*
 
 Et en bas de la page, plus petit, comme une note qu'on se laisse à soi-même :
 
-*Il dort mieux. Bien.*
+>> *Il dort mieux. Bien.*
 
 Kerr relut la page dix fois. Il ne comprenait pas un mot de ce qui était écrit, sauf la dernière ligne, et c'est la dernière ligne qui lui fit peur.
 
@@ -49,11 +51,11 @@ Il tourna les pages. Il y en avait d'autres. Une par nuit, depuis la mi-septembr
 
 Sur l'une d'elles, il n'y avait qu'une phrase, écrite au milieu de la page, sans date :
 
-*Monsieur Kerr, ne cherchez pas qui écrit. Dormez.*
+>> *Monsieur Kerr, ne cherchez pas qui écrit. Dormez.*
 
 Elle était signée d'une seule lettre.
 
-*K.*
+>> *K.*
 
 ---
 

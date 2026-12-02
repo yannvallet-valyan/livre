@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Le barrage de Vallorce, fin septembre 2026
+
 Anselme Roch se réveillait tous les matins à six heures, dans le fauteuil, avec de la poussière de crayon sous les ongles.
 
 Il ne se rappelait pas s'être assis dans le fauteuil. Il se couchait chaque soir sur le lit de camp, à dix heures, après le bulletin météo de la radio, et chaque matin il se retrouvait là, face à la fenêtre et au lac, une couverture sur les genoux qu'il n'avait pas dépliée, les mains posées à plat sur les cuisses. Il avait arrêté de s'en étonner vers 1995. Il avait arrêté de s'en inquiéter un peu plus tard. Il se levait, il allait se laver les mains à l'évier, il frottait le gris sous ses ongles avec une brosse à chiendent, et il ne regardait pas le mur.
@@ -14,7 +16,7 @@ Sa journée ne changeait pas. Elle n'avait pas changé depuis 1991.
 
 À six heures vingt, il mettait l'eau à chauffer. À six heures trente, il faisait sa première ronde sur le couronnement, avec la lampe frontale, même l'été, même quand il faisait déjà jour : il vérifiait les garde-corps, les joints, les drains, la petite plaque de fonte qui disait *Barrage de Vallorce, 1955-1958* et qu'il essuyait d'un revers de manche. À sept heures douze, il relevait la cote du lac sur la vieille échelle limnimétrique peinte sur le mur, au feutre, la même que lisaient les capteurs électroniques depuis vingt ans et que personne ne lui demandait plus de lire. Il la notait quand même dans le registre de l'ouvrage, d'une écriture parfaite, penchée, à l'encre violette, comme on le lui avait appris à l'école de Vallorce-le-Haut en 1963.
 
-*24 septembre 2026. 7 h 12. Cote : 412,60. Temps couvert. Rien à signaler.*
+>> *24 septembre 2026. 7 h 12. Cote : 412,60. Temps couvert. Rien à signaler.*
 
 Il ne savait pas pourquoi, ce jour-là, sa main avait tremblé en écrivant le chiffre.
 
@@ -68,7 +70,7 @@ Le lundi matin, en ouvrant le registre de l'ouvrage pour noter la cote de sept h
 
 Une écriture lente, ronde, qui n'était pas une écriture d'homme.
 
-*15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*
+> *15 septembre. Elle est arrivée. Elle a peur. Nous avons allumé trois fois.*
 
 Anselme Roch resta un long moment devant le registre, le stylo à la main. Puis il nota la cote, *411,71*, à l'encre violette, juste en dessous, sans trembler cette fois. Il referma le registre. Il mit l'eau à chauffer.
 

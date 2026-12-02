@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-## 2164
+## Le refuge de Vallorce, 2164
 
 La bibliothèque de Vallorce n'avait plus de fenêtres.
 
@@ -60,7 +60,7 @@ Cinquante-huit. Cinquante-neuf.
 
 ---
 
-## 2026
+## Vallorce, septembre 2026
 
 Le froid vint avant tout le reste.
 
@@ -96,7 +96,7 @@ La neuvième nuit, elle trouva le plancher qui grinçait à gauche du radiateur,
 
 Elle s'assit à la table de la cuisine. Les doigts de son hôte saisirent le stylo d'eux-mêmes, de la main gauche, et elle les laissa faire. Les lettres vinrent lentement, une à une, appliquées, comme celles d'une enfant qui recopie un modèle.
 
-*Le cristal est cassant comme du sucre. Il faut le briser avant le 14. Galerie, niveau –3. Le noyer ne suffit pas.*
+> *Le cristal est cassant comme du sucre. Il faut le briser avant le 14. Galerie, niveau –3. Le noyer ne suffit pas.*
 
 Elle relut la page. Puis elle l'arracha, d'un geste, et la déchirure partit en biais, emportant avec elle un coin du papier et la fin d'un mot.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Le refuge, septembre 2137
+
 Cent onze ans plus tard, sous une ville dont plus personne ne savait le nom, Élise Varenne lisait à voix haute pour des gens qui avaient oublié comment on écoute.
 
 Ils étaient une vingtaine, ce matin-là, assis sur les bancs de la salle des Périodiques. On l'appelait encore ainsi parce que la plaque de cuivre était restée au-dessus de la porte, bien que personne n'ait jamais su ce qu'était un périodique. Il n'y avait plus de jour dans la bibliothèque. Il y avait des lampes, qu'on allumait quand quelqu'un se rappelait pourquoi, et des rayonnages qui montaient dans le noir comme des falaises.
@@ -80,7 +82,7 @@ Quatre feuilles. Un rapport d'ingénierie tiré d'une archive électronique, imp
 
 Et la quatrième, qu'Élise relisait toujours en dernier, parce qu'elle ne ressemblait à rien. Une page arrachée à un carnet, jaunie, le bord déchiré en biais. Quelques lignes à l'encre noire, d'une écriture lente, appliquée, comme celle d'une enfant qui recopie un modèle. L'humidité en avait mangé une partie. Ce qu'on pouvait encore lire disait :
 
-*… cassant comme du sucre. Il faut le briser avant le 14. Galerie, niveau –3. Le no*
+> *… cassant comme du sucre. Il faut le briser avant le 14. Galerie, niveau –3. Le no*
 
 La déchirure emportait la fin du mot. Plus bas, sous l'accroc, il restait trois mots : *… ne suffit pas.*
 

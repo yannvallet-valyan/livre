@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 24 octobre 2026
+
 Corinne Delorme frappa chez Sophia un samedi matin, en robe de chambre, avec son chien dans les bras.
 
 C'était un petit bâtard roux, aux oreilles trop grandes, qui avait l'habitude de passer sous la haie pour venir dormir sur le paillasson de Sophia. Corinne le tenait serré contre elle, comme un enfant qui vient de tomber. Elle avait les yeux rouges.
@@ -30,7 +32,7 @@ Elle rentra chez elle. Sophia entendit la porte claquer, puis, à travers le mur
 
 Puis Sophia rouvrit le carnet à la page où, trois semaines plus tôt, Élise avait recopié ce qu'elle savait des premiers symptômes.
 
-*Note médicale, archives : premiers cas d'amnésie progressive signalés dans la vallée de Vallorce en janvier 2027. Symptômes initiaux bénins : oubli de noms propres familiers (animaux, proches), codes, dates.*
+>> *Note médicale, archives : premiers cas d'amnésie progressive signalés dans la vallée de Vallorce en janvier 2027. Symptômes initiaux bénins : oubli de noms propres familiers (animaux, proches), codes, dates.*
 
 Janvier 2027.
 
@@ -40,11 +42,11 @@ On était le 24 octobre.
 
 Étienne avait déjà commencé une liste. Il la lui montra le soir même, dans son cabinet, à la lumière d'une seule lampe : une feuille de papier quadrillé, des noms, des dates, des symptômes. Il avait écrit la liste à l'encre bleue. Il précisa que c'était lui, le jour.
 
-*Florian Besson, 22 ans : oubli du prénom de sa sœur, ~1 h. 6 oct.*
-*Martine Pradel, 71 ans : oubli du trajet pour rentrer chez elle (40 ans au même endroit). 11 oct.*
-*Jean-Luc Ferrand, boulanger : oubli du code de sa carte bancaire. 15 oct.*
-*Élodie Matras, 9 ans : ne reconnaît plus sa maîtresse pendant une matinée. 16 oct.*
-*Corinne Delorme : nom du chien. 24 oct.*
+>> *Florian Besson, 22 ans : oubli du prénom de sa sœur, ~1 h. 6 oct.*
+>> *Martine Pradel, 71 ans : oubli du trajet pour rentrer chez elle (40 ans au même endroit). 11 oct.*
+>> *Jean-Luc Ferrand, boulanger : oubli du code de sa carte bancaire. 15 oct.*
+>> *Élodie Matras, 9 ans : ne reconnaît plus sa maîtresse pendant une matinée. 16 oct.*
+>> *Corinne Delorme : nom du chien. 24 oct.*
 
 — Ça revient à chaque fois, dit Étienne. Une heure, une matinée. Mais ça revient de moins en moins vite.
 
@@ -98,25 +100,25 @@ Il l'embrassa. Ou bien ce fut elle. Elle n'aurait pas su le dire. Elle se souvin
 
 Elle écrivit le soir, d'une écriture qui partait dans tous les sens.
 
-*Je l'ai embrassé.*
+> *Je l'ai embrassé.*
 
-*Pas lui, ton Sacha : moi, Étienne. Sur le chemin du lac. Je te le dis parce que c'est la règle. Et parce que je n'ai personne d'autre à qui le dire.*
+> *Pas lui, ton Sacha : moi, Étienne. Sur le chemin du lac. Je te le dis parce que c'est la règle. Et parce que je n'ai personne d'autre à qui le dire.*
 
-*J'ai trente-sept ans et j'écris ça comme une adolescente dans son journal. Ne te moque pas.*
+> *J'ai trente-sept ans et j'écris ça comme une adolescente dans son journal. Ne te moque pas.*
 
-*Corinne a oublié le nom de Biscotte. Ça commence. Tu avais trois mois de retard.*
+> *Corinne a oublié le nom de Biscotte. Ça commence. Tu avais trois mois de retard.*
 
 Élise lut la page à une heure du matin. Elle la lut plusieurs fois, la première ligne surtout. Elle pensa à Anne, au 3 août, au registre rouge : *de père non dénommé*. Elle pensa à la cicatrice au-dessus d'un sourcil, à des lèvres qu'elle n'embrasserait jamais et qui, ce soir, avaient embrassé la bouche qu'elle habitait.
 
 Elle prit le stylo noir.
 
-*Je ne me moque pas.*
+> *Je ne me moque pas.*
 
-*Sois heureuse. Je crois que c'est ce que tu peux faire de plus important, pour toi, pour moi, pour quelqu'un qui n'est pas encore né.*
+> *Sois heureuse. Je crois que c'est ce que tu peux faire de plus important, pour toi, pour moi, pour quelqu'un qui n'est pas encore né.*
 
 Elle s'arrêta. Puis elle écrivit une ligne de plus, la regarda, et la barra si fort que le stylo creva le papier. Sophia, le lendemain, eut beau tenir la page devant la fenêtre, elle ne put en lire que les trois premiers mots.
 
-*Moi aussi, je*
+> *Moi aussi, je*
 
 ---
 

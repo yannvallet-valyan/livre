@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 16 octobre 2026
+
 Ce fut Sacha qui brisa la première règle, et ce fut pour une raison très bête : il faisait trop froid.
 
 La nuit du 16 octobre, le vent tourna au nord. Il descendit de la crête comme une lame, s'engouffra dans la vallée, gela en une heure la vase découverte et le béton du parapet. Élise arriva sur le barrage à une heure dix, emmitouflée dans la parka de Sophia, et trouva Sacha debout, les mains enfoncées sous les aisselles, qui sautillait sur place comme un enfant dans une cour de récréation.
@@ -38,7 +40,7 @@ Elles étaient trop salées.
 
 Exactement trop salées. Exactement comme elle les aimait. Exactement comme les lentilles qu'elle trouvait chaque midi au réfectoire du refuge, à sa place, depuis deux ans, sans savoir d'où elles venaient.
 
-Elle reposa la cuillère. Elle sentit monter dans sa gorge une chose sans nom, sans souvenir, une chose qui venait de beaucoup plus bas que la mémoire, et elle se mit à pleurer. Pas un sanglot. Juste des larmes qui coulaient toutes seules sur les joues de Sophia, sans bruit, pendant qu'elle restait assise, le dos droit, immobile.
+Elle reposa la cuillère. Elle sentit monter dans sa gorge une chose sans nom, sans souvenir, une chose qui venait de beaucoup plus bas que la mémoire, et elle se mit à pleurer, sans un sanglot, des larmes qui coulaient toutes seules sur les joues de Sophia, sans bruit, pendant qu'elle restait assise, le dos droit, immobile.
 
 Sacha ne bougea pas.
 
@@ -126,6 +128,6 @@ C'était une recette. *Lentilles vertes, 200 g. Un oignon. Cumin, une pincée, p
 
 Et en bas, d'une écriture plus petite :
 
-*Pour quand il fera froid et que je ne serai pas là.*
+> *Pour quand il fera froid et que je ne serai pas là.*
 
 Elle la glissa dans la poche intérieure de la parka de Sophia, contre sa poitrine. Elle oublia de la sortir. Sophia la trouverait dix jours plus tard, en cherchant ses clés, et ce serait le début d'autre chose.

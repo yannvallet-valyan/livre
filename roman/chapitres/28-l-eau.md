@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, novembre 2026
+
 Le jour de la fontaine, l'après-midi même, Sophia fit une chose qu'Élise ne lui avait pas demandée, et qu'elle ne raconta dans le carnet que trois jours plus tard, quand c'était déjà fait.
 
 Elle remplit des flacons.
@@ -62,7 +64,7 @@ Alors elle fit ce qu'elle pouvait faire seule.
 
 Elle acheta à la supérette de la route de Grenoble six packs d'eau en bouteille, les chargea dans sa voiture, et en déposa trois devant la porte de Corinne, avec un mot : *Pour Mathis. Ne lui donne pas l'eau du robinet. Je t'expliquerai. S.* Elle remonta trois fois à la source du lavoir avec des jerrycans, pour elle, pour Corinne, pour la boulangère, qui la regarda faire en haussant les sourcils et qui accepta quand même. Elle imprima vingt feuilles à la bibliothèque municipale, sans signature, avec une seule phrase en gros caractères :
 
-*Si vous habitez sous la place de l'église, ne buvez plus l'eau du robinet. Buvez celle de la source du lavoir.*
+> *Si vous habitez sous la place de l'église, ne buvez plus l'eau du robinet. Buvez celle de la source du lavoir.*
 
 Elle les colla elle-même, à la nuit tombante, sur la vitrine de la boulangerie, la porte de la pharmacie, le panneau d'affichage de l'école, le tronc du tilleul. Le lendemain matin, la moitié avait été arrachée. Le surlendemain, on disait au café, à voix basse, que la fille d'Anselme était en train de devenir comme son père.
 
@@ -72,14 +74,14 @@ Elle les recolla.
 
 Ce n'est qu'au bout de trois jours qu'elle l'écrivit dans le carnet. Elle avait voulu le faire seule. Elle avait voulu que quelque chose, dans toute cette histoire, soit à elle : une mesure, un comptage, une décision prise le jour, avec ses mains, sans personne au fond d'elle pour lui souffler quoi faire.
 
-*J'ai trouvé ton cristal dans l'eau du robinet. Pas beaucoup. Il vient des bacs de Kerr, par le lac. Je ne peux pas l'arrêter. Personne ne me croit. J'ai mis des affiches. Je fais boire de l'eau de source à Mathis.*
+> *J'ai trouvé ton cristal dans l'eau du robinet. Pas beaucoup. Il vient des bacs de Kerr, par le lac. Je ne peux pas l'arrêter. Personne ne me croit. J'ai mis des affiches. Je fais boire de l'eau de source à Mathis.*
 
-*Je ne te demande pas ton avis. Je te le dis, c'est tout. C'est la règle.*
+> *Je ne te demande pas ton avis. Je te le dis, c'est tout. C'est la règle.*
 
 La réponse d'Élise, au matin, était très courte.
 
-*Tu as fait ce que je n'aurais pas su faire. Moi, je sais lire. Toi, tu sais mesurer.*
+> *Tu as fait ce que je n'aurais pas su faire. Moi, je sais lire. Toi, tu sais mesurer.*
 
-*Pas dans l'évier. Jamais dans l'eau. Je m'en souviendrai.*
+> *Pas dans l'évier. Jamais dans l'eau. Je m'en souviendrai.*
 
 Sophia relut la dernière ligne sans la comprendre tout à fait. Elle la comprit quelques jours plus tard, dans le carnet, de la main d'Élise, sous une autre forme, dans une liste de consignes pour un monde où elle ne serait plus là.

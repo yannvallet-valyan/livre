@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 31 octobre 2026
+
 Élise ouvrit le carnet, vit le dessin et cessa de respirer.
 
 Elle compta. Elle n'y parvint pas. Les chiffres se mélangeaient, sautaient, revenaient en arrière : douze, quatorze, onze. Elle posa les deux mains sur la table pour ne pas tomber.
@@ -22,10 +24,10 @@ Il y avait autre chose.
 
 Sur la page suivante, qui aurait dû être blanche, quelqu'un avait écrit.
 
-Ce n'était pas l'écriture de Sophia. Ce n'était pas la sienne. C'était une troisième main, tremblante, très penchée, aux lettres hautes et fines, de celles qu'on apprenait autrefois à l'école à la plume. Le crayon gris avait été appuyé si fort qu'il avait marqué la page suivante en relief.
+Ni l'écriture de Sophia ni la sienne : une troisième main, tremblante, très penchée, aux lettres hautes et fines, de celles qu'on apprenait autrefois à l'école à la plume. Le crayon gris avait été appuyé si fort qu'il avait marqué la page suivante en relief.
 
-*Tu es déjà venue.*
-*Tu reviens toujours.*
+> *Tu es déjà venue.*
+> *Tu reviens toujours.*
 
 C'était tout.
 
@@ -33,7 +35,7 @@ C'était tout.
 
 Quelqu'un qui avait la clé.
 
-Elle pensa à la facture d'électricité au nom d'Anselme Roch. Elle pensa : *la maison est à lui. Il a toujours eu la clé.* Elle pensa à la lettre d'Hélène, *il écrivait dans un carnet des noms que personne ne connaissait*. Elle pensa à la lumière qui s'éteignait trois fois. *Élise, tu es en avance, cette fois.*
+Elle se rappela la facture d'électricité au nom d'Anselme Roch : *la maison est à lui. Il a toujours eu la clé.* Puis la lettre d'Hélène, *il écrivait dans un carnet des noms que personne ne connaissait*. Et la lumière qui s'éteignait trois fois. *Élise, tu es en avance, cette fois.*
 
 Elle chercha d'autres traces. Elle était archiviste : elle savait que les choses mentent rarement, si on les regarde assez longtemps.
 
@@ -43,7 +45,7 @@ Elle se pencha sur la table. Il y avait une odeur. Faible, mais réelle : du tab
 
 Elle reprit le carnet et regarda de nouveau la troisième écriture. Les lettres hautes et fines, le crayon appuyé si fort qu'il avait marqué le papier. Elle passa le bout des doigts sur le relief, comme sur du braille.
 
-Elle eut alors une sensation qu'elle ne sut pas nommer, et qui la poursuivit jusqu'à la cabine. Pas une reconnaissance : une familiarité. Comme lorsqu'on entend sa propre voix enregistrée et qu'on se dit à la fois *ce n'est pas moi* et *c'est forcément moi*. Il y avait dans la façon de barrer les *t*, dans la petite boucle du *j*, dans l'inclinaison des majuscules, une manière qu'elle avait vue cent fois. Dans le registre rouge, peut-être. Dans ses propres fiches de catalogue, au refuge.
+Elle eut alors une sensation qu'elle ne sut pas nommer, et qui la poursuivit jusqu'à la cabine. Moins une reconnaissance qu'une familiarité. Comme lorsqu'on entend sa propre voix enregistrée et qu'on se dit à la fois *ce n'est pas moi* et *c'est forcément moi*. Il y avait dans la façon de barrer les *t*, dans la petite boucle du *j*, dans l'inclinaison des majuscules, une manière qu'elle avait vue cent fois. Dans le registre rouge, peut-être. Dans ses propres fiches de catalogue, au refuge.
 
 Elle se dit que c'était l'écriture de Sophia, déformée par une autre main. Elle se dit que la fatigue lui jouait des tours.
 
@@ -55,7 +57,7 @@ Il neigeait.
 
 Elle s'arrêta sur le seuil, la main encore sur la poignée. Elle ne l'avait pas entendue venir : la neige ne fait pas de bruit, aucun livre ne le disait. Elle tombait droit, sans vent, dans la lumière du réverbère, et chaque flocon semblait hésiter avant de toucher les pavés, où il fondait aussitôt. Elle tendit la main. Un flocon se posa sur son gant, entier, et elle le vit : six branches, chacune avec ses aiguilles, exactement comme la planche du manuel de sciences, page quarante et quelque, qu'on montrait aux enfants pour leur expliquer l'eau. Elle avait cru, petite, que le dessinateur avait inventé cette forme. Il avait seulement oublié de dire qu'un flocon dure moins d'une seconde. Elle leva le visage. La neige lui tomba sur les paupières, sur la bouche ; elle la goûta. Cela n'avait aucun goût, seulement le froid, et une sorte de propreté.
 
-Elle pensa : *personne, au refuge, ne me croirait*. Puis elle pensa que personne, au refuge, ne la croirait jamais pour rien de ce qu'elle voyait ici, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue.
+*Personne, au refuge, ne me croira.* Ni pour la neige, ni pour rien de ce qu'elle voyait ici. Elle le savait, et elle resta encore un moment, immobile, à se laisser couvrir les épaules, avant de traverser la rue.
 
 ---
 

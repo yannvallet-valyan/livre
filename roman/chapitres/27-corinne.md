@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 4 novembre 2026
+
 Le 4 novembre, à sept heures du matin, Corinne Delorme frappa chez Sophia, et ce n'était pas pour le chien.
 
 Elle était habillée. C'est ce que Sophia remarqua d'abord : Corinne, qui venait toujours le samedi en robe de chambre polaire et en pantoufles trempées, était habillée de pied en cap, maquillée, le chignon fait, un manteau rouge boutonné jusqu'au menton. Elle tenait son sac à main serré contre sa poitrine, à deux mains, comme une petite fille tient son cartable le jour de la rentrée.

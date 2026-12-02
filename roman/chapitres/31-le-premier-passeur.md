@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Le barrage de Vallorce, aube du 7 novembre 2026
+
 Anselme la ramena à la cabine comme on ramène un blessé, en la tenant par le coude, à petits pas. Elle ne se souvint pas d'avoir remonté les cent douze marches.
 
 Il la fit asseoir sur l'unique chaise, face à la fenêtre et au lac. Il alluma le réchaud et mit l'eau à chauffer. Cette fois, il attendit qu'elle bouille. Il en versa dans deux tasses, avec deux sachets de tilleul, et en posa une devant elle. Elle regarda la vapeur monter. Elle pensa qu'en quarante-six ans de nuits, c'était peut-être la première fois que l'eau servait à quelque chose.
@@ -38,6 +40,12 @@ Quand le cristal se brisait, le fil qui reliait la voyageuse à son temps se rom
 
 Elle n'avait plus de fil pour rentrer. Elle restait.
 
+Élise reposa sa tasse. Ses mains tremblaient.
+
+— Je ne rentre jamais, dit-elle.
+
+— Jamais. Tu restes ici. Dans lui.
+
 La voyageuse vivait les nuits d'Anselme. Elle apprenait ce corps-là comme elle avait appris celui de Sophia : des jambes plus longues encore, une voix grave dont il fallait se méfier, des mains qui savaient manier des vannes. Le jour, Anselme vivait sa vie sans rien savoir : il épousait Hélène, il devenait gardien du barrage, il avait une fille. La nuit, elle se levait, elle marchait dans la maison, elle comptait. Elle prenait le bébé dans ses bras quand il pleurait et elle chantait la seule chanson qu'elle connaissait par cœur, celle de sa mère, celle d'Iris.
 
 — *Dors, la rivière*, murmura Élise.
@@ -68,13 +76,21 @@ Elle pensa : *c'est moi qui le lui ai appris.*
 
 Il hésita, puis baissa la voix :
 
-— Il y a un tour dont nous nous souvenons à peine. Comme d'un rêve qu'on aurait fait quelqu'un d'autre. Un tour où vous n'avez pas tenu, l'homme aux étoiles et toi. Une nuit d'octobre trop froide. Une cuisine. Les règles, toutes, l'une après l'autre. Au matin, Sophia s'est réveillée dans un lit qu'elle n'avait pas choisi. Elle a eu peur. Elle a quitté le docteur, la vallée, tout. Il n'y a pas eu d'Anne. Ce n'est pas d'avoir été aimée à sa place qui l'a fait fuir. C'est de ne pas avoir été consultée. Elle est partie avec quelque chose. Nous ne savons pas quoi.
+— Il y a un tour dont nous nous souvenons à peine. Comme d'un rêve qu'aurait fait quelqu'un d'autre. Un tour où vous n'avez pas tenu, l'homme aux étoiles et toi. Une nuit d'octobre trop froide. Une cuisine.
+
+— Les règles ? dit Élise. Celles qu'on s'est données ?
+
+— Toutes. La maison, les mains, le lit. En une seule nuit. Au matin, Sophia s'est réveillée dans un lit qu'elle n'avait pas choisi. Elle a eu peur. Elle a quitté le docteur, la vallée, tout. Il n'y a pas eu d'Anne. Ce n'est pas d'avoir été aimée à sa place qui l'a fait fuir. C'est de ne pas avoir été consultée. Elle est partie avec quelque chose. Nous ne savons pas quoi.
 
 Élise sentit le sol se dérober.
 
 — Et alors ?
 
-— Et alors, au tour suivant, personne n'est venu de 2137. Pas de Passeuse. Personne pour tomber en nous. Le cristal a attendu seul, et la Rouille est venue quand même, plus tard, autrement. Ce tour-là, nous ne l'avons pas vécu : nous l'avons reçu du cristal. Elle était descendue dans la galerie, cette autre toi, en octobre, et la paroi avait gardé ce qu'elle portait. C'est tout ce qui reste d'elle. Nous ne savons pas ce que deviennent ceux qui n'ont pas existé.
+— Et alors, au tour suivant, personne n'est venu de 2137. Pas de Passeuse. Personne pour tomber en nous. Le cristal a attendu seul, et la Rouille est venue quand même, plus tard, autrement.
+
+— Comment vous le savez, si personne n'est tombé en vous ?
+
+— Ce tour-là, nous ne l'avons pas vécu : nous l'avons reçu du cristal. Elle était descendue dans la galerie, cette autre toi, en octobre, et la paroi avait gardé ce qu'elle portait. C'est tout ce qui reste d'elle. Nous ne savons pas ce que deviennent ceux qui n'ont pas existé.
 
 Il la regarda avec une infinie douceur.
 
@@ -108,7 +124,7 @@ Anselme la regarda sans comprendre. Puis son visage bougea, comme si une chose t
 
 — Iris.
 
-Et le vieil homme se mit à pleurer. Pas comme pleurent les vieux, en silence, avec des larmes qui coulent toutes seules. Il pleura comme pleure une femme de trente-quatre ans qui a perdu son enfant : avec tout le corps, la bouche ouverte, les épaules secouées, les mains sur le visage. Élise s'agenouilla devant lui et, pour la première fois, elle le prit dans ses bras. Elle tint contre elle ce grand corps maigre d'homme qui contenait elle ne savait combien d'elle-même, et elle le berça, et elle chanta, et il chanta avec elle, d'une voix qui n'était plus que celle d'une femme.
+Et le vieil homme se mit à pleurer, non pas en silence, comme les vieux, mais comme pleure une femme de trente-quatre ans qui a perdu son enfant : avec tout le corps, la bouche ouverte, les épaules secouées, les mains sur le visage. Élise s'agenouilla devant lui et, pour la première fois, elle le prit dans ses bras. Elle tint contre elle ce grand corps maigre d'homme qui contenait elle ne savait combien d'elle-même, et elle le berça, et elle chanta, et il chanta avec elle, d'une voix qui n'était plus que celle d'une femme.
 
 *Les poissons rouges, les poissons blancs,*
 *comptent les pierres en t'attendant.*
@@ -138,6 +154,12 @@ Anselme la regarda avec une infinie fatigue.
 Il baissa les yeux sur ses mains.
 
 — Il y a autre chose, dit-il. Il y a trois ans, la nuit, nous avons ouvert la boîte d'allumettes, au fond de sa boîte à mouches. L'aiguille qu'il avait cassée dans la vase en 1980, le jour où nous sommes tombées, et qu'il avait gardée quarante-trois ans sans savoir pourquoi. Le lac était plein, le gisement hors d'atteinte : c'était le seul morceau du monde qu'on pouvait encore toucher. Nous l'avons mise dans un bocal, avec de la vase de la grève, et nous l'avons envoyée par la poste à un homme qui avait écrit dans un journal, après la mort de son fils, qu'il donnerait tout pour oublier. Nous avons écrit : *ce qui efface*.
+
+Élise mit un moment à comprendre.
+
+— Le colis de Kerr, dit-elle. C'était vous ?
+
+— C'était nous.
 
 — Pourquoi ?
 

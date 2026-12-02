@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 1985-1991
+
 Hélène Varenne avait épousé l'homme du jour.
 
 Elle l'avait rencontré en 1985, au bal du 14 Juillet, sur la place de l'église. Elle avait vingt-cinq ans, une robe à fleurs, des cheveux noirs coupés au carré et des yeux gris qu'on lui disait trop sérieux pour une fille de son âge. Lui était un grand garçon maigre qui ne savait pas danser et qui s'excusait chaque fois qu'il lui marchait sur les pieds. Il travaillait au barrage. Il venait d'être nommé gardien, le plus jeune qu'on ait jamais vu. Il parlait peu, il regardait le lac comme on regarde une femme, et elle avait trouvé ça beau, puis un peu inquiétant, puis beau de nouveau.
@@ -43,7 +45,7 @@ Anselme était assis dans le fauteuil, le bébé dans les bras. Il berçait sa f
 
 La voix était une voix de femme.
 
-Ce n'était pas une imitation. Ce n'était pas un homme qui prend une voix aiguë pour faire rire un enfant. C'était une voix de femme, claire, un peu voilée, avec un accent qu'Hélène ne savait pas situer, qui sortait de la gorge de son mari comme d'une pièce voisine.
+Rien à voir avec un homme qui prend une voix aiguë pour faire rire un enfant : c'était une vraie voix de femme, claire, un peu voilée, avec un accent qu'Hélène ne savait pas situer, qui sortait de la gorge de son mari comme d'une pièce voisine.
 
 Elle ne bougea pas. Elle resta derrière la porte, la main sur la bouche, jusqu'à la fin de la chanson. Puis la voix s'arrêta, et elle entendit son mari, ou ce qui était dans son mari, murmurer au bébé endormi, très bas, des mots qu'elle n'oublia jamais :
 

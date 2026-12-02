@@ -16,6 +16,7 @@
 6. Français naturel ; ne pas allonger sans nécessité.
 
 ## Typographie
+Marqueurs de mise en page (V3.103) : `#### Lieu, date` sous le titre (repère centré) ; `> ` devant chaque ligne d'un texte écrit (carnet, lettre, mot) → bloc en retrait italique ; `>> ` devant une archive (rapport, registre, cahier noir, plaquette) → bloc sans empattement. Espaces insécables ajoutées automatiquement avant `: ; ? ! »` et après `«`.
 Espace avant « : ; ? ! », guillemets « », tiret cadratin pour les dialogues, italiques pour le carnet, les registres et les pensées. Ligne `*(premier jet)*` en tête de chaque fichier (à retirer à la version finale ; ignorée par l'EPUB). Séparateur de scène : `---`.
 
 ## Tics (comptes V3.2, à ne pas laisser remonter)
@@ -41,7 +42,7 @@ Commande de recomptage : voir `../CLAUDE.md`.
 - « Maman. » ; « C'est qui ? » / « C'est toi. »
 - « Le noyer ne suffit pas. »
 - La main levée, paume ouverte, « comme on salue quelqu'un qu'on attendait ».
-- Les mains à plat (seulement quand le geste signale une présence ou une retenue).
+- Les mains à plat (seulement quand le geste signale une présence ou une retenue ; réservé à la lignée Varenne/Roch et à ceux qui portent un voyageur).
 - Le mètre entre Élise et Noé ; « deux battements de cœur ».
 - « Très près, très longtemps » (grain de beauté).
 - L'homme qui pleure à la porte.

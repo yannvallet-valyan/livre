@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 19 octobre 2026
+
 Ils descendirent le 19 octobre, à deux heures du matin, avec le badge de Sophia et une lampe frontale qu'Élise avait trouvée dans la voiture.
 
 Sophia l'avait voulu. *Je ne peux pas y aller le jour sans que Kerr le sache. Toi, la nuit, tu peux. Prends Sacha. Ne touche à rien. Photographie tout.* Elle avait dessiné un plan du laboratoire, à l'encre bleue, avec des flèches. Elle avait écrit le code de la porte du fond en toutes lettres, et en dessous : *1411. C'est la date de leur extraction. Je ne sais pas si c'est la date de ton incident. Je crois que oui.*

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 1er novembre 2026
+
 Le 1er novembre, tout Vallorce monta au cimetière du haut.
 
 C'était une tradition plus ancienne que le barrage. Le cimetière du haut était le seul qu'on n'avait pas noyé : une pente herbeuse au-dessus du village, entourée d'un muret de pierres sèches, plantée de croix de fer rouillées et de quelques tombes de granit plus récentes, avec une vue qui donnait le vertige sur toute la vallée, le lac et le mur. On y montait en fin d'après-midi, avec des chrysanthèmes en pot qu'on achetait la veille à la jardinerie de la route de Grenoble. Les enfants portaient les pots. Les vieux portaient les noms.
@@ -38,8 +40,8 @@ Son père était debout devant une tombe au fond du cimetière, contre le muret,
 
 Elle ne l'avait jamais vu au cimetière. Elle s'approcha. C'était une tombe modeste, une dalle de granit gris, deux noms gravés, le second plus récent que le premier.
 
-*Jean ROCH, 1929-1971.*
-*Rose ROCH, née PEYRET, 1932-1999.*
+>> *Jean ROCH, 1929-1971.*
+>> *Rose ROCH, née PEYRET, 1932-1999.*
 
 Il y avait un pot de chrysanthèmes à moitié fanés, de l'année dernière, et Anselme était en train d'en poser un neuf, jaune, à côté, très lentement, avec ses grandes mains maladroites.
 
@@ -65,7 +67,7 @@ Il s'arrêta. Il fronça les sourcils, comme quelqu'un qui cherche un mot qu'il 
 
 Il se baissa pour ramasser le vieux pot fané. Sophia vit, en bas de la dalle, presque effacée par la mousse, une troisième ligne, gravée plus tard, plus petite, de travers, d'une main d'amateur, au burin.
 
-*Et la maison.*
+>> *Et la maison.*
 
 ---
 

@@ -2,9 +2,11 @@
 
 *(premier jet)*
 
+#### Vallorce, nuit du 13 au 14 novembre 2026
+
 Elle ne vivait qu'entre une heure et six heures du matin, dans un corps qui mesurait un mètre trente et qui avait peur du noir.
 
-C'était la première chose qu'elle avait apprise, en arrivant dans Mathis : il avait peur du noir. Pas la peur raisonnable des adultes, celle qui se raisonne. Une peur d'enfant, profonde, physique, qui faisait battre le cœur trop vite dans la petite poitrine et que rien ne calmait, sauf de regarder par la fenêtre une lumière allumée. Alors il regardait. Chaque nuit, de minuit à une heure, il regardait la cuisine de la voisine. Et quand il s'endormait enfin, la tête contre la vitre, c'est elle qui se réveillait, avec la peur de l'enfant encore dans le ventre, et les yeux fixés sur la même lumière.
+C'était la première chose qu'elle avait apprise, en arrivant dans Mathis : il avait peur du noir, d'une peur d'enfant que rien ne raisonne, profonde, physique, qui faisait battre le cœur trop vite dans la petite poitrine et que rien ne calmait, sauf de regarder par la fenêtre une lumière allumée. Alors il regardait. Chaque nuit, de minuit à une heure, il regardait la cuisine de la voisine. Et quand il s'endormait enfin, la tête contre la vitre, c'est elle qui se réveillait, avec la peur de l'enfant encore dans le ventre, et les yeux fixés sur la même lumière.
 
 Sur sa mère.
 

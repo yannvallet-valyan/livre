@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, novembre 2026
+
 Avant d'écrire, Élise monta au cimetière du haut.
 
 Elle n'y était jamais allée. Elle trouva la tombe de Martine Pradel à la lampe frontale, à cause des fleurs jaunes qui débordaient du monticule de terre, et des pantoufles neuves en laine bleue, rangées côte à côte au pied de la croix provisoire. Elle s'accroupit. Elle lut le nom, les dates.
@@ -22,39 +24,39 @@ Personne ne répondit. Elle redescendit.
 
 Elle écrivit les trois portes dans le carnet, en trois colonnes, comme un inventaire, à l'encre noire, parce que c'était ainsi qu'on l'avait formée et que c'était la seule façon qu'elle connaissait de regarder une chose trop grande.
 
-*PREMIÈRE PORTE. Briser le cristal.*
-*C'est ce que le Conseil m'a demandé. C'est ce que j'ai toujours fait. La poussière part dans l'eau. La Rouille commence, un peu plus tôt que la fois précédente. Je tombe en 1980, dans ton père. Je passe quarante-six ans à dessiner une maison avec un soleil. Une autre moi arrive, la prochaine fois, et elle fait la même chose. Iris naît, oublie mon visage, et je repars. Pour toujours.*
+> *PREMIÈRE PORTE. Briser le cristal.*
+> *C'est ce que le Conseil m'a demandé. C'est ce que j'ai toujours fait. La poussière part dans l'eau. La Rouille commence, un peu plus tôt que la fois précédente. Je tombe en 1980, dans ton père. Je passe quarante-six ans à dessiner une maison avec un soleil. Une autre moi arrive, la prochaine fois, et elle fait la même chose. Iris naît, oublie mon visage, et je repars. Pour toujours.*
 
-*DEUXIÈME PORTE. Ne rien faire, et rentrer.*
-*C'est ce que Noé me demande. Le cristal reste entier. Kerr l'extrait, le transporte, le cultive. Peut-être qu'il ne casse rien. Peut-être que la Rouille vient plus tard, plus lentement, par les comprimés, par les gens qui voudront oublier. Peut-être qu'elle ne vient pas du tout. Personne ne sait. Je rentre en 2137, dans une bibliothèque où ma fille ne me reconnaît pas. Ou dans une autre bibliothèque, où elle n'est jamais née.*
+> *DEUXIÈME PORTE. Ne rien faire, et rentrer.*
+> *C'est ce que Noé me demande. Le cristal reste entier. Kerr l'extrait, le transporte, le cultive. Peut-être qu'il ne casse rien. Peut-être que la Rouille vient plus tard, plus lentement, par les comprimés, par les gens qui voudront oublier. Peut-être qu'elle ne vient pas du tout. Personne ne sait. Je rentre en 2137, dans une bibliothèque où ma fille ne me reconnaît pas. Ou dans une autre bibliothèque, où elle n'est jamais née.*
 
-*TROISIÈME PORTE.*
+> *TROISIÈME PORTE.*
 
 Elle s'arrêta. La plume resta suspendue au-dessus du papier.
 
 Puis elle écrivit.
 
-*TROISIÈME PORTE. Rester.*
+> *TROISIÈME PORTE. Rester.*
 
-*Ne pas briser le cristal. Le noyer. Entier, intact, sans poussière, sous le béton du barrage, là où personne ne pourra plus jamais l'atteindre. Ménard a du coulis. Il lui faut une raison pour commencer par la galerie, et la commencer le 14 avant que Kerr descende. Je crois que je sais laquelle.*
+> *Ne pas briser le cristal. Le noyer. Entier, intact, sans poussière, sous le béton du barrage, là où personne ne pourra plus jamais l'atteindre. Ménard a du coulis. Il lui faut une raison pour commencer par la galerie, et la commencer le 14 avant que Kerr descende. Je crois que je sais laquelle.*
 
-*Si le cristal est noyé, le fil se coupe. Pas d'un coup, comme quand on le brise, mais doucement, comme une lampe dont on baisse la mèche. Je ne tombe pas. Je ne rentre pas non plus. Je reste là où je suis quand ça arrive.*
+> *Si le cristal est noyé, le fil se coupe. Pas d'un coup, comme quand on le brise, mais doucement, comme une lampe dont on baisse la mèche. Je ne tombe pas. Je ne rentre pas non plus. Je reste là où je suis quand ça arrive.*
 
-*En toi.*
+> *En toi.*
 
-*Je ne sais pas ce que ça veut dire exactement. Je crois que je me défais. Je crois que je deviens quelque chose comme un souvenir à toi. Pas une voix, pas quelqu'un, pas une autre femme qui se lève la nuit : seulement des choses que tu sauras sans les avoir apprises. Une bibliothèque sous une ville. Une chanson. Un visage d'enfant.*
+> *Je ne sais pas ce que ça veut dire exactement. Je crois que je me défais. Je crois que je deviens quelque chose comme un souvenir à toi. Pas une voix, pas quelqu'un, pas une autre femme qui se lève la nuit : seulement des choses que tu sauras sans les avoir apprises. Une bibliothèque sous une ville. Une chanson. Un visage d'enfant.*
 
-*C'est ce que la Rouille fait aux gens, mais à l'envers. Au lieu d'effacer, ça ajoute.*
+> *C'est ce que la Rouille fait aux gens, mais à l'envers. Au lieu d'effacer, ça ajoute.*
 
-*Il faudra qu'il n'en reste rien. Pas un grain, pas un bac, pas une trace. Parce que si quelqu'un, un jour, en retrouve un morceau…*
+> *Il faudra qu'il n'en reste rien. Pas un grain, pas un bac, pas une trace. Parce que si quelqu'un, un jour, en retrouve un morceau…*
 
 Elle s'arrêta. Elle relut la phrase. Elle ne la finit pas.
 
-*Je n'ai pas le droit de te le demander. C'est ton corps, ta tête, ta vie. Tu ne m'as jamais rien demandé, et je suis entrée chez toi par effraction, il y a deux mois, une nuit, au bord du lac.*
+> *Je n'ai pas le droit de te le demander. C'est ton corps, ta tête, ta vie. Tu ne m'as jamais rien demandé, et je suis entrée chez toi par effraction, il y a deux mois, une nuit, au bord du lac.*
 
-*Alors je te le demande quand même.*
+> *Alors je te le demande quand même.*
 
-*Est-ce que tu veux bien de moi ?*
+> *Est-ce que tu veux bien de moi ?*
 
 ---
 
@@ -70,15 +72,15 @@ Elle n'en fut pas consolée. Elle en fut plus lucide, et ce n'est pas la même c
 
 Elle prit le stylo bleu. Elle écrivit, effaça, recommença. Elle mit une heure à écrire trois lignes, elle qui écrivait d'habitude si vite.
 
-*Tu m'as appris le nom des étoiles que je ne regardais pas. Tu m'as rendu mon père. Tu m'as poussée vers un homme que je n'aurais pas osé aimer.*
+> *Tu m'as appris le nom des étoiles que je ne regardais pas. Tu m'as rendu mon père. Tu m'as poussée vers un homme que je n'aurais pas osé aimer.*
 
-*Tu n'es pas entrée par effraction. Je crois que j'avais laissé la porte ouverte depuis très longtemps.*
+> *Tu n'es pas entrée par effraction. Je crois que j'avais laissé la porte ouverte depuis très longtemps.*
 
-*Oui.*
+> *Oui.*
 
 Elle ferma le carnet. Puis elle le rouvrit et ajouta, plus bas, d'une écriture qui tremblait un peu :
 
-*Et Noé ? Et Iris ?*
+> *Et Noé ? Et Iris ?*
 
 ---
 
@@ -88,13 +90,13 @@ Noé ne répondit pas tout de suite. Le lendemain de la nuit où il lui avait ra
 
 En rentrant, à l'aube, elle trouva un mot glissé sous la porte. L'écriture d'Étienne, à l'encre noire. Le papier était humide de pluie.
 
-*Je réfléchis. Pardonne-moi. J'ai besoin de savoir ce que je laisse.*
+> *Je réfléchis. Pardonne-moi. J'ai besoin de savoir ce que je laisse.*
 
-*N.*
+> *N.*
 
 Et en dessous, d'une autre encre, bleue, de la même main mais plus ronde, plus calme, une autre phrase :
 
-*Je suis d'accord. S'il le veut, il peut rester. — Étienne.*
+> *Je suis d'accord. S'il le veut, il peut rester. — Étienne.*
 
 Élise contempla les deux lignes, les deux encres, la même main. Elle pensa : *eux aussi, ils se sont parlé*.
 
@@ -106,7 +108,7 @@ Elle avait passé la journée, enfouie au fond de Sophia, à ne pas exister. La 
 
 Elle s'était aperçue qu'elle avait souri, seule, dans le froid. Puis elle avait pensé à un vieil homme dans une cabine, qui dessinait une maison avec un soleil pour la millième fois sans savoir pour qui, et le sourire était parti.
 
-Elle n'était pas rentrée tout de suite, cette nuit-là. Elle avait laissé passer l'heure. Elle était restée sur le parapet, les mains sous les cuisses, et elle avait regardé le ciel changer au-dessus de la crête, à l'est. Ce n'était pas encore de la lumière. C'était une couleur qu'elle ne connaissait que par les mots, *l'aube*, *le point du jour*, et les mots s'étaient trompés : ce n'était ni blanc ni rose, c'était une couleur de peau sous laquelle passe du sang. Un oiseau avait chanté dans les aulnes, en bas, une seule phrase, recommencée. Elle ne savait pas son nom. Au refuge, les oiseaux étaient des planches en couleurs dans un vieux livre de la salle des Périodiques, rangés par familles, avec leurs œufs dessinés à côté, et aucun d'eux n'avait jamais fait de bruit. La crête s'était allumée par le haut, un fil d'or sur la pierre, puis la neige des sommets, au loin, comme une chose qu'on rallume. Il avait fallu partir. Elle était rentrée en courant, s'était couchée tout habillée dans le lit de Sophia, le visage tourné vers la fenêtre, et elle avait compté, lentement, plus lentement qu'il ne fallait. À cinquante-neuf, la lumière touchait le bord de la crête, et elle s'était endormie une seconde avant.
+Elle n'était pas rentrée tout de suite, cette nuit-là. Elle avait laissé passer l'heure. Elle était restée sur le parapet, les mains sous les cuisses, et elle avait regardé le ciel changer au-dessus de la crête, à l'est. Ce n'était pas encore de la lumière, plutôt une couleur qu'elle ne connaissait que par les mots, *l'aube*, *le point du jour*, et les mots s'étaient trompés : une couleur de peau sous laquelle passe du sang. Un oiseau avait chanté dans les aulnes, en bas, une seule phrase, recommencée. Elle ne savait pas son nom. Au refuge, les oiseaux étaient des planches en couleurs dans un vieux livre de la salle des Périodiques, rangés par familles, avec leurs œufs dessinés à côté, et aucun d'eux n'avait jamais fait de bruit. La crête s'était allumée par le haut, un fil d'or sur la pierre, puis la neige des sommets, au loin, comme une chose qu'on rallume. Il avait fallu partir. Elle était rentrée en courant, s'était couchée tout habillée dans le lit de Sophia, le visage tourné vers la fenêtre, et elle avait compté, lentement, plus lentement qu'il ne fallait. À cinquante-neuf, la lumière touchait le bord de la crête, et elle s'était endormie une seconde avant.
 
 Elle n'avait jamais vu le soleil. Elle en avait vu la promesse. Elle comprenait, maintenant, les soleils d'Iris, ronds, jaunes, avec leurs rayons qui débordaient de la feuille : on ne dessine pas ainsi une chose qu'on a vue. On la dessine ainsi quand on l'a lue, et qu'on la veut si fort qu'elle ne tient pas dans la page.
 

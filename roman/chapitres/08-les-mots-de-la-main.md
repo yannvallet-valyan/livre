@@ -2,11 +2,13 @@
 
 *(premier jet)*
 
+#### Vallorce, 24 septembre 2026
+
 Sophia lut le carnet debout, dans le séjour, la lame de plancher encore à la main.
 
 Elle le lut une fois, très vite, puis une seconde fois lentement, en cherchant la faille comme on cherche une erreur dans un tableau de mesures. Il n'y en avait pas. C'était son écriture, de la main gauche, elle en aurait juré devant un tribunal. Mais une écriture ralentie, appliquée, comme si on l'avait dictée à quelqu'un qui découvrait l'alphabet. Et l'encre était noire.
 
-*Demain, 24 septembre, à 7 h 12, la jauge du barrage affichera 412,60.*
+> *Demain, 24 septembre, à 7 h 12, la jauge du barrage affichera 412,60.*
 
 Demain, c'était aujourd'hui.
 
@@ -98,7 +100,7 @@ Il se leva brusquement, alla jusqu'à la fenêtre et resta dos à elle. Quand il
 
 Il ouvrit un tiroir de son bureau, en sortit une chemise cartonnée et la posa devant elle, ouverte. Des feuilles d'ordonnance, une dizaine, couvertes d'une écriture serrée. Celle du docteur Marle, sans aucun doute, avec les mêmes jambages que sur l'ordonnance qu'il venait de commencer. Mais à l'encre noire.
 
-*Chercher une femme. Lignée Varenne. Somnambulisme récent, depuis septembre. Questions à poser : écrit-elle la nuit ? Avec quelle main ? Elle aura peur. Ne pas la brusquer.*
+> *Chercher une femme. Lignée Varenne. Somnambulisme récent, depuis septembre. Questions à poser : écrit-elle la nuit ? Avec quelle main ? Elle aura peur. Ne pas la brusquer.*
 
 — Je ne me souviens pas d'avoir écrit ça, dit-il. Je trouve ces feuilles dans mon tiroir le matin, depuis trois semaines. Je n'écris jamais à l'encre noire. Je n'ai pas d'encre noire. J'ai cru que je perdais la tête, et j'ai décidé que si je la perdais, autant qu'elle serve à quelque chose. Alors je pose les questions qui sont écrites. À toutes les patientes qui s'appellent Varenne. Vous êtes la troisième.
 

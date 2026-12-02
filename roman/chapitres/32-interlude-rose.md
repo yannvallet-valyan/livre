@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, novembre 1958
+
 La dernière nuit, Rose Roch refusa de partir.
 
 Ils étaient venus la chercher à quatre heures de l'après-midi, le maire, le gendarme et un ingénieur de la Compagnie en manteau gris, avec un papier qu'ils lui avaient déjà montré trois fois. Le camion de déménagement attendait au bout du chemin, ses ridelles rabattues. Les vingt-deux autres maisons de Vallorce-le-Bas étaient vides depuis une semaine. On avait démonté les portes, les fenêtres, les poutres qui valaient quelque chose. On avait sorti les cercueils du cimetière, les uns après les autres, dans le froid de novembre, et on les avait chargés sur des charrettes pour les monter là-haut. Pas tous. On ne retrouvait pas tous les morts. Certains étaient trop anciens, trop mêlés à la terre, et le curé avait dit qu'on les bénirait sur place, que l'eau les garderait.
@@ -44,7 +46,7 @@ Au pied du mur, dans une tranchée qu'on avait creusée pour les fondations, un 
 
 Il portait une blouse blanche par-dessus un pardessus sombre, comme les ingénieurs suisses qu'on voyait parfois sur le chantier avec leurs instruments. Il tenait dans la main gauche un petit boîtier dont l'écran luisait vert, et de la main droite il écrivait dans un cahier noir posé sur son genou. Il ne prenait pas de notes à la manière des ingénieurs, vite, en abrégé. Il écrivait lentement, avec soin, comme quelqu'un qui recopie une prière.
 
-Dans la terre retournée, devant lui, à l'endroit où il braquait son boîtier, Rose vit quelque chose briller. Pas briller : retenir la lumière. Un filament rouge, sombre, presque brun, qui courait dans la glaise grise comme une veine sous la peau.
+Dans la terre retournée, devant lui, à l'endroit où il braquait son boîtier, Rose vit quelque chose qui semblait briller, ou plutôt retenir la lumière. Un filament rouge, sombre, presque brun, qui courait dans la glaise grise comme une veine sous la peau.
 
 L'homme leva la tête.
 

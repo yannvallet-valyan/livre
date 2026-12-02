@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Le refuge, septembre 2137
+
 Les derniers jours, il fit les lentilles tous les jours.
 
 Il n'en avait pas le droit. Les rations de légumineuses étaient comptées, au refuge, à la cuillère près, et inscrites dans un registre que tenait Ruben. Noé les prenait sur sa propre part. Il mangeait du pain sec le midi, de la soupe d'orge le soir, et il gardait ses lentilles dans une boîte en fer, sous son lit du dortoir D, jusqu'à en avoir assez pour un bol. Puis il les faisait cuire sur le réchaud de la salle des cartes, à l'heure où personne n'y venait, avec un oignon qu'il avait échangé contre deux heures de garde, un peu de cumin qu'il gardait dans une capsule, et du sel.
