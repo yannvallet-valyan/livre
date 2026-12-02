@@ -34,7 +34,7 @@ Son cœur se serra si fort qu'elle ne comprit pas pourquoi.
 
 ---
 
-Il servit les lentilles dans deux bols et s'assit en face d'elle, à l'autre bout de la table, à un mètre cinquante, le plus loin possible. Elle prit la cuillère, souffla, goûta.
+Sacha servit les lentilles dans deux bols et s'assit en face d'elle, à l'autre bout de la table, à un mètre cinquante, le plus loin possible. Elle prit la cuillère, souffla, goûta.
 
 Elles étaient trop salées.
 

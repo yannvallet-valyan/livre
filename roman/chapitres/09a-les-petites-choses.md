@@ -82,7 +82,7 @@ Elle hésita, puis ajouta :
 
 ---
 
-Ensuite, elle se mit à deviner.
+Ensuite, Sophia se mit à deviner.
 
 Elle n'y voyait aucun don, seulement de l'observation, comme pour une courbe de crue : à force de relever les traces, on voit venir la suivante. En se couchant, elle savait si l'autre aurait faim, aux tiraillements de son propre ventre vers minuit. Elle savait si l'autre serait triste, à une lourdeur dans la gorge qui ne lui appartenait pas. Les soirs de lourdeur, elle laissait la lampe du séjour allumée, sans le dire. Les soirs de froid, un pull sur la chaise. Un soir, elle se surprit à poser deux tasses sur la table, avant de se rappeler qu'il n'y aurait jamais qu'une bouche pour boire.
 

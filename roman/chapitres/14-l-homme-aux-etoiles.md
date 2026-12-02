@@ -4,7 +4,7 @@
 
 #### Vallorce, octobre 2026
 
-Il s'appelait Sacha. C'est du moins ce qu'il dit la deuxième nuit.
+L'homme du barrage s'appelait Sacha. C'est du moins ce qu'il dit à Élise la deuxième nuit.
 
 — C'est pas mon vrai nom, ajouta-t-il aussitôt. Et celui de mon hôte, je vais pas te le prendre aussi. Je lui ai déjà pris assez.
 

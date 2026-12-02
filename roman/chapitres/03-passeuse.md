@@ -4,7 +4,7 @@
 
 #### Le refuge, septembre 2137
 
-On lui apprit les règles pendant neuf jours.
+On apprit les règles à Élise pendant neuf jours.
 
 Il n'y en avait que quatre, mais on les lui fit répéter jusqu'à ce qu'elles cessent d'être des phrases et deviennent des endroits où poser le pied dans le noir.
 

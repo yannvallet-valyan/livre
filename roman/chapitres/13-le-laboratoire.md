@@ -20,7 +20,7 @@ Elle s'arrêta, et ajouta plus bas une ligne qu'elle faillit barrer :
 
 ---
 
-Au laboratoire, elle se mit à regarder ce qu'on ne lui montrait pas.
+Au laboratoire, Sophia se mit à regarder ce qu'on ne lui montrait pas.
 
 Elle commença par le bureau de Kerr. Il était vitré, et elle passait devant vingt fois par jour sans y entrer. Une table blanche, un ordinateur, un fauteuil ergonomique, rien aux murs. Une seule photo, posée face contre le bureau, à côté du clavier. Un jour où Kerr était en réunion, elle la redressa du bout d'un doigt. Un petit garçon d'environ cinq ans, en maillot rayé, sur un ponton, riait en tendant vers l'objectif un caillou blanc comme un trésor. Derrière lui, de l'eau bleue et des montagnes. Elle reposa la photo exactement comme elle l'avait trouvée, face contre le bois, et n'en parla à personne.
 

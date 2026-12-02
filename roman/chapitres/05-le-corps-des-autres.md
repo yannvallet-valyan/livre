@@ -18,7 +18,7 @@ La première nuit, en remontant du lac, elle avait vu la lumière de la cabine s
 
 Elle apprit le corps comme on apprend, en pleine nuit, une maison qu'on vient de louer : à tâtons, en se cognant. Les jambes allaient plus vite qu'elle. Les mains savaient des choses qu'elle ignorait. Elles trouvaient l'interrupteur dans le noir, tournaient la clé de la porte d'entrée deux fois vers la gauche puis une vers la droite, attrapaient un verre dans le placard sans que la tête ait rien demandé. Au début, Élise luttait contre ces gestes. Puis elle comprit qu'il valait mieux les laisser faire. Le corps de Sophia était un guide muet qui connaissait le chemin.
 
-Elle apprit à parler. La voix de Sophia était plus basse que la sienne, avec un léger accent qu'elle ne savait pas situer et des voyelles un peu traînantes. Pour l'apprivoiser, elle se parlait tout bas dans la cuisine. Elle lisait à voix haute les étiquettes des conserves, les titres des livres, les mots du calendrier des Postes punaisé au mur. *Septembre. Équinoxe. Saint Matthieu.* Chaque mot était un fruit qu'elle mordait.
+Élise apprit à parler. La voix de Sophia était plus basse que la sienne, avec un léger accent qu'elle ne savait pas situer et des voyelles un peu traînantes. Pour l'apprivoiser, elle se parlait tout bas dans la cuisine. Elle lisait à voix haute les étiquettes des conserves, les titres des livres, les mots du calendrier des Postes punaisé au mur. *Septembre. Équinoxe. Saint Matthieu.* Chaque mot était un fruit qu'elle mordait.
 
 Il fallut aussi apprendre la lumière. Dans la bibliothèque, il n'y avait que des lampes. Ici, il suffisait d'appuyer sur un bouton pour que la pièce entière s'allume d'un coup, sans flamme, sans odeur. La première fois, elle recula contre le mur comme sous un coup. La deuxième fois, elle rit.
 
@@ -52,7 +52,7 @@ Les livres furent pires.
 
 Sophia en avait trois cents, rangés sans ordre sur des planches posées sur des briques : traités d'hydrologie, romans de poche cornés, guides de randonnée, dictionnaires. Élise passa deux nuits entières à les toucher sans les ouvrir, à lire les titres sur les dos, comme on caresse des animaux qu'on n'ose pas réveiller. Dans la bibliothèque, chaque livre était un survivant, recopié, réparé, catalogué, protégé. Ici, ils traînaient par terre, à côté du lit, des tasses posées dessus. Un roman portait une auréole de café sur la couverture. Elle l'ouvrit et lut la première phrase à voix haute, dans la cuisine, à trois heures du matin, avec la voix de Sophia.
 
-Elle ne s'arrêta qu'à l'aube, à la page cent douze, quand le corps commença à la reprendre. Elle remit le livre à sa place, ouvert, retourné, pour que Sophia ne s'aperçoive de rien.
+Élise ne s'arrêta qu'à l'aube, à la page cent douze, quand le corps commença à la reprendre. Elle remit le livre à sa place, ouvert, retourné, pour que Sophia ne s'aperçoive de rien.
 
 Sophia s'en aperçut. Elle avait corné la page quarante, et le matin, le livre était retourné à la page cent douze. Elle le nota dans son carnet à spirale, à l'encre bleue, sous la date, après le bleu et les pieds sales : *Quelqu'un lit mes livres. Et va plus vite que moi.*
 
