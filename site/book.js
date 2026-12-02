@@ -212,7 +212,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il monta par la plante des pieds, une morsure nette, minérale. Peu à peu, dans le désordre de ce réveil, Élise comprit qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle n'avait rien décidé. Le corps se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise."
+     "s": "Le froid monta par la plante des pieds, une morsure nette, minérale. Peu à peu, dans le désordre de ce réveil, Élise comprit qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle n'avait rien décidé. Ces pieds n'étaient pas les siens, ni ce corps : celui d'une autre femme, dans une autre époque, qui dormait encore. Il se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise, et Élise venait de se glisser dedans."
     },
     {
      "t": "p",
@@ -367,7 +367,7 @@ window.BOOK = {
      "s": "Alors la silhouette leva la main, lentement, paume ouverte, comme on salue quelqu'un qu'on attendait."
     }
    ],
-   "words": 1152
+   "words": 1180
   },
   {
    "id": "02-la-bibliotheque",
