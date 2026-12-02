@@ -212,7 +212,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le froid monta par la plante des pieds, une morsure nette, minérale. Peu à peu, dans le désordre de ce réveil, Élise comprit qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle n'avait rien décidé. Ces pieds n'étaient pas les siens, ni ce corps : celui d'une autre femme, dans une autre époque, qui dormait encore. Il se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise, et Élise venait de se glisser dedans."
+     "s": "D'abord une morsure nette, minérale, qui montait par la plante des pieds. Puis, peu à peu, dans le désordre de ce réveil, Élise comprit qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle n'avait rien décidé. Ces pieds n'étaient pas les siens. Ce corps non plus : il appartenait à une autre femme, d'une autre époque, qui dormait encore, et il se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise, et Élise venait de se glisser dedans."
     },
     {
      "t": "p",
@@ -367,7 +367,7 @@ window.BOOK = {
      "s": "Alors la silhouette leva la main, lentement, paume ouverte, comme on salue quelqu'un qu'on attendait."
     }
    ],
-   "words": 1180
+   "words": 1184
   },
   {
    "id": "02-la-bibliotheque",
@@ -12858,7 +12858,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le froid monta par la plante des pieds, une morsure nette, minérale. Du gravier, mouillé, incliné. Le lac, noir, sans lune. À droite, une paroi immense, et tout en haut une lampe jaune. Un ronronnement grave qui lui traversait les côtes."
+     "s": "Une morsure nette, minérale, qui montait par la plante des pieds. Du gravier, mouillé, incliné. Le lac, noir, sans lune. À droite, une paroi immense, et tout en haut une lampe jaune. Un ronronnement grave qui lui traversait les côtes."
     },
     {
      "t": "p",
@@ -12975,7 +12975,7 @@ window.BOOK = {
      "s": "Elle reviendrait toujours."
     }
    ],
-   "words": 1598
+   "words": 1597
   },
   {
    "id": "47-annexe",
