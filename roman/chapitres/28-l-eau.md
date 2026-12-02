@@ -28,7 +28,7 @@ Elle resta figée devant l'oculaire. Elle ne sentait plus ses jambes.
 
 Elle posa la membrane de Corinne. Il y en avait davantage. Celle du café, un peu moins. Elle les compta, nota les chiffres, refit les comptages deux fois. Elle était hydrologue : un comptage fait une seule fois ne vaut rien.
 
-Puis elle sortit son téléphone et chercha sur le site de la commune un plan du réseau d'eau potable. Elle le trouva au bout d'une demi-heure, dans le compte rendu d'un conseil municipal de 2019. La source du lavoir alimentait la fontaine et les maisons du haut. Depuis 1962, le reste du village buvait l'eau d'un captage dans la retenue, près de la rive gauche, filtrée à la station de pompage de la route du tunnel.
+Puis elle sortit son téléphone et chercha sur le site de la commune un plan du réseau d'eau potable. Elle le trouva au bout d'une demi-heure, dans le compte rendu d'un conseil municipal de 2019. La source du lavoir alimentait la fontaine et les maisons du haut. Depuis 1962, le reste du village buvait l'eau d'un captage profond dans la retenue, au pied du mur, là même où restait la dernière eau du lac, filtrée à la station de pompage de la route du tunnel.
 
 La rue des Fontaines était branchée sur le captage du lac. La maison de Corinne aussi. Et celle de Martine Pradel.
 

@@ -30,7 +30,7 @@ Tout commença par le prénom.
 
 Au printemps 1988, quand elle fut enceinte, ils en parlèrent comme tous les couples : des listes sur la table de la cuisine, des prénoms barrés, des disputes pour rire. Hélène voulait Claire, ou Marion. Anselme hochait la tête sans rien dire.
 
-Un matin, elle trouva la liste sur la table, entièrement barrée d'un trait noir, épais, d'une main qui n'était pas tout à fait celle de son mari. En bas, un seul prénom, en lettres appliquées, comme celles d'une enfant qui recopie un modèle.
+Un matin, elle trouva la liste sur la table, entièrement barrée d'un trait noir, épais, d'une main qui n'était pas tout à fait celle de son mari. En bas, un seul prénom, en lettres rondes et appliquées, des lettres d'école.
 
 *Sophia.*
 

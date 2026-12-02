@@ -52,7 +52,7 @@ Elle frappa.
 
 Un. Deux. Trois.
 
-Elle compta lentement, plus lentement que d'habitude, en articulant chaque chiffre à voix basse, avec la bouche d'un enfant qui ne la reconnaîtrait jamais. Ruben lui revint. Et les lentilles au cumin qu'on lui laissait au réfectoire quand elle était petite, sans signer. Il lui avait fallu vingt ans pour comprendre que c'était Ruben, et qu'il avait repris l'habitude de quelqu'un d'autre, qui faisait la même chose pour sa mère, avant. Et puis un dessin, une maison, un soleil aux rayons trop longs. Elle l'avait fait à sept ans. Adulte, elle le refaisait encore sur les murs de sa chambre de la salle des Cartes, sans savoir pourquoi.
+Elle compta lentement, plus lentement que d'habitude, en articulant chaque chiffre à voix basse, avec la bouche d'un enfant qui ne la reconnaîtrait jamais. Ruben lui revint. Et les lentilles au cumin qu'on lui laissait au réfectoire quand elle était petite, sans signer. Il lui avait fallu vingt ans pour comprendre que c'était Ruben, et qu'il avait repris l'habitude de quelqu'un d'autre, qui faisait la même chose pour sa mère, avant. Et puis un dessin, une maison, un soleil aux rayons trop longs. Elle l'avait fait à sept ans. Adulte, elle le refaisait encore sur les murs de sa chambre de la salle des Cartes.
 
 Cinquante-sept. Cinquante-huit. Cinquante-neuf.
 

@@ -166,7 +166,7 @@ Le vent soufflait de la vallée. Elle eut froid jusqu'aux os et croisa les bras.
 
 Sacha regarda longtemps le lac avant de répondre.
 
-— Là-bas, il y a des gens qui pensent que la Rouille nous a sauvés. Pas seulement des fous. Des historiens. Des gens qui ont lu ce qui reste des archives de la fin du siècle. En 2090, il y a eu une guerre. Tu le sais, on l'apprend aux enfants : la Guerre du Partage, les barrages, l'eau. Ce qu'on leur apprend pas, c'est comment elle s'est arrêtée. Pas par une victoire. Pas par un traité. Elle s'est arrêtée parce que les généraux, les soldats, les présidents ont commencé à oublier pourquoi ils se battaient. Les noms des ennemis. Les morts à venger. Les frontières. Tout. En deux ans, la Rouille a fait ce que cent ans de diplomatie avaient pas réussi.
+— Là-bas, il y a des gens qui pensent que la Rouille nous a sauvés. Pas seulement des fous. Des historiens. Des gens qui ont lu ce qui reste des archives de la fin du siècle. En 2090, il y a eu une guerre. Tu le sais, on l'apprend aux enfants : la Guerre du Partage, les barrages, l'eau. Ce qu'on leur apprend pas, c'est comment elle s'est arrêtée. Pas par une victoire. Pas par un traité. Elle s'est arrêtée parce que les généraux, les soldats, les présidents ont commencé à oublier pourquoi ils se battaient. Les noms des ennemis. Les morts à venger. Les frontières. Tout. Pendant soixante ans, la Rouille était restée une maladie de vallées, qu'on soignait mal et qu'on cachait. Puis la guerre a fait sauter les barrages. L'eau des lacs est partie dans tous les fleuves, et la poussière avec. En deux ans, la Rouille a fait ce que cent ans de diplomatie avaient pas réussi.
 
 — Et des milliards de gens sont devenus des oiseaux qu'on nourrit à la cuillère.
 

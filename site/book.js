@@ -336,7 +336,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Dans la bibliothèque, la dernière fois, Iris avait tendu le doigt vers son visage et demandé : *C'est qui ?*"
+     "s": "Dans la bibliothèque, la dernière fois, Iris avait posé le doigt sur le dessin de son visage et demandé : *C'est qui ?*"
     },
     {
      "t": "p",
@@ -367,7 +367,7 @@ window.BOOK = {
      "s": "Alors la silhouette leva la main, lentement, paume ouverte, comme on salue quelqu'un qu'on attendait."
     }
    ],
-   "words": 1184
+   "words": 1187
   },
   {
    "id": "02-la-bibliotheque",
@@ -449,7 +449,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Élise s'assit près d'elle sans la toucher. Les médecins disaient que c'était mieux : les enfants « rouillés » prenaient peur quand des gens qu'ils ne reconnaissaient pas les touchaient. Élise posa ses mains à plat sur ses cuisses et attendit."
+     "s": "Élise s'assit près d'elle sans la toucher. Les médecins disaient que c'était mieux : les enfants « rouillés » prenaient peur quand des gens qu'ils ne reconnaissaient pas les touchaient. Chez Iris, la Rouille n'avait pris qu'une chose : le visage de sa mère. Le reste, elle le gardait. Chez les enfants, disaient les médecins, il arrivait que le cristal s'arrête là, sur un seul visage, comme s'il n'avait eu faim que de celui-là. Élise posa ses mains à plat sur ses cuisses et attendit."
     },
     {
      "t": "p",
@@ -634,7 +634,7 @@ window.BOOK = {
      "s": "— D'accord, dit-elle."
     }
    ],
-   "words": 2048
+   "words": 2092
   },
   {
    "id": "03-passeuse",
@@ -805,7 +805,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "C'était un cahier d'écolier à la couverture fanée. Les premières pages étaient de la main de son père, Paul, une écriture de réparateur de lampes, carrée, sans fioritures. Des noms, des dates, des flèches. *Sophia VARENNE, née en 1988. Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé. Jeanne…* Plus bas, l'écriture changeait : c'était celle d'Élise à dix ans. Elle avait recopié les pages abîmées pour apprendre à écrire."
+     "s": "C'était un cahier d'écolier à la couverture fanée. Les premières pages étaient de la main de son père, Paul, une écriture de réparateur de lampes, carrée, sans fioritures. Des noms, des dates, des flèches. *Sophia VARENNE, née en 1988. Anne VARENNE, née le 3 août 2027 à Lyon, de Sophia Varenne et de père non dénommé. Jeanne…* Depuis Anne, les Varenne transmettaient le nom des mères ; personne ne savait plus pourquoi, et personne n'avait jamais voulu changer. Plus bas, l'écriture changeait : c'était celle d'Élise à dix ans. Elle avait recopié les pages abîmées pour apprendre à écrire."
     },
     {
      "t": "p",
@@ -892,7 +892,7 @@ window.BOOK = {
      "s": "Le froid vint avant tout le reste."
     }
    ],
-   "words": 1390
+   "words": 1411
   },
   {
    "id": "04-interlude-oriane",
@@ -914,7 +914,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle alluma une seule lampe. Ce soir-là, sans savoir pourquoi, elle repensa au printemps 2134. L'équipe de récupération était revenue de Genève avec un carton humide. Dans le carton, une enveloppe marquée *Ce qui efface* : le manuel qui avait rendu le voyage possible. D'après les vieux almanachs de la bibliothèque, une comète était repassée ce printemps-là au-dessus des montagnes, comme tous les soixante-quinze ans. Sous la terre, personne ne l'avait vue. Oriane avait noté les deux choses sur la même ligne de son registre. Elle notait tout. Et il lui avait semblé que, cette année-là, le ciel et la cave rendaient ensemble ce qui devait revenir."
+     "s": "Elle alluma une seule lampe. Ce soir-là, elle repensa au printemps 2134. L'équipe de récupération était revenue de Genève avec un carton humide. Dans le carton, une enveloppe marquée *Ce qui efface* : le manuel qui avait rendu le voyage possible. D'après les vieux almanachs de la bibliothèque, une comète était repassée ce printemps-là au-dessus des montagnes, comme tous les soixante-quinze ans. Sous la terre, personne ne l'avait vue. Oriane avait noté les deux choses sur la même ligne de son registre. Elle notait tout. Et il lui avait semblé que, cette année-là, le ciel et la cave rendaient ensemble ce qui devait revenir."
     },
     {
      "t": "p",
@@ -1041,7 +1041,7 @@ window.BOOK = {
      "s": "Elle ne dormit pas. Elle compta jusqu'à soixante, plusieurs fois, sans savoir d'où lui venait cette habitude."
     }
    ],
-   "words": 964
+   "words": 961
   },
   {
    "id": "05-le-corps-des-autres",
@@ -1597,7 +1597,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Pendant trois nuits, elle avait récupéré dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse. Elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais elle voulait le faire *à sa façon* : vite, penchée vers l'avant, en avalant la fin des mots. Élise, elle, voulait écrire lentement. Chaque fois, une lutte silencieuse se livrait au bout des doigts, et l'écriture qui en sortait n'appartenait ni à Sophia ni à Élise. C'était une troisième écriture. Lente, appliquée, comme celle d'une enfant qui recopie un modèle."
+     "s": "Pendant trois nuits, elle avait récupéré dans la corbeille de Sophia des enveloppes ouvertes, des prospectus, des tickets de caisse. Elle avait écrit au dos, avec le stylo de la pharmacie, de la main gauche, en serrant les dents. Des lettres d'abord, une par une, comme à l'école du refuge. Puis des mots. Puis des phrases. La main de Sophia savait écrire, mais elle voulait le faire *à sa façon* : vite, penchée vers l'avant, en avalant la fin des mots. Élise, elle, voulait écrire lentement. Chaque fois, une lutte silencieuse se livrait au bout des doigts, et l'écriture qui en sortait n'appartenait ni à Sophia ni à Élise. C'était une troisième écriture. Lente, appliquée, une écriture d'écolière qui s'applique."
     },
     {
      "t": "p",
@@ -1644,7 +1644,7 @@ window.BOOK = {
      "s": "*Il sait que je suis réveillée.*"
     }
    ],
-   "words": 1280
+   "words": 1277
   },
   {
    "id": "08-les-mots-de-la-main",
@@ -2117,6 +2117,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Elle relut sa phrase et sentit le rouge lui monter aux joues, aux joues de Sophia. De quel droit ? Elle n'existait que si cette femme avait un enfant. Elle venait de plaider sa propre cause en se donnant l'air de consoler. Elle aurait pu barrer. Elle ne barra pas. C'était, elle le savait, la première fois qu'elle trichait."
+    },
+    {
+     "t": "p",
      "s": "Sophia ne répondit pas à cette phrase. Mais le lendemain, sur la table, à côté du carnet, Élise trouva un bol de soupe encore tiède sous une assiette retournée, et un mot : *Je ne sais pas si tu as faim, là-dedans. Au cas où.*"
     },
     {
@@ -2176,7 +2180,7 @@ window.BOOK = {
      "s": "*Je n'aime pas être seule.*"
     }
    ],
-   "words": 1514
+   "words": 1573
   },
   {
    "id": "09a-les-petites-choses",
@@ -2206,7 +2210,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le matin, sous sa ligne, d'une écriture penchée, appliquée, comme celle d'une enfant qui recopie un modèle :"
+     "s": "Le matin, sous sa ligne, de cette écriture penchée et appliquée qu'elle commençait à connaître :"
     },
     {
      "t": "q",
@@ -2412,7 +2416,7 @@ window.BOOK = {
      "s": "*Bonne journée. Tu chantes faux.*"
     }
    ],
-   "words": 1292
+   "words": 1290
   },
   {
    "id": "10-interlude-helene",
@@ -2477,7 +2481,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Un matin, elle trouva la liste sur la table, entièrement barrée d'un trait noir, épais, d'une main qui n'était pas tout à fait celle de son mari. En bas, un seul prénom, en lettres appliquées, comme celles d'une enfant qui recopie un modèle."
+     "s": "Un matin, elle trouva la liste sur la table, entièrement barrée d'un trait noir, épais, d'une main qui n'était pas tout à fait celle de son mari. En bas, un seul prénom, en lettres rondes et appliquées, des lettres d'école."
     },
     {
      "t": "p",
@@ -2601,7 +2605,7 @@ window.BOOK = {
      "s": "Elle comprit bien plus tard, trop tard, ce qu'elle aurait dû comprendre cette nuit-là : interdire un lieu à quelqu'un, c'est d'abord lui apprendre qu'il existe."
     }
    ],
-   "words": 1006
+   "words": 1003
   },
   {
    "id": "11-anselme-le-jour",
@@ -2642,7 +2646,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ce jour-là, sans savoir pourquoi, sa main avait tremblé en écrivant le chiffre."
+     "s": "Ce jour-là, sa main avait tremblé en écrivant le chiffre."
     },
     {
      "t": "hr"
@@ -2699,6 +2703,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Un dimanche, il faillit lui dire que la maison qu'elle louait était la sienne, qu'elle y avait dormi ses deux premières années. Il ouvrit la bouche. Quelque chose, tout au fond de lui, la lui referma doucement, comme on ferme une porte sur un enfant qui dort."
+    },
+    {
+     "t": "p",
      "s": "— Fais attention au lac."
     },
     {
@@ -2752,7 +2760,7 @@ window.BOOK = {
      "s": "Il ne regarda pas le mur."
     }
    ],
-   "words": 1249
+   "words": 1293
   },
   {
    "id": "12-deux-encres",
@@ -2826,7 +2834,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle attendit le soixantième. Il ne vint pas. Elle garda la main posée à plat sur le papier peint, là où les coups avaient résonné, les larmes aux yeux sans savoir pourquoi. Puis elle se dit qu'un enfant rêvait, et n'en parla pas dans le carnet."
+     "s": "Elle attendit le soixantième. Il ne vint pas. Elle garda la main posée à plat sur le papier peint, là où les coups avaient résonné, les larmes aux yeux. Puis elle se dit qu'un enfant rêvait, et n'en parla pas dans le carnet."
     },
     {
      "t": "p",
@@ -3080,7 +3088,7 @@ window.BOOK = {
      "s": "Élise regarda l'homme s'éloigner dans le noir. Elle connaissait cette cicatrice. Elle l'avait lue le soir même, à l'encre bleue, dans le carnet de Sophia."
     }
    ],
-   "words": 2055
+   "words": 2052
   },
   {
    "id": "13-le-laboratoire",
@@ -3722,7 +3730,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Exactement trop salées. Exactement comme elle les aimait. Exactement comme les lentilles qu'elle trouvait chaque midi au réfectoire du refuge, à sa place, depuis deux ans, sans savoir d'où elles venaient."
+     "s": "Exactement trop salées. Exactement comme elle les aimait. Exactement comme les lentilles qu'elle trouvait chaque midi au réfectoire du refuge, à sa place, depuis trois ans, sans savoir d'où elles venaient."
     },
     {
      "t": "p",
@@ -3932,7 +3940,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Les éducatrices faisaient ce qu'elles pouvaient. Elles étaient quatre pour trente enfants, et la moitié des enfants oubliaient chaque matin leur prénom. Iris n'était pas un cas particulier. Une enfant de plus dont les parents étaient « partis devant »."
+     "s": "Les éducatrices faisaient ce qu'elles pouvaient. Elles étaient quatre pour trente enfants, et la moitié des enfants oubliaient chaque matin leur prénom. Iris n'était pas la plus malade : elle savait son prénom, ses lettres, le chemin du réfectoire. Elle n'avait perdu qu'un visage, celui de sa mère. Une enfant de plus dont les parents étaient « partis devant »."
     },
     {
      "t": "p",
@@ -4073,7 +4081,7 @@ window.BOOK = {
      "s": "Il le fit chaque soir, pendant des années."
     }
    ],
-   "words": 906
+   "words": 926
   },
   {
    "id": "17-la-galerie",
@@ -4153,7 +4161,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Une ouverture rectangulaire, grossièrement étayée de poutres, donnait directement sur l'ancien fond du lac. Derrière, aucune lumière. Rien que la vase : une paroi verticale de sédiments gris, mise à nu par la baisse des eaux, compacte, lisse et luisante comme une falaise d'argile."
+     "s": "Une ouverture rectangulaire, grossièrement étayée de poutres, traversait le béton jusqu'à l'ancien fond du lac. Derrière, aucune lumière. Rien que la vase : une paroi verticale de sédiments gris, compacte, lisse et luisante comme une falaise d'argile, plaquée contre le mur depuis soixante-dix ans. Quelques mètres plus loin, derrière cette épaisseur de boue, dormait ce qui restait du lac. Rien d'autre ne retenait l'eau."
     },
     {
      "t": "p",
@@ -4325,7 +4333,7 @@ window.BOOK = {
      "s": "Elle rangea le carnet, éteignit la lampe et alla dormir. Elle n'y pensa plus."
     }
    ],
-   "words": 1373
+   "words": 1393
   },
   {
    "id": "18-interlude-kerr",
@@ -4876,7 +4884,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Étienne s'arrêta. Ils étaient au tournant du sentier, juste au-dessus de l'ancienne grève, là où, cinq semaines plus tôt, quelqu'un s'était réveillé pieds nus dans le corps de Sophia. Elle ne le savait pas."
+     "s": "Étienne s'arrêta. Ils étaient au tournant du sentier, juste au-dessus de l'ancienne grève, là où, cinq semaines plus tôt, quelqu'un s'était réveillé pieds nus dans le corps de Sophia. Elle ne savait pas que c'était là."
     },
     {
      "t": "p",
@@ -4973,7 +4981,7 @@ window.BOOK = {
      "s": "Deux jours plus tard, Sophia n'arrivait toujours pas à écrire dans le carnet. Elle colla seulement sur la page de droite l'avis de décès découpé dans le journal, et laissa la page blanche tout autour."
     }
    ],
-   "words": 1500
+   "words": 1502
   },
   {
    "id": "21-mathis",
@@ -5351,7 +5359,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle se cachait dans le cahier numéro 7, l'année 1986, et seulement dans les marges. Une écriture lente, ronde, appliquée, comme celle d'une enfant qui recopie un modèle. À l'encre noire, elle courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire."
+     "s": "Elle se cachait dans le cahier numéro 7, l'année 1986, et seulement dans les marges. Une écriture lente, ronde, appliquée : celle du carnet sous son plancher. À l'encre noire, elle courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire."
     },
     {
      "t": "p",
@@ -5467,7 +5475,7 @@ window.BOOK = {
      "s": "*Il m'a appelée Élise.*"
     }
    ],
-   "words": 1001
+   "words": 1000
   },
   {
    "id": "23-tu-reviens-toujours",
@@ -5925,7 +5933,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Bourré la nuit, on peut pas me voler mon corps."
+     "s": "— Paraît qu'au labo, ils te volent tes nuits. Bourré, on peut pas me les voler."
     },
     {
      "t": "p",
@@ -6046,7 +6054,7 @@ window.BOOK = {
      "s": "Ils ne la respectèrent jamais."
     }
    ],
-   "words": 1424
+   "words": 1429
   },
   {
    "id": "25-la-toussaint",
@@ -6561,7 +6569,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Là-bas, il y a des gens qui pensent que la Rouille nous a sauvés. Pas seulement des fous. Des historiens. Des gens qui ont lu ce qui reste des archives de la fin du siècle. En 2090, il y a eu une guerre. Tu le sais, on l'apprend aux enfants : la Guerre du Partage, les barrages, l'eau. Ce qu'on leur apprend pas, c'est comment elle s'est arrêtée. Pas par une victoire. Pas par un traité. Elle s'est arrêtée parce que les généraux, les soldats, les présidents ont commencé à oublier pourquoi ils se battaient. Les noms des ennemis. Les morts à venger. Les frontières. Tout. En deux ans, la Rouille a fait ce que cent ans de diplomatie avaient pas réussi."
+     "s": "— Là-bas, il y a des gens qui pensent que la Rouille nous a sauvés. Pas seulement des fous. Des historiens. Des gens qui ont lu ce qui reste des archives de la fin du siècle. En 2090, il y a eu une guerre. Tu le sais, on l'apprend aux enfants : la Guerre du Partage, les barrages, l'eau. Ce qu'on leur apprend pas, c'est comment elle s'est arrêtée. Pas par une victoire. Pas par un traité. Elle s'est arrêtée parce que les généraux, les soldats, les présidents ont commencé à oublier pourquoi ils se battaient. Les noms des ennemis. Les morts à venger. Les frontières. Tout. Pendant soixante ans, la Rouille était restée une maladie de vallées, qu'on soignait mal et qu'on cachait. Puis la guerre a fait sauter les barrages. L'eau des lacs est partie dans tous les fleuves, et la poussière avec. En deux ans, la Rouille a fait ce que cent ans de diplomatie avaient pas réussi."
     },
     {
      "t": "p",
@@ -6718,7 +6726,7 @@ window.BOOK = {
      "s": "Elle attendit le soixantième, comme chaque nuit. Comme chaque nuit, il ne vint pas."
     }
    ],
-   "words": 2140
+   "words": 2178
   },
   {
    "id": "27-corinne",
@@ -6795,7 +6803,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Il y a quelqu'un dans ma tête, la nuit. Il y a quelqu'un qui frappe. Il y a quelque chose qui se propage.* Ce qu'Élise avait écrit lui revint, sur les résidus que les voyageurs déposent dans le cerveau de leurs hôtes, sur ce qui passe de dormeur en dormeur. *Corinne dort à un mètre de moi.*"
+     "s": "*Il y a quelqu'un dans ma tête, la nuit. Il y a quelqu'un qui frappe. Il y a quelque chose qui se propage.* La phrase d'Étienne lui revint, le soir de la liste : *un truc en plus, qui accélère. Elle. Lui. Nous.* Florian, Martine, Corinne : tous dormaient près de quelqu'un qui ne dormait pas seul. *Corinne dort à un mètre de moi.*"
     },
     {
      "t": "p",
@@ -6849,7 +6857,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Tu te rappelles, quand on était petites ? L'été où t'es venue chez ma mère, à Vallorce. T'avais cinq ans, moi treize. Ta mère t'avait laissée deux semaines, elle avait un boulot à Grenoble. Elle avait juré qu'elle te laisserait jamais venir ici, mais cet été-là, elle avait pas le choix."
+     "s": "— Tu te rappelles, quand on était petites ? L'été où t'es venue chez ma mère, à Vallorce. T'avais cinq ans, moi treize. Ta mère t'avait laissée deux semaines : elle se faisait opérer à Grenoble, et elle avait personne d'autre. Elle avait été à l'école avec ma mère. Elle avait juré qu'elle te laisserait jamais venir ici, et elle a pleuré au téléphone en le demandant. Ton père l'a jamais su. Ma mère lui a rien dit."
     },
     {
      "t": "p",
@@ -6884,7 +6892,7 @@ window.BOOK = {
      "s": "Mais au creux de sa main gauche, autour de la cicatrice en anneau, elle sentit une démangeaison très légère, comme le souvenir d'avoir un jour agité la main pour répondre à quelqu'un, très loin."
     }
    ],
-   "words": 979
+   "words": 1012
   },
   {
    "id": "28-l-eau",
@@ -6945,7 +6953,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Puis elle sortit son téléphone et chercha sur le site de la commune un plan du réseau d'eau potable. Elle le trouva au bout d'une demi-heure, dans le compte rendu d'un conseil municipal de 2019. La source du lavoir alimentait la fontaine et les maisons du haut. Depuis 1962, le reste du village buvait l'eau d'un captage dans la retenue, près de la rive gauche, filtrée à la station de pompage de la route du tunnel."
+     "s": "Puis elle sortit son téléphone et chercha sur le site de la commune un plan du réseau d'eau potable. Elle le trouva au bout d'une demi-heure, dans le compte rendu d'un conseil municipal de 2019. La source du lavoir alimentait la fontaine et les maisons du haut. Depuis 1962, le reste du village buvait l'eau d'un captage profond dans la retenue, au pied du mur, là même où restait la dernière eau du lac, filtrée à la station de pompage de la route du tunnel."
     },
     {
      "t": "p",
@@ -7057,7 +7065,7 @@ window.BOOK = {
      "s": "Sophia relut la dernière ligne sans bien la comprendre. Elle la comprit quelques jours plus tard, dans le carnet, de la main d'Élise, sous une autre forme : une liste de consignes pour un monde où elle ne serait plus là."
     }
    ],
-   "words": 1152
+   "words": 1161
   },
   {
    "id": "29-le-financeur",
@@ -7602,11 +7610,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle se tenait debout au milieu d'un lac sans eau. Une immense étendue de boue grise, craquelée, sous un ciel de fin d'après-midi, cernée de montagnes. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Elle portait des bottes de pêcheur qui lui montaient jusqu'à la taille et une pelle sur l'épaule. Ses mains étaient grandes, carrées, rouges de froid. Des mains d'homme. Ces bottes, cette boue, elle les avait déjà vues : sur la photo du jeune homme, dans la boîte à chaussures de Sophia."
+     "s": "Une paillasse, dans le noir. L'odeur de la tôle, de la laine mouillée, de quinze hommes endormis. Ses mains étaient grandes, carrées, gercées. Des mains d'homme. Elle sortit pieds nus et se tint debout au milieu d'un lac sans eau : une immense étendue de boue grise, craquelée, sous les étoiles. Derrière elle, très haut, le barrage, plus propre, plus neuf, avec sa petite cabine accrochée au flanc. Près de la porte du baraquement, des bottes de pêcheur pleines de vase et une pelle. Ces bottes, cette boue, elle les avait déjà vues : sur la photo du jeune homme, dans la boîte à chaussures de Sophia."
     },
     {
      "t": "p",
-     "s": "Quelque part, un transistor posé sur une caisse diffusait une chanson inconnue, et une voix d'animateur annonça : *… ce lundi 13 octobre 1980…*"
+     "s": "Quelque part, sous une couverture, un transistor que quelqu'un avait oublié d'éteindre grésillait, et une voix de nuit annonça : *… il est minuit passé, nous sommes le mardi 14 octobre 1980…*"
     },
     {
      "t": "hr"
@@ -7679,7 +7687,7 @@ window.BOOK = {
      "s": "— Elle n'a pas d'origine, dit Anselme. Elle n'a que toi."
     }
    ],
-   "words": 1678
+   "words": 1699
   },
   {
    "id": "31-le-premier-passeur",
@@ -7966,7 +7974,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Dans d'autres tours. Plusieurs fois. On t'a tout dit, dès la première nuit. Tu nous as pas crues. Pourquoi tu aurais cru un vieux fou qui parle avec une voix de femme ? Tu as eu peur. Tu t'es méfiée. Tu as frappé plus tôt. Une fois, tu as frappé dès le 2 novembre, parce que tu croyais qu'on voulait t'en empêcher. La poussière est partie encore plus tôt. C'était pire."
+     "s": "— Dans d'autres tours. Plusieurs fois. On t'a tout dit, dès la première nuit. Tu nous as pas crues. Pourquoi tu aurais cru un vieux fou qui parle avec une voix de femme ? Tu as eu peur. Tu t'es méfiée. Une fois, tu as cru qu'on voulait t'en empêcher : tu es descendue le 14 dès minuit, et tu as frappé deux fois, de toutes tes forces. La poussière est allée plus loin. C'était pire."
     },
     {
      "t": "p",
@@ -8107,7 +8115,7 @@ window.BOOK = {
      "s": "Elle rentra dormir."
     }
    ],
-   "words": 2386
+   "words": 2390
   },
   {
    "id": "32-interlude-rose",
@@ -8402,7 +8410,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je sais. C'est la seule chose dont je suis sûr depuis deux ans."
+     "s": "— Je sais. C'est la seule chose dont je suis sûr depuis trois ans."
     },
     {
      "t": "p",
@@ -8449,7 +8457,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Parce que, pour la première fois depuis deux ans, tu me regardais sans avoir peur."
+     "s": "— Parce que, pour la première fois depuis trois ans, tu me regardais sans avoir peur."
     },
     {
      "t": "p",
@@ -9053,7 +9061,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle rit sans savoir pourquoi. Elle n'avait aucun souvenir de cette scène, pas même une forme, une odeur. Mais elle riait comme on rit d'une chose qu'on reconnaît. Et en riant, elle comprit que c'était exactement ce qu'elle aurait fait. C'était tout à fait elle. Cet homme la connaissait mieux qu'elle ne se connaissait."
+     "s": "Elle rit. Elle n'avait aucun souvenir de cette scène, pas même une forme, une odeur. Mais elle riait comme on rit d'une chose qu'on reconnaît. Et en riant, elle comprit que c'était exactement ce qu'elle aurait fait. C'était tout à fait elle. Cet homme la connaissait mieux qu'elle ne se connaissait."
     },
     {
      "t": "hr"
@@ -9367,7 +9375,7 @@ window.BOOK = {
      "s": "À trente-sept, elle se dit qu'autrefois, dans le noir, sa main aurait trouvé la sienne. Elle garda les siennes sur ses cuisses."
     }
    ],
-   "words": 2068
+   "words": 2065
   },
   {
    "id": "36a-interlude-noe",
@@ -9467,7 +9475,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Elle a les cheveux longs. Là, je lui ai fait courts. Je sais pas faire les longs."
+     "s": "— Ses cheveux, ils piquent. Mais en haut, y en a qui se lèvent tout seuls. Je sais pas faire ceux-là."
     },
     {
      "t": "p",
@@ -9475,7 +9483,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il prit une craie et traça, autour de la tête ronde, de longues lignes qui descendaient jusqu'aux épaules. Iris le regarda faire, très sérieuse."
+     "s": "Il prit une craie et traça, au sommet de la tête ronde, trois petits traits dressés, un peu de travers, comme un épi qu'aucune eau ne couche. Iris le regarda faire, très sérieuse."
     },
     {
      "t": "p",
@@ -9679,7 +9687,7 @@ window.BOOK = {
      "s": "Il le regarda. Il l'effaça du pouce avant qu'elle ne se réveille, et descendit à la réserve en gardant au bout du doigt la poussière blanche de son propre nom."
     }
    ],
-   "words": 1454
+   "words": 1466
   },
   {
    "id": "37-trois-portes",
@@ -9885,7 +9893,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait passé la journée enfouie au fond de Sophia, à ne pas exister. La nuit d'avant, seule sur le barrage, elle avait fait une chose qu'elle s'était interdite : elle avait imaginé. Imaginé la deuxième porte, la vraie, celle que Noé lui offrait. Rentrer. Se réveiller sur le lit de camp de la réserve, l'éclat froid sur le front, Ruben en larmes. Monter au dortoir. Trouver dans le dortoir D un homme grand, voûté, aux yeux gris, une mèche blanche sur la tempe, qui lui laissait des lentilles depuis deux ans. Lui dire : *je sais qui tu es*. Réapprendre son visage morceau par morceau, comme elle avait appris celui d'Iris, une nuit, à la lumière de la dernière lampe. Le perdre de nouveau, sans doute, dans un an, dans deux. Le réapprendre encore. Recommencer tant que la Rouille le permettrait, comme on recoud un vêtement qui se défait."
+     "s": "Elle avait passé la journée enfouie au fond de Sophia, à ne pas exister. La nuit d'avant, seule sur le barrage, elle avait fait une chose qu'elle s'était interdite : elle avait imaginé. Imaginé la deuxième porte, la vraie, celle que Noé lui offrait. Rentrer. Se réveiller sur le lit de camp de la réserve, l'éclat froid sur le front, Ruben en larmes. Monter au dortoir. Trouver dans le dortoir D un homme grand, voûté, aux yeux gris, une mèche blanche sur la tempe, qui lui laissait des lentilles depuis trois ans. Lui dire : *je sais qui tu es*. Réapprendre son visage morceau par morceau, comme elle avait appris celui d'Iris, une nuit, à la lumière de la dernière lampe. Le perdre de nouveau, sans doute, dans un an, dans deux. Le réapprendre encore. Recommencer tant que la Rouille le permettrait, comme on recoud un vêtement qui se défait."
     },
     {
      "t": "p",
@@ -10310,7 +10318,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle repassait ce qu'Élise avait écrit d'eux, par fragments, de nuit en nuit, sans tout dire. Un homme qui lui laissait des lentilles depuis deux ans sans signer. Une femme qui avait oublié son visage et l'avait aimé de nouveau sans le reconnaître. Des règles d'archivistes. Un mètre entre leurs mains, tenu six semaines sur un parapet gelé. Et au bout de tout ça, à l'autre bout du temps, une petite fille qu'ils avaient faite ensemble et qu'ils avaient perdue tous les deux : Iris."
+     "s": "Elle repassait ce qu'Élise avait écrit d'eux, par fragments, de nuit en nuit, sans tout dire. Un homme qui lui laissait des lentilles depuis trois ans sans signer. Une femme qui avait oublié son visage et l'avait aimé de nouveau sans le reconnaître. Des règles d'archivistes. Un mètre entre leurs mains, tenu six semaines sur un parapet gelé. Et au bout de tout ça, à l'autre bout du temps, une petite fille qu'ils avaient faite ensemble et qu'ils avaient perdue tous les deux : Iris."
     },
     {
      "t": "p",
@@ -10555,7 +10563,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Dans un enfant qui dort pas. Je vis qu'une heure ou deux par nuit, quand il finit par s'endormir. Je peux pas sortir : sa mère ferme la porte à clé. Je peux pas parler : qui écouterait un gamin de neuf ans qui dit qu'il vient du futur ? Alors je frappais. C'est tout ce que je pouvais faire. Frapper au mur, et compter avec toi."
+     "s": "— Dans un enfant qui dort pas. Je vis que quelques heures par nuit, quand il finit par s'endormir. Je peux pas sortir : sa mère ferme la porte à clé. Je peux pas parler : qui écouterait un gamin de neuf ans qui dit qu'il vient du futur ? Alors je frappais. C'est tout ce que je pouvais faire. Frapper au mur, et compter avec toi."
     },
     {
      "t": "p",
@@ -10579,7 +10587,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Je sais ce que tu vas faire, dit-elle enfin. Je l'ai lu dans le carnet de Sophia, par la fenêtre, avec les yeux de Mathis, l'autre nuit. *Troisième porte. Rester.*"
+     "s": "— Je sais ce que tu vas faire, dit-elle enfin. Je t'ai vue l'écrire, l'autre nuit, par la fenêtre, avec les yeux de Mathis : trois colonnes, et la dernière toute seule. Après, je t'ai entendue la lire à voix haute, contre le mur. *Troisième porte. Rester.*"
     },
     {
      "t": "p",
@@ -10641,7 +10649,7 @@ window.BOOK = {
      "s": "Elle resta seule, le front contre la pierre froide, jusqu'à ce que le corps de Sophia la reprenne."
     }
    ],
-   "words": 1106
+   "words": 1121
   },
   {
    "id": "40-le-13-novembre",
@@ -11133,7 +11141,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle compta lentement, plus lentement que d'habitude, en articulant chaque chiffre à voix basse, avec la bouche d'un enfant qui ne la reconnaîtrait jamais. Ruben lui revint. Et les lentilles au cumin qu'on lui laissait au réfectoire quand elle était petite, sans signer. Il lui avait fallu vingt ans pour comprendre que c'était Ruben, et qu'il avait repris l'habitude de quelqu'un d'autre, qui faisait la même chose pour sa mère, avant. Et puis un dessin, une maison, un soleil aux rayons trop longs. Elle l'avait fait à sept ans. Adulte, elle le refaisait encore sur les murs de sa chambre de la salle des Cartes, sans savoir pourquoi."
+     "s": "Elle compta lentement, plus lentement que d'habitude, en articulant chaque chiffre à voix basse, avec la bouche d'un enfant qui ne la reconnaîtrait jamais. Ruben lui revint. Et les lentilles au cumin qu'on lui laissait au réfectoire quand elle était petite, sans signer. Il lui avait fallu vingt ans pour comprendre que c'était Ruben, et qu'il avait repris l'habitude de quelqu'un d'autre, qui faisait la même chose pour sa mère, avant. Et puis un dessin, une maison, un soleil aux rayons trop longs. Elle l'avait fait à sept ans. Adulte, elle le refaisait encore sur les murs de sa chambre de la salle des Cartes."
     },
     {
      "t": "p",
@@ -11203,7 +11211,7 @@ window.BOOK = {
      "s": "*Il fait jour. Il n'a plus peur.*"
     }
    ],
-   "words": 1524
+   "words": 1521
   },
   {
    "id": "42-la-derniere-nuit",
@@ -11532,7 +11540,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Ils redescendirent la rue des Fontaines sur le givre, à cinq heures du matin, la main dans la main. C'était la première fois qu'ils marchaient ainsi. Ils ne dirent rien. Le village dormait. La fontaine du carrefour était prise par la glace, et l'eau continuait de couler dessous : on l'entendait chuchoter dans le noir. Au premier étage de la maison voisine, derrière une vitre, une petite tache pâle les regardait passer, immobile. Élise leva les yeux. Elle sut. Elle ne s'arrêta pas. Elle leva seulement sa main libre vers la fenêtre, lentement, paume ouverte, et la tache pâle disparut."
+     "s": "En passant devant le laboratoire, Élise posa le badge de Kerr sur la première marche, à l'endroit de la lampe d'octobre. Elle n'en aurait plus besoin. Ils redescendirent la rue des Fontaines sur le givre, à cinq heures du matin, la main dans la main. C'était la première fois qu'ils marchaient ainsi. Ils ne dirent rien. Le village dormait. La fontaine du carrefour était prise par la glace, et l'eau continuait de couler dessous : on l'entendait chuchoter dans le noir. Au premier étage de la maison voisine, derrière une vitre, une petite tache pâle les regardait passer, immobile. Élise leva les yeux. Elle sut. Elle ne s'arrêta pas. Elle leva seulement sa main libre vers la fenêtre, lentement, paume ouverte, et la tache pâle disparut."
     },
     {
      "t": "p",
@@ -11630,7 +11638,7 @@ window.BOOK = {
      "s": "Elle ne dit pas soixante."
     }
    ],
-   "words": 2215
+   "words": 2241
   },
   {
    "id": "43-le-matin",
@@ -11750,7 +11758,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Bastien Kerr arriva à huit heures cinquante. Il aurait dû être là à sept heures, mais son badge avait disparu pendant la nuit. Il avait mis une heure et demie à le retrouver, dans le congélateur de la salle de pause, posé sur un bac à glaçons. À côté, il y en avait un second à son nom, celui qu'il avait perdu au début du mois. Il arriva avec une équipe de quatre personnes et deux caisses de matériel de découpe. Il trouva l'escalier occupé par des tuyaux et la galerie pleine de béton jusqu'au plafond de la brèche. Ménard lui tendit l'arrêté d'urgence signé par la préfecture à cinq heures du matin. Kerr le lut deux fois, puis le rendit."
+     "s": "Bastien Kerr arriva à huit heures cinquante. Il aurait dû être là à sept heures, mais son badge avait disparu pendant la nuit. Il avait mis une heure et demie à le retrouver, dans le congélateur de la salle de pause, posé sur un bac à glaçons. À côté, il y en avait un second à son nom, celui qu'il avait perdu au début du mois. Quelqu'un les avait rangés là tous les deux, côte à côte, comme une politesse. Il arriva avec une équipe de quatre personnes et deux caisses de matériel de découpe. Il trouva l'escalier occupé par des tuyaux et la galerie pleine de béton jusqu'au plafond de la brèche. Ménard lui tendit l'arrêté d'urgence signé par la préfecture à cinq heures du matin. Kerr le lut deux fois, puis le rendit."
     },
     {
      "t": "p",
@@ -12208,7 +12216,7 @@ window.BOOK = {
      "s": "Il leva la main, lentement, paume ouverte, comme on salue quelqu'un qu'on reverra."
     }
    ],
-   "words": 3480
+   "words": 3494
   },
   {
    "id": "44-interlude-anne",
@@ -12912,7 +12920,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La neuvième nuit, elle trouva le plancher qui grinçait à gauche du radiateur, le creux sous la lame, un carnet gris encore sous cellophane, et un stylo noir."
+     "s": "La neuvième nuit, elle trouva le plancher qui grinçait à gauche du radiateur, le creux sous la lame, un carnet gris encore sous cellophane, et un stylo noir. Dans l'armoire de famille, ce carnet-là était plein, usé, ramolli par cent ans de mains. Ici, il était neuf. Personne ne l'avait encore ouvert. Elle comprit que tout ce qu'elle avait lu, ici, n'avait pas encore eu lieu, ou n'aurait plus lieu : le monde avait été gratté comme une page, et elle écrivait la première ligne."
     },
     {
      "t": "p",
@@ -12932,7 +12940,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Avant de se coucher, elle alla à la fenêtre, sans savoir pourquoi. Dans les pages noires, le carnet de famille parlait d'une lumière qui s'éteignait trois fois. Elle n'y avait jamais cru."
+     "s": "Avant de se coucher, elle alla à la fenêtre. Dans les pages noires, le carnet de famille parlait d'une lumière qui s'éteignait trois fois. Elle n'y avait jamais cru."
     },
     {
      "t": "p",
@@ -12975,7 +12983,7 @@ window.BOOK = {
      "s": "Elle reviendrait toujours."
     }
    ],
-   "words": 1597
+   "words": 1651
   },
   {
    "id": "47-annexe",

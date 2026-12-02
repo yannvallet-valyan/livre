@@ -166,7 +166,7 @@ Depuis le début : la nuit de coupure dans le dortoir B, le premier cri, si faib
 
 ---
 
-Ils redescendirent la rue des Fontaines sur le givre, à cinq heures du matin, la main dans la main. C'était la première fois qu'ils marchaient ainsi. Ils ne dirent rien. Le village dormait. La fontaine du carrefour était prise par la glace, et l'eau continuait de couler dessous : on l'entendait chuchoter dans le noir. Au premier étage de la maison voisine, derrière une vitre, une petite tache pâle les regardait passer, immobile. Élise leva les yeux. Elle sut. Elle ne s'arrêta pas. Elle leva seulement sa main libre vers la fenêtre, lentement, paume ouverte, et la tache pâle disparut.
+En passant devant le laboratoire, Élise posa le badge de Kerr sur la première marche, à l'endroit de la lampe d'octobre. Elle n'en aurait plus besoin. Ils redescendirent la rue des Fontaines sur le givre, à cinq heures du matin, la main dans la main. C'était la première fois qu'ils marchaient ainsi. Ils ne dirent rien. Le village dormait. La fontaine du carrefour était prise par la glace, et l'eau continuait de couler dessous : on l'entendait chuchoter dans le noir. Au premier étage de la maison voisine, derrière une vitre, une petite tache pâle les regardait passer, immobile. Élise leva les yeux. Elle sut. Elle ne s'arrêta pas. Elle leva seulement sa main libre vers la fenêtre, lentement, paume ouverte, et la tache pâle disparut.
 
 Ils montèrent l'escalier raide. La quatrième marche glissa sous le pied d'Élise, comme la deuxième nuit, il y avait deux mois, et cette fois quelqu'un la retint.
 

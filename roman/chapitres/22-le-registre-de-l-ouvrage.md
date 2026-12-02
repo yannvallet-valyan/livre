@@ -34,7 +34,7 @@ Elle referma le cahier et alla se coucher.
 
 Le troisième soir, elle trouva l'autre écriture.
 
-Elle se cachait dans le cahier numéro 7, l'année 1986, et seulement dans les marges. Une écriture lente, ronde, appliquée, comme celle d'une enfant qui recopie un modèle. À l'encre noire, elle courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire.
+Elle se cachait dans le cahier numéro 7, l'année 1986, et seulement dans les marges. Une écriture lente, ronde, appliquée : celle du carnet sous son plancher. À l'encre noire, elle courait le long des pages, verticalement, de bas en haut, si fine qu'il fallait pencher le cahier sous la lampe pour la lire.
 
 Des chiffres, rien que des chiffres.
 

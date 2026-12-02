@@ -92,7 +92,7 @@ Le soleil se couchait derrière la crête. La vase que le lac avait abandonnée 
 
 — De tout. De vous, aussi.
 
-Étienne s'arrêta. Ils étaient au tournant du sentier, juste au-dessus de l'ancienne grève, là où, cinq semaines plus tôt, quelqu'un s'était réveillé pieds nus dans le corps de Sophia. Elle ne le savait pas.
+Étienne s'arrêta. Ils étaient au tournant du sentier, juste au-dessus de l'ancienne grève, là où, cinq semaines plus tôt, quelqu'un s'était réveillé pieds nus dans le corps de Sophia. Elle ne savait pas que c'était là.
 
 — Moi non plus, je sais pas, dit-il. Je sais juste qu'il y a quelqu'un en moi qui passe ses nuits à attendre quelqu'un en vous. Et que moi, je passe mes journées à vous attendre. Ça fait beaucoup d'attente pour deux corps.
 

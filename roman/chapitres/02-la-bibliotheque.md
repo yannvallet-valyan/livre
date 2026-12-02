@@ -38,7 +38,7 @@ Iris leva les yeux. Il y eut cette seconde qu'Élise avait appris à redouter, l
 
 — Bonjour.
 
-Élise s'assit près d'elle sans la toucher. Les médecins disaient que c'était mieux : les enfants « rouillés » prenaient peur quand des gens qu'ils ne reconnaissaient pas les touchaient. Élise posa ses mains à plat sur ses cuisses et attendit.
+Élise s'assit près d'elle sans la toucher. Les médecins disaient que c'était mieux : les enfants « rouillés » prenaient peur quand des gens qu'ils ne reconnaissaient pas les touchaient. Chez Iris, la Rouille n'avait pris qu'une chose : le visage de sa mère. Le reste, elle le gardait. Chez les enfants, disaient les médecins, il arrivait que le cristal s'arrête là, sur un seul visage, comme s'il n'avait eu faim que de celui-là. Élise posa ses mains à plat sur ses cuisses et attendit.
 
 Sur l'ardoise, il y avait une maison, un toit en triangle, une porte. Un soleil dans le coin, avec des rayons tout autour, si longs qu'ils débordaient du cadre. Devant la maison, une silhouette : un rond pour la tête, deux points, une bouche, et des cheveux courts, hérissés comme ceux d'Élise.
 

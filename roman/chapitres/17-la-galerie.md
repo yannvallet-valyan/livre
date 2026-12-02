@@ -38,7 +38,7 @@ Au bout de deux cents mètres, le béton s'arrêtait.
 
 Quelqu'un avait percé le mur.
 
-Une ouverture rectangulaire, grossièrement étayée de poutres, donnait directement sur l'ancien fond du lac. Derrière, aucune lumière. Rien que la vase : une paroi verticale de sédiments gris, mise à nu par la baisse des eaux, compacte, lisse et luisante comme une falaise d'argile.
+Une ouverture rectangulaire, grossièrement étayée de poutres, traversait le béton jusqu'à l'ancien fond du lac. Derrière, aucune lumière. Rien que la vase : une paroi verticale de sédiments gris, compacte, lisse et luisante comme une falaise d'argile, plaquée contre le mur depuis soixante-dix ans. Quelques mètres plus loin, derrière cette épaisseur de boue, dormait ce qui restait du lac. Rien d'autre ne retenait l'eau.
 
 Et dans la vase, les veines.
 

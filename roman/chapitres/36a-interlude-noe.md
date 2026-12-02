@@ -48,11 +48,11 @@ Elle le regarda. Elle avait le front d'Élise et les sourcils de Noé, les yeux 
 
 — Elle est jolie.
 
-— Elle a les cheveux longs. Là, je lui ai fait courts. Je sais pas faire les longs.
+— Ses cheveux, ils piquent. Mais en haut, y en a qui se lèvent tout seuls. Je sais pas faire ceux-là.
 
 — On peut essayer.
 
-Il prit une craie et traça, autour de la tête ronde, de longues lignes qui descendaient jusqu'aux épaules. Iris le regarda faire, très sérieuse.
+Il prit une craie et traça, au sommet de la tête ronde, trois petits traits dressés, un peu de travers, comme un épi qu'aucune eau ne couche. Iris le regarda faire, très sérieuse.
 
 — Tu sais faire, toi.
 

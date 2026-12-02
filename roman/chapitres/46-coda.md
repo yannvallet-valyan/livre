@@ -92,7 +92,7 @@ La sixième nuit, elle ouvrit le réfrigérateur et mangea une pomme. Enfant, da
 
 ---
 
-La neuvième nuit, elle trouva le plancher qui grinçait à gauche du radiateur, le creux sous la lame, un carnet gris encore sous cellophane, et un stylo noir.
+La neuvième nuit, elle trouva le plancher qui grinçait à gauche du radiateur, le creux sous la lame, un carnet gris encore sous cellophane, et un stylo noir. Dans l'armoire de famille, ce carnet-là était plein, usé, ramolli par cent ans de mains. Ici, il était neuf. Personne ne l'avait encore ouvert. Elle comprit que tout ce qu'elle avait lu, ici, n'avait pas encore eu lieu, ou n'aurait plus lieu : le monde avait été gratté comme une page, et elle écrivait la première ligne.
 
 Elle s'assit à la table de la cuisine. Les doigts de son hôte saisirent le stylo d'eux-mêmes, de la main gauche, et elle les laissa faire. Les lettres vinrent lentement, une à une, appliquées, comme celles d'une enfant qui recopie un modèle.
 
@@ -102,7 +102,7 @@ Elle relut la page. Puis elle l'arracha d'un geste. La déchirure partit en biai
 
 Elle ne savait pas pourquoi elle faisait cela. Elle savait seulement que cette page devait exister quelque part, plus tard, pour quelqu'un. Au fond de l'armoire de la chambre, elle trouva une boîte à chaussures pleine de vieilles photos et glissa la page tout en dessous, sous un jeune homme en bottes de pêcheur debout au milieu d'un lac sans eau.
 
-Avant de se coucher, elle alla à la fenêtre, sans savoir pourquoi. Dans les pages noires, le carnet de famille parlait d'une lumière qui s'éteignait trois fois. Elle n'y avait jamais cru.
+Avant de se coucher, elle alla à la fenêtre. Dans les pages noires, le carnet de famille parlait d'une lumière qui s'éteignait trois fois. Elle n'y avait jamais cru.
 
 Là-haut, accrochée au flanc du barrage, la petite fenêtre jaune de la cabine était allumée.
 

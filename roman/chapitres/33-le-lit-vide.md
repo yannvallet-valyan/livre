@@ -64,7 +64,7 @@ Sacha entra sous le toit du lavoir et s'assit sur le rebord de pierre, à un mè
 
 — Je… je me souviens pas de toi.
 
-— Je sais. C'est la seule chose dont je suis sûr depuis deux ans.
+— Je sais. C'est la seule chose dont je suis sûr depuis trois ans.
 
 Elle se mit à trembler. Il ne fit pas un geste vers elle.
 
@@ -88,7 +88,7 @@ Puis la Rouille avait effacé son visage de la tête d'Élise. Sur le barrage, i
 
 — Pourquoi ?
 
-— Parce que, pour la première fois depuis deux ans, tu me regardais sans avoir peur.
+— Parce que, pour la première fois depuis trois ans, tu me regardais sans avoir peur.
 
 Élise se couvrit la bouche de la main. La main de Sophia.
 

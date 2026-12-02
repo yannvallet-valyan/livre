@@ -38,7 +38,7 @@ Sacha servit les lentilles dans deux bols et s'assit en face d'elle, à l'autre 
 
 Elles étaient trop salées.
 
-Exactement trop salées. Exactement comme elle les aimait. Exactement comme les lentilles qu'elle trouvait chaque midi au réfectoire du refuge, à sa place, depuis deux ans, sans savoir d'où elles venaient.
+Exactement trop salées. Exactement comme elle les aimait. Exactement comme les lentilles qu'elle trouvait chaque midi au réfectoire du refuge, à sa place, depuis trois ans, sans savoir d'où elles venaient.
 
 Elle reposa la cuillère. Quelque chose lui monta dans la gorge, sans nom, sans souvenir, d'un endroit beaucoup plus profond que la mémoire. Elle se mit à pleurer. Sans un sanglot : les larmes coulaient toutes seules sur les joues de Sophia, pendant qu'elle restait assise, le dos droit, immobile.
 

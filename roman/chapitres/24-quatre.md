@@ -84,7 +84,7 @@ Au bout du zinc, deux habitués s'en prenaient à un troisième, qui en était �
 
 L'homme leva son verre vers eux, sans se fâcher.
 
-— Bourré la nuit, on peut pas me voler mon corps.
+— Paraît qu'au labo, ils te volent tes nuits. Bourré, on peut pas me les voler.
 
 — Et qui voudrait te le voler, ton corps ?
 
