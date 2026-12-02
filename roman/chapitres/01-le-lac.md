@@ -6,7 +6,7 @@
 
 Le froid vint avant tout le reste. Avant le nom, avant la peur, avant même l'idée qu'il y eût quelqu'un pour avoir froid.
 
-Le froid monta par la plante des pieds, une morsure nette, minérale. Peu à peu, dans le désordre de ce réveil, Élise comprit qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle n'avait rien décidé. Ces pieds n'étaient pas les siens, ni ce corps : celui d'une autre femme, dans une autre époque, qui dormait encore. Il se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise, et Élise venait de se glisser dedans.
+D'abord une morsure nette, minérale, qui montait par la plante des pieds. Puis, peu à peu, dans le désordre de ce réveil, Élise comprit qu'elle se tenait debout sur une surface dure, humide, légèrement inclinée. Du gravier. Elle ne marchait pas. Elle n'avait rien décidé. Ces pieds n'étaient pas les siens, ni ce corps : celui d'une autre femme, dans une autre époque, qui dormait encore. Il se tenait là, face à l'eau, comme un manteau qu'on a laissé sur une chaise, et Élise venait de se glisser dedans.
 
 *Ne bouge pas. Compte.*
 

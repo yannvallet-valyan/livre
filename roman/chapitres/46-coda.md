@@ -64,7 +64,7 @@ Cinquante-huit. Cinquante-neuf.
 
 Le froid vint avant tout le reste.
 
-Le froid monta par la plante des pieds, une morsure nette, minérale. Du gravier, mouillé, incliné. Le lac, noir, sans lune. À droite, une paroi immense, et tout en haut une lampe jaune. Un ronronnement grave qui lui traversait les côtes.
+Une morsure nette, minérale, qui montait par la plante des pieds. Du gravier, mouillé, incliné. Le lac, noir, sans lune. À droite, une paroi immense, et tout en haut une lampe jaune. Un ronronnement grave qui lui traversait les côtes.
 
 Élise compta jusqu'à soixante. Le corps qu'elle venait de prendre, celui de la femme à l'encre bleue, ne se débattit pas.
 
