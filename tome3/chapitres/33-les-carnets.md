@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 3 mai 2174.*
+#### Le refuge, 3 mai 2174
 
 Il lut les carnets le jour de ses dix-huit ans, comme il l'avait promis.
 

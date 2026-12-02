@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 4 février 2047.*
+#### Vallorce, 4 février 2047
 
 Trois semaines après ses dix-huit ans, il s'arrêta au milieu du chemin de halage, et il ne sut plus rien dire.
 

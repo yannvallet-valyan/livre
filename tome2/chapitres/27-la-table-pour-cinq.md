@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 13 novembre 1958
+
 Le jeudi 13 novembre, à trois heures de l'après-midi, la maison était vide de tout, sauf de la table.
 
 On avait emporté le buffet, la huche, les deux lits, la malle, le missel. Les voisins avaient prêté une charrette. Le chantier avait mis un camion à disposition, qui attendait, moteur éteint, devant la porte, sous le bruit de la pluie. On devait partir à l'aube pour l'appartement du Haut, trois pièces au-dessus de la boulangerie, avec un poêle qui fumait. Rose avait tout rangé. Elle n'avait laissé que la table, une grande table de noyer, noire de soixante ans de mains, qu'on n'avait pas eu la place de charger.

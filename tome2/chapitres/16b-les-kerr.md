@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 6 mai 2046
+
 La maison des Kerr dominait la place, comme un geste d'autorité.
 
 C'était une grande bâtisse blanche, aux volets bleus, qu'on appelait « la préfecture » parce qu'elle avait la rigidité d'un bâtiment public. Elle avait été construite en 2031, à l'époque où Léthé avait obtenu ses premiers brevets, par un architecte de Genève qui avait dessiné une façade lisse, sans balcon, sans corniche, où la pierre semblait avoir été polie à la main. Un escalier de six marches montait à une porte à double battant. Il y avait, sur le seuil, un paillasson qui disait *Bienvenue* dans toutes les langues.

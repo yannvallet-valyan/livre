@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14 juillet 1958
+
 Elle n'avait pas voulu venir. Elle était venue quand même.
 
 Odette Girard se tenait à l'ombre du contrefort, sous le tilleul le plus vieux de la place, son verre de vin dans la main et son tablier gris sur la robe. Elle ne dansait pas. Elle regardait. Il y avait, sous les lampions de papier, cent cinquante personnes qui riaient trop fort, qui buvaient trop vite, qui s'embrassaient sans honte, avec cette gaieté un peu folle des gens qui savent. Elle les connaissait tous. Elle les connaissait mieux qu'eux-mêmes ne se connaissaient. Elle savait qui, dans dix ans, ne serait plus là. Elle savait qui oublierait. Elle savait qui, le 14 novembre, pleurerait en silence dans un camion.

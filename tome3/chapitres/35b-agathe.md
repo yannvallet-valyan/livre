@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2 mars 2178.*
+#### Le refuge, 2 mars 2178
 
 Agathe mourut le 2 mars 2178, à quatre heures du matin, dans la chambre qu'elle occupait depuis quarante ans.
 

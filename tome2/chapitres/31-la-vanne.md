@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14 novembre 1958
+
 Jean Roch n'avait pas dormi.
 
 Il avait installé Anselme au Haut, dans l'appartement au-dessus de la boulangerie, parmi les caisses, sous la garde de la Marie des Combes. À cinq heures, il l'avait repris, endormi, dans la cabine du camion : il n'avait pas pu le laisser. Il avait demandé à trois collègues de venir avec lui, vers cinq heures, en camion. Il leur avait dit : « C'est pour ma femme. » Ils n'avaient pas posé de questions. C'étaient des hommes comme lui, des bûcherons, des scieurs, qui avaient perdu des mères, des frères, des maisons. Ils avaient hoché la tête.

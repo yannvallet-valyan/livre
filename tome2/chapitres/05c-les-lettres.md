@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juillet-août 1958
+
 Elle commença par écrire.
 
 C'était la solution des gens bien élevés. Elle avait appris, à Lyon, que quand on veut changer le monde on envoie une lettre, au propre, et qu'on la signe. Ici, il n'y avait ni écran ni imprimante, pas même une machine à écrire. Elle avait un crayon, trois feuilles arrachées à un cahier d'écolier, et la lampe de la cuisine. Elle s'installa à la table de noyer, dans la nuit, pendant que Rose dormait, et se mit à composer une supplique.

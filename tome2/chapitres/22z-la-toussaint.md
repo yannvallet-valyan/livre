@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 2 novembre 1958
+
 Le cimetière du Bas était plus beau que jamais.
 
 On l'avait nettoyé la semaine précédente, à la serpe, avec une fureur de ménagères avant une noce. On avait arraché les ronces, redressé les croix, rebouché les trous creusés par les taupes. On avait lavé les stèles au savon noir. On avait apporté des chrysanthèmes : des blancs, des jaunes, des bronze, des gros comme des têtes d'enfants, qu'on avait cultivés tout l'été sur les talus en prévision de cette fête. Le dimanche 2 novembre, de huit heures du matin à la nuit, il y eut de la fleur partout, jusque sur les tombes que personne n'avait visitées depuis des années.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 2047-2050
+
 Ils vécurent ensemble quatre ans, dans la maison d'en haut.
 
 Étienne leur avait cédé les deux pièces au-dessus du cabinet, avec le poêle et la vue sur la place. Il n'avait posé aucune condition. Il montait le soir, trois marches à la fois pour un homme de soixante-huit ans, déposer sur la table un pain, un bocal de confiture, un livre qu'il avait aimé. Il disait : « Je ne veux pas déranger. » Puis il restait. Iris faisait du thé. Théo, qui ne mangeait presque pas, regardait le vieux médecin avec un respect étrange, une douceur très ancienne.

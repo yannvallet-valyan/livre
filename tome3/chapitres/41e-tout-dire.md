@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Même nuit.*
+#### Vallorce, nuit du 16 au 17 octobre 2026. Premier tour
 
 Il leur dit tout, et ce fut Kerr qui parla.
 

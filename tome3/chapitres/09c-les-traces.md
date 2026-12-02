@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2154-2155. La nuit.*
+#### Le refuge, 2154-2155. La nuit
 
 Il revenait chaque soir dans un corps qui avait vécu sans lui.
 

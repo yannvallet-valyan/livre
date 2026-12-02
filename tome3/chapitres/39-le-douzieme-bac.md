@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, nuit du 13 au 14 novembre 2026. Quarante-septième tour.*
+#### Vallorce, nuit du 13 au 14 novembre 2026. Quarante-septième tour
 
 Dans la nuit du 13 au 14 novembre 2026, à trois heures, il posa l'aiguille dans le douzième bac.
 
@@ -10,7 +10,7 @@ C'était un geste de rien, de ceux que l'on fait sans y penser, avec deux doigts
 
 Il avait à peine dormi. K. dormait, dans le fond de ce même corps : c'était la seule nuit où il le laissait, d'ordinaire, prendre la main. Kerr s'était réveillé à trois heures moins le quart, la joue sur un cahier, dans une cuisine au bord du lac, et il était venu dans la nuit sans réfléchir. Il avait repassé dans sa tête tout ce que disaient les carnets. Le douzième bac. L'aiguille. Un geste qu'il avait vu faire à un autre, dans un autre corps, un matin de novembre, à une autre heure : un homme que tout le monde appelait K., dans un tour plus ancien, qui avait posé le fragment dans la vase, puis reculé de trois pas, comme devant un autel.
 
-Il savait ce qui en découlerait. Il savait que, le même jour, dans l'après-midi, une femme de trente-huit ans viendrait vider les bacs avec des gants, en retenant son souffle, et qu'elle trouverait, au fond du plus petit, une aiguille, une seule, couchée dans la vase. Qu'elle la fixerait. Qu'elle la garderait. Qu'une fiole, étiquetée à l'encre bleue, *Vallorce, 14/11/2026*, dormirait onze ans dans un tiroir, jusqu'à ce qu'une main l'ouvre.
+Il savait ce qui en découlerait. Il savait que, le même jour, dans l'après-midi, une femme de trente-huit ans viendrait vider les bacs avec des gants, en retenant son souffle, et qu'elle trouverait, au fond du plus petit, une aiguille, une seule, couchée dans la vase. Qu'elle la fixerait. Qu'elle la garderait. Qu'une fiole, étiquetée à l'encre bleue, *Vallorce, 14/11/2026*, dormirait cent quinze ans, sur une étagère puis dans une armoire de famille,, jusqu'à ce qu'une main l'ouvre.
 
 Il savait que, sans ce geste, il n'y aurait pas de Rouille B, pas de 2141, pas d'Élise qui part en 2137, pas d'Iris qui part en 2164, pas de page qui arrive en 1980, pas de Conseil, pas de tour. Pas de Kerr.
 

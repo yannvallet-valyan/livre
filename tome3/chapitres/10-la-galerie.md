@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, octobre 2026. Premier tour.*
+#### Vallorce, octobre 2026. Premier tour
 
 Il connaissait la date par cœur.
 

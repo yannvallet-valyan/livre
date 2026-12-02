@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, octobre-décembre 2026. Premier tour
+
 Hélène Varenne avait soixante-six ans, un deux-pièces au quatrième étage d'un immeuble de la Croix-Rousse, et une théière qu'elle ne quittait pas.
 
 Elle ouvrit la porte à sa fille un mardi d'octobre, à onze heures du soir, sans qu'on ait téléphoné. Elle regarda le manteau mal boutonné, la valise qui n'était pas une valise mais un sac de sport, les cernes violets, et elle ne posa aucune question. Elle s'effaça pour la laisser entrer. Elle dit :
@@ -22,7 +24,7 @@ Sophia téléphona à l'agence de l'eau, le huitième jour. Elle prétendit une 
 
 ---
 
-Le onzième matin, Sophia se pencha au-dessus de l'évier et vomit, et Hélène, qui épluchait une carotte, posa son couteau.
+Un matin de la fin novembre, Sophia se pencha au-dessus de l'évier et vomit, et Hélène, qui épluchait une carotte, posa son couteau.
 
 — Quel mois ?
 
@@ -95,5 +97,7 @@ Sophia ne répondit pas. Elle posa sa main à plat sur la table, à côté de ce
 Elle écrivit à Étienne en novembre. Quatre pages, à l'encre bleue. Elle les relut. Elle les déchira. Elle en écrivit une, plus courte : *Pardon de ne pas t'avoir attendu. Je ne sais pas ce qui s'est passé. Ne me cherche pas.* Elle la plia, la mit dans une enveloppe, écrivit l'adresse du cabinet de la place de l'église, et la glissa au fond d'un tiroir.
 
 Elle la posterait un jour. Elle ne la posta jamais.
+
+En décembre, un carton arriva de Vallorce, sans un mot : les quarante-trois fioles, emballées une à une dans du papier journal. L'adresse était de l'écriture d'Étienne. Sophia les rangea sur une étagère, par date, et ne lui écrivit pas pour le remercier.
 
 Le 14 novembre, elle apprit par la radio qu'un laboratoire suisse venait d'extraire, « dans des conditions de sécurité exemplaires », un gisement minéral d'un lac des Alpes. Elle éteignit le poste. Elle resta debout dans la cuisine, la main sur le ventre, qu'elle ne retira pas cette fois.

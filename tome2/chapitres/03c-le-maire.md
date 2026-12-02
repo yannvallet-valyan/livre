@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, mi-juin 1958
+
 On les convoqua à la mairie un samedi soir de la mi-juin, à huit heures, après les travaux.
 
 La mairie de Vallorce-le-Bas était une pièce unique, en rez-de-chaussée, au-dessus de laquelle on avait peint à la chaux *LIBERTÉ ÉGALITÉ FRATERNITÉ*, avec une faute à *fraternité* que personne n'avait jamais osé corriger. Il y avait un poêle, un buste de Marianne en plâtre aux joues écaillées, une table recouverte de feutre vert, et vingt-trois chaises de paille, une par famille, que le secrétaire avait alignées en demi-cercle avec la solennité d'un chef d'orchestre. Il en vint dix-neuf. Les quatre absents avaient envoyé leurs fils.

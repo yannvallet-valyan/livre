@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, 8 mars 2041
+
 Hélène Varenne mourut le 8 mars 2041, à quatre heures de l'après-midi, par un jour de grésil, dans son lit de fer peint, sous le crucifix qu'elle n'avait jamais enlevé.
 
 Elle avait refusé l'hôpital. Elle avait dit au médecin : « Je suis chez moi. » Il avait haussé les épaules, laissé une ordonnance, promis de repasser. Elle avait gardé ses lunettes, son tricot, sa théière sur la table de nuit. Elle respirait avec un bruit de papier froissé. Elle avait quatre-vingt-un ans. Elle n'avait jamais eu l'air si petite.
@@ -43,7 +45,7 @@ Hélène avait rouvert les yeux. Elle regardait le plafond, très attentivement.
 
 — Quoi ?
 
-— La chanson. C'était la sienne. Il la chantait, la nuit. Il ne savait pas qu'il la chantait. Je l'ai entendue cinq ans.
+— La chanson. C'était la sienne. Il la chantait, la nuit. Il ne savait pas qu'il la chantait. Je l'ai entendue deux ans.
 
 Iris retint son souffle.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, nuit du 12 au 13 novembre 1958
+
 La dernière nuit où ils couchèrent dans leur lit, ils ne dormirent pas.
 
 C'était la nuit du mercredi 12 novembre. Les camions avaient emporté, dans l'après-midi, les deux armoires, la commode, la huche. Il ne restait que le lit, qu'on ne démonterait que le lendemain, et la table, qu'on n'emporterait pas. Les murs, nus, avaient pris une couleur d'os. Le poêle, éteint, laissait monter du conduit une odeur de suie froide. Il faisait un froid sec, immobile, de première gelée.
@@ -98,4 +100,4 @@ Il la regarda. Ses yeux étaient troubles, très doux. Il dit, après un moment 
 
 — Je ne te changerais pas, dit-il, c'est tout.
 
-Elle lui prit la main. Elle l'entraîna vers la porte. Elle ne se retourna pas.
+Elle lui prit la main. Elle l'entraîna vers la cuisine. Elle ne se retourna pas.

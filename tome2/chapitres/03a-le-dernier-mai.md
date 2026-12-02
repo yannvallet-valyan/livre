@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, dernier dimanche de mai 1958
+
 Le dernier dimanche de mai 1958, Rose fit le pain comme les autres dimanches, et ne pensa pas une seule fois qu'elle était seule dans son corps.
 
 Elle se leva à quatre heures, avant le coq, avant l'enfant. Elle alluma le poêle avec les sarments de la veille. Elle sortit la pâte du pétrin, où elle avait levé toute la nuit sous un linge, et la retourna sur la table de noyer, d'un coup de reins, comme sa mère le lui avait appris. Elle la travailla en silence. Elle avait les avant-bras blancs jusqu'au coude. Elle aimait cette heure-là : la maison qui dormait, le feu qui prenait, ses propres mains qui savaient sans qu'elle leur demande.

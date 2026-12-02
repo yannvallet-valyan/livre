@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 14 novembre 2159.*
+#### Le refuge, 14 novembre 2159
 
 Ruben écrivit dans le registre rouge le 14 novembre 2159, pour la dernière fois.
 

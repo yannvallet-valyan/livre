@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 16-17 octobre 1958
+
 Rose entendit la voix le matin du jeudi 16 octobre.
 
 Elle était à genoux devant le petit autel qu'elle s'était fait dans un coin de la chambre, une étagère, un crucifix, une photographie de sa mère, et elle priait comme on prie quand on n'a plus que cela : à voix basse, en regardant le mur. Elle disait le *Je vous salue Marie*, qu'elle savait par cœur depuis l'enfance. Elle venait d'arriver à *priez pour nous pauvres pécheurs*, et quelqu'un, très doucement, de l'intérieur, lui répondit :

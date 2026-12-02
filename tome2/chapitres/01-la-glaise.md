@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juin 1958
+
 L'odeur vint avant tout le reste. De la lessive à la cendre, un fond de lait tourné, et par-dessus, très loin, une odeur de terre ouverte qu'Iris reconnut sans pouvoir dire d'où.
 
 Elle ne bougea pas. *Compte.*

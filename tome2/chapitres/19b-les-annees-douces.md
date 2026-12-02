@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 2051-2059
+
 Il y eut des années douces. C'est ce qui rend la suite insupportable.
 
 Elle ne les voyait pas, sur le moment. On ne voit jamais le bonheur : on le vit comme on respire, avec distraction. Elle s'en aperçut plus tard, à rebours, en feuilletant ses souvenirs, et en comprenant que ces années-là, de l'été 2051 à l'automne 2059, étaient les seules de sa vie où elle avait cessé de compter.

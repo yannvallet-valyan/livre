@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, avril 2064
+
 Lise vint un soir d'avril 2064, sans prévenir, sans manteau, sous la pluie.
 
 Elle frappa à la porte de la rue des Fontaines vers dix heures. Iris ouvrit. Elle resta un instant sur le seuil, la main sur le loquet. Son amie se tenait là, trempée, les cheveux collés au visage, le maquillage en lambeaux, un sac de cuir à la main qu'elle serrait contre elle comme une bouée. Elle avait trente-sept ans. Elle en paraissait cinquante. Elle sentait la pluie, le vin et ce parfum de vanille et de métal qu'Iris reconnaissait entre mille.

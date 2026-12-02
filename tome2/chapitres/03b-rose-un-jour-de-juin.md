@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juin 1958
+
 Rose Roch se réveilla avec le goût de l'autre nuit dans la bouche, et ne sut pas dire lequel.
 
 Ce n'était pas nouveau. Cela durait depuis le début du mois : un fond de fatigue, de farine, de cire, une envie de pleurer qui n'avait pas de cause. Elle s'assit au bord du lit. Elle ne chercha pas à comprendre. Elle avait trop à faire.

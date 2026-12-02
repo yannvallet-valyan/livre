@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Même nuit.*
+#### Vallorce, nuit du 16 au 17 octobre 2026. Premier tour
 
 La voix changea au milieu d'une phrase.
 

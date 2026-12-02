@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, mars 2064
+
 Sacha avait quatorze ans le matin où elle le trouva assis sur son lit, les yeux ouverts, qui comptait.
 
 C'était un jeudi de mars 2064, à six heures dix. Il pleuvait. Elle venait de se lever, pieds nus, un châle sur les épaules, pour ouvrir le poêle et mettre la bouilloire à chauffer. En passant devant la chambre de son fils, elle avait entendu, à travers la porte entrouverte, un murmure régulier, comme un chapelet. Elle s'était arrêtée. Elle avait poussé la porte.

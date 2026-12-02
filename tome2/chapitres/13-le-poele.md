@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 12 septembre 1958
+
 Walther Kerr avait trente et un ans, un diplôme de l'École polytechnique de Zurich et une règle qu'il s'était donnée à vingt ans, devant le cercueil de son père : ne jamais signer ce qu'on n'a pas lu.
 
 Il lut. C'était le vendredi 12 septembre, dans la baraque des ingénieurs, un baraquement de planches qui sentait le tabac, l'encre et le poêle à sciure. La pluie battait le toit de tôle. Sur son bureau, entre les épures et la tasse de café froid, le gendarme du chantier avait déposé un dossier gris : trois feuillets dactylographiés, agrafés, dont le premier portait un nom en capitales.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, nuit du 8 au 9 juillet 2027
+
 Elle ne se souvint jamais que de deux mots.
 
 Tout le reste, plus tard, lui revint en morceaux, sans ordre, comme les pièces d'un puzzle qu'on aurait jeté d'une fenêtre : le néon qui grésillait au-dessus de la table, la peinture écaillée en forme de Bretagne, le goût de métal dans la bouche, le mot « poussez » dit par une femme qui avait l'accent du Sud, et qu'elle haïssait. Elle haïssait tout le monde. Elle haïssait son corps, qui ne lui obéissait plus, qui avait pris la décision de sa propre autorité, des mois plus tôt, une nuit qu'elle refusait de nommer.
@@ -24,7 +26,7 @@ Vers deux heures, les lampes s'éteignirent.
 
 Pas seulement les lampes : l'ascenseur, la machine qui comptait les battements, les pas dans le couloir. Un silence dense, sans bord, comme un puits. Quelqu'un dit : « Le groupe électrogène, ça va revenir. » Quelqu'un apporta des bougies, qui sentaient la cire d'église. La sage-femme travaillait dans un cercle jaune qui tremblait.
 
-Elle crut qu'elle allait mourir. Elle ne le dit à personne. Elle regardait le plafond et pensait à ses fioles : quarante-trois fioles de lacs, alignées sur une étagère, à Vallorce, qu'elle croyait ne jamais revoir. Elle pensait : *je n'ai pas fini mon rapport.* C'était absurde. C'était la seule pensée qui lui restât.
+Elle crut qu'elle allait mourir. Elle ne le dit à personne. Elle regardait le plafond et pensait à ses fioles : quarante-trois fioles de lacs, alignées sur une étagère, qu'un homme lui avait renvoyées de Vallorce sans un mot. Elle pensait : *je n'ai pas fini mon rapport.* C'était absurde. C'était la seule pensée qui lui restât.
 
 C'est alors qu'elle sentit quelqu'un.
 

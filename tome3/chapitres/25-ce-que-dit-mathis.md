@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, décembre 2163.*
+#### Le refuge, décembre 2163
 
 Ce fut un soir de décembre 2163 qu'Iris du présent décida de partir.
 

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, février 2064.*
+#### Vallorce, février 2064
 
 Il prit sa première pastille un mardi de février, à dix-huit heures douze, à l'infirmerie de l'école, avant l'étude.
 

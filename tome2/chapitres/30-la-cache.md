@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, décembre 2065
+
 Théo disparut la nuit de l'enterrement.
 
 Elle ne l'entendit pas partir. Elle s'était couchée tard, en robe noire, sans se déchausser, et elle avait dormi d'un sommeil de pierre. Le matin, la place à côté d'elle était froide. Il n'y avait pas d'empreinte dans le drap. Sur la table de la cuisine, posé sur la nappe au milieu des tasses sales, il y avait un mot. Une écriture fine, régulière, presque typographique.

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, septembre 2063.*
+#### Vallorce, septembre 2063
 
 Il avait vu venir cette visite pendant quarante ans.
 

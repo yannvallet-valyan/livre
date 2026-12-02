@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, septembre-octobre 2026. Premier tour.*
+#### Vallorce, septembre-octobre 2026. Premier tour
 
 Il y avait donc quelqu'un d'autre.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 4-13 novembre 1958
+
 L'abbé Perrin avait soixante et onze ans, une sciatique, et une église qu'on allait raser. Il avait reçu la veille, de la préfecture, une lettre de trois lignes qui lui accordait, « à titre gracieux », de déplacer le mobilier du culte avant le 14 novembre. Il l'avait lue deux fois, puis il l'avait glissée dans son bréviaire, à l'endroit des Vêpres, parce qu'il ne savait pas quoi en faire d'autre.
 
 Rose vint le voir le mardi 4 novembre, après la messe de sept heures. Elle attendit que l'église soit vide. Elle s'agenouilla devant le confessionnal, mais n'entra pas. Elle dit à travers la grille, à voix basse :

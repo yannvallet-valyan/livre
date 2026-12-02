@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 13 novembre 2164.*
+#### Le refuge, 13 novembre 2164
 
 Elle ne fit pas d'adieux.
 

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 2047-2050.*
+#### Vallorce, 2047-2050
 
 Il apprit, cette année-là, ce que c'est que de vivre avec quelqu'un.
 

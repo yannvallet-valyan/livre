@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, novembre 2176.*
+#### Le refuge, novembre 2176
 
 À vingt ans, Kerr savait presque tout, et cela ne lui servait à rien.
 

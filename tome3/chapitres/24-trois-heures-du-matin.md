@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 3 février 2050.*
+#### Vallorce, 3 février 2050
 
 Il avait lu la scène cent fois, et il n'était pas prêt.
 

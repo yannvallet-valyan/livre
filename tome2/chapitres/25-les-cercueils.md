@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 6-11 novembre 1958
+
 Le onze novembre, il fit un temps de vieille fête.
 
 C'était un mardi, sec et clair, d'un gris très doux, avec dans l'air une odeur de feuilles brûlées et de pain chaud. On avait, comme chaque année, fait sonner les cloches à la volée, bien que la sonnerie ne fût plus pour personne. On avait mis des chrysanthèmes sur le monument aux morts. On avait fait, à midi, l'office des anciens combattants, que le maire Fortier, en brassard, avait conduit d'une voix d'ancêtre.

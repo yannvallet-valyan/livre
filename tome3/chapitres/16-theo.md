@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, janvier-mars 2046.*
+#### Vallorce, janvier-mars 2046
 
 Il ouvrit les yeux dans un corps qui ne criait pas.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juillet 1958
+
 Elle chantait toutes les nuits.
 
 Elle ne l'avait pas décidé. Cela venait avec le crépuscule, quand Rose, épuisée, s'effondrait sur la paillasse, et que le corps, délivré de sa propriétaire, retrouvait ses vieux réflexes : s'asseoir au bord du lit de l'enfant, poser les mains à plat sur les cuisses, compter, et chanter.

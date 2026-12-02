@@ -2,13 +2,13 @@
 
 *(premier jet)*
 
-*Vallorce, novembre 2026. Quarante-septième tour.*
+#### Vallorce, novembre 2026. Quarante-septième tour
 
 Hugo avait dix-neuf ans, et il savait qu'il y avait un monsieur.
 
-Il ne l'aurait pas dit comme ça. Il aurait dit : « Il y a quelqu'un. » Il l'avait compris depuis qu'il était arrivé à Vallorce, le samedi 7 novembre, pour voir son père, sans savoir pourquoi il avait pris le train : une présence, à la lisière des choses, qui ne faisait pas de bruit. Un homme, quelque part dans la maison, dans la rue, au bord du lac, qui regardait. Pas méchant. Il en avait la certitude, à la façon dont on a celle d'un chien qui ne mord pas. Seulement très triste.
+Il ne l'aurait pas dit comme ça. Il aurait dit : « Il y a quelqu'un. » Il l'avait compris depuis qu'il était arrivé à Vallorce, le samedi 7 novembre, pour voir son père, sans savoir pourquoi il avait pris la route : une présence, à la lisière des choses, qui ne faisait pas de bruit. Un homme, quelque part dans la maison, dans la rue, au bord du lac, qui regardait. Pas méchant. Il en avait la certitude, à la façon dont on a celle d'un chien qui ne mord pas. Seulement très triste.
 
-Il n'en parlait à personne. Son père n'avait plus de sourire, depuis la mort de sa mère ; il parlait de plus en plus bas, par phrases courtes. Sophia, l'hydrologue, l'évitait. Il se sentait de trop. Il avait fait, en dix jours, une nuit de somnambulisme jusqu'au lac, et il avait failli s'y noyer ; son père l'avait retenu, dans l'eau jusqu'à la taille. Il l'avait remercié, le lendemain. Son père n'avait pas eu l'air de comprendre de quoi il parlait, comme si c'était un autre qui l'avait rattrapé.
+Il n'en parlait à personne. Son père n'avait plus de sourire, depuis la mort de sa mère ; il parlait de plus en plus bas, par phrases courtes. Sophia, l'hydrologue, lui parlait peu. Il se sentait de trop. Il avait fait, en dix jours, une nuit de somnambulisme jusqu'au lac, et il avait failli s'y noyer ; son père l'avait retenu, dans l'eau jusqu'à la taille. Il l'avait remercié, le lendemain. Son père n'avait pas eu l'air de comprendre de quoi il parlait, comme si c'était un autre qui l'avait rattrapé.
 
 Un soir, il en parla à celui qu'il appelait son père.
 
@@ -48,7 +48,7 @@ Il y eut un silence. Étienne posa sa main sur la table. Il dit, d'une voix un p
 
 ---
 
-Il le vit le 14 novembre.
+Il le vit le 14 novembre. Il était revenu de Grenoble la veille au soir, sans prévenir, malgré la consigne de son père, pour voir la fin des travaux.
 
 Ce fut un hasard. Il avait traîné jusqu'au laboratoire, avec l'idée de retrouver son père, au milieu de la cohue. Il avait vu la galerie noyée de béton, les hommes en orange, Sophia assise par terre, au milieu des tuyaux, qui souriait. Il s'était senti de trop. Il était sorti. Il s'était arrêté près d'un tilleul, pour renouer un lacet. Il avait levé les yeux. Il avait vu un homme assis sur un muret, de l'autre côté de la grille, en costume gris, le visage ravagé. Il serrait quelque chose dans son poing.
 
@@ -68,7 +68,7 @@ Il s'éloigna en courant.
 
 Il ne le revit jamais.
 
-Il y repensa pourtant, souvent, toute sa vie. Il y repensa à vingt-six ans, le jour de son mariage. À trente, en apprenant qu'on avait retrouvé, dans un tiroir de Sophia, une fiole qui n'aurait pas dû exister. À quarante-trois ans, en voyant sa propre fille naître, rousse, minuscule, furieuse, et quand on lui demanda un prénom. Il dit : « Élise. » Puis, après un temps : « Et en deuxième : Kerr. »
+Il y repensa pourtant, souvent, toute sa vie. Il y repensa à vingt-six ans, le jour de son mariage. À trente, le jour où Sophia, chez elle, à Lyon, lui montra sans un mot une fiole étiquetée à l'encre bleue qu'elle n'aurait pas dû garder. À quarante-trois ans, en voyant sa propre fille naître, rousse, minuscule, furieuse, et quand on lui demanda un prénom. Il dit : « Élise. » Puis, après un temps : « Et en deuxième : Kerr. »
 
 La sage-femme demanda : « C'est un prénom de famille ? »
 

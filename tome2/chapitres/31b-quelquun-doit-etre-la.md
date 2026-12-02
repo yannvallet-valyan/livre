@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14-15 novembre 1958
+
 À cinq heures cinquante, Walther Kerr se réveilla.
 
 Il ne dormait pas. Il se réveilla comme on remonte d'une plongée trop longue, par à-coups, avec le sentiment très net d'avoir été absent d'un endroit où l'on avait pourtant besoin de lui. Il était debout, au pied du mur. Il tenait un petit boîtier dans la main gauche, qui bourdonnait, et un crayon dans la main droite. Il ne se rappelait pas les avoir pris. Il ne se rappelait pas non plus avoir quitté la baraque.

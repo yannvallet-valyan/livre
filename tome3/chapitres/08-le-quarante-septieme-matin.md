@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, septembre 2026. Quarante-septième tour.*
+#### Vallorce, septembre 2026. Quarante-septième tour
 
 Il ouvrit les yeux dans le bureau de Bastien pour la quarante-septième fois.
 
@@ -28,7 +28,7 @@ Il ouvrit le cahier noir.
 
 Il le faisait chaque matin, avec la même lenteur, à la façon dont on ouvre une lettre dont on connaît d'avance le contenu. Le cahier avait un rythme : une page par nuit, parfois deux. Il commençait toujours par la même ligne : *Tour 47. J + n.* Puis des mesures, des notes, des phrases sèches, que l'écriture fine alignait sans une rature.
 
-*J + 0. Hôte B.K. : stable.*
+*J + 2. Hôte B.K. : stable.*
 
 *Piézomètre 4 : anomalie persistante.*
 

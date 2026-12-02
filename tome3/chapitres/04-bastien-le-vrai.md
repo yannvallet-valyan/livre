@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, septembre 2026. Premier tour.*
+#### Vallorce, septembre 2026. Premier tour
 
 Bastien Kerr rêvait qu'il écrivait.
 

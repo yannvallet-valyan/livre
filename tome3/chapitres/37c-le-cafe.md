@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, novembre 2026. Quarante-septième tour.*
+#### Vallorce, novembre 2026. Quarante-septième tour
 
 Sophia le vit trois fois, en novembre, et ne sut jamais qui il était.
 

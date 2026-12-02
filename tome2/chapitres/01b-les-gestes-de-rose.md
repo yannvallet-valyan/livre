@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juin 1958
+
 Ce fut le petit qui la remit au lit.
 
 Il la prit par un pan de jupe, sur la pente, et la ramena vers la maison avec la fermeté sans méchanceté de ceux qui obéissent à une règle qu'on ne leur a pas apprise : on ne reste pas dehors quand on a les pieds nus. Elle le laissa faire. Elle monta les marches, la main dans la sienne, petite, tiède, collante de sirop. Il ne dit rien d'autre. À la porte, il s'arrêta, la regarda de bas en haut, et dit, avec ce sérieux de vieux sacristain :

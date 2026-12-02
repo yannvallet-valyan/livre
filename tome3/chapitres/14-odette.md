@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce-le-Bas, juin 1958.*
+#### Vallorce-le-Bas, juin 1958
 
 Elle arriva à Vallorce-le-Bas par la boulangerie.
 
@@ -166,9 +166,9 @@ Elle le sut quand même.
 
 ---
 
-Elle rentra au refuge un matin de janvier 2161, dans son corps de trente ans, avec la farine encore sous les ongles.
+Elle rentra au refuge un matin de janvier 2161, dans son corps de trente ans, avec, lui semblait-il, la farine encore sous les ongles.
 
-Il l'attendait dans le couloir sud. Il avait son visage de garçon vide, ses yeux d'un brun très doux, sa façon de se tenir, les pieds l'un contre l'autre. Il avait, dans la main, un bol de lentilles, qu'il lui tendit sans un mot. Elle le prit.
+Il l'attendait dans le couloir sud. Il avait son visage de garçon vide, ses yeux gris au regard très doux, sa façon de se tenir, les pieds l'un contre l'autre. Il avait, dans la main, un bol de lentilles, qu'il lui tendit sans un mot. Elle le prit.
 
 — Vous revenez de loin, dit-il.
 

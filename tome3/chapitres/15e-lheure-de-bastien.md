@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Annecy, 14 août 2032. Premier tour.*
+#### Annecy, 14 août 2032. Premier tour
 
 Une fois par an, le 14 août, il rendait à Bastien une heure.
 

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 14 janvier 2047.*
+#### Vallorce, 14 janvier 2047
 
 Il avait quarante-quatre ans dans la tête, et ce soir-là il en avait dix-huit dans les mains.
 

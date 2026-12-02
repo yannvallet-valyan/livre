@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 13 octobre 1958
+
 Rose ne comprit pas, d'abord, pourquoi elle courait.
 
 Elle se réveilla, si l'on peut dire, au bas de la côte, dans une jupe de toile bleue qui n'était pas celle de la veille, les souliers pleins de poussière, le cœur battant à se rompre. Elle n'avait aucun souvenir de la journée. Elle avait un vide dans la bouche, comme après un très long sommeil. Elle sut une chose, une seule, avec la précision d'un cri : son fils.

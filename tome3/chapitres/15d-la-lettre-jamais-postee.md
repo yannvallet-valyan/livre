@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 12 décembre 2045.*
+#### Vallorce, 12 décembre 2045
 
 Étienne Marle avait soixante-cinq ans, et il ne recevait plus personne après six heures.
 

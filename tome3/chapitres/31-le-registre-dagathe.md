@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 3 mai 2166.*
+#### Le refuge, 3 mai 2166
 
 Elle lui lut le registre rouge le soir de ses dix ans.
 

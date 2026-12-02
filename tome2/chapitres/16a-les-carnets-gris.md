@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, avril 2046
+
 Elle ouvrit la valise de sa mère un dimanche d'avril, parce qu'il pleuvait et qu'elle n'avait plus d'excuse.
 
 Elle l'avait montée dans la chambre de Claire le premier soir, sans la défaire, et glissée sous le lit de fer. Elle l'y avait laissée quatre mois. Elle la sentait, la nuit, sous le sommier, comme on sent une bête endormie dans une pièce. Le matin, elle passait à côté sans la regarder. Étienne n'en parlait pas. Il était le seul homme qu'elle eût connu capable de ne pas parler d'une chose pendant quatre mois.

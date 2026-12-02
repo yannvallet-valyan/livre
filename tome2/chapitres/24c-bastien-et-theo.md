@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, octobre 2063
+
 Bastien Kerr vint à l'atelier un soir d'octobre 2063, sans prévenir, en manteau trop léger, appuyé sur une canne.
 
 Il avait soixante-douze ans. Il en paraissait quatre-vingt-dix. Il avait les cheveux blancs, rares, la peau translucide, les mains qui tremblaient, les yeux d'un bleu pâle qui n'avaient jamais su se fixer. Il avait quitté le laboratoire cinq ans plus tôt, sur ordre de ses médecins. Il vivait seul, dans la grande maison blanche, avec Madame Aubert et un chat. Il ne parlait presque plus à personne. On disait qu'il avait perdu la mémoire. C'était vrai à moitié.

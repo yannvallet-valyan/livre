@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, juillet 2040
+
 Lise Marchand avait des dents trop blanches et un rire qu'elle avait appris à régler. Elle était la première amie d'Iris, et la seule, et elle le savait.
 
 Elles se connaissaient depuis l'école primaire de la Croix-Rousse. Elles avaient partagé un bureau, un secret (la cachette des craies, derrière le radiateur de la salle de dessin), puis une manière de s'entendre qui n'avait pas besoin de mots. Lise parlait pour deux. Iris écoutait pour deux. À douze ans, au collège, une fille de quatrième avait traité Iris de « folle » parce qu'elle parlait toute seule dans la cour, et Lise l'avait giflée, puis avait dit à Iris : « Ne le refais pas devant les autres. » C'était sa façon d'aimer : protéger, et corriger.

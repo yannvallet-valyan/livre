@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 14 novembre 2026, 9 h 40. Quarante-septième tour.*
+#### Vallorce, 14 novembre 2026, 9 h 40. Quarante-septième tour
 
 À neuf heures quarante, le 14 novembre 2026, il y eut deux Iris dans le même cristal, et un seul homme pour le voir.
 

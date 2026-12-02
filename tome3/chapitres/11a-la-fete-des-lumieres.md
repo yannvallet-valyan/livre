@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 21 décembre 2158.*
+#### Le refuge, 21 décembre 2158
 
 Une nuit par an, au refuge, on allumait toutes les lampes.
 

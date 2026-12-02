@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 10 mai 2180.*
+#### Le refuge, 10 mai 2180
 
 Il partit à cinq heures du matin, le 10 mai 2180, par la porte de service du dortoir B, en laissant une lampe allumée.
 

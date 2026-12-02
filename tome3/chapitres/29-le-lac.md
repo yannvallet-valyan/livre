@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 19 décembre 2065.*
+#### Vallorce, 19 décembre 2065
 
 On enterra l'enfant le 19 décembre, par un matin de gel.
 

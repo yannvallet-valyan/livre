@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 20 août 1958
+
 Elle prépara le sabotage pendant onze nuits.
 
 C'est ce qu'elle se dirait ensuite, pour se pardonner : qu'elle avait pris le temps, qu'elle n'avait pas cédé à un coup de tête. Elle avait observé, vérifié, noté. Elle s'était fait un petit carnet, dans le fond de la huche, où elle consignait à la mine de plomb les heures de ronde, les tours de garde, les habitudes de chacun. Elle l'avait déchiré à l'aube du dixième jour, de peur qu'on le trouve. Elle l'avait appris par cœur.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 9 septembre 1958
+
 Le gendarme s'appelait Fabre. Il avait un cheval, un képi trop petit et le tact des hommes qui n'aiment pas leur métier. Il vint le mardi 9 septembre, vers dix heures, quand Rose pétrissait, les mains dans la pâte jusqu'aux poignets, et qu'elle ne pouvait pas essuyer ses larmes sans laisser de farine sur les joues.
 
 Elle ne pleurait pas pour une raison précise. Depuis la nuit de l'hôpital, sa maison s'était déplacée : un poids, comme un meuble dont on a changé la place. Elle dormait mieux. Elle dormait trop bien. Elle se réveillait avec des heures dans la bouche, des heures qu'elle n'avait pas vécues, et au bas de ses jupes, parfois, de la boue grise qu'elle n'avait pas ramassée.

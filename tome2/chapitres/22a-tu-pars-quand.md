@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, automne 2061
+
 Après l'enterrement de Léon, Sacha cessa de manger le pain.
 
 Il mangeait le reste : la soupe, les pommes de terre, la viande quand on en avait, les pommes du verger qu'Étienne laissait dans un cageot devant la porte. Mais il laissait le pain. Il le prenait, le rompait en deux, posait les moitiés de part et d'autre de son assiette, bien alignées, et n'y touchait plus. À la fin du repas, il les rangeait dans sa poche.

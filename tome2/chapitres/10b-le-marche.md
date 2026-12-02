@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, fin août 1958
+
 Elle retourna au lavoir la nuit du samedi, sans l'avoir décidé non plus. C'était devenu son habitude : ne rien décider, et se retrouver là.
 
 Odette Girard l'attendait. Elle avait les pieds dans l'eau, la jupe relevée, une couverture sur les épaules, et cette façon de ne pas se retourner qui, déjà, ne ressemblait plus à une façon de boulangère.

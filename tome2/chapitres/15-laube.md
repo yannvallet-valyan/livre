@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 3 octobre 1958
+
 Le vendredi 3 octobre, au petit matin, Iris ne s'endormit pas.
 
 Cela venait de l'habitude : elle comptait jusqu'à cinquante-neuf, elle sentait Rose remonter, ce mouvement doux de marée qui lui rendait son corps. Elle s'attendait à la glissade, au noir, au sommeil sans rêve. Elle compta cinquante-sept, cinquante-huit.

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 6 novembre 2026. Quarante-septième tour.*
+#### Vallorce, 6 novembre 2026. Quarante-septième tour
 
 Il avait répété cette scène quarante-six fois, et chaque fois elle lui faisait mal au même endroit.
 

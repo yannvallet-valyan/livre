@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, 2060-2062
+
 Mathis Delorme tenait un cahier depuis l'âge de neuf ans.
 
 Il l'avait commencé à Vallorce, un soir de pluie, au dos de la carte postale de Marseille que lui avait envoyée son père. Il avait écrit, de sa grosse écriture d'enfant : *Aujourd'hui j'ai vu deux dames dans les yeux de la maîtresse.* Il avait noté ensuite d'autres choses, au fil des années, sans y réfléchir : des rêves, des phrases surprises, des visages. Il notait ce que les autres ne voulaient pas voir. Il disait que c'était une manie. Il avait cinquante cahiers, maintenant, qu'il gardait dans la cave de la mairie, sous un drap, dans une malle de cuir.

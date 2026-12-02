@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Lyon, 2042-2045
+
 Sophia Varenne mourut le 2 décembre 2045, à cinquante-sept ans, dans l'appartement de la Croix-Rousse où elle avait élevé sa fille, à la fin d'un cancer qu'elle avait mis trois ans à reconnaître, parce qu'elle s'était toujours crue plus forte que les chiffres.
 
 Hélène était morte quatre ans plus tôt, en mars, d'une pneumonie, sans avoir dit le nom de la vallée. Il ne restait que les deux femmes dans le deux-pièces, la grande et la petite, séparées par une porte dont personne n'avait jamais osé faire le tour. Iris avait dix-huit ans. Elle avait passé ses dernières semaines à lire à sa mère des relevés de lacs, parce que c'était la seule chose qui la calmait.

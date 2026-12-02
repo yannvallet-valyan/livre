@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, juillet 2063
+
 L'été de 2063, Sacha apprit à nager, et ce fut la dernière chose que son père lui apprit.
 
 Il avait treize ans. Il avait grandi d'un coup, au printemps, de cette croissance brutale qui rend les garçons maladroits et les fait se cogner aux chambranles. Il avait des bras trop longs, des genoux pointus, une voix qui hésitait entre deux registres et qu'il évitait d'utiliser. Il passait ses journées au bord du lac, sous le saule creux, à lire. Il ne se baignait pas. Il disait que l'eau était froide. Il disait qu'elle sentait le fer. Il disait, quand on insistait, qu'il savait flotter et que cela suffisait.

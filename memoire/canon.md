@@ -128,3 +128,9 @@
 - (V3.109) **Propagation** : de 2027 à ~2088 la Rouille reste « une maladie de vallées » ; la Guerre du Partage fait sauter les barrages, l'eau des lacs gagne les fleuves, et en deux ans la Rouille arrête la guerre (T1 `26`).
 - (V3.109) **Galerie** : la brèche traverse le béton jusqu'à une paroi de vase plaquée contre le mur ; cette vase seule retient ce qui reste du lac, quelques mètres derrière (T1 `17`) ; captage d'eau potable profond, au pied du mur (T1 `28`).
 - (V3.109) **Nom Varenne** : depuis Anne, les Varenne transmettent le nom des mères (T1 `03`). Séparation Élise/Noé : **trois ans** avant 2137.
+
+- (V3.110) **Retour d'Iris du présent** (T3 `36b`) : elle ne se dissout pas dans Mathis parce que personne n'a consenti (règle « pour rester : un éclat, le sang, un compte, et quelqu'un qui consent », T2 `30`) ; Élise, elle, a le consentement écrit de Sophia. Iris revient onze jours plus tard (refuge, nov. 2164), vit à Maurville, rentre en déc. 2191.
+- (V3.110) **Fiole de Sophia** : sur l'étagère, puis dans l'armoire de famille, jusqu'en 2141 (Iris B). Hugo la voit chez Sophia vers 2037 (T3 `37d`).
+- (V3.110) **Tombe de Rose** : cimetière du haut (jamais noyé, agrandi en 1958), au fond contre le muret, sous un if, même dalle que Jean ; « Et la maison » (Anselme, au burin) puis « Et lui » (Kerr à la craie le 15 nov. 2026, gravé au clou par Anselme).
+- (V3.110) **Yeux de Tobie** : gris (c'est le corps) ; Walther n'en change que le regard.
+- (V3.110) **Hugo** repart le 9 nov. 2026, revient sans prévenir le 13 au soir (T3 `37d`).

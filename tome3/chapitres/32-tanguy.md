@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2170-2172.*
+#### Le refuge, 2170-2172
 
 Tanguy riait avec tout son corps.
 

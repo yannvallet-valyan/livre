@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, nuit du 13 au 14 novembre 1958
+
 Il se réveilla dans un corps qui ne criait pas.
 
 C'était la première chose qu'il remarqua : le silence. Il avait attendu, la poussée de l'hôte qui hurle, le cognement contre les parois, la plainte. Il n'y avait rien. Il y avait seulement, au fond, une sorte de tiédeur apaisée, de soupir, comme celle d'un homme qui s'endort dans un fauteuil, un soir, devant un feu. Il pensa : *il dort.* Il pensa : *il sait.*
@@ -40,7 +42,7 @@ Il l'entendit avant de la voir : un pas de femme, mesuré, qui marchait sur la b
 
 Puis la lueur du boîtier tomba sur elle.
 
-Il resta sans voix. Il ne comprit pas ce qui lui arrivait. Il y avait, dans ce visage de paysanne, quelque chose qu'il connaissait, et qu'il n'aurait pu dire : une façon de tenir le menton, de froncer à peine les sourcils, de se tenir très droite, sans bouger, comme quelqu'un qui retient quelque chose de très lourd. Il y avait un front trop grand pour sa figure. Il y avait, au coin de la paupière gauche, minuscule, presque invisible, un grain de beauté.
+Il resta sans voix. Il ne comprit pas ce qui lui arrivait. Il y avait, dans ce visage de paysanne, quelque chose qu'il connaissait, et qu'il n'aurait pu dire : une façon de tenir le menton, de froncer à peine les sourcils, de se tenir très droite, sans bouger, comme quelqu'un qui retient quelque chose de très lourd. Il y avait un front trop grand pour sa figure. Il crut voir, au coin de la paupière gauche, minuscule, presque invisible, un grain de beauté.
 
 Il sentit son cœur battre, dans la poitrine d'un homme qui n'était pas lui.
 

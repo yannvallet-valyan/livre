@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 2150-2152.*
+#### Le refuge, 2150-2152
 
 Il fallut deux ans à Iris pour apprendre son nom.
 

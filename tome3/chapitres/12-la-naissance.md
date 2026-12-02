@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 3 mai 2156.*
+#### Le refuge, 3 mai 2156
 
 La nuit où Kerr naquit, les lampes s'éteignirent.
 
@@ -76,7 +76,7 @@ Les lampes se rallumèrent d'un coup, avec un petit gémissement de moteur. Il y
 
 La porte s'ouvrit.
 
-Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se tenait Tobie. Il avait sa blouse grise de rouillé, ses cheveux en désordre, ses yeux d'un brun très doux. Il avait le souffle court. Il avait couru. Il les regarda, tous les trois, la mère, l'enfant, le technicien, avec une expression que Ruben n'avait jamais vue chez ce corps vidé : une pâleur de condamné qui apprend sa grâce.
+Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se tenait Tobie. Il avait sa blouse grise de rouillé, ses cheveux en désordre, ses yeux gris, d'une douceur qui n'était pas celle de Sacha. Il avait le souffle court. Il avait couru. Il les regarda, tous les trois, la mère, l'enfant, le technicien, avec une expression que Ruben n'avait jamais vue chez ce corps vidé : une pâleur de condamné qui apprend sa grâce.
 
 — Je suis désolé, dit-il. Il était trop tôt, je n'ai pas pu.
 

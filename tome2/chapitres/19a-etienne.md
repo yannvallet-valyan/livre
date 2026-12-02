@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, avril 2050
+
 Le docteur Marle avait soixante-dix ans le jour où il comprit qu'il ne mourrait pas seul.
 
 Il ne l'avait pas décidé. C'était venu d'une manière sourde, par petites touches, au fil des mois, comme une odeur qui s'installe dans une pièce. Il l'avait compris un matin d'avril 2050, en descendant à la cuisine, en robe de chambre, avec le journal sous le bras, dont il n'avait lu que le titre : de nouveaux échantillons de Vallorce partaient pour la station internationale, là-haut, où l'on espérait les étudier loin des dormeurs. Il avait haussé les épaules. Il ne croyait pas qu'on pût mettre quoi que ce soit hors de portée des dormeurs. Iris était assise à la table, un nourrisson contre elle, la tête penchée. Elle chantait. Il s'était arrêté sur le seuil, la main sur la rampe. Il avait senti, dans sa poitrine, une chose qu'il n'avait pas sentie depuis la mort de Claire : l'impression d'être attendu.

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, octobre 2062
+
 Ils se disputèrent pour la première fois à propos du sel, un samedi d'octobre 2062, et ce n'était pas du sel qu'il s'agissait.
 
 Elle avait fait des lentilles. Elle en faisait souvent, l'automne, avec un oignon, une carotte, une feuille de laurier, parce que Sacha les aimait et que le boucher de la place avait encore augmenté ses prix. Elle les avait goûtées à midi. Elle les avait trouvées justes. Quand elle revint du cabinet, à sept heures, la casserole était sur le coin du poêle, le couvercle de travers, et la cuillère en bois posée à côté, parallèle au bord de la cuisinière.
@@ -112,7 +114,7 @@ Il hocha la tête. Il alla à la huche, sortit le pain, en coupa deux tranches, 
 
 — Je sais.
 
-— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages.
+— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages. Et que, quand il était petit, quelqu'un lui laissait tous les midis des lentilles trop salées, et qu'il n'a jamais su faire autrement.
 
 Iris le regarda. Elle ne demanda pas de quel corps il parlait.
 

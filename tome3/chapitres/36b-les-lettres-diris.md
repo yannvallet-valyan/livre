@@ -2,9 +2,9 @@
 
 *(premier jet)*
 
-*Maurville et ailleurs, 2165-2180.*
+#### Maurville et ailleurs, 2165-2180
 
-Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute.
+Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute. Élise était restée parce que Sophia l'avait voulu, par écrit, en sachant. Mathis, lui, avait neuf ans, et personne ne lui avait rien demandé. *Pour rester : un éclat, le sang, un compte, et quelqu'un qui consent.* Personne n'avait consenti. Le corps de l'enfant l'avait rendue.
 
 Elle s'était endormie au fond de Mathis, le 14 novembre, à l'aube, dans une chambre de 2026 où un enfant n'avait plus peur du noir. Onze jours plus tard, sur le lit de camp de la réserve, elle avait rouvert les yeux dans son propre corps, avec la peur du noir d'un autre dans les mains et un automne entier qui ne lui appartenait plus. Walther, qui n'avait pas quitté la pièce d'à côté, l'avait trouvée assise, le front encore rouge. Elle lui avait fait promettre. Personne ne devait savoir, et Kerr moins que personne : elle lui avait déjà dit au revoir, et l'on ne dit pas au revoir deux fois à un enfant de huit ans. Elle était partie avant l'aube, par la porte des citernes.
 

@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, octobre 1958
+
 Le gardien de la prison du chef-lieu lui avait donné une pomme, le jour de sa libération, et Jean l'avait gardée dans sa poche pendant tout le chemin du retour, quatorze kilomètres, sans la manger. Il ne savait pas pourquoi. Il l'avait posée sur le buffet. Elle y était restée trois semaines, ridée, brune, odorante, que personne n'osait jeter.
 
 Il avait compris, en prison, trois choses.

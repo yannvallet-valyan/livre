@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 14 mai 2177.*
+#### Le refuge, 14 mai 2177
 
 Le 14 mai 2177, il fit beau, pour la première fois depuis longtemps.
 

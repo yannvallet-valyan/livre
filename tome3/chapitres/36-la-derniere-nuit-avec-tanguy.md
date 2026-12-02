@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 9 mai 2180.*
+#### Le refuge, 9 mai 2180
 
 Il leur restait une nuit, et personne ne le savait que lui.
 

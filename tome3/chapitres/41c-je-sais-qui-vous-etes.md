@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Même nuit, un peu avant deux heures.*
+#### Vallorce, nuit du 16 au 17 octobre 2026, un peu avant deux heures. Premier tour
 
 Ils arrivèrent du barrage, côte à côte, à un mètre l'un de l'autre, gelés jusqu'aux os.
 

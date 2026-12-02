@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, juillet 2153.*
+#### Le refuge, juillet 2153
 
 Un matin de juillet 2153, Tobie leva la tête, et ce n'était pas lui.
 
@@ -18,7 +18,7 @@ Celui-ci avait levé la cuillère, de lui-même, et cherchait à se rappeler com
 
 — Pardon, madame, dit-il.
 
-Elle ne répondit pas. Il se tourna enfin vers elle, avec une lenteur de myope. Il avait des yeux d'un brun très doux, qu'elle ne lui connaissait pas, des yeux d'un homme qui n'a pas dormi depuis longtemps et qui n'en tire aucune vanité. Il ne souriait pas. Il s'efforçait seulement de ne pas faire peur.
+Elle ne répondit pas. Il se tourna enfin vers elle, avec une lenteur de myope. Il avait les yeux gris de Tobie, mais un regard d'une douceur qu'elle ne lui connaissait pas, des yeux d'un homme qui n'a pas dormi depuis longtemps et qui n'en tire aucune vanité. Il ne souriait pas. Il s'efforçait seulement de ne pas faire peur.
 
 — Je crois que je me suis trompé de siècle, dit-il.
 

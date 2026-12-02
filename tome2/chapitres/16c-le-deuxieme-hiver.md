@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, hiver 2046-2047
+
 Le cabinet du docteur Marle sentait la cire d'abeille, le café brûlé et la laine mouillée.
 
 Il occupait le premier étage d'une maison de pierre aux volets verts, sur la place de l'église, au-dessus de la pharmacie, avec une salle d'attente aux chaises dépareillées, un bureau encombré de dossiers, une salle de soins dont les placards de verre brillaient comme des vitrines de pharmacie. Le sol était de lino vert. La fenêtre donnait sur la place. Au-dessus de la porte, une clochette de cuivre annonçait les patients, d'un son que le médecin disait ne plus entendre depuis quarante ans et qui, pourtant, le faisait lever la tête à chaque fois.

@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, 9 juillet 2046.*
+#### Vallorce, 9 juillet 2046
 
 Elle eut dix-neuf ans le 9 juillet 2046, et personne ne le savait que lui.
 

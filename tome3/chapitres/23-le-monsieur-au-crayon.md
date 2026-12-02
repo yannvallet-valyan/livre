@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, hiver 2162-2163.*
+#### Le refuge, hiver 2162-2163
 
 Il avait six ans, et il tenait un crayon comme on tient un oiseau.
 

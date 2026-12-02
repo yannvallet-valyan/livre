@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, septembre 2063
+
 Lise Marchand vint à Vallorce un mardi de septembre 2063, en voiture de société, avec une mallette de cuir et un chemisier blanc qui n'avait pas un pli.
 
 Elle avait trente-six ans. Elle dirigeait désormais, chez Léthé, un département dont le nom changeait chaque année : *Développement pédiatrique*, puis *Santé du sommeil de l'enfant*, puis *Programmes de bien-être*. Elle avait gardé le sourire de l'enfance, trop blanc, trop réglé, qu'elle ajustait. Elle serra Iris dans ses bras, longuement, sur le seuil de la petite maison de la rue des Fontaines, et l'odeur de son parfum, vanille et métal, remonta toute l'enfance à Iris d'un coup.

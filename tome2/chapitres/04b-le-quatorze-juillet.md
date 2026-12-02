@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, 14 juillet 1958
+
 Ils avaient décidé de le faire quand même.
 
 C'était le dernier, tout le monde le savait, et personne ne l'avait dit. On l'avait organisé à la petite semaine, sans comité, sans affiches : le maire avait prêté la place de l'église, la Marie des Combes avait promis des gâteaux, les frères Peyret, qui jouaient de l'accordéon et du violon depuis 1946, avaient dit qu'ils viendraient s'ils n'étaient pas morts. On avait tendu des guirlandes de papier entre les tilleuls. On avait dressé deux tréteaux pour le vin. On avait même, par une sorte d'ironie sans cruauté, accroché au fronton de la mairie une banderole en papier crépon : *VIVE VALLORCE.*

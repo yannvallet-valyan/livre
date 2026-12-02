@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, 8 mai 2180.*
+#### Le refuge, 8 mai 2180
 
 Il y descendit le 8 mai 2180, à l'heure où l'autre n'y était pas, et l'autre y était.
 

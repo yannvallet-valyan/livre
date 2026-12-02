@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce, automne 2064 - décembre 2065
+
 À quinze ans, Sacha ne comptait plus.
 
 Il avait cessé de le faire à l'automne 2064. Les premières semaines, Iris n'avait pas osé s'en réjouir. Elle l'observait à table, à la dérobée : il mangeait peu, parlait peu, souriait de temps en temps, d'un sourire en retard sur lui-même. Il ne dessinait plus de maison. Il ne chantait plus. Il avait des absences, de plus en plus longues, de plus en plus profondes, où il restait immobile, une cuillère à la main, les yeux dans le vague.

@@ -13107,6 +13107,10 @@ window.BOOK = {
    "title": "La glaise",
    "blocks": [
     {
+     "t": "d",
+     "s": "Vallorce-le-Bas, juin 1958"
+    },
+    {
      "t": "p",
      "s": "L'odeur vint avant tout le reste. De la lessive à la cendre, un fond de lait tourné, et par-dessus, très loin, une odeur de terre ouverte qu'Iris reconnut sans pouvoir dire d'où."
     },
@@ -13293,7 +13297,7 @@ window.BOOK = {
      "s": "Elle ne se retourna pas tout de suite. Elle savait ce qu'elle verrait. Elle savait aussi qu'il n'avait pas parlé à elle."
     }
    ],
-   "words": 1613,
+   "words": 1616,
    "tome": 2
   },
   {
@@ -13302,6 +13306,10 @@ window.BOOK = {
    "label": "Chapitre 2",
    "title": "Les gestes de Rose",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, juin 1958"
+    },
     {
      "t": "p",
      "s": "Ce fut le petit qui la remit au lit."
@@ -13479,7 +13487,7 @@ window.BOOK = {
      "s": "Elle posa le charbon. Elle regarda le mur. Elle sentit le cœur battre dans sa poitrine, très fort."
     }
    ],
-   "words": 1493,
+   "words": 1496,
    "tome": 2
   },
   {
@@ -13488,6 +13496,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Ce qu'elle ne se rappelait pas",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, puis Lyon, 17-20 octobre 2026. Premier tour"
+    },
     {
      "t": "p",
      "s": "*Cahier noir. Tour 1, J + 31.*"
@@ -13513,11 +13525,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait toujours noté tout. C'était la première fois qu'une nuit entière manquait à ses relevés. Elle avait noté, pendant quinze ans, des niveaux de lacs, des températures de l'eau, des cotes de barrages et des jours de crue, dans une série de carnets qu'elle gardait dans une valise, par ordre de date, avec l'espoir confus qu'un jour quelqu'un voudrait les lire. Elle avait noté la mort de son père, sans le connaître, dans la marge d'un relevé de Chambéry. Elle avait noté les jours d'après sa séparation d'avec Julien, en trois colonnes : *dormi, mangé, pleuré.* Il n'y avait rien, pour la nuit du 16."
+     "s": "Elle avait toujours noté tout. C'était la première fois qu'une nuit entière manquait à ses relevés. Elle avait noté, pendant quinze ans, des niveaux de lacs, des températures de l'eau, des cotes de barrages et des jours de crue, dans une série de carnets qu'elle gardait dans une valise, par ordre de date, avec l'espoir confus qu'un jour quelqu'un voudrait les lire. Elle avait noté la mort de sa grand-mère, qu'elle n'avait pas connue, dans la marge d'un relevé de Chambéry. Elle avait noté les jours d'après sa séparation d'avec Julien, en trois colonnes : *dormi, mangé, pleuré.* Il n'y avait rien, pour la nuit du 16."
     },
     {
      "t": "p",
-     "s": "Elle se leva, but un verre d'eau debout, et refit, comme chaque matin, l'inventaire de ce qui lui restait. Un plafond à poutres qui n'était pas celui de sa chambre. Un drap qui sentait la lavande et le médicament. Une main d'homme, large, chaude, posée sur sa hanche gauche à l'endroit exact du bleu de septembre. Et, dans sa propre bouche, la nuit, une phrase prononcée par quelqu'un d'autre, d'une voix qui avait ses consonnes et pas sa façon de les poser."
+     "s": "Elle se leva, but un verre d'eau debout, et refit, comme chaque matin depuis le samedi, l'inventaire de ce qui lui restait de ce matin-là. Un plafond à poutres qui n'était pas celui de sa chambre. Un drap qui sentait la lavande et le médicament. Une main d'homme, large, chaude, posée sur sa hanche gauche à l'endroit exact du bleu de septembre. Et, dans sa propre bouche, la nuit, une phrase prononcée par quelqu'un d'autre, d'une voix qui avait ses consonnes et pas sa façon de les poser."
     },
     {
      "t": "p",
@@ -13602,7 +13614,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "À quarante kilomètres, sur une aire d'autoroute déserte, elle s'arrêta, ouvrit la portière, et vomit dans l'herbe humide, jusqu'à ce que son corps cesse de lui demander des comptes. Elle s'essuya la bouche. Elle resta penchée un moment, une main sur le ventre. Elle la retira très vite, sans savoir pourquoi."
+     "s": "À quarante kilomètres, sur une aire d'autoroute déserte, elle s'arrêta, ouvrit la portière, et vomit dans l'herbe humide, jusqu'à ce que son corps cesse de lui demander des comptes. Elle s'essuya la bouche. Elle resta penchée un moment, les mains sur les genoux. Elle vomissait sa peur, se dit-elle."
     },
     {
      "t": "p",
@@ -13617,7 +13629,7 @@ window.BOOK = {
      "s": "Elle remonta dans la voiture. Elle roula jusqu'à Lyon sans s'arrêter."
     }
    ],
-   "words": 1461,
+   "words": 1474,
    "tome": 2
   },
   {
@@ -13626,6 +13638,10 @@ window.BOOK = {
    "label": "Chapitre 3",
    "title": "La main de Jean",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, juin 1958"
+    },
     {
      "t": "p",
      "s": "Elle apprit la maison comme on apprend une langue : par les objets, et en se trompant."
@@ -13828,7 +13844,7 @@ window.BOOK = {
      "s": "Elle resta immobile jusqu'à l'aube, les doigts d'un autre dans les siens, à regarder la bougie se consumer, en pensant à la femme qui allait se réveiller dans ce lit, dans cette maison, avec le goût de cette nuit dans la bouche. Elle pensa qu'elle devait quelque chose à cette femme. Elle ne savait pas quoi. Elle sut seulement, à la dernière seconde, avant que le sommeil la reprenne, qu'elle le paierait."
     }
    ],
-   "words": 1701,
+   "words": 1704,
    "tome": 2
   },
   {
@@ -13837,6 +13853,10 @@ window.BOOK = {
    "label": "Chapitre 4",
    "title": "Le dernier mai",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, dernier dimanche de mai 1958"
+    },
     {
      "t": "p",
      "s": "Le dernier dimanche de mai 1958, Rose fit le pain comme les autres dimanches, et ne pensa pas une seule fois qu'elle était seule dans son corps."
@@ -14106,7 +14126,7 @@ window.BOOK = {
      "s": "Elle souffla la lampe et monta se coucher, seule dans son lit, seule dans sa tête, pour l'une des dernières fois de sa vie."
     }
    ],
-   "words": 1436,
+   "words": 1442,
    "tome": 2
   },
   {
@@ -14115,6 +14135,10 @@ window.BOOK = {
    "label": "Chapitre 5",
    "title": "Rose, un jour de juin",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, juin 1958"
+    },
     {
      "t": "p",
      "s": "Rose Roch se réveilla avec le goût de l'autre nuit dans la bouche, et ne sut pas dire lequel."
@@ -14316,7 +14340,7 @@ window.BOOK = {
      "s": "Elle ne sut jamais pourquoi elle s'était arrêtée là."
     }
    ],
-   "words": 1345,
+   "words": 1348,
    "tome": 2
   },
   {
@@ -14325,6 +14349,10 @@ window.BOOK = {
    "label": "Chapitre 6",
    "title": "La réunion",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, mi-juin 1958"
+    },
     {
      "t": "p",
      "s": "On les convoqua à la mairie un samedi soir de la mi-juin, à huit heures, après les travaux."
@@ -14578,7 +14606,7 @@ window.BOOK = {
      "s": "Elle sentit son regard dans son dos jusqu'à la place."
     }
    ],
-   "words": 1471,
+   "words": 1474,
    "tome": 2
   },
   {
@@ -14587,6 +14615,10 @@ window.BOOK = {
    "label": "Chapitre 7",
    "title": "Lyon",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, octobre-décembre 2026. Premier tour"
+    },
     {
      "t": "p",
      "s": "Hélène Varenne avait soixante-six ans, un deux-pièces au quatrième étage d'un immeuble de la Croix-Rousse, et une théière qu'elle ne quittait pas."
@@ -14627,7 +14659,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le onzième matin, Sophia se pencha au-dessus de l'évier et vomit, et Hélène, qui épluchait une carotte, posa son couteau."
+     "s": "Un matin de la fin novembre, Sophia se pencha au-dessus de l'évier et vomit, et Hélène, qui épluchait une carotte, posa son couteau."
     },
     {
      "t": "p",
@@ -14773,10 +14805,14 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "En décembre, un carton arriva de Vallorce, sans un mot : les quarante-trois fioles, emballées une à une dans du papier journal. L'adresse était de l'écriture d'Étienne. Sophia les rangea sur une étagère, par date, et ne lui écrivit pas pour le remercier."
+    },
+    {
+     "t": "p",
      "s": "Le 14 novembre, elle apprit par la radio qu'un laboratoire suisse venait d'extraire, « dans des conditions de sécurité exemplaires », un gisement minéral d'un lac des Alpes. Elle éteignit le poste. Elle resta debout dans la cuisine, la main sur le ventre, qu'elle ne retira pas cette fois."
     }
    ],
-   "words": 1258,
+   "words": 1309,
    "tome": 2
   },
   {
@@ -14785,6 +14821,10 @@ window.BOOK = {
    "label": "Chapitre 8",
    "title": "Le quatorze juillet",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 14 juillet 1958"
+    },
     {
      "t": "p",
      "s": "Ils avaient décidé de le faire quand même."
@@ -14978,7 +15018,7 @@ window.BOOK = {
      "s": "Elle l'avait déjà pris. Il lui faudrait, pour le restituer, vivre jusqu'au bout dans la peau d'une femme qui avait été heureuse sans elle."
     }
    ],
-   "words": 1219,
+   "words": 1223,
    "tome": 2
   },
   {
@@ -14987,6 +15027,10 @@ window.BOOK = {
    "label": "Chapitre 9",
    "title": "Odette, le bal",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 14 juillet 1958"
+    },
     {
      "t": "p",
      "s": "Elle n'avait pas voulu venir. Elle était venue quand même."
@@ -15117,7 +15161,7 @@ window.BOOK = {
      "s": "*59.*"
     }
    ],
-   "words": 972,
+   "words": 976,
    "tome": 2
   },
   {
@@ -15126,6 +15170,10 @@ window.BOOK = {
    "label": "Chapitre 10",
    "title": "Les deux voix",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, juillet 1958"
+    },
     {
      "t": "p",
      "s": "Elle chantait toutes les nuits."
@@ -15269,7 +15317,7 @@ window.BOOK = {
      "s": "Elle resta ainsi jusqu'à l'aube, le front contre la chaux, les doigts à plat sur le mur, à ne pas dormir, à se demander qui, sur cette terre, pouvait connaître un air qu'elle croyait n'appartenir qu'à elle."
     }
    ],
-   "words": 1258,
+   "words": 1261,
    "tome": 2
   },
   {
@@ -15278,6 +15326,10 @@ window.BOOK = {
    "label": "Chapitre 11",
    "title": "Le lavoir",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, fin juillet 1958"
+    },
     {
      "t": "p",
      "s": "Le vieux lavoir de Vallorce-le-Bas se trouvait en contrebas du village, à l'abri d'un mur de pierre, au bord de l'eau que la source alimentait depuis plus de trois siècles. Il avait deux bassins, un toit de lauzes noires, des dalles lisses où l'on posait les genoux. La nuit, il sentait la mousse et le linge mouillé. Il portait l'odeur de toutes les mains qui l'avaient frotté."
@@ -15480,7 +15532,7 @@ window.BOOK = {
      "s": "— Comme ça, je me reconnais."
     }
    ],
-   "words": 1161,
+   "words": 1165,
    "tome": 2
   },
   {
@@ -15489,6 +15541,10 @@ window.BOOK = {
    "label": "Chapitre 12",
    "title": "Les lettres",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, juillet-août 1958"
+    },
     {
      "t": "p",
      "s": "Elle commença par écrire."
@@ -15576,7 +15632,7 @@ window.BOOK = {
      "s": "Elle regarda la clé à molette, qui dormait dans le tiroir aux couteaux. Elle ne savait pas encore à quoi elle servirait."
     }
    ],
-   "words": 866,
+   "words": 869,
    "tome": 2
   },
   {
@@ -15585,6 +15641,10 @@ window.BOOK = {
    "label": "Chapitre 13",
    "title": "Vas-y",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, nuit du 8 au 9 juillet 2027"
+    },
     {
      "t": "p",
      "s": "Elle ne se souvint jamais que de deux mots."
@@ -15630,7 +15690,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle crut qu'elle allait mourir. Elle ne le dit à personne. Elle regardait le plafond et pensait à ses fioles : quarante-trois fioles de lacs, alignées sur une étagère, à Vallorce, qu'elle croyait ne jamais revoir. Elle pensait : *je n'ai pas fini mon rapport.* C'était absurde. C'était la seule pensée qui lui restât."
+     "s": "Elle crut qu'elle allait mourir. Elle ne le dit à personne. Elle regardait le plafond et pensait à ses fioles : quarante-trois fioles de lacs, alignées sur une étagère, qu'un homme lui avait renvoyées de Vallorce sans un mot. Elle pensait : *je n'ai pas fini mon rapport.* C'était absurde. C'était la seule pensée qui lui restât."
     },
     {
      "t": "p",
@@ -15684,7 +15744,7 @@ window.BOOK = {
      "s": "Elle se rappelait seulement ces deux mots, qui resteraient toute sa vie dans sa bouche comme une pierre qu'on ne crache pas. *Vas-y.* Elle les avait dits. Elle les avait voulus. Elle ne saurait jamais à qui."
     }
    ],
-   "words": 951,
+   "words": 962,
    "tome": 2
   },
   {
@@ -15693,6 +15753,10 @@ window.BOOK = {
    "label": "Chapitre 14",
    "title": "Le somnambule",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, 9 juillet 2027"
+    },
     {
      "t": "p",
      "s": "Étienne Marle avait parcouru deux cents kilomètres sans le savoir."
@@ -15845,7 +15909,7 @@ window.BOOK = {
      "s": "Il se réveilla à Grenoble, avec les joues mouillées, sans savoir de quoi."
     }
    ],
-   "words": 970,
+   "words": 974,
    "tome": 2
   },
   {
@@ -15855,12 +15919,16 @@ window.BOOK = {
    "title": "L'ingénieur du soir",
    "blocks": [
     {
+     "t": "d",
+     "s": "Vallorce-le-Bas, août 1958"
+    },
+    {
      "t": "p",
      "s": "En août, elle cessa de dormir."
     },
     {
      "t": "p",
-     "s": "Elle n'en tirait aucune gloire. C'était une nécessité de comptable : il y avait trois mois avant la vanne, soixante-dix nuits à peu près, et chacune comptait. Elle ne pouvait pas se permettre de les passer à rêver. Elle se couchait à neuf heures, la main d'Anselme dans la sienne, pendant que Jean prenait son poste de nuit au chantier. Elle fermait les yeux, comptait jusqu'à cinquante-neuf. Elle sentait Rose glisser, avec ce soupir d'enfant qui se rend. Puis elle se relevait, sans bruit, et allait voir ce qu'on faisait de la vallée."
+     "s": "Elle n'en tirait aucune gloire. C'était une nécessité de comptable : il y avait trois mois avant la vanne, quatre-vingts nuits à peu près, et chacune comptait. Elle ne pouvait pas se permettre de les passer à rêver. Elle se couchait à neuf heures, la main d'Anselme dans la sienne, pendant que Jean prenait son poste de nuit au chantier. Elle fermait les yeux, comptait jusqu'à cinquante-neuf. Elle sentait Rose glisser, avec ce soupir d'enfant qui se rend. Puis elle se relevait, sans bruit, et allait voir ce qu'on faisait de la vallée."
     },
     {
      "t": "p",
@@ -15888,7 +15956,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle le connaissait de bien plus loin. Elle le connaissait comme on connaît le nom d'une maladie, qui vous a pris quelqu'un. Un Kerr dirigeait le laboratoire de Vallorce, en 2026. Un Kerr avait fait fabriquer les comprimés. Un Kerr, peut-être, avait déposé dans le cahier de son compagnon, Théo, les premières lignes de la méthode. Elle essaya de se rappeler les prénoms. Elle n'y arriva pas. La mémoire de Rose lui coupait les ponts, par endroits, comme un pont qu'on a laissé brûler."
+     "s": "Elle le connaissait de bien plus loin. Elle le connaissait comme on connaît le nom d'une maladie, qui vous a pris quelqu'un. Un Kerr dirigeait le laboratoire de Vallorce, en 2026. Un Kerr avait fait fabriquer les comprimés. Un Kerr, peut-être, avait déposé dans le cahier de son compagnon, Théo, les premières lignes de la méthode. Elle essaya de se rappeler les prénoms. Elle n'y arriva pas. La mémoire de Rose recouvrait la sienne, par endroits, comme une eau trouble."
     },
     {
      "t": "p",
@@ -16016,7 +16084,7 @@ window.BOOK = {
      "s": "Elle résolut de ne rien faire de l'un ni de l'autre."
     }
    ],
-   "words": 1363,
+   "words": 1362,
    "tome": 2
   },
   {
@@ -16025,6 +16093,10 @@ window.BOOK = {
    "label": "Chapitre 16",
    "title": "La craie",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, 2030-2039"
+    },
     {
      "t": "p",
      "s": "Elle apprit à lire avant de savoir marcher droit."
@@ -16206,7 +16278,7 @@ window.BOOK = {
      "s": "Ce fut son premier vrai mensonge. Elle en garda un goût de craie dans la bouche, pendant des années."
     }
    ],
-   "words": 1223,
+   "words": 1225,
    "tome": 2
   },
   {
@@ -16215,6 +16287,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Sophia, la nuit",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, hiver 2034"
+    },
     {
      "t": "p",
      "s": "Sophia Varenne ne s'était jamais pardonné d'avoir dit oui."
@@ -16345,7 +16421,7 @@ window.BOOK = {
      "s": "Elle ne put jamais dire à sa fille que, cette nuit-là, de l'autre côté de la cloison, quelqu'un, avec une voix qui n'était pas celle de l'enfant, avait dit, très doucement : *Je te le promets, Sophia.*"
     }
    ],
-   "words": 1028,
+   "words": 1031,
    "tome": 2
   },
   {
@@ -16354,6 +16430,10 @@ window.BOOK = {
    "label": "Chapitre 17",
    "title": "Le quai",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, juillet 2036"
+    },
     {
      "t": "p",
      "s": "Hélène l'emmena voir le fleuve le jour de ses neuf ans."
@@ -16459,7 +16539,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Et puis, une nuit, dit Hélène, il s'est tourné vers moi. Il m'a regardée. Il m'a dit : « Madame, pardon. Je crois que je me suis trompée de lit. » Avec la voix d'une autre. Je n'ai jamais pu le chasser de mes oreilles. Je suis partie le lendemain. J'avais une petite fille de deux ans. Je l'ai prise sous le bras. J'ai pris le train."
+     "s": "— Et puis, une nuit, dit Hélène, il s'est tourné vers moi. Il m'a regardée. Il m'a dit : « Il faut que vous partiez. Le lac prend ceux qui dorment près de lui. » Avec la voix d'une autre. Je n'ai jamais pu la chasser de mes oreilles. Je suis partie trois jours plus tard. J'avais une petite fille de deux ans. Je l'ai prise sous le bras. J'ai pris le train."
     },
     {
      "t": "p",
@@ -16479,7 +16559,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Ta mère sait qu'elle n'a pas de père."
+     "s": "— Ta mère sait qui est son père. Elle ne sait pas pourquoi je suis partie."
     },
     {
      "t": "p",
@@ -16573,7 +16653,7 @@ window.BOOK = {
      "s": "Hélène resta là jusqu'au matin, la main à plat sur ce petit front brûlant, à regarder dormir une enfant qui ressemblait à son grand-père."
     }
    ],
-   "words": 1340,
+   "words": 1355,
    "tome": 2
   },
   {
@@ -16582,6 +16662,10 @@ window.BOOK = {
    "label": "Chapitre 18",
    "title": "Le toit",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, juin 2042"
+    },
     {
      "t": "p",
      "s": "À presque quinze ans, Iris était la plus grande de sa classe et la plus silencieuse."
@@ -16865,7 +16949,7 @@ window.BOOK = {
      "s": "Elle ne chercha pas. Elle ne le sut que vingt-deux ans plus tard, un jeudi de mars, à six heures dix, devant la porte entrouverte d'une chambre d'enfant."
     }
    ],
-   "words": 1100,
+   "words": 1103,
    "tome": 2
   },
   {
@@ -16874,6 +16958,10 @@ window.BOOK = {
    "label": "Chapitre 19",
    "title": "La mort d'Hélène",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, 8 mars 2041"
+    },
     {
      "t": "p",
      "s": "Hélène Varenne mourut le 8 mars 2041, à quatre heures de l'après-midi, par un jour de grésil, dans son lit de fer peint, sous le crucifix qu'elle n'avait jamais enlevé."
@@ -16951,7 +17039,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— La chanson. C'était la sienne. Il la chantait, la nuit. Il ne savait pas qu'il la chantait. Je l'ai entendue cinq ans."
+     "s": "— La chanson. C'était la sienne. Il la chantait, la nuit. Il ne savait pas qu'il la chantait. Je l'ai entendue deux ans."
     },
     {
      "t": "p",
@@ -17092,7 +17180,7 @@ window.BOOK = {
      "s": "C'était la phrase de la vieille femme, une nuit de 2036. Elle ne sut pas pourquoi elle l'avait dite. Mais elle la garda toute sa vie, comme la dernière chose qu'on lui eût donnée sans condition."
     }
    ],
-   "words": 918,
+   "words": 922,
    "tome": 2
   },
   {
@@ -17101,6 +17189,10 @@ window.BOOK = {
    "label": "Chapitre 20",
    "title": "La nuit d'avant",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 20 août 1958"
+    },
     {
      "t": "p",
      "s": "Elle prépara le sabotage pendant onze nuits."
@@ -17212,7 +17304,7 @@ window.BOOK = {
      "s": "Elle tourna."
     }
    ],
-   "words": 931,
+   "words": 935,
    "tome": 2
   },
   {
@@ -17221,6 +17313,10 @@ window.BOOK = {
    "label": "Chapitre 21",
    "title": "La pompe",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, fin août 1958"
+    },
     {
      "t": "p",
      "s": "Elle remonta jusqu'au joint, à quatre pattes, derrière la conduite."
@@ -17383,7 +17479,7 @@ window.BOOK = {
      "s": "Elle ne le ferait pas cent fois. Elle le referait."
     }
    ],
-   "words": 1136,
+   "words": 1140,
    "tome": 2
   },
   {
@@ -17392,6 +17488,10 @@ window.BOOK = {
    "label": "Chapitre 22",
    "title": "Le marché",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, fin août 1958"
+    },
     {
      "t": "p",
      "s": "Elle retourna au lavoir la nuit du samedi, sans l'avoir décidé non plus. C'était devenu son habitude : ne rien décider, et se retrouver là."
@@ -17690,7 +17790,7 @@ window.BOOK = {
      "s": "Iris resta assise. Puis elle rentra. Elle se coucha. Pour la première fois depuis juin, elle s'endormit avant les cinquante-neuf."
     }
    ],
-   "words": 1182,
+   "words": 1186,
    "tome": 2
   },
   {
@@ -17699,6 +17799,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "L'enregistrement",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, juillet 2040"
+    },
     {
      "t": "p",
      "s": "Lise Marchand avait des dents trop blanches et un rire qu'elle avait appris à régler. Elle était la première amie d'Iris, et la seule, et elle le savait."
@@ -17868,7 +17972,7 @@ window.BOOK = {
      "s": "Il resta là vingt-quatre ans."
     }
    ],
-   "words": 1089,
+   "words": 1092,
    "tome": 2
   },
   {
@@ -17877,6 +17981,10 @@ window.BOOK = {
    "label": "Chapitre 23",
    "title": "La voisine",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 9 septembre 1958"
+    },
     {
      "t": "p",
      "s": "Le gendarme s'appelait Fabre. Il avait un cheval, un képi trop petit et le tact des hommes qui n'aiment pas leur métier. Il vint le mardi 9 septembre, vers dix heures, quand Rose pétrissait, les mains dans la pâte jusqu'aux poignets, et qu'elle ne pouvait pas essuyer ses larmes sans laisser de farine sur les joues."
@@ -18094,7 +18202,7 @@ window.BOOK = {
      "s": "Elle resta à les regarder. Elle ne les effaça pas."
     }
    ],
-   "words": 1118,
+   "words": 1122,
    "tome": 2
   },
   {
@@ -18103,6 +18211,10 @@ window.BOOK = {
    "label": "Chapitre 24",
    "title": "Le poêle",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 12 septembre 1958"
+    },
     {
      "t": "p",
      "s": "Walther Kerr avait trente et un ans, un diplôme de l'École polytechnique de Zurich et une règle qu'il s'était donnée à vingt ans, devant le cercueil de son père : ne jamais signer ce qu'on n'a pas lu."
@@ -18251,7 +18363,7 @@ window.BOOK = {
      "s": "*Le crayon est trop tendre. Je repasserai à l'encre.*"
     }
    ],
-   "words": 1154,
+   "words": 1158,
    "tome": 2
   },
   {
@@ -18260,6 +18372,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "La lettre de Walther",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 14 septembre 1958"
+    },
     {
      "t": "p",
      "s": "*Vallorce, le 14 septembre 1958*"
@@ -18401,7 +18517,7 @@ window.BOOK = {
      "s": "Puis il referma le carton, très doucement."
     }
    ],
-   "words": 1081,
+   "words": 1085,
    "tome": 2
   },
   {
@@ -18410,6 +18526,10 @@ window.BOOK = {
    "label": "Chapitre 25",
    "title": "Le notaire",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Le chef-lieu, 2 octobre 1958"
+    },
     {
      "t": "p",
      "s": "Maître Bonnet recevait les paysans le jeudi, dans une étude du chef-lieu qui sentait la poussière de dossiers et le cirage."
@@ -18420,7 +18540,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Rose y alla le jeudi 2 octobre, avec Jean, trois jours après sa libération, en robe noire, un panier d'œufs au bras en guise de cadeau. Ils avaient marché quatorze kilomètres, sans parler, par un chemin de ravine. Ils arrivèrent à dix heures. On les fit attendre dans une antichambre où se trouvaient déjà trois familles du Bas, assises en rang sur des bancs, qui se taisaient. On entendait, à travers la porte, la voix du notaire, qui lisait une liste."
+     "s": "Rose y alla le jeudi 2 octobre, avec Jean, deux jours après sa libération, en robe noire, un panier d'œufs au bras en guise de cadeau. Ils avaient marché quatorze kilomètres, sans parler, par un chemin de ravine. Ils arrivèrent à dix heures. On les fit attendre dans une antichambre où se trouvaient déjà trois familles du Bas, assises en rang sur des bancs, qui se taisaient. On entendait, à travers la porte, la voix du notaire, qui lisait une liste."
     },
     {
      "t": "p",
@@ -18617,7 +18737,7 @@ window.BOOK = {
      "s": "Elle s'éloigna. Elle ne se retourna pas. Mais elle crut, tout au long du chemin du retour, sentir derrière elle, comme une chaleur dans le dos, le regard d'un homme qui tenait un panier d'œufs."
     }
    ],
-   "words": 945,
+   "words": 950,
    "tome": 2
   },
   {
@@ -18626,6 +18746,10 @@ window.BOOK = {
    "label": "Chapitre 26",
    "title": "La lettre",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, 2042-2045"
+    },
     {
      "t": "p",
      "s": "Sophia Varenne mourut le 2 décembre 2045, à cinquante-sept ans, dans l'appartement de la Croix-Rousse où elle avait élevé sa fille, à la fin d'un cancer qu'elle avait mis trois ans à reconnaître, parce qu'elle s'était toujours crue plus forte que les chiffres."
@@ -18780,7 +18904,7 @@ window.BOOK = {
      "s": "Le chant qu'elle attendait n'était plus là. Elle l'entendit quand même."
     }
    ],
-   "words": 1165,
+   "words": 1167,
    "tome": 2
   },
   {
@@ -18789,6 +18913,10 @@ window.BOOK = {
    "label": "Chapitre 27",
    "title": "L'aube",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 3 octobre 1958"
+    },
     {
      "t": "p",
      "s": "Le vendredi 3 octobre, au petit matin, Iris ne s'endormit pas."
@@ -18960,7 +19088,7 @@ window.BOOK = {
      "s": "Elle ne dit pas soixante. Elle n'en avait plus besoin."
     }
    ],
-   "words": 1054,
+   "words": 1058,
    "tome": 2
   },
   {
@@ -18969,6 +19097,10 @@ window.BOOK = {
    "label": "Chapitre 28",
    "title": "Le garçon qui ne dort pas",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, décembre 2045 - mai 2046"
+    },
     {
      "t": "p",
      "s": "Vallorce, en 2046, avait une digue de quatre cents mètres, un lac plein à ras bord et une population de trois cent quarante habitants, dont la moitié travaillait pour un laboratoire qu'on n'appelait jamais par son nom."
@@ -19130,7 +19262,7 @@ window.BOOK = {
      "s": "Elle n'aurait pas su dire qu'il l'avait attendue depuis un siècle."
     }
    ],
-   "words": 1135,
+   "words": 1141,
    "tome": 2
   },
   {
@@ -19139,6 +19271,10 @@ window.BOOK = {
    "label": "Chapitre 29",
    "title": "Les carnets gris",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, avril 2046"
+    },
     {
      "t": "p",
      "s": "Elle ouvrit la valise de sa mère un dimanche d'avril, parce qu'il pleuvait et qu'elle n'avait plus d'excuse."
@@ -19436,7 +19572,7 @@ window.BOOK = {
      "s": "Le muret était vide."
     }
    ],
-   "words": 1452,
+   "words": 1455,
    "tome": 2
   },
   {
@@ -19445,6 +19581,10 @@ window.BOOK = {
    "label": "Chapitre 30",
    "title": "Le dîner des Kerr",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 6 mai 2046"
+    },
     {
      "t": "p",
      "s": "La maison des Kerr dominait la place, comme un geste d'autorité."
@@ -19671,7 +19811,7 @@ window.BOOK = {
      "s": "Elle crut que c'était l'âge."
     }
    ],
-   "words": 1127,
+   "words": 1131,
    "tome": 2
   },
   {
@@ -19680,6 +19820,10 @@ window.BOOK = {
    "label": "Chapitre 31",
    "title": "Le deuxième hiver",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, hiver 2046-2047"
+    },
     {
      "t": "p",
      "s": "Le cabinet du docteur Marle sentait la cire d'abeille, le café brûlé et la laine mouillée."
@@ -19863,7 +20007,7 @@ window.BOOK = {
      "s": "Il ne lui dit pas qu'il avait attendu ce baiser pendant cent ans."
     }
    ],
-   "words": 1259,
+   "words": 1262,
    "tome": 2
   },
   {
@@ -19872,6 +20016,10 @@ window.BOOK = {
    "label": "Chapitre 32",
    "title": "La préfecture",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Grenoble, 13 octobre 1958"
+    },
     {
      "t": "p",
      "s": "Elle prit le lundi 13 octobre."
@@ -20063,7 +20211,7 @@ window.BOOK = {
      "s": "Elle revint trois heures trop tard."
     }
    ],
-   "words": 1103,
+   "words": 1107,
    "tome": 2
   },
   {
@@ -20072,6 +20220,10 @@ window.BOOK = {
    "label": "Chapitre 33",
    "title": "La rivière",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 13 octobre 1958"
+    },
     {
      "t": "p",
      "s": "Rose ne comprit pas, d'abord, pourquoi elle courait."
@@ -20262,7 +20414,7 @@ window.BOOK = {
      "s": "Elle en prendrait un autre. Elle le savait déjà."
     }
    ],
-   "words": 1205,
+   "words": 1209,
    "tome": 2
   },
   {
@@ -20271,6 +20423,10 @@ window.BOOK = {
    "label": "Chapitre 34",
    "title": "Le grain de beauté",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 2047-2050"
+    },
     {
      "t": "p",
      "s": "Ils vécurent ensemble quatre ans, dans la maison d'en haut."
@@ -20511,7 +20667,7 @@ window.BOOK = {
      "s": "Il ne mentait pas. Il ne disait pas tout."
     }
    ],
-   "words": 1541,
+   "words": 1543,
    "tome": 2
   },
   {
@@ -20520,6 +20676,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Étienne",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, avril 2050"
+    },
     {
      "t": "p",
      "s": "Le docteur Marle avait soixante-dix ans le jour où il comprit qu'il ne mourrait pas seul."
@@ -20639,7 +20799,7 @@ window.BOOK = {
      "s": "Il ne savait pas. Il avait cru qu'il savait. C'est la seule chose dont il se repentit jamais."
     }
    ],
-   "words": 1069,
+   "words": 1072,
    "tome": 2
   },
   {
@@ -20648,6 +20808,10 @@ window.BOOK = {
    "label": "Chapitre 35",
    "title": "Les années douces",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 2051-2059"
+    },
     {
      "t": "p",
      "s": "Il y eut des années douces. C'est ce qui rend la suite insupportable."
@@ -20902,7 +21066,7 @@ window.BOOK = {
      "s": "C'est dans ces nuits-là qu'elle aurait dû avoir peur."
     }
    ],
-   "words": 1158,
+   "words": 1160,
    "tome": 2
   },
   {
@@ -20911,6 +21075,10 @@ window.BOOK = {
    "label": "Chapitre 36",
    "title": "Une journée de cabinet",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 2052"
+    },
     {
      "t": "p",
      "s": "Le lundi, c'étaient les genoux."
@@ -21109,7 +21277,7 @@ window.BOOK = {
      "s": "Dehors, il faisait presque nuit. Le lac, au bout de la rue, avait pris la couleur de l'ardoise. Elle se retourna. Dans la fenêtre du cabinet, le vieux médecin se tenait debout, la lampe allumée derrière lui, les mains dans le dos, et il la regardait partir avec un air d'étonnement poli, comme on regarde un cadeau qu'on n'a pas demandé."
     }
    ],
-   "words": 1059,
+   "words": 1061,
    "tome": 2
   },
   {
@@ -21118,6 +21286,10 @@ window.BOOK = {
    "label": "Chapitre 37",
    "title": "Le gigot",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 12 octobre 2059"
+    },
     {
      "t": "p",
      "s": "Le dimanche 12 octobre 2059, le gigot fut raté."
@@ -21325,7 +21497,7 @@ window.BOOK = {
      "s": "Elle ne le pensa pas longtemps. Elle ne se le pardonna pas."
     }
    ],
-   "words": 813,
+   "words": 817,
    "tome": 2
   },
   {
@@ -21334,6 +21506,10 @@ window.BOOK = {
    "label": "Chapitre 38",
    "title": "Ce que Rose sait",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 16-17 octobre 1958"
+    },
     {
      "t": "p",
      "s": "Rose entendit la voix le matin du jeudi 16 octobre."
@@ -21788,7 +21964,7 @@ window.BOOK = {
      "s": "Iris sourit, au fond d'elle. Elle sentit que cela valait mieux que ce qu'elle avait espéré."
     }
    ],
-   "words": 1676,
+   "words": 1680,
    "tome": 2
   },
   {
@@ -21797,6 +21973,10 @@ window.BOOK = {
    "label": "Chapitre 39",
    "title": "Jean",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, octobre 1958"
+    },
     {
      "t": "p",
      "s": "Le gardien de la prison du chef-lieu lui avait donné une pomme, le jour de sa libération, et Jean l'avait gardée dans sa poche pendant tout le chemin du retour, quatorze kilomètres, sans la manger. Il ne savait pas pourquoi. Il l'avait posée sur le buffet. Elle y était restée trois semaines, ridée, brune, odorante, que personne n'osait jeter."
@@ -21979,7 +22159,7 @@ window.BOOK = {
      "s": "Quelqu'un, au fond d'elle, murmura le dernier mot avec eux."
     }
    ],
-   "words": 1195,
+   "words": 1198,
    "tome": 2
   },
   {
@@ -21988,6 +22168,10 @@ window.BOOK = {
    "label": "Chapitre 40",
    "title": "Le crayon",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 2053-2061"
+    },
     {
      "t": "p",
      "s": "Sacha tenait le crayon entre le pouce et le majeur."
@@ -22190,7 +22374,7 @@ window.BOOK = {
      "s": "Elle n'y pensa pas. Elle n'y pensa plus jamais, jusqu'à l'hiver où il ne servirait plus à rien de se rappeler."
     }
    ],
-   "words": 1276,
+   "words": 1278,
    "tome": 2
   },
   {
@@ -22199,6 +22383,10 @@ window.BOOK = {
    "label": "Chapitre 41",
    "title": "Tu pars quand ?",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, automne 2061"
+    },
     {
      "t": "p",
      "s": "Après l'enterrement de Léon, Sacha cessa de manger le pain."
@@ -22552,7 +22740,7 @@ window.BOOK = {
      "s": "Il le mangea en premier, avant la soupe, très vite, sans lever les yeux. Théo le regarda faire. Il ne dit rien. Il poussa vers lui, de l'autre côté de la table, le sien."
     }
    ],
-   "words": 1394,
+   "words": 1397,
    "tome": 2
   },
   {
@@ -22561,6 +22749,10 @@ window.BOOK = {
    "label": "Chapitre 42",
    "title": "Ce que savent les autres",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, 2060-2062"
+    },
     {
      "t": "p",
      "s": "Mathis Delorme tenait un cahier depuis l'âge de neuf ans."
@@ -22976,7 +23168,7 @@ window.BOOK = {
      "s": "Elle eut, pour la première fois, la sensation précise que quelqu'un, dans le ciel, comptait aussi."
     }
    ],
-   "words": 1780,
+   "words": 1782,
    "tome": 2
   },
   {
@@ -22985,6 +23177,10 @@ window.BOOK = {
    "label": "Chapitre 43",
    "title": "Le sel",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, octobre 2062"
+    },
     {
      "t": "p",
      "s": "Ils se disputèrent pour la première fois à propos du sel, un samedi d'octobre 2062, et ce n'était pas du sel qu'il s'agissait."
@@ -23205,7 +23401,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages."
+     "s": "— Il sale parce qu'il ne sent pas bien le goût. Il me l'a dit. Il dit que le corps oublie les goûts en premier, avant les visages. Et que, quand il était petit, quelqu'un lui laissait tous les midis des lentilles trop salées, et qu'il n'a jamais su faire autrement."
     },
     {
      "t": "p",
@@ -23371,7 +23567,7 @@ window.BOOK = {
      "s": "En remontant, elle se retourna sur le seuil. Il avait repris le barreau. Mais il ne le tournait plus. Il regardait l'étagère des cahiers, la main posée à plat sur l'établi, comme pour la tenir fermée."
     }
    ],
-   "words": 1435,
+   "words": 1461,
    "tome": 2
   },
   {
@@ -23380,6 +23576,10 @@ window.BOOK = {
    "label": "Chapitre 44",
    "title": "Nager",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, juillet 2063"
+    },
     {
      "t": "p",
      "s": "L'été de 2063, Sacha apprit à nager, et ce fut la dernière chose que son père lui apprit."
@@ -23705,7 +23905,7 @@ window.BOOK = {
      "s": "Elle reposa la feuille exactement où elle l'avait trouvée."
     }
    ],
-   "words": 1446,
+   "words": 1449,
    "tome": 2
   },
   {
@@ -23714,6 +23914,10 @@ window.BOOK = {
    "label": "Chapitre 45",
    "title": "La Toussaint",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 2 novembre 1958"
+    },
     {
      "t": "p",
      "s": "Le cimetière du Bas était plus beau que jamais."
@@ -23841,7 +24045,7 @@ window.BOOK = {
      "s": "C'était la dernière fois que cette eau aurait le goût de l'eau."
     }
    ],
-   "words": 845,
+   "words": 849,
    "tome": 2
   },
   {
@@ -23850,6 +24054,10 @@ window.BOOK = {
    "label": "Chapitre 46",
    "title": "Le curé",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 4-13 novembre 1958"
+    },
     {
      "t": "p",
      "s": "L'abbé Perrin avait soixante et onze ans, une sciatique, et une église qu'on allait raser. Il avait reçu la veille, de la préfecture, une lettre de trois lignes qui lui accordait, « à titre gracieux », de déplacer le mobilier du culte avant le 14 novembre. Il l'avait lue deux fois, puis il l'avait glissée dans son bréviaire, à l'endroit des Vêpres, parce qu'il ne savait pas quoi en faire d'autre."
@@ -24012,7 +24220,7 @@ window.BOOK = {
      "s": "Il nota, dans son registre, à la date du 13 novembre : *Un luthérien à la messe. Je ne sais pas ce qu'il cherchait. Il avait l'air d'un homme qui demande pardon à quelqu'un qui ne l'a pas entendu.*"
     }
    ],
-   "words": 1053,
+   "words": 1057,
    "tome": 2
   },
   {
@@ -24021,6 +24229,10 @@ window.BOOK = {
    "label": "Chapitre 47",
    "title": "Programme pilote",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, septembre 2063"
+    },
     {
      "t": "p",
      "s": "Lise Marchand vint à Vallorce un mardi de septembre 2063, en voiture de société, avec une mallette de cuir et un chemisier blanc qui n'avait pas un pli."
@@ -24302,7 +24514,7 @@ window.BOOK = {
      "s": "*Je le ferai.*"
     }
    ],
-   "words": 1560,
+   "words": 1563,
    "tome": 2
   },
   {
@@ -24311,6 +24523,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "Bastien et Théo",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, octobre 2063"
+    },
     {
      "t": "p",
      "s": "Bastien Kerr vint à l'atelier un soir d'octobre 2063, sans prévenir, en manteau trop léger, appuyé sur une canne."
@@ -24538,7 +24754,7 @@ window.BOOK = {
      "s": "Il mourut en mars. On le trouva dans son fauteuil, face à la baie, un petit caillou blanc serré dans la main."
     }
    ],
-   "words": 1029,
+   "words": 1032,
    "tome": 2
   },
   {
@@ -24547,6 +24763,10 @@ window.BOOK = {
    "label": "Chapitre 48",
    "title": "Les cercueils",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 6-11 novembre 1958"
+    },
     {
      "t": "p",
      "s": "Le onze novembre, il fit un temps de vieille fête."
@@ -24915,7 +25135,7 @@ window.BOOK = {
      "s": "C'était un mot de rien. Il fit, dans la cuisine, un très petit bruit, comme une pièce qu'on laisse tomber dans un puits."
     }
    ],
-   "words": 1631,
+   "words": 1635,
    "tome": 2
   },
   {
@@ -24924,6 +25144,10 @@ window.BOOK = {
    "label": "Chapitre 49",
    "title": "La pastille",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, mars 2064"
+    },
     {
      "t": "p",
      "s": "Sacha avait quatorze ans le matin où elle le trouva assis sur son lit, les yeux ouverts, qui comptait."
@@ -25198,7 +25422,7 @@ window.BOOK = {
      "s": "Elle la lui rendit. Elle ne se le pardonna jamais."
     }
    ],
-   "words": 1087,
+   "words": 1090,
    "tome": 2
   },
   {
@@ -25207,6 +25431,10 @@ window.BOOK = {
    "label": "Chapitre 50",
    "title": "Lise, la nuit",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, avril 2064"
+    },
     {
      "t": "p",
      "s": "Lise vint un soir d'avril 2064, sans prévenir, sans manteau, sous la pluie."
@@ -25506,7 +25734,7 @@ window.BOOK = {
      "s": "Elle ne revit plus jamais Lise."
     }
    ],
-   "words": 1015,
+   "words": 1018,
    "tome": 2
   },
   {
@@ -25515,6 +25743,10 @@ window.BOOK = {
    "label": "Chapitre 51",
    "title": "Les camions",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 4-13 novembre 1958"
+    },
     {
      "t": "p",
      "s": "On déménagea le village pendant la semaine de la Toussaint ; le grand convoi, du mardi 4 au jeudi 6 novembre, vida les dernières maisons."
@@ -25710,7 +25942,7 @@ window.BOOK = {
      "s": "C'est ainsi que se termina la vie d'un village. Sans cri. Sans fanfare. Avec une lampe allumée, dans une cuisine, pour personne."
     }
    ],
-   "words": 1088,
+   "words": 1092,
    "tome": 2
   },
   {
@@ -25719,6 +25951,10 @@ window.BOOK = {
    "label": "Chapitre 52",
    "title": "Rose et Jean",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, nuit du 12 au 13 novembre 1958"
+    },
     {
      "t": "p",
      "s": "La dernière nuit où ils couchèrent dans leur lit, ils ne dormirent pas."
@@ -25911,10 +26147,10 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle lui prit la main. Elle l'entraîna vers la porte. Elle ne se retourna pas."
+     "s": "Elle lui prit la main. Elle l'entraîna vers la cuisine. Elle ne se retourna pas."
     }
    ],
-   "words": 716,
+   "words": 724,
    "tome": 2
   },
   {
@@ -25923,6 +26159,10 @@ window.BOOK = {
    "label": "Chapitre 53",
    "title": "La table pour cinq",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 13 novembre 1958"
+    },
     {
      "t": "p",
      "s": "Le jeudi 13 novembre, à trois heures de l'après-midi, la maison était vide de tout, sauf de la table."
@@ -26156,7 +26396,7 @@ window.BOOK = {
      "s": "Elle marcha vers le mur."
     }
    ],
-   "words": 1182,
+   "words": 1186,
    "tome": 2
   },
   {
@@ -26165,6 +26405,10 @@ window.BOOK = {
    "label": "Chapitre 54",
    "title": "La dernière nuit de Sacha",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, automne 2064 - décembre 2065"
+    },
     {
      "t": "p",
      "s": "À quinze ans, Sacha ne comptait plus."
@@ -26577,7 +26821,7 @@ window.BOOK = {
      "s": "Il le but au matin. Il ne ressentit rien."
     }
    ],
-   "words": 2225,
+   "words": 2231,
    "tome": 2
   },
   {
@@ -26586,6 +26830,10 @@ window.BOOK = {
    "label": "Chapitre 55",
    "title": "L'homme en blanc",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, nuit du 13 au 14 novembre 1958"
+    },
     {
      "t": "p",
      "s": "La nuit du 13 au 14 novembre, il n'y avait plus de lune."
@@ -26827,7 +27075,7 @@ window.BOOK = {
      "s": "C'était la plus grande chose qu'elle eût jamais faite pour lui. C'était aussi la plus lâche."
     }
    ],
-   "words": 1425,
+   "words": 1433,
    "tome": 2
   },
   {
@@ -26836,6 +27084,10 @@ window.BOOK = {
    "label": "Interlude",
    "title": "La première mesure",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, nuit du 13 au 14 novembre 1958"
+    },
     {
      "t": "p",
      "s": "Il se réveilla dans un corps qui ne criait pas."
@@ -26912,7 +27164,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il resta sans voix. Il ne comprit pas ce qui lui arrivait. Il y avait, dans ce visage de paysanne, quelque chose qu'il connaissait, et qu'il n'aurait pu dire : une façon de tenir le menton, de froncer à peine les sourcils, de se tenir très droite, sans bouger, comme quelqu'un qui retient quelque chose de très lourd. Il y avait un front trop grand pour sa figure. Il y avait, au coin de la paupière gauche, minuscule, presque invisible, un grain de beauté."
+     "s": "Il resta sans voix. Il ne comprit pas ce qui lui arrivait. Il y avait, dans ce visage de paysanne, quelque chose qu'il connaissait, et qu'il n'aurait pu dire : une façon de tenir le menton, de froncer à peine les sourcils, de se tenir très droite, sans bouger, comme quelqu'un qui retient quelque chose de très lourd. Il y avait un front trop grand pour sa figure. Il crut voir, au coin de la paupière gauche, minuscule, presque invisible, un grain de beauté."
     },
     {
      "t": "p",
@@ -26978,7 +27230,7 @@ window.BOOK = {
      "s": "Il resta là. Il mesura jusqu'à l'aube."
     }
    ],
-   "words": 991,
+   "words": 999,
    "tome": 2
   },
   {
@@ -26987,6 +27239,10 @@ window.BOOK = {
    "label": "Chapitre 56",
    "title": "La cache",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, décembre 2065"
+    },
     {
      "t": "p",
      "s": "Théo disparut la nuit de l'enterrement."
@@ -27223,7 +27479,7 @@ window.BOOK = {
      "s": "— Je te regarderai jusqu'au bout."
     }
    ],
-   "words": 1594,
+   "words": 1597,
    "tome": 2
   },
   {
@@ -27232,6 +27488,10 @@ window.BOOK = {
    "label": "Chapitre 57",
    "title": "La vanne",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 14 novembre 1958"
+    },
     {
      "t": "p",
      "s": "Jean Roch n'avait pas dormi."
@@ -27447,7 +27707,7 @@ window.BOOK = {
      "s": "Elle sut aussi, avec la sûreté de ceux qui ont connu quelqu'un, que celle qui dormait désormais au fond d'elle ne parlerait plus."
     }
    ],
-   "words": 1265,
+   "words": 1269,
    "tome": 2
   },
   {
@@ -27456,6 +27716,10 @@ window.BOOK = {
    "label": "Chapitre 58",
    "title": "Quelqu'un doit être là",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Bas, 14-15 novembre 1958"
+    },
     {
      "t": "p",
      "s": "À cinq heures cinquante, Walther Kerr se réveilla."
@@ -27649,7 +27913,7 @@ window.BOOK = {
      "s": "Il y avait quelqu'un."
     }
    ],
-   "words": 1677,
+   "words": 1681,
    "tome": 2
   },
   {
@@ -27658,6 +27922,10 @@ window.BOOK = {
    "label": "Chapitre 59",
    "title": "Le départ",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Lyon, janvier 2066"
+    },
     {
      "t": "p",
      "s": "Elle rentra à Lyon le 2 janvier 2066, par le train de nuit, avec un sac de toile et un sac de cahiers."
@@ -27950,7 +28218,7 @@ window.BOOK = {
      "s": "Elle ne se réveilla pas."
     }
    ],
-   "words": 1501,
+   "words": 1504,
    "tome": 2
   },
   {
@@ -27959,6 +28227,10 @@ window.BOOK = {
    "label": "Épilogue",
    "title": "La dame du lac",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce-le-Haut, novembre 1958 - novembre 2026"
+    },
     {
      "t": "p",
      "s": "Le 14 novembre au soir, quand le camion eut déposé les derniers meubles au Haut, Rose revint seule."
@@ -28015,7 +28287,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Rose eut un second enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean. Elle ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus."
+     "s": "Rose eut un autre enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean. Elle ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus."
     },
     {
      "t": "p",
@@ -28078,7 +28350,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle monta sur le barrage avec les autres. Elle se tint sur le parapet, les mains à plat sur la pierre, les cheveux blancs coupés ras, et regarda l'eau descendre. Elle ne dit rien. Elle regarda apparaître, au bout de douze jours, la troisième maison à gauche. Elle pleura. Son fils, à côté d'elle, bottes aux pieds, pelle à la main, ne la consola pas. Il regardait ailleurs."
+     "s": "Elle monta sur le barrage avec les autres. Elle se tint sur le parapet, les mains à plat sur la pierre, les cheveux blancs coupés ras, et regarda l'eau descendre. Elle ne dit rien. Elle regarda apparaître, au bout de douze jours, la troisième maison à gauche. Elle pleura. Les ouvriers qui fouillèrent la cuisine n'y trouvèrent qu'une table de noyer, cinq assiettes et, sur une chaise, une fine poussière rouge que la pluie emporta. Son fils, à côté d'elle, bottes aux pieds, pelle à la main, ne la consola pas. Il regardait ailleurs."
     },
     {
      "t": "p",
@@ -28109,7 +28381,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "On l'enterra dans le nouveau cimetière, sous un if, entre son mari et son père. Anselme y fit graver, de sa main, une épitaphe qu'elle avait elle-même choisie, dans un papier trouvé sous son oreiller :"
+     "s": "On l'enterra dans le nouveau cimetière, sous un if, sous la même dalle que son mari. Anselme y fit graver, de sa main, une épitaphe qu'elle avait elle-même choisie, dans un papier trouvé sous son oreiller :"
     },
     {
      "t": "p",
@@ -28140,7 +28412,7 @@ window.BOOK = {
      "s": "Ils y sont encore."
     }
    ],
-   "words": 1351,
+   "words": 1384,
    "tome": 2
   },
   {
@@ -28184,8 +28456,8 @@ window.BOOK = {
    "title": "Tobie",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, sous la montagne, 2150.*"
+     "t": "d",
+     "s": "Le refuge, sous la montagne, 2150"
     },
     {
      "t": "p",
@@ -28318,8 +28590,8 @@ window.BOOK = {
    "title": "Le corps d'un autre",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Premier tour de Kerr. Septembre 2026.*"
+     "t": "d",
+     "s": "Premier tour de Kerr. Septembre 2026"
     },
     {
      "t": "p",
@@ -28454,8 +28726,8 @@ window.BOOK = {
    "title": "Ce qu'il ne dit pas",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2150.*"
+     "t": "d",
+     "s": "Le refuge, 2150"
     },
     {
      "t": "p",
@@ -28655,8 +28927,8 @@ window.BOOK = {
    "title": "Bastien, le vrai",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, septembre 2026. Premier tour.*"
+     "t": "d",
+     "s": "Vallorce, septembre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -28802,8 +29074,8 @@ window.BOOK = {
    "title": "Le cahier de la nuit",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, septembre-octobre 2026. Premier tour.*"
+     "t": "d",
+     "s": "Vallorce, septembre-octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -28946,8 +29218,8 @@ window.BOOK = {
    "title": "Ce qu'il dit",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2150-2152.*"
+     "t": "d",
+     "s": "Le refuge, 2150-2152"
     },
     {
      "t": "p",
@@ -29217,8 +29489,8 @@ window.BOOK = {
    "title": "Le silence",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2152-2153.*"
+     "t": "d",
+     "s": "Le refuge, 2152-2153"
     },
     {
      "t": "p",
@@ -29432,8 +29704,8 @@ window.BOOK = {
    "title": "Le manuel",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, octobre 2026. Premier tour.*"
+     "t": "d",
+     "s": "Vallorce, octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -29556,8 +29828,8 @@ window.BOOK = {
    "title": "Le quarante-septième matin",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, septembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, septembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -29608,7 +29880,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*J + 0. Hôte B.K. : stable.*"
+     "s": "*J + 2. Hôte B.K. : stable.*"
     },
     {
      "t": "p",
@@ -29695,8 +29967,8 @@ window.BOOK = {
    "title": "L'homme du jour",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, juillet 2153.*"
+     "t": "d",
+     "s": "Le refuge, juillet 2153"
     },
     {
      "t": "p",
@@ -29727,7 +29999,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle ne répondit pas. Il se tourna enfin vers elle, avec une lenteur de myope. Il avait des yeux d'un brun très doux, qu'elle ne lui connaissait pas, des yeux d'un homme qui n'a pas dormi depuis longtemps et qui n'en tire aucune vanité. Il ne souriait pas. Il s'efforçait seulement de ne pas faire peur."
+     "s": "Elle ne répondit pas. Il se tourna enfin vers elle, avec une lenteur de myope. Il avait les yeux gris de Tobie, mais un regard d'une douceur qu'elle ne lui connaissait pas, des yeux d'un homme qui n'a pas dormi depuis longtemps et qui n'en tire aucune vanité. Il ne souriait pas. Il s'efforçait seulement de ne pas faire peur."
     },
     {
      "t": "p",
@@ -29953,7 +30225,7 @@ window.BOOK = {
      "s": "Elle en garda beaucoup d'autres."
     }
    ],
-   "words": 1452,
+   "words": 1456,
    "tome": 3
   },
   {
@@ -29963,8 +30235,8 @@ window.BOOK = {
    "title": "Ce qu'elle choisit",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2153-2155.*"
+     "t": "d",
+     "s": "Le refuge, 2153-2155"
     },
     {
      "t": "p",
@@ -30235,8 +30507,8 @@ window.BOOK = {
    "title": "Les traces",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2154-2155. La nuit.*"
+     "t": "d",
+     "s": "Le refuge, 2154-2155. La nuit"
     },
     {
      "t": "p",
@@ -30515,8 +30787,8 @@ window.BOOK = {
    "title": "La galerie",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, octobre 2026. Premier tour.*"
+     "t": "d",
+     "s": "Vallorce, octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -30674,8 +30946,8 @@ window.BOOK = {
    "title": "Le registre rouge",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 14 novembre 2159.*"
+     "t": "d",
+     "s": "Le refuge, 14 novembre 2159"
     },
     {
      "t": "p",
@@ -30845,8 +31117,8 @@ window.BOOK = {
    "title": "La fête des Lumières",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 21 décembre 2158.*"
+     "t": "d",
+     "s": "Le refuge, 21 décembre 2158"
     },
     {
      "t": "p",
@@ -31154,8 +31426,8 @@ window.BOOK = {
    "title": "Le cahier partagé",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2159.*"
+     "t": "d",
+     "s": "Le refuge, 2159"
     },
     {
      "t": "p",
@@ -31348,7 +31620,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*Walther Kerr. Ingénieur de la Compagnie. Mort le 15 novembre 1958, au soir, dans une cuisine, à Vallorce-le-Bas. Vous m'avez habité les nuits de septembre à novembre. Je vous ai senti. Je vous dois peut-être quelque chose. Je ne sais pas quoi.*"
+     "s": "*Walther Kerr. Ingénieur de la Compagnie. Mort le 15 novembre 1958, au soir, dans une cuisine, à Vallorce-le-Bas. Vous m'avez habité des nuits, cet automne-là, et la dernière surtout. Je vous ai senti. Je vous dois peut-être quelque chose. Je ne sais pas quoi.*"
     },
     {
      "t": "p",
@@ -31470,7 +31742,7 @@ window.BOOK = {
      "s": "Il y eut ensuite des jours où il ne souffrit presque plus. Il se rendit au dortoir B chaque soir, à l'heure où l'on couchait les petits. Il restait sur le seuil. L'enfant le regardait avec sérieux, très poliment, ainsi qu'on regarde un monsieur qui passe. Il ne l'appelait pas papa. Il l'appelait « le monsieur au crayon ». Sacha le sut par Agathe, un soir. Il sourit. Il remonta dans la salle du fond. Il s'assit devant la table, les mains à plat, et la nuit passa. C'était une chose bête, une douleur ridicule ; il aurait dû être au-dessus de cela. Il ne l'était pas. Il apprit, ces nuits-là, la seule chose qui lui parut jamais valoir d'être apprise : qu'on peut souffrir sans faire payer sa souffrance à personne."
     }
    ],
-   "words": 1777,
+   "words": 1779,
    "tome": 3
   },
   {
@@ -31480,8 +31752,8 @@ window.BOOK = {
    "title": "Face à face",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, mars 2160.*"
+     "t": "d",
+     "s": "Le refuge, mars 2160"
     },
     {
      "t": "p",
@@ -31775,8 +32047,8 @@ window.BOOK = {
    "title": "La naissance",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 3 mai 2156.*"
+     "t": "d",
+     "s": "Le refuge, 3 mai 2156"
     },
     {
      "t": "p",
@@ -31922,7 +32194,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se tenait Tobie. Il avait sa blouse grise de rouillé, ses cheveux en désordre, ses yeux d'un brun très doux. Il avait le souffle court. Il avait couru. Il les regarda, tous les trois, la mère, l'enfant, le technicien, avec une expression que Ruben n'avait jamais vue chez ce corps vidé : une pâleur de condamné qui apprend sa grâce."
+     "s": "Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se tenait Tobie. Il avait sa blouse grise de rouillé, ses cheveux en désordre, ses yeux gris, d'une douceur qui n'était pas celle de Sacha. Il avait le souffle court. Il avait couru. Il les regarda, tous les trois, la mère, l'enfant, le technicien, avec une expression que Ruben n'avait jamais vue chez ce corps vidé : une pâleur de condamné qui apprend sa grâce."
     },
     {
      "t": "p",
@@ -32072,7 +32344,7 @@ window.BOOK = {
      "s": "Elle ne savait pas à qui elle le disait. À Sacha, d'abord, qu'elle laissait croire. À Walther, ensuite, qui avait manqué la première heure. À Kerr, surtout, à qui elle faisait déjà un cadeau empoisonné. Elle se dit qu'elle le dirait à chacun, au bon moment. Elle ne le fit jamais tout à fait."
     }
    ],
-   "words": 1739,
+   "words": 1744,
    "tome": 3
   },
   {
@@ -32082,8 +32354,8 @@ window.BOOK = {
    "title": "Le badge",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 6 novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, 6 novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -32337,8 +32609,8 @@ window.BOOK = {
    "title": "Odette",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce-le-Bas, juin 1958.*"
+     "t": "d",
+     "s": "Vallorce-le-Bas, juin 1958"
     },
     {
      "t": "p",
@@ -32659,11 +32931,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle rentra au refuge un matin de janvier 2161, dans son corps de trente ans, avec la farine encore sous les ongles."
+     "s": "Elle rentra au refuge un matin de janvier 2161, dans son corps de trente ans, avec, lui semblait-il, la farine encore sous les ongles."
     },
     {
      "t": "p",
-     "s": "Il l'attendait dans le couloir sud. Il avait son visage de garçon vide, ses yeux d'un brun très doux, sa façon de se tenir, les pieds l'un contre l'autre. Il avait, dans la main, un bol de lentilles, qu'il lui tendit sans un mot. Elle le prit."
+     "s": "Il l'attendait dans le couloir sud. Il avait son visage de garçon vide, ses yeux gris au regard très doux, sa façon de se tenir, les pieds l'un contre l'autre. Il avait, dans la main, un bol de lentilles, qu'il lui tendit sans un mot. Elle le prit."
     },
     {
      "t": "p",
@@ -32754,7 +33026,7 @@ window.BOOK = {
      "s": "Il ne le dit pas. C'était la première fois qu'il ne disait pas ce qu'il pensait."
     }
    ],
-   "words": 2499,
+   "words": 2502,
    "tome": 3
   },
   {
@@ -32764,8 +33036,8 @@ window.BOOK = {
    "title": "Le fils",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Genève et Vallorce, 2029-2046. Premier tour.*"
+     "t": "d",
+     "s": "Genève et Vallorce, 2029-2046. Premier tour"
     },
     {
      "t": "p",
@@ -32947,8 +33219,8 @@ window.BOOK = {
    "title": "Vingt ans dans Bastien",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce et Genève, 2026-2045. Premier tour.*"
+     "t": "d",
+     "s": "Vallorce et Genève, 2026-2045. Premier tour"
     },
     {
      "t": "p",
@@ -33097,8 +33369,8 @@ window.BOOK = {
    "title": "Deux écritures",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 13 novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, 13 novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -33114,11 +33386,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "*13 nov. 21 h.*"
+     "s": "*13 nov., avant l'aube.*"
     },
     {
      "t": "p",
-     "s": "*Dernière mesure avant la dissolution. Le champ est stable. Les Élise d'Anselme dorment. Variable É. (Sophia) : au lit avec la variable N. (Étienne). Ils ne le savent pas, mais ils se disent adieu.*"
+     "s": "*Dernière mesure avant la dissolution. Le champ est stable. Les Élise d'Anselme dorment. Hôtes S.V. et E.M. : seront au lit ensemble ce soir. Ils ne le savent pas encore, mais ils se diront adieu.*"
     },
     {
      "t": "p",
@@ -33272,7 +33544,7 @@ window.BOOK = {
      "s": "À trois heures du matin, il se réveilla, sans savoir pourquoi. Il se leva. Il savait où aller. Il ne sut jamais lequel des deux avait décidé, ce soir-là, que ce serait lui."
     }
    ],
-   "words": 748,
+   "words": 749,
    "tome": 3
   },
   {
@@ -33282,8 +33554,8 @@ window.BOOK = {
    "title": "La lettre jamais postée",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 12 décembre 2045.*"
+     "t": "d",
+     "s": "Vallorce, 12 décembre 2045"
     },
     {
      "t": "p",
@@ -33568,8 +33840,8 @@ window.BOOK = {
    "title": "L'heure de Bastien",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Annecy, 14 août 2032. Premier tour.*"
+     "t": "d",
+     "s": "Annecy, 14 août 2032. Premier tour"
     },
     {
      "t": "p",
@@ -33924,8 +34196,8 @@ window.BOOK = {
    "title": "Théo",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, janvier-mars 2046.*"
+     "t": "d",
+     "s": "Vallorce, janvier-mars 2046"
     },
     {
      "t": "p",
@@ -34140,8 +34412,8 @@ window.BOOK = {
    "title": "Le caillou blanc",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 9 juillet 2046.*"
+     "t": "d",
+     "s": "Vallorce, 9 juillet 2046"
     },
     {
      "t": "p",
@@ -34384,8 +34656,8 @@ window.BOOK = {
    "title": "Ce qu'Étienne pense",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, octobre 2046.*"
+     "t": "d",
+     "s": "Vallorce, octobre 2046"
     },
     {
      "t": "p",
@@ -34608,8 +34880,8 @@ window.BOOK = {
    "title": "Noël, 2046",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 24 décembre 2046.*"
+     "t": "d",
+     "s": "Vallorce, 24 décembre 2046"
     },
     {
      "t": "p",
@@ -34884,8 +35156,8 @@ window.BOOK = {
    "title": "Dix-huit ans",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 14 janvier 2047.*"
+     "t": "d",
+     "s": "Vallorce, 14 janvier 2047"
     },
     {
      "t": "p",
@@ -35152,8 +35424,8 @@ window.BOOK = {
    "title": "Le premier baiser",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 4 février 2047.*"
+     "t": "d",
+     "s": "Vallorce, 4 février 2047"
     },
     {
      "t": "p",
@@ -35300,8 +35572,8 @@ window.BOOK = {
    "title": "Agathe",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2160.*"
+     "t": "d",
+     "s": "Le refuge, 2160"
     },
     {
      "t": "p",
@@ -35515,8 +35787,8 @@ window.BOOK = {
    "title": "La maison d'en haut",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 2047-2050.*"
+     "t": "d",
+     "s": "Vallorce, 2047-2050"
     },
     {
      "t": "p",
@@ -35730,8 +36002,8 @@ window.BOOK = {
    "title": "Le monsieur au crayon",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, hiver 2162-2163.*"
+     "t": "d",
+     "s": "Le refuge, hiver 2162-2163"
     },
     {
      "t": "p",
@@ -36038,8 +36310,8 @@ window.BOOK = {
    "title": "Trois heures du matin",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 3 février 2050.*"
+     "t": "d",
+     "s": "Vallorce, 3 février 2050"
     },
     {
      "t": "p",
@@ -36253,8 +36525,8 @@ window.BOOK = {
    "title": "Sacha, sept ans",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 2057.*"
+     "t": "d",
+     "s": "Vallorce, 2057"
     },
     {
      "t": "p",
@@ -36445,8 +36717,8 @@ window.BOOK = {
    "title": "Ce que dit Mathis",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, décembre 2163.*"
+     "t": "d",
+     "s": "Le refuge, décembre 2163"
     },
     {
      "t": "p",
@@ -36737,8 +37009,8 @@ window.BOOK = {
    "title": "La boîte blanche",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, septembre 2063.*"
+     "t": "d",
+     "s": "Vallorce, septembre 2063"
     },
     {
      "t": "p",
@@ -36985,8 +37257,8 @@ window.BOOK = {
    "title": "Sacha, quatorze ans",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, février 2064.*"
+     "t": "d",
+     "s": "Vallorce, février 2064"
     },
     {
      "t": "p",
@@ -37206,8 +37478,8 @@ window.BOOK = {
    "title": "Le dernier soir",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 13 novembre 2164.*"
+     "t": "d",
+     "s": "Le refuge, 13 novembre 2164"
     },
     {
      "t": "p",
@@ -37566,8 +37838,8 @@ window.BOOK = {
    "title": "La nuit de décembre",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, nuit du 11 au 12 décembre 2065.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 11 au 12 décembre 2065"
     },
     {
      "t": "p",
@@ -37741,8 +38013,8 @@ window.BOOK = {
    "title": "Le lac",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 19 décembre 2065.*"
+     "t": "d",
+     "s": "Vallorce, 19 décembre 2065"
     },
     {
      "t": "p",
@@ -37929,8 +38201,8 @@ window.BOOK = {
    "title": "Celui du jour",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, novembre 2164.*"
+     "t": "d",
+     "s": "Le refuge, novembre 2164"
     },
     {
      "t": "p",
@@ -37966,7 +38238,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "— Si, dit Kerr. Je le sais. Je l'ai lu dans la tête d'Agathe."
+     "s": "— Si, dit Kerr. Je le sais. Je l'ai lu sur la figure d'Agathe."
     },
     {
      "t": "p",
@@ -38154,8 +38426,8 @@ window.BOOK = {
    "title": "Le registre d'Agathe",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 3 mai 2166.*"
+     "t": "d",
+     "s": "Le refuge, 3 mai 2166"
     },
     {
      "t": "p",
@@ -38455,8 +38727,8 @@ window.BOOK = {
    "title": "Tanguy",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2170-2172.*"
+     "t": "d",
+     "s": "Le refuge, 2170-2172"
     },
     {
      "t": "p",
@@ -38746,8 +39018,8 @@ window.BOOK = {
    "title": "Les carnets",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 3 mai 2174.*"
+     "t": "d",
+     "s": "Le refuge, 3 mai 2174"
     },
     {
      "t": "p",
@@ -39041,8 +39313,8 @@ window.BOOK = {
    "title": "Ce que Tanguy ne sait pas",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, novembre 2176.*"
+     "t": "d",
+     "s": "Le refuge, novembre 2176"
     },
     {
      "t": "p",
@@ -39341,8 +39613,8 @@ window.BOOK = {
    "title": "Le mariage",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 14 mai 2177.*"
+     "t": "d",
+     "s": "Le refuge, 14 mai 2177"
     },
     {
      "t": "p",
@@ -39569,8 +39841,8 @@ window.BOOK = {
    "title": "Agathe",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 2 mars 2178.*"
+     "t": "d",
+     "s": "Le refuge, 2 mars 2178"
     },
     {
      "t": "p",
@@ -39849,8 +40121,8 @@ window.BOOK = {
    "title": "La salle des pompes",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 8 mai 2180.*"
+     "t": "d",
+     "s": "Le refuge, 8 mai 2180"
     },
     {
      "t": "p",
@@ -40169,8 +40441,8 @@ window.BOOK = {
    "title": "La dernière nuit avec Tanguy",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 9 mai 2180.*"
+     "t": "d",
+     "s": "Le refuge, 9 mai 2180"
     },
     {
      "t": "p",
@@ -40453,8 +40725,8 @@ window.BOOK = {
    "title": "Le départ",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, 10 mai 2180.*"
+     "t": "d",
+     "s": "Le refuge, 10 mai 2180"
     },
     {
      "t": "p",
@@ -40729,12 +41001,12 @@ window.BOOK = {
    "title": "Les lettres d'Iris",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Maurville et ailleurs, 2165-2180.*"
+     "t": "d",
+     "s": "Maurville et ailleurs, 2165-2180"
     },
     {
      "t": "p",
-     "s": "Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute."
+     "s": "Le carnet de Sacha s'était trompé une seconde fois. Elle ne s'était pas dissoute. Élise était restée parce que Sophia l'avait voulu, par écrit, en sachant. Mathis, lui, avait neuf ans, et personne ne lui avait rien demandé. *Pour rester : un éclat, le sang, un compte, et quelqu'un qui consent.* Personne n'avait consenti. Le corps de l'enfant l'avait rendue."
     },
     {
      "t": "p",
@@ -40941,7 +41213,7 @@ window.BOOK = {
      "s": "Elle marcha jusqu'à la poste."
     }
    ],
-   "words": 1335,
+   "words": 1381,
    "tome": 3
   },
   {
@@ -40951,8 +41223,8 @@ window.BOOK = {
    "title": "Walther reste",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, mai 2180 – décembre 2191.*"
+     "t": "d",
+     "s": "Le refuge, mai 2180 – décembre 2191"
     },
     {
      "t": "p",
@@ -41178,8 +41450,8 @@ window.BOOK = {
    "title": "Le caillou de Lison",
    "blocks": [
     {
-     "t": "p",
-     "s": "*La vallée, 21 septembre 2195.*"
+     "t": "d",
+     "s": "La vallée, 21 septembre 2195"
     },
     {
      "t": "p",
@@ -41470,8 +41742,8 @@ window.BOOK = {
    "title": "Tanguy, vieux",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Le refuge, juin 2229.*"
+     "t": "d",
+     "s": "Le refuge, juin 2229"
     },
     {
      "t": "p",
@@ -41743,8 +42015,8 @@ window.BOOK = {
    "title": "Le café",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -41922,8 +42194,8 @@ window.BOOK = {
    "title": "Hugo",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -41931,11 +42203,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne l'aurait pas dit comme ça. Il aurait dit : « Il y a quelqu'un. » Il l'avait compris depuis qu'il était arrivé à Vallorce, le samedi 7 novembre, pour voir son père, sans savoir pourquoi il avait pris le train : une présence, à la lisière des choses, qui ne faisait pas de bruit. Un homme, quelque part dans la maison, dans la rue, au bord du lac, qui regardait. Pas méchant. Il en avait la certitude, à la façon dont on a celle d'un chien qui ne mord pas. Seulement très triste."
+     "s": "Il ne l'aurait pas dit comme ça. Il aurait dit : « Il y a quelqu'un. » Il l'avait compris depuis qu'il était arrivé à Vallorce, le samedi 7 novembre, pour voir son père, sans savoir pourquoi il avait pris la route : une présence, à la lisière des choses, qui ne faisait pas de bruit. Un homme, quelque part dans la maison, dans la rue, au bord du lac, qui regardait. Pas méchant. Il en avait la certitude, à la façon dont on a celle d'un chien qui ne mord pas. Seulement très triste."
     },
     {
      "t": "p",
-     "s": "Il n'en parlait à personne. Son père n'avait plus de sourire, depuis la mort de sa mère ; il parlait de plus en plus bas, par phrases courtes. Sophia, l'hydrologue, l'évitait. Il se sentait de trop. Il avait fait, en dix jours, une nuit de somnambulisme jusqu'au lac, et il avait failli s'y noyer ; son père l'avait retenu, dans l'eau jusqu'à la taille. Il l'avait remercié, le lendemain. Son père n'avait pas eu l'air de comprendre de quoi il parlait, comme si c'était un autre qui l'avait rattrapé."
+     "s": "Il n'en parlait à personne. Son père n'avait plus de sourire, depuis la mort de sa mère ; il parlait de plus en plus bas, par phrases courtes. Sophia, l'hydrologue, lui parlait peu. Il se sentait de trop. Il avait fait, en dix jours, une nuit de somnambulisme jusqu'au lac, et il avait failli s'y noyer ; son père l'avait retenu, dans l'eau jusqu'à la taille. Il l'avait remercié, le lendemain. Son père n'avait pas eu l'air de comprendre de quoi il parlait, comme si c'était un autre qui l'avait rattrapé."
     },
     {
      "t": "p",
@@ -42014,7 +42286,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il le vit le 14 novembre."
+     "s": "Il le vit le 14 novembre. Il était revenu de Grenoble la veille au soir, sans prévenir, malgré la consigne de son père, pour voir la fin des travaux."
     },
     {
      "t": "p",
@@ -42053,7 +42325,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il y repensa pourtant, souvent, toute sa vie. Il y repensa à vingt-six ans, le jour de son mariage. À trente, en apprenant qu'on avait retrouvé, dans un tiroir de Sophia, une fiole qui n'aurait pas dû exister. À quarante-trois ans, en voyant sa propre fille naître, rousse, minuscule, furieuse, et quand on lui demanda un prénom. Il dit : « Élise. » Puis, après un temps : « Et en deuxième : Kerr. »"
+     "s": "Il y repensa pourtant, souvent, toute sa vie. Il y repensa à vingt-six ans, le jour de son mariage. À trente, le jour où Sophia, chez elle, à Lyon, lui montra sans un mot une fiole étiquetée à l'encre bleue qu'elle n'aurait pas dû garder. À quarante-trois ans, en voyant sa propre fille naître, rousse, minuscule, furieuse, et quand on lui demanda un prénom. Il dit : « Élise. » Puis, après un temps : « Et en deuxième : Kerr. »"
     },
     {
      "t": "p",
@@ -42092,7 +42364,7 @@ window.BOOK = {
      "s": "Et c'est tout."
     }
    ],
-   "words": 813,
+   "words": 845,
    "tome": 3
   },
   {
@@ -42102,8 +42374,8 @@ window.BOOK = {
    "title": "Je n'interviens pas",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, nuit du 10 au 11 novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 10 au 11 novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -42130,11 +42402,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Une femme y était montée, vers trois heures, au lieu de rentrer chez elle. Elle avait attendu un homme qui n'était pas venu. Elle avait dit à voix haute, dans le noir, la phrase qu'on dit à la fin des attentes : « Tant pis. » Elle avait allumé la lampe. Elle avait regardé les murs, couverts de dessins qu'elle n'avait pas faits : une maison, un soleil, un bonhomme aux cheveux courts, tracés par un autre qu'elle, chaque nuit, depuis quarante-six ans."
+     "s": "Une femme y était montée, vers quatre heures, au lieu de rentrer chez elle. Elle avait attendu un homme qui n'était pas venu. Elle avait dit à voix haute, dans le noir, la phrase qu'on dit à la fin des attentes : « Tant pis. » Elle avait allumé la lampe. Elle avait regardé les murs, couverts de dessins qu'elle n'avait pas faits : une maison, un soleil, un bonhomme aux cheveux courts, tracés par un autre qu'elle, chaque nuit, depuis quarante-six ans."
     },
     {
      "t": "p",
-     "s": "Et il y avait, en même temps, dans le même corps — celui d'un gardien de barrage, Anselme —, une autre femme. Elle ne dormait pas, elle. C'était la seule à veiller : la plus ancienne. Elle avait trente-huit ans, les cheveux longs, un nom que le garçon du jour ne connaissait pas. Elle avait peur depuis si longtemps qu'elle n'en parlait plus. Elle s'était assise sur le lit, les mains sur les genoux, et elle avait regardé la femme entrer."
+     "s": "Et il y avait, en même temps, dans le même corps — celui d'un gardien de barrage, Anselme —, une autre femme. Elle ne dormait pas, elle. C'était la seule à veiller : la plus ancienne. Elle avait trente-quatre ans, les cheveux longs, un nom que le garçon du jour ne connaissait pas. Elle avait peur depuis si longtemps qu'elle n'en parlait plus. Elle s'était assise sur le lit, les mains sur les genoux, et elle avait regardé la femme entrer."
     },
     {
      "t": "p",
@@ -42185,7 +42457,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "La lumière jaune de la cabine s'éteignit une fois, puis une autre, puis une troisième, puis se ralluma. C'était le signal : celui que, dans quarante-six ans, une autre femme verrait de sa fenêtre sans comprendre. Il le connaissait. Il l'avait vu naître, ce signal, dans un tour qui n'était déjà plus le sien."
+     "s": "La lumière jaune de la cabine s'éteignit une fois, puis une autre, puis une troisième, puis se ralluma. C'était le signal : celui qu'une autre femme, au début de chaque tour, verrait de sa fenêtre sans comprendre. Il le connaissait. Il l'avait vu naître, ce signal, dans un tour qui n'était déjà plus le sien."
     },
     {
      "t": "p",
@@ -42213,7 +42485,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle repartit. Il la regarda s'éloigner, de dos, les épaules rentrées, vers la route. *Elle ne le saura jamais.* *Elle a donné ce qu'elle avait, et elle ne sait pas à qui.* Il pensa : *c'est comme ça que tout commence.*"
+     "s": "Elle repartit. Il la regarda s'éloigner, de dos, les épaules rentrées, vers l'escalier du couronnement, où elle attendrait le jour. *Elle ne le saura jamais.* *Elle a donné ce qu'elle avait, et elle ne sait pas à qui.* Il pensa : *c'est comme ça que tout commence.*"
     },
     {
      "t": "p",
@@ -42248,7 +42520,7 @@ window.BOOK = {
      "s": "Au matin, la grève était grise, immobile, désertée. Il ne restait, au pied du barrage, qu'un dessin à la craie, que le soleil effaça."
     }
    ],
-   "words": 984,
+   "words": 991,
    "tome": 3
   },
   {
@@ -42258,8 +42530,8 @@ window.BOOK = {
    "title": "Le douzième bac",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, nuit du 13 au 14 novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 13 au 14 novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -42275,7 +42547,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il savait ce qui en découlerait. Il savait que, le même jour, dans l'après-midi, une femme de trente-huit ans viendrait vider les bacs avec des gants, en retenant son souffle, et qu'elle trouverait, au fond du plus petit, une aiguille, une seule, couchée dans la vase. Qu'elle la fixerait. Qu'elle la garderait. Qu'une fiole, étiquetée à l'encre bleue, *Vallorce, 14/11/2026*, dormirait onze ans dans un tiroir, jusqu'à ce qu'une main l'ouvre."
+     "s": "Il savait ce qui en découlerait. Il savait que, le même jour, dans l'après-midi, une femme de trente-huit ans viendrait vider les bacs avec des gants, en retenant son souffle, et qu'elle trouverait, au fond du plus petit, une aiguille, une seule, couchée dans la vase. Qu'elle la fixerait. Qu'elle la garderait. Qu'une fiole, étiquetée à l'encre bleue, *Vallorce, 14/11/2026*, dormirait cent quinze ans, sur une étagère puis dans une armoire de famille,, jusqu'à ce qu'une main l'ouvre."
     },
     {
      "t": "p",
@@ -42380,7 +42652,7 @@ window.BOOK = {
      "s": "*Un garçon qui va à l'école.*"
     }
    ],
-   "words": 1036,
+   "words": 1043,
    "tome": 3
   },
   {
@@ -42390,8 +42662,8 @@ window.BOOK = {
    "title": "Neuf heures quarante",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 14 novembre 2026, 9 h 40. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, 14 novembre 2026, 9 h 40. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -42673,8 +42945,8 @@ window.BOOK = {
    "title": "Pas encore",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 14 novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, 14 novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -42849,7 +43121,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il s'arrêta. Il regarda l'eau. Il pensa à lui-même, qui, quarante ans plus tard, entrerait dans ce lac-ci, dans le corps de Théo. Il pensa à un papier laissé sur une table de cuisine : *Pardon. Je ne pouvais pas faire autrement. Compte.*"
+     "s": "Il s'arrêta. Il regarda l'eau. Il pensa à lui-même, qui, vingt ans plus tard, dans l'autre tour, entrerait au bord de ce lac-ci dans le corps de Théo. Il pensa à un papier laissé sur une table de cuisine : *Pardon. Je ne pouvais pas faire autrement. Compte.*"
     },
     {
      "t": "p",
@@ -42892,7 +43164,7 @@ window.BOOK = {
      "s": "*Mais bientôt.*"
     }
    ],
-   "words": 988,
+   "words": 993,
    "tome": 3
   },
   {
@@ -42902,8 +43174,8 @@ window.BOOK = {
    "title": "Et lui",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, 15 novembre 2026. Quarante-septième tour.*"
+     "t": "d",
+     "s": "Vallorce, 15 novembre 2026. Quarante-septième tour"
     },
     {
      "t": "p",
@@ -42915,11 +43187,11 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le nouveau cimetière de Vallorce se trouvait au-dessus du village, sur un replat, face aux montagnes. On l'avait créé en 1958, après la mise en eau, pour les morts que l'on avait dû déplacer. Il connaissait le chemin. Il l'avait lu cent fois. Il alla droit, entre les rangées, sans hésiter, jusqu'à la sixième allée."
+     "s": "Le cimetière du haut se trouvait au-dessus du village, sur un replat, face aux montagnes : le seul qu'on n'avait pas noyé. On l'avait agrandi en 1958, après la mise en eau, pour les morts que l'on avait dû déplacer. Il connaissait le chemin. Il l'avait lu cent fois. Il alla droit, entre les rangées, sans hésiter, jusqu'au fond, contre le muret, là où l'herbe était haute."
     },
     {
      "t": "p",
-     "s": "Elle était là, sous un if : une pierre grise, simple, sans ornement, de la hauteur d'un genou. Il y avait, gravé, un nom : *Rose Roch, née Peyret.* Deux dates : *1932 — 1999.* Et, dessous, de la main d'un fils reconnaissant, ces trois mots :"
+     "s": "Elle était là, sous un if : une pierre grise, simple, sans ornement, de la hauteur d'un genou. Il y avait, gravés, deux noms : *Jean Roch, 1929-1971.* *Rose Roch, née Peyret, 1932-1999.* Et, dessous, de la main d'un fils reconnaissant, ces trois mots :"
     },
     {
      "t": "p",
@@ -43063,7 +43335,7 @@ window.BOOK = {
      "s": "Mais le soir, les deux mots étaient dans la pierre."
     }
    ],
-   "words": 1031,
+   "words": 1041,
    "tome": 3
   },
   {
@@ -43073,8 +43345,8 @@ window.BOOK = {
    "title": "La fenêtre",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Vallorce, nuit du 16 au 17 octobre 2026. Premier tour.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 16 au 17 octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -43189,8 +43461,8 @@ window.BOOK = {
    "title": "Je sais qui vous êtes",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Même nuit, un peu avant deux heures.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 16 au 17 octobre 2026, un peu avant deux heures. Premier tour"
     },
     {
      "t": "p",
@@ -43455,7 +43727,7 @@ window.BOOK = {
      "s": "Il baissa la tête. Il resta ainsi, un instant, immobile. Quand il la releva, ses yeux n'avaient plus la même couleur."
     }
    ],
-   "words": 1198,
+   "words": 1206,
    "tome": 3
   },
   {
@@ -43465,8 +43737,8 @@ window.BOOK = {
    "title": "Grand-père",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Même nuit.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 16 au 17 octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -43696,7 +43968,7 @@ window.BOOK = {
      "s": "Ils mangèrent."
     }
    ],
-   "words": 916,
+   "words": 924,
    "tome": 3
   },
   {
@@ -43706,8 +43978,8 @@ window.BOOK = {
    "title": "Tout dire",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Même nuit.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 16 au 17 octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -43965,7 +44237,7 @@ window.BOOK = {
      "s": "— Et si nous ne faisions rien ?"
     }
    ],
-   "words": 1176,
+   "words": 1184,
    "tome": 3
   },
   {
@@ -43975,8 +44247,8 @@ window.BOOK = {
    "title": "Je ne vous demande rien",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Même nuit.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 16 au 17 octobre 2026. Premier tour"
     },
     {
      "t": "p",
@@ -44214,7 +44486,7 @@ window.BOOK = {
      "s": "— Je voulais l'entendre, dit-elle, de quelqu'un qui nous aime."
     }
    ],
-   "words": 844,
+   "words": 852,
    "tome": 3
   },
   {
@@ -44224,8 +44496,8 @@ window.BOOK = {
    "title": "Cinquante-neuf",
    "blocks": [
     {
-     "t": "p",
-     "s": "*Même nuit, à l'aube.*"
+     "t": "d",
+     "s": "Vallorce, nuit du 16 au 17 octobre 2026, à l'aube. Premier tour"
     },
     {
      "t": "p",
@@ -44466,7 +44738,7 @@ window.BOOK = {
      "s": "Au rez-de-chaussée, dans la cuisine, les lentilles refroidissaient, trop salées, dans la casserole oubliée."
     }
    ],
-   "words": 947,
+   "words": 955,
    "tome": 3
   },
   {
@@ -44475,6 +44747,10 @@ window.BOOK = {
    "label": "Coda",
    "title": "Tour 48",
    "blocks": [
+    {
+     "t": "d",
+     "s": "Vallorce, septembre 2026. Quarante-huitième tour"
+    },
     {
      "t": "p",
      "s": "*Cahier noir, page 1.*"
@@ -44532,7 +44808,7 @@ window.BOOK = {
      "s": "*— S.*"
     }
    ],
-   "words": 204,
+   "words": 209,
    "tome": 3
   },
   {

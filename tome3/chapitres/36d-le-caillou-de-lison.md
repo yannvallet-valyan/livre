@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*La vallée, 21 septembre 2195.*
+#### La vallée, 21 septembre 2195
 
 Lison eut dix-sept ans le jour où son père lui donna le caillou.
 

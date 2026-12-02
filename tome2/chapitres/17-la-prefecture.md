@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Grenoble, 13 octobre 1958
+
 Elle prit le lundi 13 octobre.
 
 Dix jours plus tôt, elle avait rendu à Rose sa maison. Elle avait tenu dix jours.

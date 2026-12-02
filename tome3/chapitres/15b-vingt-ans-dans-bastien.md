@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce et Genève, 2026-2045. Premier tour.*
+#### Vallorce et Genève, 2026-2045. Premier tour
 
 Il lui fallut vingt ans pour comprendre qu'on peut habiter un homme sans cesser de lui devoir quelque chose.
 

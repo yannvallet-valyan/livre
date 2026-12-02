@@ -2,11 +2,13 @@
 
 *(premier jet)*
 
+#### Le chef-lieu, 2 octobre 1958
+
 Maître Bonnet recevait les paysans le jeudi, dans une étude du chef-lieu qui sentait la poussière de dossiers et le cirage.
 
 C'était un petit homme chauve, aux joues roses, aux mains dodues, qui parlait avec l'onction des gens à qui l'on confie des secrets de famille. Il avait un faux col, un gilet à chaîne, un portrait du Maréchal dans son bureau, qu'il n'avait pas enlevé depuis quatorze ans. Il vous faisait asseoir devant un grand bureau en acajou, vous tendait une plume, vous parlait doucement, de ce ton consolateur qu'on a pour annoncer un décès. On le respectait. On le haïssait un peu.
 
-Rose y alla le jeudi 2 octobre, avec Jean, trois jours après sa libération, en robe noire, un panier d'œufs au bras en guise de cadeau. Ils avaient marché quatorze kilomètres, sans parler, par un chemin de ravine. Ils arrivèrent à dix heures. On les fit attendre dans une antichambre où se trouvaient déjà trois familles du Bas, assises en rang sur des bancs, qui se taisaient. On entendait, à travers la porte, la voix du notaire, qui lisait une liste.
+Rose y alla le jeudi 2 octobre, avec Jean, deux jours après sa libération, en robe noire, un panier d'œufs au bras en guise de cadeau. Ils avaient marché quatorze kilomètres, sans parler, par un chemin de ravine. Ils arrivèrent à dix heures. On les fit attendre dans une antichambre où se trouvaient déjà trois familles du Bas, assises en rang sur des bancs, qui se taisaient. On entendait, à travers la porte, la voix du notaire, qui lisait une liste.
 
 Madame Pellissier sortit la première, en sanglotant. Elle serrait contre elle un papier plié en huit. Elle passa devant Rose sans la voir.
 

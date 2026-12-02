@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, mars 2160.*
+#### Le refuge, mars 2160
 
 Ils se rencontrèrent un soir de mars 2160, à l'heure exacte où ni l'un ni l'autre n'avait le droit d'être là.
 

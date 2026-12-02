@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Vallorce, octobre 2026. Premier tour.*
+#### Vallorce, octobre 2026. Premier tour
 
 Il écrivit le manuel en une seule nuit, dans le bureau de Bastien, avec le stylo de Bastien, sous la lampe de Bastien, en regardant le lac.
 

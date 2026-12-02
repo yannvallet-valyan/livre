@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, novembre 2164.*
+#### Le refuge, novembre 2164
 
 Le lendemain du départ d'Iris, Walther se leva à l'heure habituelle, et ne sut pas quoi faire de ses mains.
 
@@ -20,7 +20,7 @@ Un enfant de huit ans entra, à une heure, sans frapper. Il resta sur le seuil, 
 
 — Je ne sais pas.
 
-— Si, dit Kerr. Je le sais. Je l'ai lu dans la tête d'Agathe.
+— Si, dit Kerr. Je le sais. Je l'ai lu sur la figure d'Agathe.
 
 Walther ne répondit pas. Il avait envie de s'asseoir. Il s'appuya à l'établi.
 

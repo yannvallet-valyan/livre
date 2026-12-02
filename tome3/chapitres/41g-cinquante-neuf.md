@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Même nuit, à l'aube.*
+#### Vallorce, nuit du 16 au 17 octobre 2026, à l'aube. Premier tour
 
 Elle regarda Noé.
 

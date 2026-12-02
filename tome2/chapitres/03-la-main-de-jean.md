@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, juin 1958
+
 Elle apprit la maison comme on apprend une langue : par les objets, et en se trompant.
 
 Une marmite de fonte, qu'on ne lavait pas, qu'on essuyait. Un missel aux coins rongés, ouvert à la page de la Saint-Martin, avec un signet de dentelle fait d'un vieux col. Un pot de saindoux. Un tire-bouchon sans bouteille. Un fer à repasser en fonte qu'on chauffait sur le poêle et qui laissait, sur le torchon d'essai, une auréole jaune. Une photographie de mariage dans un cadre de bois noir : un grand garçon maigre aux mains d'ouvrier, et une jeune femme brune, petite, les tresses épinglées en couronne, qui regardait l'objectif avec une obstination qu'Iris connaissait : c'était celle de sa mère.

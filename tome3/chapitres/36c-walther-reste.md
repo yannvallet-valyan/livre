@@ -2,7 +2,7 @@
 
 *(premier jet)*
 
-*Le refuge, mai 2180 – décembre 2191.*
+#### Le refuge, mai 2180 – décembre 2191
 
 La lettre arriva au refuge le 19 mai 2180, dans le sac de toile que le porteur montait de la vallée une fois par semaine, entre un catalogue de graines et une circulaire de la préfecture.
 

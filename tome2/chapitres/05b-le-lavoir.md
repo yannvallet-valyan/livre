@@ -2,6 +2,8 @@
 
 *(premier jet)*
 
+#### Vallorce-le-Bas, fin juillet 1958
+
 Le vieux lavoir de Vallorce-le-Bas se trouvait en contrebas du village, à l'abri d'un mur de pierre, au bord de l'eau que la source alimentait depuis plus de trois siècles. Il avait deux bassins, un toit de lauzes noires, des dalles lisses où l'on posait les genoux. La nuit, il sentait la mousse et le linge mouillé. Il portait l'odeur de toutes les mains qui l'avaient frotté.
 
 Iris s'y rendit la nuit suivante, vers trois heures, en châle, pieds nus sur la terre sèche.
