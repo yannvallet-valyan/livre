@@ -98,7 +98,7 @@ Elle entra dans la première maison, celle de la boulangère, à six heures quar
 
 Iris la sentit monter, à travers Rose, à travers les parois du camion, à travers tout ce qui la séparait d'elle. Elle ne lutta pas. Elle sentit le fil s'éteindre doucement, comme une mèche qu'on étouffe entre deux doigts. Elle ne ressentit pas de peur. Elle ressentit une grande fatigue, une lourdeur, une chaleur de sommeil, comme celle d'un enfant qu'on couche.
 
-Elle chercha le nom de son fils. Il n'y était pas. Elle ne trouva que le contour, la forme, la première lettre, peut-être. Elle ne le retrouverait pas. Cela n'avait plus d'importance : il le portait quelque part, ailleurs, dans la roche, dans la nuit, avec cette lampe dont elle avait oublié qu'elle l'avait reçue.
+Iris chercha le nom de son fils. Il n'y était pas. Elle ne trouva que le contour, la forme, la première lettre, peut-être. Elle ne le retrouverait pas. Cela n'avait plus d'importance : il le portait quelque part, ailleurs, dans la roche, dans la nuit, avec cette lampe dont elle avait oublié qu'elle l'avait reçue.
 
 *Reste*, avait dit Rose.
 

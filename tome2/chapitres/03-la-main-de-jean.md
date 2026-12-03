@@ -10,7 +10,7 @@ Une marmite de fonte, qu'on ne lavait pas, qu'on essuyait. Un missel aux coins r
 
 Elle ne vivait que la nuit. Le jour appartenait à Rose, qui lavait, pétrissait, portait l'enfant sur la hanche jusqu'au lavoir. Iris n'en gardait que des traces au réveil : un dos courbaturé, de la farine sous les ongles, le goût du pain tiède dans la bouche, un genou écorché sans histoire. Elle découvrait chaque soir une maison légèrement déplacée, comme après le passage d'une femme de ménage trop zélée : le balai à gauche de la porte, les clous du fer à repasser alignés, le torchon plié en trois et non en quatre.
 
-Elle avait fini par laisser des mots sur le mur, en ôtant de son écriture toutes les lettres qui l'auraient trahie. *Le lait a tourné. Anselme a de la fièvre à gauche, la joue.* Le lendemain matin, une autre main avait répondu, au charbon, d'une écriture appliquée, un peu raide : *Je sais.*
+Iris avait fini par laisser des mots sur le mur, en ôtant de son écriture toutes les lettres qui l'auraient trahie. *Le lait a tourné. Anselme a de la fièvre à gauche, la joue.* Le lendemain matin, une autre main avait répondu, au charbon, d'une écriture appliquée, un peu raide : *Je sais.*
 
 Elle s'était assise devant les deux mots. Elle n'avait pas osé sourire.
 

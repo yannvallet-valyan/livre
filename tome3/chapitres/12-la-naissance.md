@@ -84,7 +84,7 @@ Il se retourna. Il n'avait pas entendu les pas. Dans l'encadrement, immobile, se
 
 Il avait posé la question par réflexe. Il connaissait Tobie. Il connaissait aussi cet homme de la nuit, Sacha, qui avait cette voix grave, posée, d'écrivain public. Celui-ci n'avait ni l'un ni l'autre. Il avait un accent. Il se tenait à la porte comme s'il avait demandé la permission d'entrer et qu'on ne la lui avait pas encore accordée.
 
-Il regarda Iris. Elle lui rendit son regard. Elle ne dit rien. Elle le laissa entrer.
+Walther regarda Iris. Elle lui rendit son regard. Elle ne dit rien. Elle le laissa entrer.
 
 Il traversa la pièce, à petits pas. Il s'agenouilla à côté du lit. Il demeura un moment à regarder l'enfant, qui s'était endormi contre la poitrine de sa mère, la bouche entrouverte. Il ne le toucha pas. Il avança seulement la main, très lentement, jusqu'à lui effleurer les cheveux, qui étaient très noirs, très fins, collés sur le crâne.
 

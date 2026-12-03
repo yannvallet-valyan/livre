@@ -12,7 +12,7 @@ Il l'avait appris le dix-huitième jour.
 
 Bastien, ce matin-là, s'était réveillé de son sommeil sous la surface, quatre minutes, peut-être cinq. Kerr, à son bureau, devant un dossier, avait senti la poussée monter, la même qu'à l'arrivée, mais plus claire, plus consciente. Quelqu'un criait à l'intérieur de sa tête, et ce n'était plus un cri sans mot. Il disait : *rendez-moi mes mains.*
 
-Il les lui avait rendues. Une seconde. Le temps que Bastien lève la main devant son visage, la regarde, la tourne, éclate en sanglots. Puis il les avait reprises. Il n'avait pas le choix. Il le savait. Il s'était promis de ne pas recommencer.
+Kerr les lui avait rendues. Une seconde. Le temps que Bastien lève la main devant son visage, la regarde, la tourne, éclate en sanglots. Puis il les avait reprises. Il n'avait pas le choix. Il le savait. Il s'était promis de ne pas recommencer.
 
 Il avait recommencé.
 

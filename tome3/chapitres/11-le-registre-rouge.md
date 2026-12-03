@@ -26,7 +26,7 @@ Il avait refermé le carnet, très doucement. Il l'avait remis dans le tiroir, a
 
 Il avait compris plusieurs choses. D'abord qu'on ne l'avait pas trompé : Sacha n'avait jamais mentu. Il avait gardé le silence. Ensuite que l'homme dans le corps de Tobie savait tout ce qui arriverait à ceux qu'il aimait, et le subissait en témoin, sans pouvoir le défaire. Et que ce n'était pas de la cruauté, mais de la fidélité.
 
-Il avait compris enfin une chose qu'il ne disait à personne : l'homme de la nuit se trompait. Il l'avait vu dans un carnet, un soir, au détour d'une page. Un tour où Kerr naissait sans lui. Un tour où Sacha n'était qu'un témoin, un homme debout au bord d'une naissance. Il avait refermé le carnet. Il n'avait rien dit. Il savait que si Sacha l'apprenait, il ne supporterait pas de n'avoir servi à rien.
+Ruben avait compris enfin une chose qu'il ne disait à personne : l'homme de la nuit se trompait. Il l'avait vu dans un carnet, un soir, au détour d'une page. Un tour où Kerr naissait sans lui. Un tour où Sacha n'était qu'un témoin, un homme debout au bord d'une naissance. Il avait refermé le carnet. Il n'avait rien dit. Il savait que si Sacha l'apprenait, il ne supporterait pas de n'avoir servi à rien.
 
 Il savait aussi qui était le père. Il l'avait compris à la façon dont Iris regardait l'enfant : avec une tendresse qui n'était pas pour l'homme de la nuit. Il avait vu, un matin, un garçon vide se lever, aider une femme à porter un seau, s'excuser auprès d'un banc. Il n'avait pas posé de questions.
 
