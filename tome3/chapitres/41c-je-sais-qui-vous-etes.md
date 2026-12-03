@@ -6,13 +6,13 @@
 
 Ils arrivèrent du barrage, côte à côte, à un mètre l'un de l'autre, gelés jusqu'aux os.
 
-Il les entendit venir. Il entendit le gravier de l'impasse, un piétinement de froid sur le seuil, la clé qui hésitait dans la serrure, puis tournait. Il se tenait assis à la table, droit, les mains jointes. Il avait l'air d'un homme qui attend une sentence. Il eut le temps de penser : *ils ont froid.* Il le savait depuis l'enfance : le vent avait tourné au nord, cette nuit-là, et il avait gelé en une heure.
+Il les entendit venir. Il entendit le gravier de l'impasse, un piétinement de froid sur le seuil, la clé qui hésitait dans la serrure, puis tournait. Il se tenait assis à la table, droit, les mains jointes, et avait l'air d'un homme qui attend une sentence. Il eut le temps de penser : *ils ont froid.* Il le savait depuis l'enfance : le vent avait tourné au nord, cette nuit-là, et il avait gelé en une heure.
 
 La porte de la cuisine s'ouvrit.
 
 Elle entra la première. Elle portait la parka de Sophia, trop grande pour la façon dont elle s'y tenait, qu'elle serrait des deux mains contre sa poitrine. Elle avait trente-sept ans, la longue tresse défaite par le vent, une cicatrice en anneau au pouce gauche. Elle avait le visage de Sophia, dur, fermé, un peu pâle. Mais elle ne marchait pas comme Sophia : elle posait le pied avec précaution, comme on avance sur une surface que l'on croit fragile. Elle n'avait pas les yeux de Sophia. C'étaient ceux de quelqu'un qui s'attend toujours à ce que le sol manque.
 
-Il entra derrière elle, les clés d'un autre à la main. Il avait quarante-six ans, une cicatrice au-dessus du sourcil gauche, des épaules lourdes. Il avait le visage d'Étienne, ouvert, patient, un peu las. Il n'avait pas les mains d'Étienne. Il les tenait loin du corps, un peu écartées, comme celles d'un homme qui ne sait pas encore ce que ses doigts savent faire.
+Il entra derrière elle, les clés d'un autre à la main. Il avait quarante-six ans, une cicatrice au-dessus du sourcil gauche, des épaules lourdes. Il avait le visage d'Étienne, ouvert, patient, un peu las, et n'avait pas les mains d'Étienne. Il les tenait loin du corps, un peu écartées, comme celles d'un homme qui ne sait pas encore ce que ses doigts savent faire.
 
 Ils s'arrêtèrent sur le seuil.
 
@@ -42,7 +42,7 @@ Il fit un pas. Il se plaça légèrement devant elle, d'un geste que ni l'un ni 
 
 — Je sais, dit Kerr.
 
-Il se leva. Il le fit lentement, les paumes ouvertes, comme devant des animaux. Il se tenait debout dans la lumière jaune de la cuisinière, le visage très pâle, les yeux brillants. Il avait des lentilles sur la manche. Il dit, d'une voix qui se brisa :
+Il se leva et le fit lentement, les paumes ouvertes, comme devant des animaux. Il se tenait debout dans la lumière jaune de la cuisinière, le visage très pâle, les yeux brillants. Il avait des lentilles sur la manche. Il dit, d'une voix qui se brisa :
 
 — Je sais qui vous êtes.
 
@@ -56,7 +56,7 @@ Il fut si long que la casserole se mit à siffler, derrière lui, et que personn
 
 — Élise Varenne, dit Kerr. Et Noé Marle.
 
-Elle ne bougea pas. Mais quelque chose, dans son visage, se déroba, comme un volet qu'on ferme. Noé, lui, ne cilla pas.
+Elle ne bougea pas. Mais son visage se déroba, comme un volet qu'on ferme. Noé, lui, ne cilla pas.
 
 — Ce sont les noms de nos hôtes, dit-il.
 
@@ -126,7 +126,7 @@ Il se tut. Dans la casserole, les lentilles bouillaient, indifférentes.
 
 — Choisir quoi ? dit Élise.
 
-Il ne répondit pas. Il avait entendu quelque chose : un frottement léger, un souffle, un petit éclat de voix dans sa gorge, qui n'était pas la sienne. Il sentit une chaleur monter, le long de sa nuque. Il porta la main à sa bouche.
+Il ne répondit pas. Il avait entendu un frottement léger, un souffle, un petit éclat de voix dans sa gorge, qui n'était pas la sienne. Il sentit une chaleur monter, le long de sa nuque, et porta la main à sa bouche.
 
 — Attendez, dit-il. Il veut parler.
 

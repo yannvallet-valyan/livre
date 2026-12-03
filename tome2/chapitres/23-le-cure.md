@@ -48,7 +48,7 @@ Il ne répondit pas.
 
 Il resta dans le confessionnal, après qu'elle fut partie.
 
-Il avait l'habitude des aveux. Il avait entendu, pendant quarante ans, les péchés des autres comme une longue pluie, sans se mouiller. Il y avait eu la jalousie, la colère, la gourmandise, la paresse. Il y avait eu, de temps à autre, quelque chose de plus grave : un enfant que l'on n'avait pas voulu, un père que l'on avait laissé mourir. Il avait absous. Il avait toujours absous. C'était son métier.
+Il avait l'habitude des aveux. Il avait entendu, pendant quarante ans, les péchés des autres comme une longue pluie, sans se mouiller. Il y avait eu la jalousie, la colère, la gourmandise, la paresse. Il y avait eu, de temps à autre, quelque chose de plus grave : un enfant que l'on n'avait pas voulu, un père que l'on avait laissé mourir. Il avait absous et avait toujours absous. C'était son métier.
 
 Il ne savait pas absoudre ce qu'on venait de lui dire. Il ne savait même pas si cela s'appelait un péché.
 

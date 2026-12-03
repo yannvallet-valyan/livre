@@ -18,7 +18,7 @@ C'était la sienne.
 
 Il lut : *Il dort mieux. Bien.*
 
-Il le relut. Il y eut un bruit dans sa poitrine, qui n'était pas son cœur. Il reconnut la phrase. Il l'avait lue, enfant, dans un carnet de K., comme une remarque de laboratoire. Il la savait par cœur. Il savait ce qu'elle voulait dire. Elle parlait de Bastien. Elle était écrite *sur* Bastien, par quelqu'un qui le regardait dormir avec la tendresse d'un fils.
+Il le relut. Il y eut un bruit dans sa poitrine, qui n'était pas son cœur. Il reconnut la phrase. Il l'avait lue, enfant, dans un carnet de K., comme une remarque de laboratoire. Il la savait par cœur et savait ce qu'elle voulait dire. Elle parlait de Bastien. Elle était écrite *sur* Bastien, par quelqu'un qui le regardait dormir avec la tendresse d'un fils.
 
 Cela n'avait pas de sens.
 
@@ -26,9 +26,9 @@ Cela n'avait pas de sens.
 
 Il passa les nuits suivantes à veiller.
 
-Il ne dormait plus. Il avait appris à ne pas dormir pendant les premières semaines, quand il fallait garder Bastien enfoncé sous la surface, quand le moindre assoupissement rouvrait la porte. Il se tenait dans le fauteuil de cuir, face à la baie, les yeux ouverts. Il regardait le lac. Il écoutait le barrage.
+Il ne dormait plus. Il avait appris à ne pas dormir pendant les premières semaines, quand il fallait garder Bastien enfoncé sous la surface, quand le moindre assoupissement rouvrait la porte. Il se tenait dans le fauteuil de cuir, face à la baie, les yeux ouverts. Il regardait le lac, écoutait le barrage.
 
-Vers deux heures du matin, il sentit quelque chose.
+Vers deux heures du matin, il sentit une présence.
 
 Ce fut d'abord un frémissement, un changement de pression, comme quand on descend dans un tunnel. Puis une présence, légère, patiente, qui s'insinuait doucement dans le corps ainsi qu'on entre dans une maison où l'on a toujours habité. Il voulut résister. Il n'y parvint pas. On n'entrait pas contre lui : on entrait *avec* lui, par une porte qu'il avait lui-même laissée ouverte.
 
@@ -60,7 +60,7 @@ Il le comprit à une ligne seulement : *Tour 1. J + 12. Variable inconnue : cess
 
 *Il est là,* pensa-t-il. *Il est dans ce corps, la nuit. Il me regarde.*
 
-Il ne put rien en faire. Il referma le cahier. Il le rangea dans un tiroir, sous les rapports, derrière une boîte de trombones. Il ne l'ouvrit plus pendant six jours.
+Il ne put rien en faire et referma le cahier. Il le rangea dans un tiroir, sous les rapports, derrière une boîte de trombones. Il ne l'ouvrit plus pendant six jours.
 
 Il le rouvrit à la fin de l'automne, pour y lire une seule phrase, que la main fine avait écrite à la dernière page, juste au-dessus du blanc :
 

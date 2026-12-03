@@ -12,13 +12,13 @@ Elle l'apprit par cœur en trois nuits.
 
 Elle recopia la phrase, à l'encre, trois fois, pour la tenir : *À soixante, le corps comprend que tu restes.* Elle ne savait plus de qui était l'écriture. Elle dessina, au dos d'une enveloppe, un schéma : un éclat, un front, une chaîne de noms. *Iris → Sophia → Anselme → Rose.* Elle compta les générations sur ses doigts. Sa mère était déjà habitée, en 2026, elle le sentait, par quelqu'un qui n'était pas elle. On ne rentre pas dans un corps où l'on est déjà attendue. Il restait Anselme, trop proche du cristal, trop saturé. Il restait Rose.
 
-Elle regarda le mot. Elle y vit un prénom de fleur, un visage rond, des mains rouges. Elle ne savait rien de cette femme. Elle ne savait pas si elle avait été heureuse. C'était la dernière porte qui ne fût pas fermée, et on ne la rouvrirait pas.
+Elle regarda le mot. Elle y vit un prénom de fleur, un visage rond, des mains rouges. Elle ne savait rien de cette femme et ne savait pas si elle avait été heureuse. C'était la dernière porte qui ne fût pas fermée, et on ne la rouvrirait pas.
 
 ---
 
 Elle parcourut l'appartement.
 
-Elle ouvrit les placards, les tiroirs, les boîtes. Elle retrouva des choses de sa mère : un chapeau de feutre, des gants usés, un agenda de 2026 dont les pages s'arrêtaient au 19 octobre. Elle retrouva une boîte à chaussures, pleine de lettres, qu'Hélène avait gardées dans une couche de papier de soie. Elle lut la première. Elle la remit. Elle trouva, dans le fond d'une armoire, un petit bonnet de laine tricoté à la main, jaune, aux points un peu lâches, de la taille d'une poire. Elle le tint contre elle un long moment.
+Elle ouvrit les placards, les tiroirs, les boîtes. Elle retrouva des choses de sa mère : un chapeau de feutre, des gants usés, un agenda de 2026 dont les pages s'arrêtaient au 19 octobre. Puis une boîte à chaussures, pleine de lettres, qu'Hélène avait gardées dans une couche de papier de soie. Elle lut la première, la remit. Elle trouva, dans le fond d'une armoire, un petit bonnet de laine tricoté à la main, jaune, aux points un peu lâches, de la taille d'une poire. Elle le tint contre elle un long moment.
 
 Elle trouva, sur l'étagère, la collection de fioles. Quarante-quatre, alignées par date, étiquetées d'une main nette, bleue. Elle les regarda une à une. Elle prit la dernière. *Chartreuse, 12/11/2038.* L'eau y était claire. Elle la déboucha. Elle y trempa le doigt, le porta à ses lèvres. Elle y reconnut un goût d'enfance, de métal, de pierre froide.
 
@@ -88,7 +88,7 @@ Elle s'allongea sur le lit de sa mère, dans la chambre au papier peint à fleur
 
 — Un peu.
 
-Il ne dit rien. Il resserra ses doigts. Elle regarda le plafond, les moulures, la tache d'humidité en forme de carte. Théo. Sacha, qui n'avait plus de nom. La craie qu'elle tenait entre le pouce et le majeur, quand elle avait trois ans, et à une femme qui lui chantait quelque chose qu'elle ne comprenait pas.
+Il ne dit rien. Il resserra ses doigts. Elle regarda le plafond, les moulures, la tache d'humidité en forme de carte. Théo. Sacha, qui n'avait plus de nom. La craie qu'elle tenait entre le pouce et le majeur, quand elle avait trois ans, et une femme qui lui chantait des mots qu'elle ne comprenait pas.
 
 — Étienne.
 
@@ -140,9 +140,9 @@ C'était le nom. Elle le sut. C'était lui. Elle le tint, une seconde, entre ses
 
 Étienne resta toute la nuit au bord du lit.
 
-Il tenait une main qui ne répondait plus. Il regardait un visage endormi, lisse, apaisé, qui ressemblait à celui d'une enfant. Il avait, sur la paupière gauche, au coin, une petite tache brune qu'il connaissait. Il la regarda. Il toucha, du bout du doigt, sa propre paupière.
+Il tenait une main qui ne répondait plus et regardait un visage endormi, lisse, apaisé, qui ressemblait à celui d'une enfant. Il avait, sur la paupière gauche, au coin, une petite tache brune qu'il connaissait. Il la regarda. Il toucha, du bout du doigt, sa propre paupière.
 
-Il ne dormit pas. Il parla, à voix basse, pendant des heures, à la jeune femme qui ne l'entendait pas. Il lui parla de sa mère. Il lui parla de Claire, de Hugo, d'une nuit de juillet, il y a très longtemps, dans un couloir de maternité, où il avait tenu un nourrisson qui avait les yeux de quelqu'un. Il ne savait pas pourquoi il disait tout cela. Il disait seulement ce qui lui venait.
+Il ne dormit pas. Il parla, à voix basse, pendant des heures, à la jeune femme qui ne l'entendait pas. Il lui parla de sa mère. Il lui parla de Claire, de Hugo, d'une nuit de juillet, il y a très longtemps, dans un couloir de maternité, où il avait tenu un nourrisson qui avait les yeux de quelqu'un. Il ne savait pas pourquoi il disait tout cela et disait seulement ce qui lui venait.
 
 À l'aube, la respiration d'Iris devint régulière. Elle dormait. Elle dormait vraiment. Il ne savait pas où elle était.
 

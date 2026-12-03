@@ -18,7 +18,7 @@ Personne ne répondit. Il ne s'y attendait pas.
 
 Il avait quarante-six fois changé de visage.
 
-Il avait été un directeur affable, un directeur froid, un directeur ivre. Il avait essayé d'être bon. Il avait essayé d'être cruel. Il avait fait fermer le laboratoire, un tour, pour voir. Il avait fait exploser un bac, un autre, pour voir. Il avait ri quand il fallait pleurer et pleuré quand on attendait qu'il rie. Il avait appris que les gens changent très peu, qu'ils se laissent mener par des phrases, par des gestes, par une façon de tenir une porte. Il avait appris que personne ne cherche jamais à savoir qui est vraiment l'homme qu'on a en face de soi, tant qu'il a l'air d'être poli.
+Il avait été un directeur affable, un directeur froid, un directeur ivre, et avait essayé d'être bon. Il avait essayé d'être cruel et avait fait fermer le laboratoire, un tour, pour voir. Un autre tour, il avait fait exploser un bac, pour voir. Il avait ri quand il fallait pleurer et pleuré quand on attendait qu'il rie. Il avait appris que les gens changent très peu, qu'ils se laissent mener par des phrases, par des gestes, par une façon de tenir une porte. Il avait appris que personne ne cherche jamais à savoir qui est vraiment l'homme qu'on a en face de soi, tant qu'il a l'air d'être poli.
 
 Il avait adopté la politesse comme un manteau. Elle lui allait bien. Elle avait cet avantage, qu'on lui avait vite fait remarquer, de ressembler à une forme d'absence.
 
@@ -40,7 +40,7 @@ Il s'arrêta.
 
 Il connaissait cette phrase. Il l'avait lue quarante-six fois. Il la lirait une quarante-huitième, dans un tour qu'il n'était pas sûr de vivre. Elle n'avait jamais changé : *il dort mieux. Bien.* Elle n'était pas un compte rendu. Elle était une tendresse.
 
-Il ne s'en était jamais expliqué. Il savait qui en était l'auteur : K., l'homme des carnets, celui qu'il avait appelé son père jusqu'à dix-huit ans, et qui serait son fils. Il l'avait reconnu au premier tour, à la main qui avait écrit dans son cahier, à la fatigue de l'écriture, à cette douceur qui se glissait dans chaque rapport. Il avait supposé que K. s'inquiétait de Bastien, de cet homme qu'il regardait dormir, depuis tant d'années, sans pouvoir lui parler. Il y avait quelque chose d'insupportable à penser que son fils, du fond d'un corps qu'il ne possédait pas, avait de la pitié pour un étranger.
+Il ne s'en était jamais expliqué. Il savait qui en était l'auteur : K., l'homme des carnets, celui qu'il avait appelé son père jusqu'à dix-huit ans, et qui serait son fils. Il l'avait reconnu au premier tour, à la main qui avait écrit dans son cahier, à la fatigue de l'écriture, à cette douceur qui se glissait dans chaque rapport. Il avait supposé que K. s'inquiétait de Bastien, de cet homme qu'il regardait dormir, depuis tant d'années, sans pouvoir lui parler. Il trouvait insupportable de penser que son fils, du fond d'un corps qu'il ne possédait pas, avait de la pitié pour un étranger.
 
 Il avait envie de lui écrire. Il l'avait fait, parfois, au tour 3, au tour 9, au tour 22. Des mots courts, polis, sans question. *Je vous lis.* *Merci pour la cote.* Le cahier, le lendemain, ne contenait aucune réponse. À la place se trouvait une ligne qu'on n'attendait pas : *Je ne dois pas te parler. Pas encore.*
 
@@ -52,7 +52,7 @@ Il le savait, en somme, qu'il y aurait un jour. Ce jour-là, il ferait ce que lu
 
 ---
 
-Il referma le cahier. Il le rangea dans le tiroir, sous la boîte de trombones, à sa place. Il se leva. Il alla à la fenêtre. Le lac était d'un gris de fer. Le barrage, au bout de la vallée, dressait sa paume.
+Il referma le cahier. Il le rangea dans le tiroir, sous la boîte de trombones, à sa place. Il se leva et alla à la fenêtre. Le lac était d'un gris de fer. Le barrage, au bout de la vallée, dressait sa paume.
 
 Il se regarda dans la vitre. Il vit un homme poli, lisse, aux tempes grises. Il vit, derrière le reflet, une autre silhouette, plus petite, qui le regardait avec un mélange de crainte et de dégoût. C'était Bastien, ou l'idée de Bastien : la mauvaise conscience qu'on garde quand on a vécu longtemps dans la peau d'un autre.
 

@@ -32,7 +32,7 @@ Elle resta immobile devant la huche, les mains sur les hanches.
 
 Elle savait qu'il ne répondrait pas. Elle savait aussi, avec cette sûreté des femmes qui tiennent une maison, que ce n'était pas lui. Les mains de Jean ne pétrissaient pas ainsi : elles étaient plus tendres, plus hésitantes, et farineuses jusqu'aux coudes. Celles-ci avaient serré. Elles avaient serré trop fort, de peur de rater, et elles s'étaient rappelé, au milieu du geste, qu'il fallait les desserrer.
 
-Elle ne dit rien. Elle prit la pâte, la rompit en deux miches, les roula, les entailla d'un coup de couteau. Elle les glissa au four. Elle se lava les mains dans l'évier. Elle regarda le mur, au-dessus, à côté du crucifix, où restaient des traces de charbon effacées à la hâte. Elle y lut des mots qui n'y étaient plus.
+Elle ne dit rien. Elle prit la pâte, la rompit en deux miches, les roula, les entailla d'un coup de couteau. Elle les glissa au four et se lava les mains dans l'évier. Elle regarda le mur, au-dessus, à côté du crucifix, où restaient des traces de charbon effacées à la hâte. Elle y lut des mots qui n'y étaient plus.
 
 *Pardon. Le lait a tourné.*
 
@@ -96,7 +96,7 @@ Elle ne savait pas d'où lui venait la phrase. Elle l'avait dite à voix haute. 
 
 ---
 
-Rose rentra à la tombée du soir. Jean était reparti pour son équipe. Elle fit manger le petit, le lava, le coucha. Elle chanta un peu. Elle ne chanta pas bien. Elle se coucha tôt, avec une lassitude de bête, en regardant le plafond.
+Rose rentra à la tombée du soir. Jean était reparti pour son équipe. Elle fit manger le petit, le lava, le coucha, et chanta un peu. Elle ne chanta pas bien et se coucha tôt, avec une lassitude de bête, en regardant le plafond.
 
 Avant de s'endormir, elle posa la main à plat sur son ventre, sans savoir pourquoi, comme pour s'assurer d'une présence. Elle crut sentir un très léger battement, très loin, qui ne venait pas du cœur.
 

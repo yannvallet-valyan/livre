@@ -22,7 +22,7 @@ Il était accompagné de deux hommes de la Compagnie.
 
 Le premier, un monsieur de Grenoble, en costume gris, avec une mallette et un petit dossier qu'il tenait comme on tient un missel, ne dit rien pendant vingt minutes. Il ouvrait de temps en temps sa mallette, en sortait une feuille, la regardait, la rangeait. Le second était plus jeune. Il avait un pardessus sombre, trop chaud pour la saison, une casquette de toile qu'il tenait à la main. Il se tenait un peu à l'écart, contre le mur, comme un homme à qui on a demandé de venir, et qui se demande ce qu'il y fait.
 
-Rose le reconnut. C'était celui qui, un matin, avait traversé le hameau avec un contremaître et un plan. Il avait la mâchoire carrée, les yeux d'un brun très doux, le teint cuit et pourtant pâle de ceux qui ne s'exposent jamais au soleil que pour mesurer quelque chose. Il avait l'air d'avoir honte.
+Rose le reconnut. C'était celui qui, un matin, avait traversé le hameau avec un contremaître et un plan. Il avait la mâchoire carrée, les yeux d'un brun très doux, le teint cuit et pourtant pâle de ceux qui ne s'exposent jamais au soleil que pour y prendre des mesures. Il avait l'air d'avoir honte.
 
 — Monsieur Walther Kerr, présenta le maire. Ingénieur de la Compagnie. Il va vous exposer la situation.
 
@@ -58,7 +58,7 @@ C'était le père Combe. Il s'était levé lentement, la casquette à la main. I
 
 — Tous ceux que l'on retrouvera.
 
-Le père Combe resta debout un moment. Il regarda l'ingénieur, puis le maire, puis le plafond, comme s'il lisait quelque chose dans les poutres.
+Le père Combe resta debout un moment. Il regarda l'ingénieur, puis le maire, puis le plafond, comme s'il cherchait une réponse dans les poutres.
 
 — Y en a qu'on retrouve pas, dit-il.
 
@@ -72,7 +72,7 @@ Il se rassit. Personne ne répondit. Madame Pellissier, réveillée en sursaut, 
 
 Ce fut Rose qui parla ensuite.
 
-Elle ne l'avait pas décidé. Elle se leva, simplement. Elle sentit Jean tressaillir à côté d'elle. Elle ne le regarda pas. Elle regarda l'ingénieur, droit dans les yeux, avec cette obstination qu'on lui connaissait et qu'elle n'avait jamais su dire autrement.
+Elle ne l'avait pas décidé. Elle se leva, simplement. Elle sentit Jean tressaillir à côté d'elle et ne le regarda pas. Elle regarda l'ingénieur, droit dans les yeux, avec cette obstination qu'on lui connaissait et qu'elle n'avait jamais su dire autrement.
 
 — Je ne signerai pas, dit-elle.
 

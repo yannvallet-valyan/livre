@@ -12,7 +12,7 @@ Il regarda le cercueil descendre. C'était du sapin clair, sans vernis, que le m
 
 Il fit un pas. Il s'arrêta. Il regarda le trou. *C'est ici que je les laisse.*
 
-Il ne dit rien. À côté de lui, Étienne, très pâle, se tenait droit, la canne à la main. Il avait, ce jour-là, quatre-vingt-cinq ans. Il en paraissait cent. Il ne pleurait pas. Il regardait la tombe avec une attention de médecin.
+Il ne dit rien. À côté de lui, Étienne, très pâle, se tenait droit, la canne à la main. Il avait, ce jour-là, quatre-vingt-cinq ans, et en paraissait cent. Il ne pleurait pas et regardait la tombe avec une attention de médecin.
 
 — Il avait ton écriture, dit-il à voix basse.
 
@@ -40,7 +40,7 @@ Il demeura un instant debout dans l'obscurité. Il regarda la pièce : le poêle
 
 Il sortit.
 
-Il traversa la place, sous la lune. Il passa devant l'église, devant la maison blanche des Kerr, où une lampe brûlait encore, dans la chambre d'un vieillard qui ne dormait pas. Il passa devant le cabinet, dont la fenêtre était éclairée. Il eut un moment d'hésitation. Il vit, derrière le rideau, une silhouette courbée, immobile, assise à un bureau. Il pensa : *il m'attend.*
+Il traversa la place, sous la lune. Il passa devant l'église, devant la maison blanche des Kerr, où une lampe brûlait encore, dans la chambre d'un vieillard qui ne dormait pas. Il passa devant le cabinet, dont la fenêtre était éclairée, et eut un moment d'hésitation. Derrière le rideau, il y avait une silhouette courbée, immobile, assise à un bureau. Il pensa : *il m'attend.*
 
 Il entra.
 
@@ -66,13 +66,13 @@ Il s'assit sur le muret. Il regarda l'eau.
 
 Il avait sous les yeux un autre lac : une plage, à Annecy, en août 2022, et un petit corps sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Et il y avait cet homme-là, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. *Je lui dois trois minutes.*
 
-Il se leva. Il enleva son manteau. Il le plia, avec soin, sur le muret. Il posa dessus ses souliers, ses chaussettes, sa montre. Il garda son pantalon et sa chemise. Il avança, pieds nus, sur les planches du ponton. Elles étaient froides, mouillées de gel. Il s'arrêta au bout.
+Il se leva et enleva son manteau. Il le plia, avec soin, sur le muret, et posa dessus ses souliers, ses chaussettes, sa montre. Il garda son pantalon et sa chemise et avança, pieds nus, sur les planches du ponton. Elles étaient froides, mouillées de gel. Il s'arrêta au bout.
 
 Une petite brume très pâle flottait sur l'eau.
 
 *Ce n'est pas un suicide,* pensa-t-il. *Je ne meurs pas. Ce corps n'est pas à moi. Il ne reviendra jamais. Je lui rends ce que je lui ai pris : le silence.*
 
-Il savait que c'était faux. Il savait qu'il se mentait, une fois de plus. Il savait que le lac garderait le corps de Théo comme il avait gardé celui de l'autre. Il savait que quelqu'un, un jour, dans des siècles, s'étonnerait qu'un homme disparaisse deux fois au même endroit.
+Il savait que c'était faux et savait qu'il se mentait, une fois de plus. Il savait que le lac garderait le corps de Théo comme il avait gardé celui de l'autre. Il savait que quelqu'un, un jour, dans des siècles, s'étonnerait qu'un homme disparaisse deux fois au même endroit.
 
 Il dit, à voix haute, dans la nuit :
 
@@ -86,7 +86,7 @@ Elle était d'une froideur qu'il n'avait pas prévue. Elle lui saisit les chevil
 
 Il compta.
 
-À quarante, il sentit le corps de Théo devenir très léger. À cinquante, très lointain. À cinquante-neuf, il entendit, dans le noir, quelque chose, au fond, qui chantait sans mélodie, d'une multitude de voix trop basses, et qui prononçait son nom.
+À quarante, il sentit le corps de Théo devenir très léger. À cinquante, très lointain. À cinquante-neuf, il entendit, dans le noir, au fond, un chant sans mélodie, fait d'une multitude de voix trop basses, qui prononçait son nom.
 
 Il ne dit pas soixante.
 

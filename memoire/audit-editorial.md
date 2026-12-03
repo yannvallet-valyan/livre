@@ -351,3 +351,13 @@ Question de l'auteur : « Le lecteur peut-il suivre ? » Diagnostic : le T3 l'ex
 1. Relecture stylistique complète, chapitre par chapitre, des T2 et T3 (« quelque chose » ≈ 75 par tome, « très bas » ≈ 35, incises moyennes, dialogues d'adultes à maximes).
 2. Points ouverts laissés volontairement (décision de l'auteur) : lampe de Rose retrouvée en 2026 sans origine ; « un garçon qui irait à l'école » (T3 `39`) ; nuits de K. dans Walther en 1958 (tours superposés).
 3. Notes de l'auteur `99-note-de-lauteur.md` (T2, T3) non relues.
+
+## Séance 6 — Relecture complète et décisions (V3.114)
+1. **Relecture stylistique** : faite (détail dans `revision-stylistique.md`, « Suivi V3.114 »).
+2. **Points ouverts** : tranchés. Ils restent ouverts *dans le récit*, comme mystères de boucle, et ne sont pas des erreurs :
+   - la lampe de Rose retrouvée en 2026 sans origine : objet qui traverse les tours, comme le caillou blanc ; on ne l'explique pas ;
+   - le garçon qui part pour l'école (T3 `39`) : laissé anonyme exprès (lecture possible : Hugo, ou n'importe quel enfant sauvé par le bac) ; seule la grammaire a été réparée ;
+   - les nuits de K. dans Walther en 1958 : tours superposés, assumé ; ne pas ajouter d'explication.
+3. **Notes de l'auteur** (T2, T3 `99-note-de-lauteur.md`) : relues, conformes (« plusieurs intelligences artificielles », aucun nom d'outil). Inchangées.
+
+Plus rien d'ouvert dans cette liste.

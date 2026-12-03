@@ -6,7 +6,7 @@
 
 Le matin du 15 novembre 2026, il alla au cimetière avec une craie qu'un garçon lui avait donnée.
 
-Le brouillard était tombé. Un brouillard épais, froid, laiteux, qui effaçait les murs, les arbres, les tombes, et ne laissait voir que des fragments : une croix de fer, un bout de grille, la branche d'un if. Il marchait lentement, les mains dans les poches du manteau du directeur. Il n'avait pas dormi. Il s'était lavé, rasé, habillé, par habitude, comme un homme qui part pour un enterrement. Il y allait, en un sens.
+Le brouillard était tombé. Un brouillard épais, froid, laiteux, qui effaçait les murs, les arbres, les tombes, et ne laissait voir que des fragments : une croix de fer, un bout de grille, la branche d'un if. Il marchait lentement, les mains dans les poches du manteau du directeur, et n'avait pas dormi. Il s'était lavé, rasé, habillé, par habitude, comme un homme qui part pour un enterrement. Il y allait, en un sens.
 
 Le cimetière du haut se trouvait au-dessus du village, sur un replat, face aux montagnes : le seul qu'on n'avait pas noyé. On l'avait agrandi en 1958, après la mise en eau, pour les morts que l'on avait dû déplacer. Il connaissait le chemin. Il l'avait lu cent fois. Il alla droit, entre les rangées, sans hésiter, jusqu'au fond, contre le muret, là où l'herbe était haute.
 
@@ -18,7 +18,7 @@ Il resta debout devant.
 
 ---
 
-Il avait lu son histoire. Il l'avait lue, d'abord, dans un registre rouge, à dix ans, sous la voix d'une vieille femme. Il l'avait relue, dans un autre registre, à dix-huit. Il savait qu'elle avait mis la table pour cinq. Il savait qu'elle comptait jusqu'à cinquante-neuf, qu'elle chantait en fermant les yeux. Il savait qu'un jour, en octobre 1958, elle avait embrassé l'homme qui venait de sauver la vie de son enfant, et que l'enfant avait grandi, et qu'il serait gardien du barrage.
+Il avait lu son histoire. Il l'avait lue, d'abord, dans un registre rouge, à dix ans, sous la voix d'une vieille femme. Il l'avait relue, dans un autre registre, à dix-huit, et savait qu'elle avait mis la table pour cinq. Il savait qu'elle comptait jusqu'à cinquante-neuf, qu'elle chantait en fermant les yeux. Il savait qu'un jour, en octobre 1958, elle avait embrassé l'homme qui venait de sauver la vie de son enfant, et que l'enfant avait grandi, et qu'il serait gardien du barrage.
 
 Il savait qu'elle avait aimé un homme.
 
@@ -48,7 +48,7 @@ Ses doigts tremblaient. La craie crissait, glissait, se brisait presque. Les let
 
 *Et lui.*
 
-Il s'arrêta. Il regarda l'inscription. Il eut envie de la rayer. Il ne la raya pas.
+Il s'arrêta et regarda l'inscription. Il eut envie de la rayer et ne la raya pas.
 
 Il murmura, tout bas, à la pierre :
 
@@ -64,19 +64,19 @@ Il tourna les talons. Il partit, sans se retourner, dans le brouillard.
 
 Il ne vit pas l'homme.
 
-Il se tenait à quelques mètres, derrière un if, depuis une demi-heure. Il avait soixante-dix ans, des cheveux blancs, un visage large, doux, un peu absent. Il portait un vieux blouson de gardien et tenait à la main un clou. Il avait passé la nuit, pour la première fois depuis quarante-six ans, à dormir. Il avait fait un rêve. Il avait entendu, dans ce rêve, une voix de femme, très faible, qui lui disait : « Va voir ta mère. »
+Il se tenait à quelques mètres, derrière un if, depuis une demi-heure. Il avait soixante-dix ans, des cheveux blancs, un visage large, doux, un peu absent. Un vieux blouson de gardien, un clou à la main. Il avait passé la nuit, pour la première fois depuis quarante-six ans, à dormir. Et il avait rêvé : dans ce rêve, une voix de femme, très faible, lui disait : « Va voir ta mère. »
 
-Il s'était levé. Il avait marché. Il s'était arrêté, par pudeur, quand il avait aperçu quelqu'un devant la tombe. Il l'avait regardé écrire, d'un regard calme, attentif, sans curiosité. Il avait vu les larmes. Il avait vu la craie. Il avait lu les deux mots, de loin.
+Il s'était levé et avait marché. Il s'était arrêté, par pudeur, quand il avait aperçu quelqu'un devant la tombe, et l'avait regardé écrire, d'un regard calme, attentif, sans curiosité. Il avait vu les larmes et avait vu la craie. Il avait lu les deux mots, de loin.
 
 Il resta immobile jusqu'à ce que l'inconnu eût disparu. Alors il sortit de l'ombre.
 
-Il s'approcha de la pierre. Il lut. Il ne dit rien d'abord. Il passa le pouce sur les lettres : elles s'effacèrent, à peine, laissant une traînée blanche sur son doigt.
+Il s'approcha de la pierre et lut. Il ne dit rien d'abord. Il passa le pouce sur les lettres : elles s'effacèrent, à peine, laissant une traînée blanche sur son doigt.
 
 Il dit, à mi-voix :
 
 — Oui.
 
-Il n'ajouta rien. Il n'avait pas de mots. Il s'agenouilla, avec un petit gémissement d'homme qui ne l'a pas fait depuis longtemps. Il prit le clou. Il posa sa pointe sur la première lettre, un E, tordu. Il commença de graver, très lentement, d'un trait de patience.
+Il n'ajouta rien. Il n'avait pas de mots. Il s'agenouilla, avec un petit gémissement d'homme qui ne l'a pas fait depuis longtemps. Il prit le clou, posa sa pointe sur la première lettre, un E, tordu, et commença de graver, très lentement, d'un trait de patience.
 
 Il y passa la journée.
 

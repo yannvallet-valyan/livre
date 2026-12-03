@@ -6,7 +6,7 @@
 
 Ruben écrivit dans le registre rouge le 14 novembre 2159, pour la dernière fois.
 
-Il avait quarante-deux ans. Il en paraissait soixante. Il avait la peau grise des gens qui vivent trop sous terre, les doigts raidis par la toux, une barbe qu'il ne rasait plus. Il ne quittait plus le dortoir B depuis deux mois. Il faisait faire par d'autres ce qu'il avait toujours fait lui-même : porter les lampes, ouvrir les registres, tenir les comptes des vivants et des partis. On lui avait dit de se reposer. Il avait répondu qu'il se reposerait après.
+Il avait quarante-deux ans et en paraissait soixante. Il avait la peau grise des gens qui vivent trop sous terre, les doigts raidis par la toux, une barbe qu'il ne rasait plus. Il ne quittait plus le dortoir B depuis deux mois. Il faisait faire par d'autres ce qu'il avait toujours fait lui-même : porter les lampes, ouvrir les registres, tenir les comptes des vivants et des partis. On lui avait dit de se reposer. Il avait répondu qu'il se reposerait après.
 
 Il était assis au bord d'un lit étroit, sous une lampe à huile, avec le grand cahier d'écolier sur les genoux. Il avait trempé la plume dans l'encre. Il regardait la page, sans écrire.
 
@@ -20,7 +20,7 @@ Ruben ne la comprenait pas. Il l'aimait quand même.
 
 Cela faisait quatre ans qu'il gardait les carnets.
 
-Il ne les avait presque jamais ouverts. Il en avait lu trois, au début, par prudence, pour savoir ce qu'on faisait à Iris. Il en avait lu un quatrième, un soir, parce qu'il ne pouvait pas faire autrement. Il y avait trouvé son nom, une fois, dans la marge, à la date du 2 mars 2159. Il y avait lu : *Ruben mourra à l'automne. Il ne faut pas qu'il le sache. Je ne dois pas le lui dire.*
+Il ne les avait presque jamais ouverts. Il en avait lu trois, au début, par prudence, pour savoir ce qu'on faisait à Iris. Puis un quatrième, un soir, parce qu'il ne pouvait pas faire autrement. Son nom s'y trouvait, une fois, dans la marge, à la date du 2 mars 2159. Et, à côté : *Ruben mourra à l'automne. Il ne faut pas qu'il le sache. Je ne dois pas le lui dire.*
 
 Il avait refermé le carnet, très doucement. Il l'avait remis dans le tiroir, avec les autres. Il avait pris un quart d'heure, ce soir-là, à regarder le mur.
 
@@ -34,11 +34,11 @@ Il avait compris que ce n'était pas à lui de réparer. Il était un technicien
 
 Il avait compris enfin qu'il y avait, parmi les carnets, ceux qui concernaient Iris, et qu'il ne devait pas les lui donner.
 
-Il les avait cachés. Il l'avait fait pour la protéger, au début. Il s'était dit qu'elle n'était pas prête. Il s'était dit : *pas maintenant.* Il s'était dit : *pas avant l'enfant.* Puis il avait attendu qu'elle ait l'enfant. Puis qu'elle l'élève. Puis qu'il soit sevré. Il avait trouvé des raisons, une à une, avec ce talent des vieux amoureux pour les raisons. Il savait qu'il mentait. Il se mentait de moins en moins bien.
+Il les avait cachés et l'avait fait pour la protéger, au début. Il s'était dit qu'elle n'était pas prête. Il s'était dit : *pas maintenant.* Il s'était dit : *pas avant l'enfant.* Puis il avait attendu qu'elle ait l'enfant. Puis qu'elle l'élève. Puis qu'il soit sevré. Il avait trouvé des raisons, une à une, avec ce talent des vieux amoureux pour les raisons. Il savait qu'il mentait. Il se mentait de moins en moins bien.
 
-Il avait failli parler cent fois. Il avait posé la main sur la poignée de la porte de la salle des archives, le matin, avec la phrase prête. *Iris, il y a une page.* Il l'avait répétée à voix basse, dans le couloir, en comptant. Il s'était arrêté à cinquante-neuf. À chaque fois, quelque chose, au fond de lui, avait dit : *plus tard.* Il avait compris, en vieillissant, que la lâcheté ne ressemble pas à de la peur. Elle ressemble à de la prudence, à de la bonté, à un grand souci de ne pas faire de mal. Elle lui avait pris quatre ans.
+Il avait failli parler cent fois. Il avait posé la main sur la poignée de la porte de la salle des archives, le matin, avec la phrase prête. *Iris, il y a une page.* Il l'avait répétée à voix basse, dans le couloir, en comptant. Il s'était arrêté à cinquante-neuf. À chaque fois, une voix, au fond de lui, avait dit : *plus tard.* Il avait compris, en vieillissant, que la lâcheté ne ressemble pas à de la peur. Elle ressemble à de la prudence, à de la bonté, à un grand souci de ne pas faire de mal. Elle lui avait pris quatre ans.
 
-Il ne se pardonnait pas Sacha non plus. Il le regardait sortir le soir, avec ses carnets sous le bras, et il savait qu'il laissait un homme bâtir sa vie sur une erreur de copie. Il se disait que c'était mieux ainsi. Il se disait qu'un homme qui croit être nécessaire marche plus droit. Il se disait des phrases de ce genre, qui sonnaient très bien, et dont il avait honte la nuit.
+Il ne se pardonnait pas Sacha non plus. Il le regardait sortir le soir, avec ses carnets sous le bras, et il savait qu'il laissait un homme bâtir sa vie sur une erreur de copie. Il se disait que c'était mieux ainsi et se disait qu'un homme qui croit être nécessaire marche plus droit. Il se disait des phrases de ce genre, qui sonnaient très bien, et dont il avait honte la nuit.
 
 Il lui devait la vérité. Il la lui devrait demain.
 
@@ -58,7 +58,7 @@ Il écrivit ceci :
 
 *Prends soin d'elle.*
 
-Il s'arrêta. Il reposa la plume. Il relut. Il corrigea un mot, puis un autre. Il écrivit encore, plus bas, de sa plus petite écriture :
+Il s'arrêta et reposa la plume. Il relut et corrigea un mot, puis un autre. Il écrivit encore, plus bas, de sa plus petite écriture :
 
 *Le registre ne dit pas toujours la vérité. Mais quand il dit « parti devant », c'est qu'on ne sait plus ce qu'on a perdu.*
 

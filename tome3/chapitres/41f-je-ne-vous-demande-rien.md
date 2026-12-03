@@ -26,7 +26,7 @@ Il y eut un silence. Élise dit :
 
 — Plus rien de moi, dit Sacha.
 
-Il le dit sans élever la voix. Il le dit comme on énonce une date. Il tenait ses mains immobiles sur la table, les doigts un peu écartés. Il ne tremblait pas.
+Il le dit sans élever la voix et le dit comme on énonce une date. Il tenait ses mains immobiles sur la table, les doigts un peu écartés, et ne tremblait pas.
 
 Élise le regardait. Elle avait les yeux brillants, le visage tendu comme une corde. Elle dit :
 
@@ -86,7 +86,7 @@ Il lui fit, dans leur silence, un geste intérieur, très simple : il posa sa ma
 
 Sacha ne répondit pas. Il eut, au visage, un tremblement presque imperceptible. Il baissa la tête.
 
-Noé les regardait. Il avait vu quelque chose passer. Il ne savait pas quoi. Il dit, d'une voix un peu plus douce :
+Noé les regardait. Il avait vu une ombre passer. Il ne savait pas quoi. Il dit, d'une voix un peu plus douce :
 
 — Il y a deux hommes, dans cette tête.
 

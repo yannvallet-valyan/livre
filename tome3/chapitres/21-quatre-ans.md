@@ -10,7 +10,7 @@ C'était le dortoir B, au refuge : une longue salle voûtée, au sol de pierre, 
 
 Elle les élevait depuis dix-sept ans, depuis la mort de leur ancienne éducatrice, une vieille dame qui avait pris le poste en 2137 et ne l'avait quitté que pour un cercueil. Elle ne se rappelait pas avoir choisi. On l'avait désignée. Elle avait dit : « Je ne sais pas faire. » On lui avait répondu : « Personne ne sait. »
 
-Elle savait faire, pourtant. Elle l'avait découvert un matin, devant un enfant qui pleurait sans bruit, les poings serrés sous le menton. Elle s'était assise à côté de lui. Elle n'avait rien dit. Elle avait attendu. Au bout d'un quart d'heure, il avait posé sa tête sur son épaule.
+Elle savait faire, pourtant. Elle l'avait découvert un matin, devant un enfant qui pleurait sans bruit, les poings serrés sous le menton. Elle s'était assise à côté de lui et n'avait rien dit. Elle avait attendu. Au bout d'un quart d'heure, il avait posé sa tête sur son épaule.
 
 C'était tout. C'était cela, le métier.
 
@@ -28,7 +28,7 @@ Elle l'avait remarqué au printemps 2160, un soir, pendant le coucher. Il était
 
 — Non, avait dit l'enfant, très sérieusement. Soixante, ça n'existe pas encore.
 
-Agathe avait senti un frisson lui monter dans le dos. Elle avait pensé à Iris, dix-sept ans plus tôt, sa première année au dortoir, sur le même lit, qui disait la même chose. Elle avait pensé que les enfants de cette lignée portaient leur arrêt dans la bouche, comme un caillou. Elle n'avait rien répondu. Elle avait bordé la couverture.
+Agathe avait senti un frisson lui monter dans le dos. Elle avait pensé à Iris, dix-sept ans plus tôt, sa première année au dortoir, sur le même lit, qui disait la même chose. Elle avait pensé que les enfants de cette lignée portaient leur arrêt dans la bouche, comme un caillou. Elle n'avait rien répondu et avait bordé la couverture.
 
 C'était un enfant étrange. Il ne jouait pas avec les autres : il les regardait jouer, assis par terre, le menton sur les genoux, avec cette gravité de vieux moine. Il avait une façon de se tenir, les pieds l'un contre l'autre, qui faisait rire les grands. Il disait « pardon » aux portes, aux chaises, aux chats du refuge. Il disait « merci » à tout le monde, même à ceux qui ne lui avaient rien donné. Les autres se moquaient. Il ne se défendait pas. Il disait : « Je sais. »
 
@@ -38,7 +38,7 @@ Il avait un ami, pourtant. Un petit garçon de son âge, rond, roux, aux joues t
 
 Elle surprit une scène, un soir de mai, qu'elle n'oublia jamais.
 
-Elle faisait la ronde, avec sa lampe, entre les lits. Elle s'arrêta devant celui de Kerr, qui était vide. Elle fit trois pas. Elle l'entendit, dans le coin du fond, derrière le coffre à jouets, qui parlait à voix très basse. Elle s'approcha, sans bruit.
+Elle faisait la ronde, avec sa lampe, entre les lits. Elle s'arrêta devant celui de Kerr, qui était vide. Au bout de trois pas, elle l'entendit, dans le coin du fond, derrière le coffre à jouets, qui parlait à voix très basse. Elle s'approcha, sans bruit.
 
 Il était assis par terre, en chemise de nuit, devant un petit rectangle de papier qu'il avait trouvé quelque part : un carton de rationnement, taché, déchiré aux coins. Il le tenait comme on tient un livre. Il le tournait, le retournait. Et il parlait. Il disait, d'une petite voix très nette, avec des silences entre les phrases :
 
@@ -58,7 +58,7 @@ Un silence plus long. Il écouta, la tête penchée, comme quelqu'un qui reçoit
 
 Agathe resta immobile. Elle sentit sa gorge se serrer. Elle comprit qu'il parlait à quelqu'un qui n'était pas là, et que ce quelqu'un lui répondait. Elle se demanda lequel. Il y avait le rouillé qu'on appelait Tobie, qui riait parfois, depuis quelques années, d'un rire qui n'était pas à lui. Et l'homme qui venait chaque soir au dortoir, sur le seuil, sans entrer, avec ses carnets sous le bras, et qui regardait les enfants dormir.
 
-Elle ne dit rien. Elle recula, aussi doucement qu'elle l'avait approché. Elle retourna à sa table. Elle écrivit, dans son registre, d'une écriture ronde :
+Elle ne dit rien et recula, aussi doucement qu'elle l'avait approché. Elle retourna à sa table. Elle écrivit, dans son registre, d'une écriture ronde :
 
 *Kerr : parle seul. N'en parle à personne.*
 
@@ -70,7 +70,7 @@ Elle ajouta, plus bas :
 
 La mère venait tous les soirs.
 
-Elle arrivait à l'heure du coucher, par le couloir sud, en blouse grise, avec ses mains tachées de craie. Elle s'asseyait au bord du lit de son fils. Elle lui chantait deux couplets. Elle s'arrêtait. Il disait : « Encore. » Elle chantait encore. Elle restait là jusqu'à ce qu'il s'endorme, la main posée sur sa poitrine, à compter ses souffles.
+Elle arrivait à l'heure du coucher, par le couloir sud, en blouse grise, avec ses mains tachées de craie. Elle s'asseyait au bord du lit de son fils. Elle lui chantait deux couplets et s'arrêtait. Il disait : « Encore. » Elle chantait encore. Elle restait là jusqu'à ce qu'il s'endorme, la main posée sur sa poitrine, à compter ses souffles.
 
 Agathe la regardait faire, de loin, avec ce mélange de tendresse et de reproche qu'on a pour les jeunes mères. Elle voyait qu'Iris était heureuse. Elle voyait aussi, derrière ce bonheur, autre chose : une espèce de peur, de fatigue, de tension silencieuse. Elle voyait qu'Iris regardait l'enfant ainsi qu'on regarde une chose qu'on sait ne pas pouvoir garder.
 

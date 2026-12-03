@@ -10,7 +10,7 @@ On avait emporté le buffet, la huche, les deux lits, la malle, le missel. Les v
 
 Elle la mit.
 
-Elle sortit de la caisse cinq assiettes de faïence blanche, cinq verres, cinq cuillères, cinq couteaux. Elle les disposa avec soin, au cordeau, le long de la nappe de toile cirée. Elle alluma la lampe. Elle posa au milieu un pain, une soupière, une carafe d'eau. Elle regarda l'ensemble, un long moment, les mains jointes sous le menton.
+Elle sortit de la caisse cinq assiettes de faïence blanche, cinq verres, cinq cuillères, cinq couteaux. Elle les disposa avec soin, au cordeau, le long de la nappe de toile cirée. Elle alluma la lampe et posa au milieu un pain, une soupière, une carafe d'eau. Elle regarda l'ensemble, un long moment, les mains jointes sous le menton.
 
 Jean la regardait de la porte. Il n'avait pas retiré son manteau. Il n'avait pas osé dire un mot.
 
@@ -48,7 +48,7 @@ Ils laissèrent passer le temps. Il mit du bois dans le poêle, qu'on avait dém
 
 — Moi, je sais.
 
-Elle ne répondit pas. Elle regarda ses mains, qui avaient lavé, pétri, cousu, bercé. Elle y vit une chose qu'elle n'y avait jamais vue : la trace d'une autre. Elle ne pouvait pas le lui dire. Elle prit sa main à lui, ouverte, large, calleuse. Elle la mit contre sa joue, un instant, comme on pose un caillou sur un tas.
+Elle ne répondit pas et regarda ses mains, qui avaient lavé, pétri, cousu, bercé. Elle y vit une chose qu'elle n'y avait jamais vue : la trace d'une autre. Elle ne pouvait pas le lui dire. Elle prit sa main à lui, ouverte, large, calleuse. Elle la mit contre sa joue, un instant, comme on pose un caillou sur un tas.
 
 — Je t'ai aimé, dit-elle.
 
@@ -64,7 +64,7 @@ Il ne comprit pas. Il ne demanda pas. Il resta, la main contre sa joue, jusqu'à
 
 — Je reviendrai à l'aube, dit-il, du bas de l'escalier. Avec des hommes, s'il le faut.
 
-Elle ne répondit pas. Elle resta seule dans sa cuisine, à la lueur d'une lampe à pétrole, puisqu'on avait coupé l'électricité la veille. Elle fit cuire une soupe d'oignons, parce qu'il restait des oignons. Elle la servit dans les cinq assiettes. Elle s'assit à sa place, au bout de la table, et elle ne mangea pas.
+Elle ne répondit pas. Elle resta seule dans sa cuisine, à la lueur d'une lampe à pétrole, puisqu'on avait coupé l'électricité la veille. Elle fit cuire une soupe d'oignons, parce qu'il restait des oignons, et la servit dans les cinq assiettes. Elle s'assit à sa place, au bout de la table, et elle ne mangea pas.
 
 ---
 

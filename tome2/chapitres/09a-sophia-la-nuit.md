@@ -6,9 +6,9 @@
 
 Sophia Varenne ne s'était jamais pardonné d'avoir dit oui.
 
-Elle ne le disait pas. Elle n'en parlait à personne, pas même à sa mère. Elle le gardait au fond d'elle, avec les cahiers de relevés et les fioles, dans la même case : celle des choses qu'on range pour ne plus avoir à les regarder. Elle avait quarante-cinq ans, en cet hiver de 2034. Elle travaillait à l'agence de l'eau, à la direction régionale de Lyon, dans un bureau du quatrième étage dont la fenêtre donnait sur un parking. Elle avait une fille de six ans, un deux-pièces à crédit, un chat qui n'était pas le sien et une migraine chronique que les médecins appelaient « de tension ».
+Elle ne le disait pas. Elle n'en parlait à personne, pas même à sa mère. Elle le gardait au fond d'elle, avec les cahiers de relevés et les fioles, dans la même case : celle des choses qu'on range pour ne plus avoir à les regarder. Quarante-cinq ans, en cet hiver de 2034. Sophia travaillait à l'agence de l'eau, à la direction régionale de Lyon, dans un bureau du quatrième étage dont la fenêtre donnait sur un parking. Elle avait aussi une fille de six ans, un deux-pièces à crédit, un chat qui n'était pas le sien et une migraine chronique que les médecins appelaient « de tension ».
 
-Elle se levait à cinq heures. Elle préparait le petit-déjeuner d'Iris : du pain grillé, du lait chaud, une cuillère de miel. Elle laissait la petite à sa grand-mère, qui venait l'habiller. Elle prenait le métro à sept heures dix. Elle revenait à sept heures du soir. Elle mangeait avec sa fille, en silence, en lui posant des questions courtes : « Tu as été sage ? Tu as fait tes devoirs ? » Elle ne s'attardait pas. Elle craignait, à rester trop longtemps, d'entendre ce que l'enfant ne disait pas.
+Elle se levait à cinq heures. Elle préparait le petit-déjeuner d'Iris : du pain grillé, du lait chaud, une cuillère de miel. Elle laissait la petite à sa grand-mère, qui venait l'habiller, et prenait le métro à sept heures dix. Elle revenait à sept heures du soir. Elle mangeait avec sa fille, en silence, en lui posant des questions courtes : « Tu as été sage ? Tu as fait tes devoirs ? » Elle ne s'attardait pas. Elle craignait, à rester trop longtemps, d'entendre ce que l'enfant ne disait pas.
 
 Elle craignait surtout les nuits.
 
@@ -18,11 +18,11 @@ Elle les connaissait par cœur. Il y avait la première, de neuf à minuit, long
 
 Elle l'entendait distinctement. Une voix grave, un peu rauque, qui ne ressemblait pas à celle d'une enfant. Elle comptait posément, sans hâte, un, deux, trois, avec une patience d'institutrice. Elle allait jusqu'à cinquante-neuf. Elle s'arrêtait. Il y avait alors un silence, long, pendant lequel Sophia, assise dans son lit, les poings serrés sur le drap, retenait sa respiration. Puis une seconde voix, plus douce, plus lasse, disait : « Ça suffit. Dors. »
 
-Elle n'avait jamais osé entrer. Elle s'était promis, la première fois, d'aller voir. Elle s'était levée, avait posé la main sur le loquet. Elle avait entendu, derrière la porte, un petit soupir très doux, comme celui d'un enfant qui rêve. Elle avait reculé.
+Elle n'avait jamais osé entrer et s'était promis, la première fois, d'aller voir. Elle s'était levée, avait posé la main sur le loquet. Elle avait entendu, derrière la porte, un petit soupir très doux, comme celui d'un enfant qui rêve. Elle avait reculé.
 
 Elle avait peur de ce qu'elle trouverait. Elle avait peur, plus encore, de ne rien trouver.
 
-Elle se recouchait. Elle fermait les yeux. Elle se disait : *c'est son père.* Elle se disait : *c'est moi.* Elle se disait : *c'est l'homme de la montagne.* Elle ne savait plus. Elle se rappelait, dans les replis de sa mémoire, une nuit de juillet, une salle blanche, une voix qui disait : « Je peux ? » Elle se rappelait une réponse, qu'elle avait donnée.
+Elle se recouchait et fermait les yeux. Elle se disait : *c'est son père.* Elle se disait : *c'est moi.* Elle se disait : *c'est l'homme de la montagne.* Elle ne savait plus. Elle se rappelait, dans les replis de sa mémoire, une nuit de juillet, une salle blanche, une voix qui disait : « Je peux ? » Elle se rappelait une réponse, qu'elle avait donnée.
 
 Elle ne se rappelait pas avoir dit oui à l'homme. Elle se rappelait avoir dit oui à la voix.
 
@@ -34,9 +34,9 @@ Elle consulta un neurologue, un homme sec, aux lunettes d'écaille, qui lui fit 
 
 Elle consulta un psychologue, une jeune femme en pull orange, qui lui demanda si elle avait été « un enfant désiré ». Elle dit : « Non. » La jeune femme prit des notes. Elle ne dit pas : « Elle non plus. »
 
-Elle alla, un dimanche de février, à Notre-Dame de Fourvière. Elle s'assit au fond. Elle regarda l'autel, les cierges, les ex-voto. Elle ne priait pas. Elle essayait de se rappeler comment on faisait. Une vieille dame à côté d'elle lui tendit un petit missel, avec un geste de gentillesse tranquille. Sophia le prit. Elle lut, dans la marge, une phrase imprimée en petits caractères : *Donne-nous aujourd'hui notre pain de ce jour.* Elle n'avait jamais demandé ça. Elle ne lui avait jamais demandé que de lui laisser la nuit.
+Elle alla, un dimanche de février, à Notre-Dame de Fourvière, et s'assit au fond. Elle regarda l'autel, les cierges, les ex-voto. Elle ne priait pas. Elle essayait de se rappeler comment on faisait. Une vieille dame à côté d'elle lui tendit un petit missel, avec un geste de gentillesse tranquille. Sophia le prit. Elle lut, dans la marge, une phrase imprimée en petits caractères : *Donne-nous aujourd'hui notre pain de ce jour.* Elle n'avait jamais demandé ça. Elle ne lui avait jamais demandé que de lui laisser la nuit.
 
-Elle sortit. Elle marcha dans les rues, sous la pluie. Elle arriva devant le fleuve. Elle s'accouda au parapet. Elle regarda l'eau passer, lente, grise, chargée d'écume. Elle revit la cote du lac de Vallorce, qu'elle n'avait pas relevée depuis sept ans, et qu'elle connaissait pourtant, de mémoire, au centimètre.
+Elle sortit et marcha dans les rues, sous la pluie. Elle arriva devant le fleuve. Elle s'accouda au parapet. Elle regarda l'eau passer, lente, grise, chargée d'écume. Elle revit la cote du lac de Vallorce, qu'elle n'avait pas relevée depuis sept ans, et qu'elle connaissait pourtant, de mémoire, au centimètre.
 
 *409,52.*
 

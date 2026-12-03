@@ -84,7 +84,7 @@ Elle se rappelait aussi l'hiver 2058.
 
 — Je ne sais pas. Quelqu'un qui n'a pas besoin de réfléchir.
 
-Il ne s'en tenait pas là. Il lui arrivait de rester, après la partie, à regarder Sacha dormir sur le canapé, la joue dans la main. Il le recouvrait d'une couverture. Il remettait en place une mèche. Il se retirait, en ayant l'air de s'excuser. Un soir, Iris le trouva debout devant la porte du jardin, dans le noir, le visage tourné vers les étoiles. Il dit, sans se retourner :
+Il ne s'en tenait pas là. Il lui arrivait de rester, après la partie, à regarder Sacha dormir sur le canapé, la joue dans la main. Il le recouvrait d'une couverture et remettait en place une mèche. Il se retirait, en ayant l'air de s'excuser. Un soir, Iris le trouva debout devant la porte du jardin, dans le noir, le visage tourné vers les étoiles. Il dit, sans se retourner :
 
 — Je n'ai pas eu de petit-fils.
 
@@ -128,6 +128,6 @@ Il resta silencieux. Elle sentit son souffle contre sa peau, très léger, très
 
 Il mentait. Elle le comprit des années plus tard, en lisant, dans un cahier à la couverture noire, trois lignes écrites de sa main : *Je n'ai pas le droit d'être heureux. Je le suis. Je ne sais pas comment on arrête.*
 
-Elle ne le sut pas ce soir-là. Elle ferma les yeux. Elle se blottit contre lui. Elle s'endormit presque aussitôt, la première fois depuis des mois, sans compter.
+Elle ne le sut pas ce soir-là et ferma les yeux. Elle se blottit contre lui et s'endormit presque aussitôt, la première fois depuis des mois, sans compter.
 
 C'est dans ces nuits-là qu'elle aurait dû avoir peur.

@@ -28,7 +28,7 @@ Il ne sut jamais pourquoi il le vit tout de suite. Il savait seulement que, de t
 
 — Entrez, dit-il. Vous êtes gelée.
 
-Elle entra. Il la fit asseoir dans la salle d'attente, près du radiateur. Il ralluma la lampe. Il ne remit pas sa blouse. Il alla dans la petite cuisine du cabinet et fit chauffer du lait, parce qu'il n'y avait que du lait, et du chocolat en poudre, qu'il gardait pour les enfants qui pleuraient après un vaccin. Il lui apporta la tasse. Elle la prit à deux mains.
+Elle entra. Il la fit asseoir dans la salle d'attente, près du radiateur, et ralluma la lampe. Il ne remit pas sa blouse. Il alla dans la petite cuisine du cabinet et fit chauffer du lait, parce qu'il n'y avait que du lait, et du chocolat en poudre, qu'il gardait pour les enfants qui pleuraient après un vaccin. Il lui apporta la tasse. Elle la prit à deux mains.
 
 Il s'assit en face, sur une chaise de bois. Il ne lui demanda rien. Il attendit, comme il attendait les patients qui ne savent pas par où commencer.
 
@@ -44,7 +44,7 @@ Il la prit. Il en tira une feuille, une seule.
 
 Et en bas : *novembre 2026.*
 
-Il lut les trois lignes. Il les relut. La feuille entre les doigts, il ne dit rien. Un automne lui revenait, dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois. Il avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose. Il ne savait pas quoi.
+Il lut les trois lignes. Il les relut. La feuille entre les doigts, il ne dit rien. Un automne lui revenait, dont il ne gardait presque rien : un mois troué, des nuits blanches, une odeur de lentilles, une femme qui écrivait à l'encre bleue et qui était partie un matin de la fin octobre sans un mot. Il avait appelé quarante et une fois et avait cru qu'elle le fuyait. Il s'était dit, pendant dix-neuf ans, qu'il avait dû faire quelque chose, et ne savait pas quoi.
 
 *Je ne sais pas ce qui s'est passé.*
 
@@ -60,7 +60,7 @@ Il eut, d'un coup, un rire très bref, qui lui fit mal à la poitrine. Il porta 
 
 — Personne ne savait. Onze personnes étaient venues à l'enterrement.
 
-Il hocha la tête. Il replia la feuille, très lentement, sur ses plis anciens. Il la remit dans l'enveloppe. Il ne la rendit pas tout de suite. Il la garda sur ses genoux, sous sa main ouverte.
+Il hocha la tête et replia la feuille, très lentement, sur ses plis anciens. Il la remit dans l'enveloppe et ne la rendit pas tout de suite. Il la garda sur ses genoux, sous sa main ouverte.
 
 — Elle ne me l'a jamais envoyée, dit-il.
 
@@ -130,7 +130,7 @@ Elle le regarda. Elle ne dit pas merci. Elle serra seulement la tasse, un peu pl
 
 ---
 
-Il monta lui-même son sac jusqu'à la chambre mansardée, celle qui donnait sur le clocher. Il alluma le radiateur. Il sortit des draps de l'armoire, qui sentaient la lavande et le placard. Il ne dit pas que c'était la chambre de Claire. Sur le seuil, la jeune fille se retourna.
+Il monta lui-même son sac jusqu'à la chambre mansardée, celle qui donnait sur le clocher. Il alluma le radiateur. Il sortit des draps de l'armoire, qui sentaient la lavande et le placard, et ne dit pas que c'était la chambre de Claire. Sur le seuil, la jeune fille se retourna.
 
 — Je m'appelle Iris, dit-elle.
 

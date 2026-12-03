@@ -86,7 +86,7 @@ Elle ne parla plus de la nuit. Il resta, assis, sa main dans la sienne, à regar
 
 — Celui que tu sais.
 
-Il comprit. Il avait lu, dans un carnet, que la vieille femme prononcerait, à son dernier souffle, une certaine parole. Il l'avait lue à la façon dont on lit un horaire de train. Il avait cru qu'il la supporterait.
+Il comprit. Il avait lu, dans un carnet, que la vieille femme prononcerait, à son dernier souffle, une certaine parole. Il l'avait lue à la façon dont on lit un horaire de train et avait cru qu'il la supporterait.
 
 Il ne la supportait pas.
 

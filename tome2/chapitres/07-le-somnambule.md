@@ -36,7 +36,7 @@ Elle lui prit le coude, doucement, et le conduisit jusqu'à une chambre au bout 
 
 Il la reconnut.
 
-Cela lui fit un mal presque physique. Elle avait vieilli de neuf mois. Elle avait maigri. Elle avait l'air de quelqu'un qui revient d'une longue traversée à pied. Elle tourna la tête, le vit, vit l'enfant, et son visage ne bougea pas.
+Cela lui fit un mal presque physique. Elle avait vieilli de neuf mois et avait maigri. Elle avait l'air de quelqu'un qui revient d'une longue traversée à pied. Elle tourna la tête, le vit, vit l'enfant, et son visage ne bougea pas.
 
 — Sophia, dit-il.
 

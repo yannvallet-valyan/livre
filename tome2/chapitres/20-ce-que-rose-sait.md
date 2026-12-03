@@ -64,7 +64,7 @@ Elle se laissa tomber sur le lit. Elle avait les genoux qui tremblaient. Elle ne
 
 ---
 
-Rose ne savait pas par où commencer. Il y avait trop de choses, un trop-plein de reproches qui lui serraient la gorge comme un mors. Elle se tint un moment debout au milieu de la chambre, les mains sur les hanches, à regarder le plancher. Elle entendait, à travers la cloison, le souffle de Jean, qui dormait. Elle entendait l'enfant qui se retournait dans son lit. Elle entendait, au loin, le chantier, qui ne s'arrêtait jamais.
+Rose ne savait pas par où commencer. Il y avait trop de choses, un trop-plein de reproches qui lui serraient la gorge comme un mors. Elle se tint un moment debout au milieu de la chambre, les mains sur les hanches, à regarder le plancher. Elle entendait, à travers la cloison, le souffle de Jean, qui dormait. Elle entendait l'enfant qui se retournait dans son lit et entendait, au loin, le chantier, qui ne s'arrêtait jamais.
 
 Elle dit enfin, à voix basse :
 

@@ -36,7 +36,7 @@ Il écrivit, sous la ligne :
 
 *Je n'interviens pas.*
 
-Il regarda les mots. Il eut une envie violente de les raturer. Il ne le fit pas. Il serra les dents. Il écrivit, plus petit, en dessous, d'une écriture qui n'avait plus rien de typographique :
+Il regarda les mots et eut une envie violente de les raturer. Il ne le fit pas et serra les dents. Il écrivit, plus petit, en dessous, d'une écriture qui n'avait plus rien de typographique :
 
 *Je ne peux pas.*
 
@@ -46,7 +46,7 @@ Il resta jusqu'à six heures.
 
 La lumière jaune de la cabine s'éteignit une fois, puis une autre, puis une troisième, puis se ralluma. C'était le signal : celui qu'une autre femme, au début de chaque tour, verrait de sa fenêtre sans comprendre. Il le connaissait. Il l'avait vu naître, ce signal, dans un tour qui n'était déjà plus le sien.
 
-Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui. Elle regarda la boue, et plus loin l'eau noire. Elle ne bougea plus.
+Vers cinq heures et quart, une silhouette sortit de la cabine, par la porte basse. Elle descendait, d'un pas lent, les cent douze marches de l'escalier de fer, en tenant la rampe. Elle avait passé un manteau trop grand. Elle s'arrêta au bas de l'escalier, à vingt mètres de lui, et regarda la boue, et plus loin l'eau noire. Elle ne bougea plus.
 
 Il se tint contre le pilier, sans bouger, sans respirer. Il crut qu'elle le voyait. Elle ne le voyait pas.
 

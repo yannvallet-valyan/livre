@@ -12,7 +12,7 @@ Théo naquit le 14 janvier 2029, à Genève, d'une femme que Bastien avait à pe
 
 Kerr l'éleva.
 
-Il le fit à la façon dont on remplit un contrat : avec soin, avec méthode. Il lui apprit à marcher, à parler, à lire. Il lui apprit la politesse : un sourire ajusté, un salut précis, un « merci » à chaque porte. Il l'emmenait au bord du lac, le dimanche, lui montrait comment faire rebondir un caillou. Il lui racontait des histoires de poissons qui parlent. Il restait des soirs entiers assis au bord de son lit, la main sur sa poitrine, à compter ses souffles. L'enfant s'endormait en l'appelant « papa ».
+Il le fit à la façon dont on remplit un contrat : avec soin, avec méthode. Il lui apprit à marcher, à parler, à lire. Il lui apprit la politesse : un sourire ajusté, un salut précis, un « merci » à chaque porte. Le dimanche, au bord du lac, il lui montrait comment faire rebondir un caillou, lui racontait des histoires de poissons qui parlent. Il restait des soirs entiers assis au bord de son lit, la main sur sa poitrine, à compter ses souffles. L'enfant s'endormait en l'appelant « papa ».
 
 Il ne répondait pas « mon fils ». Il répondait « mon petit ». C'était la seule concession qu'il se permettait.
 
@@ -20,7 +20,7 @@ Il ne répondait pas « mon fils ». Il répondait « mon petit ». C'était la 
 
 Au fond de lui, Bastien se taisait.
 
-Il s'était tu après la première année. Il s'était habitué à ne plus avoir de mains. Il ne criait plus. Il écoutait, de l'autre côté de la cloison, comme un prisonnier écoute le bruit d'un pas dans le couloir. Parfois, la nuit, Kerr entendait, tout au fond, un petit gémissement très doux, qui n'avait pas de mots. Il savait ce que c'était. C'était la voix d'un père qui entend son enfant rire dans une autre pièce, et qui ne peut pas le rejoindre.
+Il s'était tu après la première année et s'était habitué à ne plus avoir de mains. Il ne criait plus. Il écoutait, de l'autre côté de la cloison, comme un prisonnier écoute le bruit d'un pas dans le couloir. Parfois, la nuit, Kerr entendait, tout au fond, un petit gémissement très doux, qui n'avait pas de mots. Il savait ce que c'était. C'était la voix d'un père qui entend son enfant rire dans une autre pièce, et qui ne peut pas le rejoindre.
 
 Il n'osait pas lui répondre. Il lui dit, une fois, à voix haute, dans la salle de bains, devant la glace :
 
@@ -84,7 +84,7 @@ Il compta.
 
 Il ne put plus jamais regarder une photographie d'enfant de cet âge.
 
-Il le découvrit un matin, dans un couloir de Léthé, devant le portrait d'une stagiaire qui avait une dent de lait en moins sur une vieille photo de classe. Il s'arrêta net. Il eut la gorge serrée. Il se mit à compter. Il y eut ensuite des mois où il ne supporta plus d'entendre le prénom : une secrétaire disait « Théo, tu viens ? » à un collègue, et il lui fallait sortir, aller se laver le visage, s'appuyer à un mur de faïence, en se disant qu'on peut être un homme poli et se tenir debout.
+Il le découvrit un matin, dans un couloir de Léthé, devant le portrait d'une stagiaire qui avait une dent de lait en moins sur une vieille photo de classe. Il s'arrêta net. Il eut la gorge serrée et se mit à compter. Il y eut ensuite des mois où il ne supporta plus d'entendre le prénom : une secrétaire disait « Théo, tu viens ? » à un collègue, et il lui fallait sortir, aller se laver le visage, s'appuyer à un mur de faïence, en se disant qu'on peut être un homme poli et se tenir debout.
 
 Il se mit à guetter, sur les trottoirs, les garçons de seize ans qui rentraient de l'école. Il les suivait des yeux, avec une avidité honteuse. Il se disait : *je ne les ai pas tous.* Il se disait : *j'en ai pris un.*
 

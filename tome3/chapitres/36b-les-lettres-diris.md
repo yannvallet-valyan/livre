@@ -18,7 +18,7 @@ C'étaient des feuillets pliés en quatre, des pages arrachées à des cahiers, 
 
 *Aujourd'hui, tu as dix ans.*
 
-Elle comptait les années à la façon dont on compte des marches. Elle ne manquait aucune date. Elle les rangeait dans une boîte de fer, qu'elle gardait sous le lit, dans une chambre de pension, à trois cents kilomètres du refuge. Elle avait changé de ville quatre fois. Elle avait pris des noms d'emprunt. Elle travaillait dans des cuisines, des blanchisseries, des imprimeries, selon les saisons. Elle ne disait jamais d'où elle venait. On la prenait pour une veuve.
+Elle comptait les années à la façon dont on compte des marches et ne manquait aucune date. Elle les rangeait dans une boîte de fer, qu'elle gardait sous le lit, dans une chambre de pension, à trois cents kilomètres du refuge. Elle avait changé de ville quatre fois. Elle avait pris des noms d'emprunt et travaillait dans des cuisines, des blanchisseries, des imprimeries, selon les saisons. Elle ne disait jamais d'où elle venait. On la prenait pour une veuve.
 
 Elle ne l'était pas. Elle ne savait pas ce qu'elle était.
 
@@ -74,7 +74,7 @@ Elle ne l'était pas. Elle ne savait pas ce qu'elle était.
 
 Elle écrivit la dernière lettre le 3 mai 2180.
 
-C'était le jour de ses vingt-quatre ans à lui. Elle allait avoir cinquante ans, et elle avait deux époques dans les os. Elle se sentait très vieille. Elle se tenait dans une chambre mansardée, devant une table bancale, sous une ampoule nue. Elle avait posé devant elle une feuille de papier à lettres, qu'elle avait payée trop cher.
+C'était le jour de ses vingt-quatre ans à lui. Elle allait avoir cinquante ans, et elle avait deux époques dans les os, et se sentait très vieille. Elle se tenait dans une chambre mansardée, devant une table bancale, sous une ampoule nue. Elle avait posé devant elle une feuille de papier à lettres, qu'elle avait payée trop cher.
 
 Elle prit la plume. Elle écrivit :
 

@@ -22,9 +22,9 @@ Il resta immobile.
 
 Il avait commencé la journée comme les autres, à cinq heures et demie, par un café noir et une toilette à l'eau froide.
 
-Il avait revêtu son pardessus, vérifié ses crayons, glissé dans sa poche le petit carnet où il notait les mesures. Il était sorti. Il avait fait la tournée des piézomètres, comme chaque matin : treize points de mesure, répartis le long du mur, qu'il relevait à la main, dans le froid, en soufflant dans ses doigts. Il avait salué Bastide, le contremaître roux, qui criait contre un tombereau. Il avait rendu son salut à Orsini, très pâle, qu'on avait presque renvoyé pour la pompe. Il avait croisé le petit Marcel, qui ramassait des clous, et lui avait donné une pièce. L'enfant l'avait regardé avec des yeux ronds, sans dire merci.
+Il avait revêtu son pardessus, vérifié ses crayons, glissé dans sa poche le petit carnet où il notait les mesures. Il était sorti. Il avait fait la tournée des piézomètres, comme chaque matin : treize points de mesure, répartis le long du mur, qu'il relevait à la main, dans le froid, en soufflant dans ses doigts. Il avait salué Bastide, le contremaître roux, qui criait contre un tombereau, rendu son salut à Orsini, très pâle, qu'on avait presque renvoyé pour la pompe. Au petit Marcel, qui ramassait des clous, il avait donné une pièce. L'enfant l'avait regardé avec des yeux ronds, sans dire merci.
 
-Il aimait ces matins. Il aimait l'odeur du ciment humide, le bruit du camion qui démarre, la lumière grise qui se lève derrière la crête. Il avait ce sentiment très simple d'être utile. Il l'aimait plus que tout, et il savait que cela ne suffisait pas.
+Il aimait ces matins. Il aimait l'odeur du ciment humide, le bruit du camion qui démarre, la lumière grise qui se lève derrière la crête. Il avait ce sentiment très simple d'être utile et l'aimait plus que tout, et il savait que cela ne suffisait pas.
 
 C'est à dix heures qu'on lui avait remis le dossier.
 
@@ -34,11 +34,11 @@ Il connaissait ce nom. Il le connaissait depuis juin, depuis le matin où il ava
 
 Il avait pensé : *elle est de ceux qui ne partiront pas.*
 
-Il n'avait pas pensé autre chose. Il n'avait pas osé. Il était protestant, fils de pasteur, homme de devoir, et ce qu'il avait ressenti ce matin-là ne portait pas de nom dans sa langue. Il ne lui en avait pas cherché. Il était descendu, chaque soir, au pied du mur, poser la paume sur le béton, et dire à voix basse, dans le dialecte de son enfance, les mots qu'il n'osait pas dire autrement.
+Il n'avait pas pensé autre chose et n'avait pas osé. Il était protestant, fils de pasteur, homme de devoir, et ce qu'il avait ressenti ce matin-là ne portait pas de nom dans sa langue. Il ne lui en avait pas cherché. Il était descendu, chaque soir, au pied du mur, poser la paume sur le béton, et dire à voix basse, dans le dialecte de son enfance, les mots qu'il n'osait pas dire autrement.
 
 *Pardon, Rose.*
 
-Il savait que le lac recouvrirait sa maison. Il savait qu'il avait dessiné lui-même la courbe qui la noierait. Il savait aussi qu'il n'y changerait rien, que personne n'y changerait rien, qu'on n'arrête pas un barrage comme on arrête un cheval. Il y avait, entre ces deux évidences, un espace où un homme honnête peut vivre, s'il apprend à ne pas y regarder.
+Il savait que le lac recouvrirait sa maison et savait qu'il avait dessiné lui-même la courbe qui la noierait. Il savait aussi qu'il n'y changerait rien, que personne n'y changerait rien, qu'on n'arrête pas un barrage comme on arrête un cheval. Il y avait, entre ces deux évidences, un espace où un homme honnête peut vivre, s'il apprend à ne pas y regarder.
 
 Il regarda.
 
@@ -48,7 +48,7 @@ Il se leva. Il alla à la fenêtre. La pluie avait cessé. Au bas du chantier, t
 
 ---
 
-Il revint au bureau. Il prit le dossier. Il en tira, avec une lenteur de comptable, les trois feuillets, les aveux de Jean, la déposition d'Odette, la note du gendarme. Il les plia en quatre. Il ouvrit la porte du poêle.
+Il revint au bureau et prit le dossier. Il en tira, avec une lenteur de comptable, les trois feuillets, les aveux de Jean, la déposition d'Odette, la note du gendarme. Il les plia en quatre. Il ouvrit la porte du poêle.
 
 La fonte gardait un reste de braises, d'un orange mourant. Il y glissa les papiers. Un moment, rien ne se passa. Puis le coin d'une feuille se recroquevilla, devint noir, fit une petite flamme, et le tout prit, d'un coup, avec cette soudaineté des choses qui n'attendaient que cela.
 

@@ -6,7 +6,7 @@
 
 Bastien Kerr vint à l'atelier un soir d'octobre 2063, sans prévenir, en manteau trop léger, appuyé sur une canne.
 
-Il avait soixante-douze ans. Il en paraissait quatre-vingt-dix. Il avait les cheveux blancs, rares, la peau translucide, les mains qui tremblaient, les yeux d'un bleu pâle qui n'avaient jamais su se fixer. Il avait quitté le laboratoire cinq ans plus tôt, sur ordre de ses médecins. Il vivait seul, dans la grande maison blanche, avec Madame Aubert et un chat. Il ne parlait presque plus à personne. On disait qu'il avait perdu la mémoire. C'était vrai à moitié.
+Il avait soixante-douze ans et en paraissait quatre-vingt-dix. Il avait les cheveux blancs, rares, la peau translucide, les mains qui tremblaient, les yeux d'un bleu pâle qui n'avaient jamais su se fixer. Il avait quitté le laboratoire cinq ans plus tôt, sur ordre de ses médecins. Il vivait seul, dans la grande maison blanche, avec Madame Aubert et un chat. Il ne parlait presque plus à personne. On disait qu'il avait perdu la mémoire. C'était vrai à moitié.
 
 Il frappa trois coups à la porte de la cabane. Théo ouvrit. Il ne montra aucune surprise. Il dit : « Père. »
 
@@ -102,7 +102,7 @@ Bastien ferma les yeux. Il resta ainsi un moment, la tête penchée, les épaule
 
 — Si, dit Bastien. Tu m'as dit que ce n'était pas ma faute.
 
-Il se leva, avec peine. Il reprit sa canne. Il fit deux pas vers la porte, puis se retourna. Il regarda une dernière fois la cabane, la lampe, les cahiers, l'homme debout à côté de la table.
+Il se leva, avec peine, et reprit sa canne. Il fit deux pas vers la porte, puis se retourna. Il regarda une dernière fois la cabane, la lampe, les cahiers, l'homme debout à côté de la table.
 
 — Prends soin d'elle, dit-il. Et du petit.
 

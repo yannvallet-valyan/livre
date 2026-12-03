@@ -16,19 +16,19 @@ C'était tout ce qui lui restait. Il avait cette consigne dans la tête, comme u
 
 Il hésita. Il biffa *Tour 47*. Il écrivit : *Tour ?*
 
-Il ne savait plus. Il avait perdu le compte. Il ne se rappelait pas combien de fois il avait fait cela, dans combien de corps, dans quelles nuits. Il savait seulement qu'il était arrivé quelque part, qu'on l'avait mis là, et qu'il devait regarder.
+Il ne savait plus et avait perdu le compte. Il ne se rappelait pas combien de fois il avait fait cela, dans combien de corps, dans quelles nuits. Il savait seulement qu'il était arrivé quelque part, qu'on l'avait mis là, et qu'il devait regarder.
 
-Il s'accroupit au pied du mur. Il posa la main sur le béton. Il était tiède. Il y avait, dessous, un très léger frémissement, comme la respiration d'une bête endormie. *C'est là. C'est ici que tout se fait.*
+Il s'accroupit au pied du mur et posa la main sur le béton. Il était tiède. Il y avait, dessous, un très léger frémissement, comme la respiration d'une bête endormie. *C'est là. C'est ici que tout se fait.*
 
 ---
 
-Il ne reconnaissait rien. Il n'avait pas de mémoire. Il avait des noms : *Iris, Kerr, Théo, Élise.* Il les tenait comme des cailloux dans une poche, sans savoir à qui ils appartenaient. Il savait qu'il y avait une femme, quelque part, qui lui chantait une chanson. Il savait qu'il avait eu un père, qu'il n'avait jamais pu appeler ainsi. Il savait qu'il était parti avant l'heure.
+Il ne reconnaissait rien et n'avait pas de mémoire. Il avait des noms : *Iris, Kerr, Théo, Élise.* Il les tenait comme des cailloux dans une poche, sans savoir à qui ils appartenaient. Il savait qu'il y avait une femme, quelque part, qui lui chantait une chanson. Il savait qu'il avait eu un père, qu'il n'avait jamais pu appeler ainsi, et savait qu'il était parti avant l'heure.
 
 Il savait qu'il avait mal.
 
 Il ne savait pas où. Ce n'était pas dans le corps, qui était solide, un peu lourd, de ceux qu'on a trop nourris. Ce n'était pas non plus dans la tête, qui restait claire. C'était dans une région indéfinie, entre les deux, que les anciens appelaient l'âme et que lui n'avait jamais osé nommer. Une douleur sans cause, sans objet, comme celle d'un membre fantôme.
 
-Il regarda ses mains. Il les trouva très grandes. Il les tourna. Il y vit, en filigrane, d'autres mains, plus petites, plus fines, tenant un crayon entre le pouce et le majeur. Il leva les yeux. Il vit le ciel, qui s'éclaircissait à peine, au-dessus des crêtes.
+Il regarda ses mains et les trouva très grandes. Il les tourna. Il y vit, en filigrane, d'autres mains, plus petites, plus fines, tenant un crayon entre le pouce et le majeur. Il leva les yeux et vit le ciel, qui s'éclaircissait à peine, au-dessus des crêtes.
 
 *Il me reste quelques heures.*
 
@@ -60,7 +60,7 @@ Il avait dit la phrase sans y penser. Elle lui parut absurde, aussitôt dite. Il
 
 ---
 
-Quand elle partit, il resta debout, la main vide, à regarder le chemin par lequel elle s'était éloignée. Il ne l'avait plus. Il la lui avait donnée. Il ne savait plus pourquoi. Il avait pensé : *il fait noir.* Il avait pensé : *elle en a besoin.* Il avait pensé, plus profondément : *je dois lui laisser quelque chose.*
+Quand elle partit, il resta debout, la main vide, à regarder le chemin par lequel elle s'était éloignée. Il ne l'avait plus et la lui avait donnée. Il ne savait plus pourquoi. Il avait pensé : *il fait noir.* Il avait pensé : *elle en a besoin.* Il avait pensé, plus profondément : *je dois lui laisser quelque chose.*
 
 Il ouvrit le cahier. Il écrivit, très lentement :
 

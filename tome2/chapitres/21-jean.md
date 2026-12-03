@@ -50,7 +50,7 @@ Il ne fit pas un geste. Elle continua, très vite :
 
 — Je n'ai rien demandé.
 
-Elle se tut. Elle partit. Il resta debout, au milieu de la cuisine, les bras pendants, à regarder la pomme ridée sur le buffet. Il aurait dû se mettre en colère. Il chercha la colère, comme on cherche son couteau dans un tiroir. Il ne la trouva pas.
+Elle se tut. Elle partit. Il resta debout, au milieu de la cuisine, les bras pendants, à regarder la pomme ridée sur le buffet. Il aurait dû se mettre en colère. Il chercha la colère, comme on cherche son couteau dans un tiroir, et ne la trouva pas.
 
 ---
 

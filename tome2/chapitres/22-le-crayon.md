@@ -102,6 +102,6 @@ Il posa le torchon. Il la regarda longuement, avec une gentillesse un peu impuis
 
 — Fais attention à lui, dit-il. Pas pour toi. Pour le petit.
 
-Elle ne répondit pas. Elle l'accompagna à la porte. Elle regarda sa silhouette disparaître dans la rue, sous la lune. Elle se dit qu'elle y penserait demain.
+Elle ne répondit pas et l'accompagna à la porte. Elle regarda sa silhouette disparaître dans la rue, sous la lune, et se dit qu'elle y penserait demain.
 
 Elle n'y pensa pas. Elle n'y pensa plus jamais, jusqu'à l'hiver où il ne servirait plus à rien de se rappeler.

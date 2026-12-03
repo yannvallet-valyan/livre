@@ -22,7 +22,7 @@ Quand il avait fini, il écrivait, dans un coin de la feuille, d'une écriture f
 
 Il avait un père.
 
-Il l'aimait beaucoup. Il l'appelait « papa », comme tout le monde. Il avait de grandes mains, un rire un peu rare, une façon de s'asseoir au bord du lit, le soir, sans rien dire, qui valait toutes les histoires. Il s'appelait Théo. Il avait vingt-huit ans. Il avait appris à Sacha à compter, un jour de pluie, sur le rebord de la fenêtre, en alignant des cailloux.
+Il l'aimait beaucoup. Il l'appelait « papa », comme tout le monde. Il avait de grandes mains, un rire un peu rare, une façon de s'asseoir au bord du lit, le soir, sans rien dire, qui valait toutes les histoires. Il s'appelait Théo, il avait vingt-huit ans. Il avait appris à Sacha à compter, un jour de pluie, sur le rebord de la fenêtre, en alignant des cailloux.
 
 — Un, deux, trois, disait-il. Jusqu'où tu peux aller ?
 
@@ -84,12 +84,12 @@ Il ne comprit qu'une chose : son père avait peur de lui, et cette peur était d
 
 Il retourna se coucher.
 
-Le lendemain, il dessina la maison. Il ajouta, à côté du bonhomme à grosse tête, un deuxième bonhomme, plus grand, qui lui tenait la main. Il en ajouta un troisième, du côté opposé, avec des cheveux longs. Il regarda le dessin. Il eut, au fond de la poitrine, une chaleur étrange.
+Le lendemain, il dessina la maison. Il ajouta, à côté du bonhomme à grosse tête, un deuxième bonhomme, plus grand, qui lui tenait la main. Il en ajouta un troisième, du côté opposé, avec des cheveux longs. Il regarda le dessin et eut, au fond de la poitrine, une chaleur étrange.
 
 Il y inscrivit, en bas, d'une écriture fine :
 
 *Je vous vois.*
 
-Sa mère le trouva le soir, sur la table. Elle le lut. Elle ne fit pas un geste. Elle prit la feuille. Elle la plia en quatre. Elle la glissa dans son corsage, contre sa peau.
+Sa mère le trouva le soir, sur la table. Elle le lut et ne fit pas un geste. Elle prit la feuille et la plia en quatre. Elle la glissa dans son corsage, contre sa peau.
 
 Elle la garda jusqu'à sa mort.

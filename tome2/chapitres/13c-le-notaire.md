@@ -38,7 +38,7 @@ Il les fit asseoir. Il ouvrit un dossier. Son bureau portait une pile de papiers
 
 — On le dit, au village, dit le notaire avec un sourire de grand-père. Puis on signe.
 
-Il lui exposa la situation, longuement, patiemment. Il parla de l'expropriation, de la commission, des barèmes. Il dit que la maison de Rose, en l'état, était évaluée à deux cent soixante mille francs, plus quarante pour les terres. Il dit que c'était une offre équitable. Il dit qu'en cas de refus, la Compagnie obtiendrait un arrêté d'expropriation d'office, et que la commission, dans ce cas, se montrerait moins généreuse. Il dit qu'elle recevrait, au mieux, cent vingt mille. Il dit qu'elle y perdrait.
+Il lui exposa la situation, longuement, patiemment, et parla de l'expropriation, de la commission, des barèmes. Il dit que la maison de Rose, en l'état, était évaluée à deux cent soixante mille francs, plus quarante pour les terres. Il dit que c'était une offre équitable. Il dit qu'en cas de refus, la Compagnie obtiendrait un arrêté d'expropriation d'office, et que la commission, dans ce cas, se montrerait moins généreuse. Il dit qu'elle recevrait, au mieux, cent vingt mille. Il dit qu'elle y perdrait.
 
 — Je ne veux pas de l'argent, dit Rose.
 
@@ -68,7 +68,7 @@ Jean leva les yeux. Il regarda sa femme. Il y avait entre eux, dans la pièce, u
 
 — Je ne signe pas sans elle, dit-il.
 
-Le notaire eut un soupir, un seul. Il referma le dossier. Il écrivit quelque chose, sur une fiche, d'une plume qui grinçait. Il dit : « C'est noté. » Il ajouta, plus bas : « Vous le regretterez. » Rose répondit : « Peut-être. »
+Le notaire eut un soupir, un seul. Il referma le dossier. Il écrivit une ligne, sur une fiche, d'une plume qui grinçait. Il dit : « C'est noté. » Il ajouta, plus bas : « Vous le regretterez. » Rose répondit : « Peut-être. »
 
 ---
 

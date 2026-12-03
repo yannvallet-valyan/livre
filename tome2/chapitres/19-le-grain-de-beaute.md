@@ -68,13 +68,13 @@ Elle le dit à Théo le soir, sur le chemin de halage. Il ne bougea pas. Il ne l
 
 — Depuis toujours, dit-il.
 
-Elle rit, nerveusement. Elle crut qu'il plaisantait. Il ne plaisantait pas. Il se tourna enfin vers elle. Il avait les yeux humides, la bouche tremblante, l'air d'un enfant qu'on vient de réveiller en pleine nuit. Il la prit contre lui, enfin, avec une force qui lui coupa le souffle. Il lui murmura dans les cheveux, très bas, quelque chose qu'elle ne comprit pas.
+Elle rit, nerveusement. Elle crut qu'il plaisantait. Il ne plaisantait pas. Il se tourna enfin vers elle. Il avait les yeux humides, la bouche tremblante, l'air d'un enfant qu'on vient de réveiller en pleine nuit. Il la prit contre lui, enfin, avec une force qui lui coupa le souffle. Il lui murmura dans les cheveux des mots qu'elle ne comprit pas.
 
 *Pardon.*
 
 Elle ne releva pas. Elle crut à de l'émotion.
 
-Il prit soin d'elle pendant les huit mois. Il lui apportait du thé, des fruits, des couvertures. Il lui massait les pieds, le soir, avec de l'huile d'amande, sans rien dire. Il lui lisait des poèmes. Il ne la quittait pas d'une semelle. Il avait une façon de la regarder, quand elle dormait, qui ressemblait à une prière. Elle se réveillait parfois, au milieu de la nuit, sentant sur elle une attention si grande qu'elle en avait presque peur.
+Il prit soin d'elle pendant les huit mois. Il lui apportait du thé, des fruits, des couvertures ; le soir, il lui massait les pieds avec de l'huile d'amande, sans rien dire. Il lui lisait des poèmes, ne la quittait pas d'une semelle. Il avait une façon de la regarder, quand elle dormait, qui ressemblait à une prière. Elle se réveillait parfois, au milieu de la nuit, sentant sur elle une attention si grande qu'elle en avait presque peur.
 
 Il comptait, dans l'ombre. Elle l'entendait.
 

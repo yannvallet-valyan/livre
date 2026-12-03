@@ -6,7 +6,7 @@
 
 Iris eut dix-neuf ans le 9 juillet 2046, et personne ne le savait que lui.
 
-Elle ne l'avait dit à personne. Elle n'avait pas de raison de le dire. Elle vivait depuis sept mois dans la chambre mansardée au-dessus du cabinet, avec un lavabo, un réchaud, une fenêtre sur le clocher. Elle travaillait chez Étienne, le médecin du bourg, qui l'avait engagée sans trop poser de questions, parce qu'elle savait faire un pansement, que sa mère venait de mourir, et qu'elle avait l'air d'une enfant qui n'aurait pas supporté d'être refusée. Elle soignait des genoux, des grippes, des vieux. Elle gardait les yeux baissés. Elle n'avait presque pas d'amis.
+Elle ne l'avait dit à personne et n'avait pas de raison de le dire. Elle vivait depuis sept mois dans la chambre mansardée au-dessus du cabinet, avec un lavabo, un réchaud, une fenêtre sur le clocher. Elle travaillait chez Étienne, le médecin du bourg, qui l'avait engagée sans trop poser de questions, parce qu'elle savait faire un pansement, que sa mère venait de mourir, et qu'elle avait l'air d'une enfant qui n'aurait pas supporté d'être refusée. Elle soignait des genoux, des grippes, des vieux, gardait les yeux baissés, n'avait presque pas d'amis.
 
 Elle avait Théo.
 
@@ -22,7 +22,7 @@ Elle riait.
 
 Il passa le 9 juillet à marcher.
 
-Il avait une montre, au poignet, qu'il consultait sans arrêt. Il arpentait les rues du bourg, les mains dans les poches, sans trouver de place où s'asseoir. Il s'arrêta devant le cabinet, vers midi. Il vit sa fenêtre ouverte, un rideau qui battait. *Elle est là.* *Il faut que je monte.* Il pensa : *je n'ai rien à lui donner.*
+Il avait une montre, au poignet, qu'il consultait sans arrêt. Il arpentait les rues du bourg, les mains dans les poches, sans trouver de place où s'asseoir. Il s'arrêta devant le cabinet, vers midi, et vit sa fenêtre ouverte, un rideau qui battait. *Elle est là.* *Il faut que je monte.* Il pensa : *je n'ai rien à lui donner.*
 
 Il avait, dans la poche, un caillou.
 
@@ -38,7 +38,7 @@ Il leva les yeux vers la fenêtre. Il aspira, et monta.
 
 ---
 
-La porte était ouverte. Elle entendit les pas dans l'escalier. Elle ne se retourna pas tout de suite. Elle était assise à la petite table, une tasse de café devant elle, en chemise de coton, les cheveux relevés, la plume à la main. Elle écrivait une lettre. Elle la plia en deux, la glissa sous une pile de papiers, sans se presser.
+La porte était ouverte. Elle entendit les pas dans l'escalier et ne se retourna pas tout de suite. Elle était assise à la petite table, une tasse de café devant elle, en chemise de coton, les cheveux relevés, la plume à la main. Elle écrivait une lettre. Elle la plia en deux, la glissa sous une pile de papiers, sans se presser.
 
 — Théo.
 
@@ -60,7 +60,7 @@ Il s'arrêta. Il resta sur le seuil, un peu raide, les mains dans le dos. Il ava
 
 Il tendit la main. Il l'ouvrit. Le galet blanc luisait dans sa paume, dans la lumière de la fenêtre.
 
-Elle se leva. Elle le prit, entre le pouce et l'index, avec une sorte de gravité. Elle le tourna, le retourna. Elle le tint un moment contre sa joue. Elle dit :
+Elle se leva et le prit, entre le pouce et l'index, avec une sorte de gravité. Elle le tourna, le retourna, et le tint un moment contre sa joue. Elle dit :
 
 — Il est chaud.
 
@@ -70,7 +70,7 @@ Elle se leva. Elle le prit, entre le pouce et l'index, avec une sorte de gravit�
 
 — Pour qu'il soit chaud.
 
-Elle le regarda. Elle avait les yeux humides. Elle ne comprenait pas : elle sentait, sous la maladresse du garçon, quelque chose d'immense, de réfléchi, de très ancien. Elle dit :
+Elle le regarda. Elle avait les yeux humides. Elle ne comprenait pas : elle sentait, sous la maladresse du garçon, une pensée immense, réfléchie, très ancienne. Elle dit :
 
 — Tu savais que c'était mon anniversaire.
 

@@ -6,7 +6,7 @@
 
 Kerr écrivit le manuel en une seule nuit, dans le bureau de Bastien, avec le stylo de Bastien, sous la lampe de Bastien, en regardant le lac.
 
-C'était le 4 octobre 2026. Il avait attendu trois semaines. Il avait lu tout ce qu'il y avait à lire : les carnets, les rapports, les listes de fournisseurs. Il connaissait les gestes, les voix, les habitudes du corps qu'il occupait. Il savait désormais mentir à une secrétaire, serrer la main d'un préfet, sourire à un journaliste sans que personne ne devine que quelqu'un d'autre parlait. Il savait ce que cela coûtait.
+C'était le 4 octobre 2026. Il avait attendu trois semaines. Il avait lu tout ce qu'il y avait à lire : les carnets, les rapports, les listes de fournisseurs. Les gestes, les voix, les habitudes du corps qu'il occupait lui étaient devenus familiers ; il savait désormais mentir à une secrétaire, serrer la main d'un préfet, sourire à un journaliste sans que personne ne devine que quelqu'un d'autre parlait. Il savait ce que cela coûtait.
 
 Il l'avait appris le dix-huitième jour.
 
@@ -40,7 +40,7 @@ Alors il entendit ce qu'il venait de dire : une loi pour tout le monde, sauf pou
 
 Il écrivit la dernière ligne vers cinq heures, quand la baie commençait à pâlir.
 
-Il la savait déjà. Il l'avait lue, enfant, au bas d'un manuel. Il l'avait copiée, à six ans, de la main d'Agathe, sur une ardoise, sans comprendre. Il la connaissait ainsi qu'on connaît une berceuse. Il hésita pourtant, une seconde, le stylo contre le papier, avec le sentiment étrange d'avoir déjà vécu ce moment. Il pouvait écrire autre chose, se dit-il. Il pouvait ne rien écrire.
+Il la savait déjà et l'avait lue, enfant, au bas d'un manuel. Il l'avait copiée, à six ans, de la main d'Agathe, sur une ardoise, sans comprendre. Il la connaissait ainsi qu'on connaît une berceuse, et pourtant il hésita, une seconde, le stylo contre le papier, avec le sentiment étrange d'avoir déjà vécu ce moment. Il pouvait écrire autre chose, se dit-il, ou ne rien écrire.
 
 Son père. Sa mère. Ceux qui, dans le refuge, un siècle plus tard, ouvriraient ces pages, les apprendraient par cœur, partiraient. Une femme qui le regarderait, un matin, dans une pièce où l'on compte, avec des yeux qu'il ne connaissait pas encore.
 

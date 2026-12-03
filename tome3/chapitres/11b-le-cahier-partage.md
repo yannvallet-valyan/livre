@@ -6,7 +6,7 @@
 
 Iris lut les quarante-trois carnets en neuf nuits, et n'en parla à personne.
 
-Elle les avait trouvés dans le tiroir du bas, sous les bougies, comme Ruben l'avait écrit. Elle avait reconnu l'écriture fine, droite, sans rature, qu'elle avait vue cent fois sur les cahiers d'un homme qu'elle ne voulait plus voir. Elle avait lu ceux qui parlaient d'elle. Elle avait lu ceux qui parlaient de sa mère. Elle avait lu les listes, les tours, les dates. À la huitième nuit, elle était tombée sur une page.
+Elle les avait trouvés dans le tiroir du bas, sous les bougies, comme Ruben l'avait écrit. Elle avait reconnu l'écriture fine, droite, sans rature, qu'elle avait vue cent fois sur les cahiers d'un homme qu'elle ne voulait plus voir. Elle avait lu ceux qui parlaient d'elle et avait lu ceux qui parlaient de sa mère. Elle avait lu les listes, les tours, les dates. À la huitième nuit, elle était tombée sur une page.
 
 Elle était d'une encre plus pâle. Elle ne portait pas de numéro. Elle n'avait que trois lignes :
 
@@ -42,7 +42,7 @@ Elle l'avait posée sur la table, sans un mot, entre un bol de lentilles et une 
 
 — Tu l'as écrit toi-même.
 
-Il leva les yeux. Il avait ce regard qu'elle lui connaissait, un gris très clair, très calme, qui ne se défendait pas. Elle vit, pour la première fois, ce qui se passait derrière : quelque chose qui se déchirait, très lentement, sans bruit, comme une vieille étoffe qu'on tire.
+Il leva les yeux. Il avait ce regard qu'elle lui connaissait, un gris très clair, très calme, qui ne se défendait pas. Elle vit, pour la première fois, ce qui se passait derrière : une déchirure, lente, sans bruit, comme celle d'une vieille étoffe qu'on tire.
 
 — Tu l'as écrit pour te prévenir, dit-elle. Et tu t'es prévenu à toi-même de ne pas te croire.
 
@@ -152,7 +152,7 @@ Et plus bas encore, d'une ligne si petite qu'on pouvait ne pas la voir :
 
 *Prenez soin de lui. Moi, je ne sais pas faire.*
 
-Il referma le cahier. Il le posa sur la table, parallèle au bord. Il alla, par le couloir, jusqu'au dortoir B, où dormaient les enfants. Il entra sans bruit. Il s'avança entre les lits, jusqu'à un petit garçon de trois ans qui dormait sur le ventre, les poings serrés sous le menton. Il ne toucha à rien.
+Il referma le cahier et le posa sur la table, parallèle au bord. Il alla, par le couloir, jusqu'au dortoir B, où dormaient les enfants, et entra sans bruit. Il s'avança entre les lits, jusqu'à un petit garçon de trois ans qui dormait sur le ventre, les poings serrés sous le menton. Il ne toucha à rien.
 
 Il posa, sur la table de nuit, un crayon. Un simple crayon de bois, taillé de sa main.
 

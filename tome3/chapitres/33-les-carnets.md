@@ -12,7 +12,7 @@ Le 3 mai 2174, à neuf heures du soir, il ouvrit le tiroir.
 
 Il n'avait pas demandé la permission. Il n'en avait plus besoin : Agathe, à soixante et un ans, avait laissé la clé dans la porte, d'un geste qui voulait dire *je ne le vois pas.* Il alla dans la salle des archives. Il alluma la lampe. Il s'assit à la grande table, devant les quarante-trois carnets noirs qu'une femme avait lus en neuf nuits, quinze ans plus tôt.
 
-Il se tint un long moment sans toucher à rien. Il regardait les dos, aux titres fins, droits, d'une écriture qui ne rature pas. Il reconnaissait chaque lettre. Il reconnaissait le *r* qui roule comme une pierre, le *e* aux boucles régulières. Il tendit la main. Il prit le premier. Il l'ouvrit.
+Il se tint un long moment sans toucher à rien. Ses yeux suivaient les dos, aux titres fins, droits, d'une écriture qui ne rature pas. Il reconnaissait chaque lettre. Il reconnaissait le *r* qui roule comme une pierre, le *e* aux boucles régulières. Il tendit la main, prit le premier, l'ouvrit.
 
 *Tour 1. J + 0. Je suis dans un corps qui n'est pas le mien. Je mesure.*
 
@@ -22,11 +22,11 @@ Il lut.
 
 Il lut pendant onze nuits.
 
-Il lut sans dormir, sans manger, avec l'avidité froide d'un chercheur. Il lut les dates, les cotes, les noms. Il lut les listes de tours. Il lut des phrases très courtes, qui lui faisaient mal : *Je n'interviens pas.* *Elle me regarde comme si elle me connaissait.* *Il a dit : pardon.* Il lut qu'un homme avait attendu une femme, un matin de novembre, devant un mur, et qu'elle ne lui avait pas parlé. Il lut qu'un autre avait bu un verre de thé froid, près d'un bac, et qu'il avait pleuré.
+Il lut sans dormir, sans manger, avec l'avidité froide d'un chercheur, et lut les dates, les cotes, les noms. Il lut les listes de tours. Il lut des phrases très courtes, qui lui faisaient mal : *Je n'interviens pas.* *Elle me regarde comme si elle me connaissait.* *Il a dit : pardon.* Il lut qu'un homme avait attendu une femme, un matin de novembre, devant un mur, et qu'elle ne lui avait pas parlé. Il lut qu'un autre avait bu un verre de thé froid, près d'un bac, et qu'il avait pleuré.
 
 Il lut son nom. Il le trouva dans la marge d'une page, d'une encre plus pâle : *Kerr.* Il lut, dessous : *Faire naître Kerr.* Il resta immobile.
 
-Il lut les pages suivantes. Il lut qu'il naîtrait le 3 mai 2156. Il lut que sa mère s'appelait Iris, qu'elle avait un front trop grand, un grain de beauté, un compte qui s'arrêtait à cinquante-neuf. Il lut que son père s'appelait Sacha. Il lut cela, sans surprise, avec la sensation étrange de découvrir une chose qu'il avait toujours sue.
+Il lut les pages suivantes et lut qu'il naîtrait le 3 mai 2156. Il lut que sa mère s'appelait Iris, qu'elle avait un front trop grand, un grain de beauté, un compte qui s'arrêtait à cinquante-neuf. Il lut que son père s'appelait Sacha. Il lut cela, sans surprise, avec la sensation étrange de découvrir une chose qu'il avait toujours sue.
 
 *Père : moi,* disait la page. C'était écrit de sa main, la même, fine, droite, au bas d'une ligne datée du 3 mai 2156. *Sacha. Père de Kerr.*
 
@@ -34,7 +34,7 @@ Il lui sembla qu'on lui retirait un poids des épaules.
 
 *Voilà,* pensa-t-il. *C'est lui.*
 
-Il relut la ligne. Il passa le doigt dessous. Il sentit, derrière ses côtes, une chaleur qui montait. Il avait gagné, se dit-il. Il avait raison, qu'il avait toujours eu raison, qu'il avait choisi le bon père, celui qui écrit comme lui, qui ne rature pas. Il se dit qu'il avait tout fait pour mériter cette phrase.
+Il relut la ligne et passa le doigt dessous. Il sentit, derrière ses côtes, une chaleur qui montait. Il avait gagné, se dit-il. Il avait raison, qu'il avait toujours eu raison, qu'il avait choisi le bon père, celui qui écrit comme lui, qui ne rature pas. Il se dit qu'il avait tout fait pour mériter cette phrase.
 
 Il eut honte. Il ne sut pas pourquoi.
 
@@ -50,7 +50,7 @@ Et dessous, d'une autre main, ronde, un peu inclinée vers la droite, au crayon,
 
 *Moi.*
 
-Le matin le trouva à la même place. Il ne pleura pas. Il n'eut pas mal, d'abord. Il eut froid. Il revit un tournevis, une vis gardée dans une poche, un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Et le mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi.
+Le matin le trouva à la même place. Il ne pleura pas et n'eut pas mal, d'abord. Il eut froid. Il revit un tournevis, une vis gardée dans une poche, un homme qui disait « pardon » aux portes et qui ne savait pas tenir un crayon. Et le mot qu'il avait dit à six ans, devant une pompe, sans savoir pourquoi.
 
 *Je savais,* pensa-t-il. *Je ne voulais pas le savoir.*
 
@@ -60,7 +60,7 @@ Il replia la page, suivant les plis blancs. Il la remit à sa place.
 
 Il resta une semaine sans parler à Walther.
 
-Il l'évitait. Il traversait le couloir sud en regardant le sol. Il descendait à la salle des pompes à l'heure où l'autre n'y était pas. Il disait : « Bonjour, monsieur », avec une politesse froide, qui n'avait plus rien d'enfantin. L'homme du jour, accroupi devant une vanne, levait les yeux. Il ne disait rien. Il sentait la distance, comme on sent le froid dans une pièce où l'on a laissé la porte ouverte.
+Il l'évitait et traversait le couloir sud en regardant le sol. Il descendait à la salle des pompes à l'heure où l'autre n'y était pas. Il disait : « Bonjour, monsieur », avec une politesse froide, qui n'avait plus rien d'enfantin. L'homme du jour, accroupi devant une vanne, levait les yeux. Il ne disait rien. Il sentait la distance, comme on sent le froid dans une pièce où l'on a laissé la porte ouverte.
 
 Un soir, il l'arrêta dans le couloir.
 
@@ -86,7 +86,7 @@ Kerr ne répondit pas. Il regarda le mur, un peu au-dessus de l'épaule de l'hom
 
 — Presque.
 
-Walther ferma les yeux. Il resta un instant très immobile, comme un homme qui attend le coup. Il dit, très bas :
+Walther ferma les yeux. Il resta un instant très immobile, comme un homme qui attend le coup. Il murmura :
 
 — Je ne peux pas me dire ton père.
 
@@ -138,7 +138,7 @@ Kerr s'approcha. Il fit un pas. Il tendit la main, très lentement, comme à un 
 
 — Non, dit Kerr. C'est mieux.
 
-Il sourit. Il ne savait pas pourquoi. Il se rendit compte qu'il avait dit cela pour consoler l'autre, et qu'il était le plus consolé des deux. Il laissa sa main sur son épaule. Il sentit sous la laine un cœur qui battait trop fort, comme celui d'un enfant surpris.
+Il sourit sans savoir pourquoi. Il se rendit compte qu'il avait dit cela pour consoler l'autre, et qu'il était le plus consolé des deux. Il laissa sa main sur son épaule. Il sentit sous la laine un cœur qui battait trop fort, comme celui d'un enfant surpris.
 
 Il y avait, entre eux, une vérité. Ils la connaissaient tous les deux. Elle tenait dans un mot au crayon, sous une ligne d'encre pâle, et aucun des deux n'avait le droit de la prononcer.
 

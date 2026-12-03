@@ -64,7 +64,7 @@ Il n'y avait pas de coupable. C'était pire.
 
 ---
 
-Elle prit les cahiers, un à un, les mit dans un sac. Elle ne les lut pas tous. Elle ne le put pas. Elle avait peur de ce qu'elle y trouverait : de savoir quand, de savoir comment, de savoir par qui. Elle ne voulait pas savoir si Théo l'avait aimée dans le temps où elle ne le savait pas. Elle ne voulait pas savoir s'il avait pleuré.
+Elle prit les cahiers, un à un, les mit dans un sac, et ne les lut pas tous. Elle ne le put pas. Elle avait peur de ce qu'elle y trouverait : de savoir quand, de savoir comment, de savoir par qui. Elle ne voulait pas savoir si Théo l'avait aimée dans le temps où elle ne le savait pas. Elle ne voulait pas savoir s'il avait pleuré.
 
 Elle ne gardait que la méthode. Dans le deuxième cahier, une page, une seule, encadrée de deux traits : *Pour partir : un éclat, le sang, un compte. Pour rester : un éclat, le sang, un compte, et quelqu'un qui consent.* Au bas de la page, d'une autre encre, plus ancienne, une main plus large avait écrit : *Le sang mène au passé.*
 
@@ -74,7 +74,7 @@ Son fils n'était pas parti pour rien. Il était parti *devant.* Il avait pris u
 
 Elle ne pleura pas à l'enterrement. Elle ne pleura pas non plus après.
 
-Elle tint. Elle tint comme on tient une porte contre le vent, par une sorte de raideur qui n'a plus rien à voir avec le courage. Elle remercia les gens qui venaient lui serrer la main : le maire, qui avait des larmes, le pharmacien, qui portait un chapeau trop grand, deux institutrices, la mère de Lise, les gens du village, qui défilaient dans la cuisine en baissant la voix. Elle servit du café. Elle découpa du gâteau. Elle dit : « Merci d'être venu. » Elle le dit quatre-vingts fois.
+Elle tint. Elle tint comme on tient une porte contre le vent, par une sorte de raideur qui n'a plus rien à voir avec le courage. Elle remercia les gens qui venaient lui serrer la main : le maire, qui avait des larmes, le pharmacien, qui portait un chapeau trop grand, deux institutrices, la mère de Lise, les gens du village, qui défilaient dans la cuisine en baissant la voix. Elle servit du café, découpa du gâteau. Elle dit : « Merci d'être venu. » Elle le dit quatre-vingts fois.
 
 Mathis resta le dernier. Il lava les tasses, sans rien dire. Il s'essuya les mains. Il lui dit, sur le seuil : « Si tu as besoin de quelque chose, je suis à la mairie. » Elle ne répondit pas. Il ajouta : « Je suis désolé pour Théo. » À ce moment, elle s'aperçut qu'elle n'y avait pas encore pensé.
 
@@ -108,7 +108,7 @@ Elle crut avoir mal entendu. Elle leva les yeux. Il avait dit cela d'une voix tr
 
 Il se leva. Il alla à l'armoire de verre, prit un petit étui de cuir, un scalpel, une paire de gants. Il ne dit pas un mot de plus.
 
-Ils ouvrirent la tombe la nuit du 24 décembre, sous la neige. Ce fut Étienne qui creusa, avec une patience d'ancien jardinier, pendant que la lune montait sur le lac. Ils descendirent le cercueil. Ils le rouvrirent. Il y avait là, dans le blanc, un garçon de quinze ans, les yeux fermés, le visage étrangement calme. Étienne se pencha. Il fit son travail, très doucement, avec ses mains de médecin, en murmurant quelque chose qui ressemblait à une prière.
+Ils ouvrirent la tombe la nuit du 24 décembre, sous la neige. Ce fut Étienne qui creusa, avec une patience d'ancien jardinier, pendant que la lune montait sur le lac. Ils descendirent le cercueil. Ils le rouvrirent. Il y avait là, dans le blanc, un garçon de quinze ans, les yeux fermés, le visage étrangement calme. Étienne se pencha. Il fit son travail, très doucement, avec ses mains de médecin, en murmurant des mots qui ressemblaient à une prière.
 
 Quand il eut fini, il tenait dans la paume un petit éclat rouge, de la taille d'un grain de blé. Il le regarda. Il le tendit à Iris.
 

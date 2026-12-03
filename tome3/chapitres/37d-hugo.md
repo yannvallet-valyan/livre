@@ -50,11 +50,11 @@ Il y eut un silence. Étienne posa sa main sur la table. Il dit, d'une voix un p
 
 Il le vit le 14 novembre. Il était revenu de Grenoble la veille au soir, sans prévenir, malgré la consigne de son père, pour voir la fin des travaux.
 
-Ce fut un hasard. Il avait traîné jusqu'au laboratoire, avec l'idée de retrouver son père, au milieu de la cohue. Il avait vu la galerie noyée de béton, les hommes en orange, Sophia assise par terre, au milieu des tuyaux, qui souriait. Il s'était senti de trop. Il était sorti. Il s'était arrêté près d'un tilleul, pour renouer un lacet. Il avait levé les yeux. Il avait vu un homme assis sur un muret, de l'autre côté de la grille, en costume gris, le visage ravagé. Il serrait quelque chose dans son poing.
+Ce fut un hasard. Il avait traîné jusqu'au laboratoire, avec l'idée de retrouver son père, au milieu de la cohue. Il avait vu la galerie noyée de béton, les hommes en orange, Sophia assise par terre, au milieu des tuyaux, qui souriait. Il s'était senti de trop et était sorti. Il s'était arrêté près d'un tilleul, pour renouer un lacet, et avait levé les yeux. Il avait vu un homme assis sur un muret, de l'autre côté de la grille, en costume gris, le visage ravagé. L'homme serrait un objet dans son poing.
 
 Hugo le reconnut tout de suite.
 
-Il ne savait pas comment. Il n'avait jamais vu ce visage. Il avait pourtant la sensation de rencontrer un vieux voisin, quelqu'un qui habite depuis toujours au bout de la rue. Il se redressa. Il traversa. Il s'arrêta à deux pas.
+Il ne savait pas comment. Il n'avait jamais vu ce visage. Il avait pourtant la sensation de rencontrer un vieux voisin, quelqu'un qui habite depuis toujours au bout de la rue. Il se redressa, traversa, s'arrêta à deux pas.
 
 — Monsieur ?
 

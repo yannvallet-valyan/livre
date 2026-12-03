@@ -30,7 +30,7 @@ Il se retira.
 
 Bastien remonta comme un noyé.
 
-Il le fit avec violence, d'abord, comme chaque année, avec un hoquet, une aspiration d'air qui lui brûla la gorge. Il ouvrit les yeux sur une lumière qu'il n'avait pas vue depuis douze mois. Il vit ses mains. Il les ferma, les ouvrit, les ferma encore. Il sentit le sable sous ses cuisses, la chaleur, la sueur qui lui collait la chemise au dos. Il entendit, tout près, un bruit mouillé, régulier : quelqu'un qui léchait une glace.
+Il le fit avec violence, d'abord, comme chaque année, avec un hoquet, une aspiration d'air qui lui brûla la gorge. Il ouvrit les yeux sur une lumière qu'il n'avait pas vue depuis douze mois. Ses mains : il les ferma, les ouvrit, les ferma encore. Il sentit le sable sous ses cuisses, la chaleur, la sueur qui lui collait la chemise au dos. Il entendit, tout près, un bruit mouillé, régulier : quelqu'un qui léchait une glace.
 
 Il tourna la tête.
 
@@ -40,7 +40,7 @@ Un petit garçon, à côté de lui, assis sur la serviette. Un petit garçon bru
 
 Bastien ne put pas répondre.
 
-Il le connaissait. Il le connaissait par les murs : par la voix qui riait dans une autre pièce, par un poids sur ses genoux qu'il sentait de très loin, par des nuits où on le faisait asseoir au bord d'un lit et compter des souffles. Il savait son nom. Il ne l'avait jamais vu de ses propres yeux.
+Il le connaissait. Il le connaissait par les murs : par la voix qui riait dans une autre pièce, par un poids sur ses genoux qu'il sentait de très loin, par des nuits où on le faisait asseoir au bord d'un lit et compter des souffles. Il savait son nom et ne l'avait jamais vu de ses propres yeux.
 
 C'était un autre Théo. Ce n'était pas le sien. Il avait le même maillot.
 
@@ -86,7 +86,7 @@ L'enfant réfléchit, en mâchant.
 
 — Non. Tu pleures.
 
-Bastien eut un rire, malgré lui, mouillé, qui ressemblait à un sanglot. Il caressa les cheveux de l'enfant. Il regarda sa montre. Il restait vingt et une minutes. Il le savait sans regarder. Il le sentait : quelqu'un, au fond, qui attendait, poli, immobile, sans le presser, comme un huissier dans un couloir.
+Bastien eut un rire, malgré lui, mouillé, qui ressemblait à un sanglot. Il caressa les cheveux de l'enfant et regarda sa montre. Il restait vingt et une minutes. Il le savait sans regarder. Il le sentait : quelqu'un, au fond, qui attendait, poli, immobile, sans le presser, comme un huissier dans un couloir.
 
 Il ferma les yeux. Il parla, à voix basse, à l'intérieur.
 
@@ -146,7 +146,7 @@ Il n'eut pas le temps de répondre.
 
 Kerr reprit les mains à une heure moins deux.
 
-Il les reprit doucement. Il ne força pas. Il attendit que Bastien lâche, et Bastien lâcha, comme chaque année, avec une lenteur de vieil homme qui rend une clé. Il le sentit redescendre. Il le sentit se rouler, tout au fond, contre une paroi qui n'existait pas, et se taire.
+Il les reprit doucement et ne força pas. Il attendit que Bastien lâche, et Bastien lâcha, comme chaque année, avec une lenteur de vieil homme qui rend une clé. Il le sentit redescendre. Il le sentit se rouler, tout au fond, contre une paroi qui n'existait pas, et se taire.
 
 Il resta assis sur la serviette, les mains sur les genoux, le visage mouillé de larmes qui n'étaient pas les siennes et qu'il ne sécha pas.
 

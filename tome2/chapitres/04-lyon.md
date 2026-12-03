@@ -20,7 +20,7 @@ Sophia ne dit rien pendant onze jours. Elle ne dit pas le nom de l'homme, ni cel
 
 Elles vécurent ainsi, côte à côte, en silence, avec des gestes qui se frôlaient sans se toucher. Hélène se levait à six heures, mettait l'eau à chauffer, faisait du thé. Sophia se levait à sept, s'asseyait en face d'elle, buvait. Hélène lisait le journal, à voix basse, par bribes. Elle disait : « Il y a eu une inondation dans le Gard. » Elle disait : « Ils ont retrouvé la fille. » Elle disait : « Tu veux du pain ? » Sophia répondait par un mot, puis par un autre, puis, le sixième jour, par une phrase entière. Elle dit : « Je n'ai plus de travail. » Hélène dit : « On verra. »
 
-Sophia téléphona à l'agence de l'eau, le huitième jour. Elle prétendit une urgence familiale. Une jeune femme lui répondit, avec une gentillesse sans mémoire, qu'on lui adresserait les papiers. Elle dit merci. Elle resta debout dans le couloir, le combiné à la main, devant le miroir où elle se voyait mal : un visage mince, aux pommettes marquées, aux cheveux déjà gris au-dessus des tempes. Elle trouva qu'elle ressemblait à sa mère. Elle trouva aussi, pour la première fois, que ce n'était pas une insulte.
+Sophia téléphona à l'agence de l'eau, le huitième jour. Elle prétendit une urgence familiale. Une jeune femme lui répondit, avec une gentillesse sans mémoire, qu'on lui adresserait les papiers. Elle dit merci. Elle resta debout dans le couloir, le combiné à la main, devant le miroir où elle se voyait mal : un visage mince, aux pommettes marquées, aux cheveux déjà gris au-dessus des tempes. Elle trouva qu'elle ressemblait à sa mère et trouva aussi, pour la première fois, que ce n'était pas une insulte.
 
 ---
 
@@ -78,7 +78,7 @@ Elle le dit sans y croire. Hélène la serra contre elle, plus fort qu'elle ne l
 
 ---
 
-Il y eut ensuite les rendez-vous. Le médecin, d'abord, un grand type fatigué, qui lui demanda si elle avait « un projet ». Elle dit non. Il hocha la tête, nota quelque chose, lui tendit une ordonnance pour des vitamines. L'échographie, ensuite, dans un cabinet du sixième arrondissement, où une jeune femme lui passa sur le ventre une sonde froide, sans un mot, les yeux sur l'écran. Il y avait, dans la lumière grise, un point très petit, très net, qui battait. Sophia le regarda.
+Il y eut ensuite les rendez-vous. Le médecin, d'abord, un grand type fatigué, qui lui demanda si elle avait « un projet ». Elle dit non. Il hocha la tête, griffonna deux mots, lui tendit une ordonnance pour des vitamines. L'échographie, ensuite, dans un cabinet du sixième arrondissement, où une jeune femme lui passa sur le ventre une sonde froide, sans un mot, les yeux sur l'écran. Il y avait, dans la lumière grise, un point très petit, très net, qui battait. Sophia le regarda.
 
 — Tout va bien, dit la jeune femme. Vous voulez entendre ?
 

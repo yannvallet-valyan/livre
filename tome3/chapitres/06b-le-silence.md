@@ -6,7 +6,7 @@
 
 Ce fut un an où il ne se passa rien, et où elle apprit tout.
 
-Elle reprit ses archives. Elle remit en ordre les registres de naissances, les listes de partis, les cartes des galeries. Elle lisait à voix haute, comme avant, mais à une salle vide. Elle ne montait plus à la cantine aux heures où le dortoir D prenait son repas. Elle mangeait seule, debout, dans la réserve. Elle dormait peu, par morceaux. Elle faisait, la nuit, des rêves qui n'avaient pas de fin.
+Elle reprit ses archives, remit en ordre les registres de naissances, les listes de partis, les cartes des galeries. Elle lisait à voix haute, comme avant, mais à une salle vide. Elle ne montait plus à la cantine aux heures où le dortoir D prenait son repas. Elle mangeait seule, debout, dans la réserve. Le sommeil venait par morceaux, la nuit, avec des rêves qui n'avaient pas de fin.
 
 Ruben ne lui posa aucune question.
 
@@ -40,7 +40,7 @@ C'étaient des listes. Des noms, des dates, des lieux. Des tours, numérotés. *
 
 *Elle a dit : « Je ne suis pas un chiffre. » Je l'ai écrit. Je n'ai pas su où le mettre. Il n'y a pas de rubrique pour ça.*
 
-Elle se tint debout, la feuille à la main. Elle se demanda ce qu'elle ressentait. Elle chercha la colère, qui était là, solide, fidèle. Elle chercha autre chose, derrière. Elle trouva une espèce de gêne, d'étonnement, de pitié. Elle dit à voix haute :
+Elle se tint debout, la feuille à la main, et se demanda ce qu'elle ressentait. Elle chercha la colère, qui était là, solide, fidèle, et chercha autre chose, derrière. Elle trouva une espèce de gêne, d'étonnement, de pitié. Elle dit à voix haute :
 
 — Il ne sait pas faire autrement.
 
@@ -66,7 +66,7 @@ Il eut un petit sourire, très pâle.
 
 — Je prends.
 
-Elle s'assit sur le bord du banc, à un mètre. Elle posa sa liste sur ses genoux. Elle regarda ses mains. Elle dit, sans le regarder :
+Elle s'assit sur le bord du banc, à un mètre, et posa sa liste sur ses genoux. Elle regarda ses mains. Elle dit, sans le regarder :
 
 — Quand tu me regardes, est-ce que tu vois celle que je suis, ou celle que tu sais que je deviendrai ?
 

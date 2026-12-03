@@ -36,7 +36,7 @@ Elle le comprit plus tard : elle n'y avait pas dormi, elle y avait écouté. Des
 
 La deuxième nuit, elle fouilla.
 
-Elle n'en avait pas le droit. Elle le savait. Elle le fit quand même, avec la méthode d'une infirmière qui fait l'inventaire d'une chambre de malade, dans l'ordre où l'on visite une maison inconnue : la cuisine d'abord, puis la chambre, puis la cave. Elle ouvrit le buffet. Elle trouva des assiettes dépareillées, une boîte de sucre, un bocal de haricots, un pot de saindoux, une huche à pain où dormait un demi-pain dur, couvert d'un linge propre. Elle trouva, dans le tiroir du haut, un livre de comptes à couverture de toile cirée : l'écriture de Rose, ronde, appliquée, de celles qu'on apprend à l'école des sœurs. *Beurre : 120 f. Pain : 40 f. Pour Jean, chaussures : 1 800 f (à crédit, M. Gauthier).* Les chiffres s'alignaient en colonnes, sans une rature. Au bas de la dernière page, Rose avait écrit en petits caractères : *On y arrivera.*
+Elle n'en avait pas le droit. Elle le savait. Elle le fit quand même, avec la méthode d'une infirmière qui fait l'inventaire d'une chambre de malade, dans l'ordre où l'on visite une maison inconnue : la cuisine d'abord, puis la chambre, puis la cave. Le buffet, d'abord : des assiettes dépareillées, une boîte de sucre, un bocal de haricots, un pot de saindoux, une huche à pain où dormait un demi-pain dur, couvert d'un linge propre. Dans le tiroir du haut, il y avait un livre de comptes à couverture de toile cirée : l'écriture de Rose, ronde, appliquée, de celles qu'on apprend à l'école des sœurs. *Beurre : 120 f. Pain : 40 f. Pour Jean, chaussures : 1 800 f (à crédit, M. Gauthier).* Les chiffres s'alignaient en colonnes, sans une rature. Au bas de la dernière page, Rose avait écrit en petits caractères : *On y arrivera.*
 
 Elle resta à regarder cette phrase.
 
@@ -52,7 +52,7 @@ La troisième nuit, elle voulut faire du pain.
 
 C'était absurde. Elle n'avait jamais pétri. Elle savait, par les livres, qu'il fallait de la farine, de l'eau, du sel, un levain. Elle avait compris que Rose faisait la pâte chaque soir, qu'elle la laissait lever sous un linge dans la huche, qu'elle l'enfournait à l'aube. Elle se dit qu'en prenant l'avance, elle rendrait service. Elle se dit que c'était la moindre des choses, pour quelqu'un qu'on dépossède.
 
-Elle alluma la lampe. Elle sortit la farine, un grand sac de toile, qui pesait comme un enfant. Elle en versa trop. Elle chercha l'eau, la versa trop vite. Elle mêla, à la main, une pâte molle, collante, qui lui montait aux poignets, qui s'accrochait aux ongles. Elle y mit du sel, un peu, beaucoup. Elle pétrit pendant une heure, avec la fureur de celle qui veut prouver quelque chose, jusqu'à ce que ses bras tremblent. La pâte ne devint pas souple. Elle devint grise.
+Elle alluma la lampe. La farine était dans un grand sac de toile qui pesait comme un enfant ; elle en versa trop, chercha l'eau, la versa trop vite. Elle mêla, à la main, une pâte molle, collante, qui lui montait aux poignets, qui s'accrochait aux ongles. Du sel, un peu, beaucoup. Elle pétrit pendant une heure, avec la fureur de celle qui a un compte à régler, jusqu'à ce que ses bras tremblent. La pâte ne devint pas souple. Elle devint grise.
 
 Elle la posa dans la huche, sous un linge, en priant.
 
@@ -70,7 +70,7 @@ Il resta un moment silencieux. Puis il grimpa sur un tabouret, plongea la main d
 
 — Faut pas serrer.
 
-Elle ouvrit la main. Elle regarda ses doigts, qui avaient serré. Elle les détendit, lentement, un à un, comme on décroche des mâchoires. Elle prit une poignée de pâte, la posa sur la table de noyer, l'aplatit du plat de la paume, la replia. Elle se rappela, sans savoir d'où venait le souvenir, une femme qui faisait ce geste devant elle, très longtemps auparavant, dans une cuisine où il y avait un poêle et une lampe, en chantant à voix basse.
+Elle ouvrit la main et regarda ses doigts, qui avaient serré. Elle les détendit, lentement, un à un, comme on décroche des mâchoires. Elle prit une poignée de pâte, la posa sur la table de noyer, l'aplatit du plat de la paume, la replia. Elle se rappela, sans savoir d'où venait le souvenir, une femme qui faisait ce geste devant elle, très longtemps auparavant, dans une cuisine où il y avait un poêle et une lampe, en chantant à voix basse.
 
 Elle ne chanta pas. Elle respirait en rythme avec l'enfant.
 
@@ -86,7 +86,7 @@ Elle s'était réveillée au fond de la nuit, au bord du sommeil de Rose, et il 
 
 Il y avait, au-dessous, le pain : un pain gris, plat, brûlé d'un côté, qu'on avait posé là comme une pièce à conviction.
 
-Elle ne put pas s'empêcher de sourire. Elle prit le charbon. Elle hésita. Elle ôta de son écriture, par prudence, toutes les lettres qui l'auraient trahie : les barres des t, les queues des g. Elle écrivit, en caractères ronds, maladroits, dans la colonne de Rose :
+Elle ne put pas s'empêcher de sourire et prit le charbon. Elle hésita. Elle ôta de son écriture, par prudence, toutes les lettres qui l'auraient trahie : les barres des t, les queues des g. Elle écrivit, en caractères ronds, maladroits, dans la colonne de Rose :
 
 *Pardon. Le lait a tourné.*
 

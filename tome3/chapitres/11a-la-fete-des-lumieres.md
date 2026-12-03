@@ -106,7 +106,7 @@ Ruben le vit parce qu'il le guettait. L'homme du jour s'était assis au bout du 
 
 Sacha leva les yeux sur la fête.
 
-Il cligna, dans la lumière. Il n'y était pas habitué. Il regarda les lustres, les lampes, les visages. Il regarda Iris, au milieu de la salle, qui dansait maintenant avec l'enfant dans les bras, une ronde lente, au son d'un harmonica, avec d'autres femmes. Il la regarda longtemps.
+Il cligna, dans cette lumière dont il n'avait pas l'habitude. Il regarda les lustres, les lampes, les visages. Il regarda Iris, au milieu de la salle, qui dansait maintenant avec l'enfant dans les bras, une ronde lente, au son d'un harmonica, avec d'autres femmes. Il la regarda longtemps.
 
 Ruben traversa la salle. Il s'assit à côté de lui.
 

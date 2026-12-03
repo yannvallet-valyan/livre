@@ -24,7 +24,7 @@ Il coupa une tranche. Le couteau grinça. Il mâcha, lentement, avec l'air d'un 
 
 — J'essaie.
 
-Sacha tendit son assiette. Il avait une serviette nouée autour du cou et une fourchette dans chaque main. Il regarda sa tranche. Il la tourna. Il la tâta, du bout du doigt. Il dit :
+Sacha tendit son assiette. Il avait une serviette nouée autour du cou et une fourchette dans chaque main. Il regarda sa tranche. Il la tourna et la tâta, du bout du doigt. Il dit :
 
 — On dirait un livre.
 
@@ -50,7 +50,7 @@ Sacha tendit son assiette. Il avait une serviette nouée autour du cou et une fo
 
 — Tu n'es pas une patiente. Tu es une infirmière. C'est pire.
 
-Elle se leva. Elle emporta le plat, le posa dans l'évier, ouvrit le robinet. Elle laissa couler l'eau. Elle resta là, les mains sur le bord de la pierre, à regarder le jet taper contre la graisse. Elle entendit, derrière elle, la chaise de Théo qui reculait.
+Elle se leva et emporta le plat, le posa dans l'évier, ouvrit le robinet. Elle laissa couler l'eau. Elle resta là, les mains sur le bord de la pierre, à regarder le jet taper contre la graisse. Elle entendit, derrière elle, la chaise de Théo qui reculait.
 
 ---
 
@@ -102,7 +102,7 @@ On finit par manger du pain, du fromage, des pommes. Étienne raconta une histoi
 
 Elle sourit. Elle ne sut pas pourquoi cela lui fit du bien.
 
-Le soir, quand tout le monde fut couché, elle descendit dans la cuisine. Elle ouvrit le placard, sortit le reste du gigot, qu'on avait laissé sur le plat. Elle le coupa en tranches fines, pour le lendemain. Elle les rangea dans un bol. Elle s'assit à la table, devant la lampe, sans penser à rien. Elle écouta la pluie.
+Le soir, quand tout le monde fut couché, elle descendit dans la cuisine. Elle ouvrit le placard, sortit le reste du gigot, qu'on avait laissé sur le plat. Elle le coupa en tranches fines, pour le lendemain. Elle les rangea dans un bol et s'assit à la table, devant la lampe, sans penser à rien. Elle écouta la pluie.
 
 C'était peut-être ça, être heureux : un gigot raté, un vieux médecin qui ment mal, un enfant qui lit sa viande, un homme qui ne se trompe pas.
 

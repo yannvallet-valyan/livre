@@ -30,7 +30,7 @@ Il ne s'y attendait pas : on lui avait dit, dans les carnets, que ce serait un g
 
 Théo vit sa main libre monter, très lentement, vers son propre visage, et toucher, du bout de l'index, la paupière gauche.
 
-Il comprit, d'un coup. Il comprit que le vieil homme avait vu le grain de beauté. Qu'il avait senti quelque chose se déplacer en lui, dans une pièce qu'il croyait vide. Qu'il savait. Qu'il ne saurait jamais.
+Il comprit, d'un coup. Il comprit que le vieil homme avait vu le grain de beauté. Qu'il avait senti un poids se déplacer en lui, dans une pièce qu'il croyait vide. Qu'il savait. Qu'il ne saurait jamais.
 
 Il eut envie de lui dire : *oui.* Il eut envie de dire : *c'est votre petit-fils. C'est votre sang. C'est aussi, par un détour que vous ne comprendrez pas, le mien.* Il ne dit rien. Il se tint debout derrière le lit, les mains sur les épaules de la femme qu'il aimait. Il regarda Étienne tenir l'enfant contre lui, longtemps, trop longtemps, avec un visage qu'il n'aurait jamais voulu voir : celui d'un homme qui reçoit ce qu'il n'attendait plus.
 
@@ -70,7 +70,7 @@ Il la regarda. Il vit, dans ses yeux gris, d'un gris de glaise, une attention fi
 
 Il n'avait pas préparé la phrase. Elle lui sortit de la bouche comme un oiseau qu'on ne sait pas qu'on tient.
 
-Elle resta immobile. Elle regarda l'enfant. Elle regarda le plafond, les poutres noires, la fumée du poêle. Elle ne dit rien.
+Elle resta immobile et regarda l'enfant. Elle regarda le plafond, les poutres noires, la fumée du poêle, et ne dit rien.
 
 — Pas aujourd'hui ? dit-elle enfin.
 

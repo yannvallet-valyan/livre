@@ -8,7 +8,7 @@ Iris commença par écrire.
 
 C'était la solution des gens bien élevés. Elle avait appris, à Lyon, que quand on veut changer le monde on envoie une lettre, au propre, et qu'on la signe. Ici, il n'y avait ni écran ni imprimante, pas même une machine à écrire. Elle avait un crayon, trois feuilles arrachées à un cahier d'écolier, et la lampe de la cuisine. Elle s'installa à la table de noyer, dans la nuit, pendant que Rose dormait, et se mit à composer une supplique.
 
-Elle écrivit à la préfecture. Elle écrivit au ministère. Elle écrivit au député, au Conseil général, à l'évêque de Grenoble, au directeur de la Compagnie. Elle écrivit onze lettres en onze nuits, d'une écriture ronde, volontairement maladroite, d'élève de petite école. Elle y disait : *Monsieur, il y a sous le lac de Vallorce un gisement qu'il ne faut pas noyer.* Elle y disait : *Monsieur, je vous supplie de faire sonder la glaise.* Elle y disait : *Monsieur, je suis une mère.* Elle ne signait pas. Elle datait chaque lettre de la veille, pour que personne ne remonte à la nuit.
+Elle écrivit à la préfecture, puis au ministère. Elle écrivit au député, au Conseil général, à l'évêque de Grenoble, au directeur de la Compagnie. Elle écrivit onze lettres en onze nuits, d'une écriture ronde, volontairement maladroite, d'élève de petite école. Elle y disait : *Monsieur, il y a sous le lac de Vallorce un gisement qu'il ne faut pas noyer.* Elle y disait : *Monsieur, je vous supplie de faire sonder la glaise.* Elle y disait : *Monsieur, je suis une mère.* Elle ne signait pas. Elle datait chaque lettre de la veille, pour que personne ne remonte à la nuit.
 
 Elle se relisait comme on fouille un suspect. Elle barra *gérer*, *impact*, *stressée*, *écosystème* : des mots qui n'existaient pas encore, ou qui ne voulaient pas dire la même chose. Elle barra *sédiments contaminés* et écrivit *une terre malade*. Elle barra *données* et écrivit *ce que j'ai vu*. Chaque rature lui coûtait un argument. À la fin, il ne restait plus que des phrases de paysanne, et elle comprit qu'on ne la croirait pas davantage, mais qu'au moins on ne la prendrait pas pour une espionne.
 
@@ -20,7 +20,7 @@ Les réponses arrivèrent en août.
 
 La première vint de la préfecture, sur papier à en-tête, dactylographiée, deux lignes : *Votre courrier a bien été reçu. Il a été transmis au service compétent.* La deuxième, de l'évêché, plus longue, plus douce : *Nous prions pour vous, ma sœur, dans cette épreuve. Remettez-vous-en à la Providence.* Il n'y en eut pas d'autres. Les autres lettres avaient dû s'égarer dans des tiroirs, entre un permis de construire et une demande de subvention.
 
-C'est le facteur qui les apporta, un matin, à la maison de Rose, par erreur : il n'avait pas compris que les lettres anonymes se renvoient à l'expéditeur. Rose les ouvrit, debout dans la cuisine, avec l'enfant sur la hanche. Elle les lut. Elle resta immobile. Elle regarda la deuxième, celle de l'évêque, qui lui disait qu'on priait pour elle. Elle dit à voix haute, à la pièce vide :
+C'est le facteur qui les apporta, un matin, à la maison de Rose, par erreur : il n'avait pas compris que les lettres anonymes se renvoient à l'expéditeur. Rose les ouvrit, debout dans la cuisine, avec l'enfant sur la hanche. Elle les lut et resta immobile. Elle regarda la deuxième, celle de l'évêque, qui lui disait qu'on priait pour elle. Elle dit à voix haute, à la pièce vide :
 
 — Je n'ai écrit à personne.
 
@@ -34,7 +34,7 @@ Elle ne reçut pas de réponse. Elle ajouta, après un moment :
 
 — Mais ils ne lisent pas.
 
-Au fond d'elle, très bas, quelque chose se mit à rire, d'un rire très las. Il y eut ensuite, dans le silence, un long soupir, qu'elle prit d'abord pour le sien.
+Au fond d'elle, une voix se mit à rire, d'un rire très las. Il y eut ensuite, dans le silence, un long soupir, qu'elle prit d'abord pour le sien.
 
 ---
 

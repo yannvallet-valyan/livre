@@ -94,7 +94,7 @@ Elle ne dit pas autre chose. Elle ne dit pas *notre*. Iris, qui n'aurait pas su 
 
 ---
 
-Iris ne demanda pas son nom. Elle ne demanda pas ce qu'elle faisait là. Quand elles se séparèrent, vers cinq heures, sur la berge, avec la nuit qui commençait à se déchirer à l'est, elle ne s'inquiéta pas de la revoir. On se reverrait. Elle sut aussi qu'elle venait de recevoir quelque chose, et que cela se paierait.
+Iris ne demanda pas son nom. Elle ne demanda pas ce qu'elle faisait là. Quand elles se séparèrent, vers cinq heures, sur la berge, avec la nuit qui commençait à se déchirer à l'est, elle ne s'inquiéta pas de la revoir. On se reverrait. Elle sut aussi qu'elle venait de recevoir un cadeau, et que cela se paierait.
 
 Elle remonta par le sentier. Elle se recoucha avant le jour, dans le lit de Rose, à côté de l'enfant.
 

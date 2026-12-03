@@ -52,7 +52,7 @@ L'huissier la regarda, ou plutôt il regarda la robe, les mains, les souliers. S
 
 — Alors on vous répondra.
 
-Elle resta debout. Elle essaya de faire entendre ce qu'elle savait : que la roche, sous le lac, n'était pas tout à fait de la roche ; que quelque chose y poussait ; qu'il y avait là un gisement qu'il ne fallait pas noyer. Elle parlait mal. Elle cherchait des mots qu'elle n'avait pas. Elle dit « cristal », et l'huissier sourit. Elle dit « mémoire », et il haussa un sourcil. Elle dit « mon fils », et il baissa les yeux, par politesse.
+Elle resta debout. Elle essaya de faire entendre ce qu'elle savait : que la roche, sous le lac, n'était pas tout à fait de la roche ; que quelque chose y poussait ; qu'il y avait là un gisement qu'il ne fallait pas noyer. Elle parlait mal et cherchait des mots qu'elle n'avait pas. Elle dit « cristal », et l'huissier sourit. Elle dit « mémoire », et il haussa un sourcil. Elle dit « mon fils », et il baissa les yeux, par politesse.
 
 — Madame, dit-il enfin. Vous êtes fatiguée.
 
@@ -78,7 +78,7 @@ Elle descendit. Elle marcha sans but dans les rues, avec la robe bleue qui lui s
 
 Elle resta à regarder la photographie du mur. Un cliché en noir et blanc, pris d'avion. On y voyait la courbe, le canal, les camions minuscules, la vallée nue. On ne voyait pas le village. Il avait été effacé, par une retouche, d'un coup de pinceau sur le négatif.
 
-Elle entra dans le café. Elle commanda un verre d'eau. Elle but, à petites gorgées, au comptoir, sous le regard indifférent d'un patron qui essuyait des verres. Elle sentit, dans sa poche, les quelques pièces de Rose. Elle les posa sur le zinc. Le patron les compta, en remua deux du bout du doigt, lui rendit un franc.
+Elle entra dans le café et commanda un verre d'eau. Elle but, à petites gorgées, au comptoir, sous le regard indifférent d'un patron qui essuyait des verres. Elle sentit, dans sa poche, les quelques pièces de Rose. Elle les posa sur le zinc. Le patron les compta, en remua deux du bout du doigt, lui rendit un franc.
 
 — Vous êtes d'ici ? dit-il.
 
@@ -92,7 +92,7 @@ Elle entra dans le café. Elle commanda un verre d'eau. Elle but, à petites gor
 
 Elle sourit. Elle ne répondit pas. Il avait raison. Elle était, de tous les êtres vivants de cette ville, la seule qui ne dormait pas depuis cent ans.
 
-Elle courut jusqu'à l'arrêt. Elle manqua le car de deux heures. Elle prit le suivant, qui roulait mal, qui s'arrêtait dans tous les hameaux, qui sentait la sueur et le tabac. Elle regardait par la vitre le jour qui baissait. Elle comptait les bornes. Elle ne savait pas pourquoi elle avait peur.
+Elle courut jusqu'à l'arrêt et manqua le car de deux heures. Elle prit le suivant, qui roulait mal, qui s'arrêtait dans tous les hameaux, qui sentait la sueur et le tabac. Elle regardait par la vitre le jour qui baissait. Elle comptait les bornes et ne savait pas pourquoi elle avait peur.
 
 Son cœur s'était mis à battre. Une main qui tapait contre une vitre. Rose, tout au fond, s'agitait, ouvrait les yeux, cherchait l'enfant.
 

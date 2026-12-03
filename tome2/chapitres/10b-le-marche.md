@@ -148,7 +148,7 @@ Iris retira sa main.
 
 — Quelqu'un qui a promis, dit Odette.
 
-Elle se leva. Elle remit ses chaussures. Elle ne dit pas à quelle heure on se reverrait, ni quel serait le moyen, ni quand le miracle viendrait. Elle dit seulement, avec une douceur qu'Iris n'oublierait jamais, et dont elle comprendrait trop tard la cruauté :
+Elle se leva et remit ses chaussures. Elle ne dit pas à quelle heure on se reverrait, ni quel serait le moyen, ni quand le miracle viendrait. Elle dit seulement, avec une douceur qu'Iris n'oublierait jamais, et dont elle comprendrait trop tard la cruauté :
 
 — Dors, maintenant.
 

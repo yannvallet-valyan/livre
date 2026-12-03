@@ -8,9 +8,9 @@ Ils avaient décidé de le faire quand même.
 
 C'était le dernier, tout le monde le savait, et personne ne l'avait dit. On l'avait organisé à la petite semaine, sans comité, sans affiches : le maire avait prêté la place de l'église, la Marie des Combes avait promis des gâteaux. Les frères Peyret, qui jouaient de l'accordéon et du violon depuis 1946, avaient dit qu'ils viendraient s'ils n'étaient pas morts. On avait tendu des guirlandes de papier entre les tilleuls. On avait dressé deux tréteaux pour le vin. On avait même, par une sorte d'ironie sans cruauté, accroché au fronton de la mairie une banderole en papier crépon : *VIVE VALLORCE.*
 
-Rose y alla en robe du dimanche, la bleue, avec un col blanc. Elle avait repassé la veille le fer chaud sur un torchon. Elle avait mis ses boucles d'oreilles, celles de sa mère, de petites perles de verre qui ne valaient rien. Elle avait peigné ses cheveux, qu'elle portait encore en tresses, pour les enrouler en couronne, avec cette fierté de paysanne qui sait ce qu'elle vaut le jour où elle le montre. Elle s'était regardée dans le miroir fêlé. Elle s'était trouvée belle. Elle ne s'en était pas étonnée, ni réjouie : elle l'avait constaté.
+Rose y alla en robe du dimanche, la bleue, avec un col blanc. La veille, elle avait passé le fer chaud sur un torchon. Elle portait les boucles d'oreilles, celles de sa mère, de petites perles de verre qui ne valaient rien. Elle avait peigné ses cheveux, qu'elle portait encore en tresses, pour les enrouler en couronne, avec cette fierté de paysanne qui sait ce qu'elle vaut le jour où elle le montre. Dans le miroir fêlé, elle s'était trouvée belle. Elle ne s'en était pas étonnée, ni réjouie : elle l'avait constaté.
 
-Jean l'attendait au bas des marches. Il avait mis sa veste de noces, trop étroite aux épaules. Il tenait l'enfant dans ses bras, en chemise blanche, les cheveux mouillés et plaqués, qui tendait les mains vers les lampions comme vers un jouet. Il leva les yeux. Il ne dit rien. Il resta là, la bouche un peu ouverte, comme un homme qui vient de se rappeler quelque chose.
+Jean l'attendait au bas des marches. Il avait mis sa veste de noces, trop étroite aux épaules. Il tenait l'enfant dans ses bras, en chemise blanche, les cheveux mouillés et plaqués, qui tendait les mains vers les lampions comme vers un jouet. Il leva les yeux et ne dit rien. Il resta là, la bouche un peu ouverte, comme un homme à qui un souvenir revient.
 
 — Quoi ? dit-elle.
 
@@ -40,7 +40,7 @@ Ils ne savaient pas danser. Elle lui marchait sur les pieds. Il lui serrait la t
 
 — Je l'ai pensé.
 
-Elle ne répondit pas. Elle appuya son front contre son épaule, une seconde. Elle sentit sous la veste l'odeur de la sciure et de la sueur, qu'on ne chassait pas avec du savon. Elle était heureuse, sans le formuler. Pour la dernière fois, dans ce lieu-là.
+Elle ne répondit pas et appuya son front contre son épaule, une seconde. Elle sentit sous la veste l'odeur de la sciure et de la sueur, qu'on ne chassait pas avec du savon. Elle était heureuse, sans le formuler. Pour la dernière fois, dans ce lieu-là.
 
 ---
 
@@ -56,7 +56,7 @@ C'était Odette. Elle se tenait debout, un verre à la main, un peu en retrait, 
 
 — Non, dit Odette. Il tient de toi.
 
-Elle but une gorgée. Elle regarda l'enfant, avec une attention muette, intense, presque douloureuse. Rose en fut gênée. Elle voulut dire quelque chose de gentil, de banal. Elle dit :
+Elle but une gorgée. Elle regarda l'enfant, avec une attention muette, intense, presque douloureuse. Rose en fut gênée. Elle voulut dire un mot gentil, banal. Elle dit :
 
 — Tu ne danses pas ?
 
@@ -72,7 +72,7 @@ Elle n'avait jamais dit cela à voix haute. Elle le regretta aussitôt. Mais Ode
 
 — Je sais.
 
-Elle posa son verre sur le rebord du banc. Elle ouvrit la bouche, comme pour ajouter quelque chose. Elle ne le fit pas. Elle tendit la main, avec une hésitation qu'on aurait pu croire de timidité, et passa, du bout des doigts, sur le front de l'enfant endormi.
+Elle posa son verre sur le rebord du banc et ouvrit la bouche, comme pour ajouter quelque chose. Elle ne le fit pas. Elle tendit la main, avec une hésitation qu'on aurait pu croire de timidité, et passa, du bout des doigts, sur le front de l'enfant endormi.
 
 Puis elle s'éloigna dans la nuit, sans bruit, vers sa boulangerie, avec ce pas lent, appliqué, de quelqu'un qui compte.
 
@@ -92,12 +92,12 @@ Iris s'éveilla à deux heures du matin, debout au milieu de la place déserte.
 
 Les lampions s'étaient éteints. Les tréteaux, renversés, gisaient dans l'herbe. Une guirlande s'était décrochée d'un tilleul et pendait dans la poussière, comme un animal mort. Il restait une odeur de friture froide, de vin, de cire, de fleurs écrasées. Quelque part, très loin, un chien aboyait.
 
-Elle ne savait pas comment elle était arrivée là. Elle avait, aux pieds, des souliers de fête, trop étroits, qui lui faisaient mal. Elle avait un petit bout de papier crépon dans les cheveux. Elle portait encore la robe bleue.
+Elle ne savait pas comment elle était arrivée là. Elle avait, aux pieds, des souliers de fête, trop étroits, qui lui faisaient mal. Elle avait un petit bout de papier crépon dans les cheveux et portait encore la robe bleue.
 
 En se retournant, elle vit que Rose avait dansé jusqu'au bout. Elle sentit, dans les muscles de ses jambes, la fatigue délicieuse de ceux qui ont tourné. Elle sentit, sur sa joue, une chaleur étrangère : celle d'un homme qui avait dit *c'est toi dedans.* Elle sentit, au fond de sa poitrine, une joie très simple, très pure, d'enfant, qui n'était pas à elle et qui s'attardait là comme une odeur de gâteau dans un four éteint.
 
 Elle ne put pas la chasser. Elle ne voulut pas.
 
-Elle resta debout dans la nuit chaude, au milieu de la place, les mains tendues devant elle, comme pour recueillir quelque chose qui s'en allait. Elle comprit ce qu'elle allait prendre.
+Elle resta debout dans la nuit chaude, au milieu de la place, les mains tendues devant elle, comme pour recueillir ce qui s'en allait. Elle comprit ce qu'elle allait prendre.
 
 Elle l'avait déjà pris. Il lui faudrait, pour le restituer, vivre jusqu'au bout dans la peau d'une femme qui avait été heureuse sans elle.

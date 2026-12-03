@@ -44,7 +44,7 @@ Elle le fit seule, méthodiquement, avec cette énergie de désespoir qu'ont les
 
 Elle ne pleura pas. Elle avait fait son deuil au printemps, sans le savoir. Elle regardait les murs nus, les clous, les marques claires des cadres. Elle découvrait des choses qu'elle avait cessé de voir : un trou dans le plâtre, où Jean avait enfoncé un clou trop gros ; une tache de suie au-dessus du poêle, en forme de main ; une date, gravée dans l'encadrement de la porte, d'une main d'enfant : *1941.* C'était la sienne. Elle avait neuf ans.
 
-Elle s'assit sur la marche du seuil, au soir. Elle laissa passer le temps. Elle regarda le soleil descendre derrière la crête. Elle regarda le village vide, maison après maison, comme un grand corps qu'on a vidé de son sang.
+Elle s'assit sur la marche du seuil, au soir, et laissa passer le temps. Elle regarda le soleil descendre derrière la crête. Elle regarda le village vide, maison après maison, comme un grand corps qu'on a vidé de son sang.
 
 Odette passa. Elle ne dit rien. Elle portait un panier de pains. Elle le posa sur la marche, à côté de Rose, et s'assit à côté d'elle. Elles restèrent ainsi, côte à côte, dans le silence du soir, sans se regarder, avec les ombres qui s'allongeaient dans la rue.
 
@@ -72,7 +72,7 @@ Rose tourna la tête. Odette regardait droit devant elle, les mains jointes sur 
 
 — Je sais.
 
-Elle se leva. Elle prit son panier vide. Elle regarda longuement la façade de la maison de Rose, la porte, la fenêtre, le petit autel que l'on devinait à l'intérieur. Elle dit, très bas :
+Elle se leva et prit son panier vide. Elle regarda longuement la façade de la maison de Rose, la porte, la fenêtre, le petit autel que l'on devinait à l'intérieur. Elle dit, très bas :
 
 — Elle est jolie, ta maison.
 
@@ -90,7 +90,7 @@ Il s'ébranla lentement, dans le brouillard, avec un bruit de ferraille et de mo
 
 Le village était vide, à une maison près. On n'entendait plus que le vent, la fontaine, l'horloge de l'église, qui sonnait encore les heures, parce que personne n'avait pensé à l'arrêter.
 
-Walther Kerr fit sa dernière ronde à dix heures. Il marcha seul dans les rues désertes, le pardessus boutonné, une lampe à la main. Il regardait les portes ouvertes, les volets battants, les cours encombrées de débris. Il s'arrêta devant chaque maison, à tour de rôle. Il mit une craie à sa poche, qu'il ne sortit pas.
+Walther Kerr fit sa dernière ronde à dix heures. Il marcha seul dans les rues désertes, le pardessus boutonné, une lampe à la main. Il regardait les portes ouvertes, les volets battants, les cours encombrées de débris. Il s'arrêta devant chaque maison, à tour de rôle, et mit une craie à sa poche, qu'il ne sortit pas.
 
 Il s'arrêta, enfin, devant la troisième à gauche.
 

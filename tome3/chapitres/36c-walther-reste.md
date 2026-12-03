@@ -6,15 +6,15 @@
 
 La lettre arriva au refuge le 19 mai 2180, dans le sac de toile que le porteur montait de la vallée une fois par semaine, entre un catalogue de graines et une circulaire de la préfecture.
 
-Walther la prit des mains du porteur, sans la regarder. Il la glissa dans la poche de sa veste, avec le reste. Il était à ce moment-là dans la cour, un tournevis dans l'autre main, occupé à réparer le loquet d'une porte. Il fit encore le loquet. Il vérifia qu'il tenait. Il rangea le tournevis dans sa trousse. Il ne se pressait pas.
+Walther la prit des mains du porteur, sans la regarder. Il la glissa dans la poche de sa veste, avec le reste. Il était à ce moment-là dans la cour, un tournevis dans l'autre main, occupé à réparer le loquet d'une porte. Il finit le loquet, vérifia qu'il tenait, rangea le tournevis dans sa trousse. Il ne se pressait pas.
 
 Il avait cinquante ans de visage, et deux siècles de patience.
 
-Ce n'est qu'à la nuit qu'il la sortit. Il s'assit sur son lit, dans la chambre étroite du couloir sud, devant la lampe grise qu'il avait ramenée du puits, des années plus tôt. Il retourna l'enveloppe. Il reconnut l'écriture ronde, un peu penchée. Il ne l'avait jamais oubliée. Il avait relu, cent fois, une phrase tracée sur un bout de papier, en novembre 2153 : *Je t'aime. Je ne sais pas faire autrement.*
+Ce n'est qu'à la nuit qu'il la sortit. Il s'assit sur son lit, dans la chambre étroite du couloir sud, devant la lampe grise qu'il avait ramenée du puits, des années plus tôt. Il retourna l'enveloppe et reconnut l'écriture ronde, un peu penchée. Il ne l'avait jamais oubliée. Il avait relu, cent fois, une phrase tracée sur un bout de papier, en novembre 2153 : *Je t'aime. Je ne sais pas faire autrement.*
 
 Il l'ouvrit.
 
-Il lut. Il lut lentement, comme on goûte. Il lut deux fois, puis une troisième, en remuant les lèvres. Il arriva à la dernière ligne : *Tu n'as jamais été une erreur. Tu as été une réponse.* Il leva la tête. Il regarda le mur, un instant. Il avait le sentiment étrange d'entendre, derrière la cloison, une porte qui ne s'ouvrait pas.
+Il lut et lut lentement, comme on goûte. Il lut deux fois, puis une troisième, en remuant les lèvres. Il arriva à la dernière ligne : *Tu n'as jamais été une erreur. Tu as été une réponse.* Il leva la tête. Il regarda le mur, un instant. Il avait le sentiment étrange d'entendre, derrière la cloison, une porte qui ne s'ouvrait pas.
 
 Il y en avait seize autres, dans le paquet, noués d'un fil rouge.
 
@@ -26,7 +26,7 @@ On l'avait cherché. On avait fouillé les galeries, les puits, les citernes. On
 
 Il s'était trompé.
 
-Il avait passé les premiers jours dans une sorte d'engourdissement. Il mangeait, il dormait, il travaillait. Il réglait les vannes avec une précision de machine. Il ne parlait pas. Puis, un matin, en descendant à la salle des pompes, il avait vérifié le joint de la quatrième. Il ne fuyait plus. Il était serré à la demi-clé, exactement, avec ce soin d'apprenti qu'il reconnaissait. Il avait posé la main sur la fonte tiède. Il avait sorti de sa poche la petite clé à molette. Il avait pleuré debout, devant les cadrans, sans bruit.
+Il avait passé les premiers jours dans une sorte d'engourdissement et mangeait, il dormait, il travaillait. Il réglait les vannes avec une précision de machine et ne parlait pas. Puis, un matin, en descendant à la salle des pompes, il avait vérifié le joint de la quatrième. Il ne fuyait plus. Il était serré à la demi-clé, exactement, avec ce soin d'apprenti qu'il reconnaissait. Il avait posé la main sur la fonte tiède et avait sorti de sa poche la petite clé à molette. Il avait pleuré debout, devant les cadrans, sans bruit.
 
 Maintenant, devant les lettres, il ne pleurait pas.
 
@@ -36,7 +36,7 @@ Il lisait.
 
 Il écrivit sa réponse au petit matin.
 
-Il n'avait pas d'adresse. Il savait seulement que le tampon de la poste portait le nom de *Maurville*. Il prit une feuille, un crayon. Il se tint un long moment, la mine au-dessus du papier. Il n'avait jamais su écrire à quelqu'un qu'il aimait. Il savait écrire des rapports, des notes d'ingénieur, des listes de pièces. Il écrivit :
+Il n'avait pas d'adresse. Il savait seulement que le tampon de la poste portait le nom de *Maurville*. Il prit une feuille, un crayon, et se tint un long moment, la mine au-dessus du papier. Il n'avait jamais su écrire à quelqu'un qu'il aimait et savait écrire des rapports, des notes d'ingénieur, des listes de pièces. Il écrivit :
 
 *Iris,*
 
@@ -54,7 +54,7 @@ Il n'avait pas d'adresse. Il savait seulement que le tampon de la poste portait 
 
 *Walther.*
 
-Il la relut. Il la plia en quatre. Il la glissa dans l'enveloppe qu'Iris avait envoyée. Il l'adressa, d'une main sûre : *À Iris. Maurville.* Il demeura un instant. Il ajouta, au dos, en lettres plus petites : *Si vous la connaissez, dites-lui que la porte est ouverte.*
+Il la relut et la plia en quatre. Il la glissa dans l'enveloppe qu'Iris avait envoyée. Il l'adressa, d'une main sûre : *À Iris. Maurville.* Il demeura un instant. Il ajouta, au dos, en lettres plus petites : *Si vous la connaissez, dites-lui que la porte est ouverte.*
 
 Il alla la poster lui-même, dans la boîte du hameau, à cinq kilomètres.
 
@@ -62,7 +62,7 @@ Il alla la poster lui-même, dans la boîte du hameau, à cinq kilomètres.
 
 Il ne reçut pas de réponse.
 
-Il ne s'y attendait pas. Il attendit quand même. Il attendit un mois, un an, dix ans. Il continuait son travail, ses rondes, ses ajustements de pression. Il aidait Tanguy avec la petite Lison, qui l'appelait « tonton Walt ». Il apprenait à une nouvelle génération de gamins à tenir une clé, à écouter une pompe, à ne pas avoir peur du noir. Il vieillissait doucement.
+Il ne s'y attendait pas. Il attendit quand même. Il attendit un mois, un an, dix ans. Il continuait son travail, ses rondes, ses ajustements de pression, aidait Tanguy avec la petite Lison, qui l'appelait « tonton Walt ». Il apprenait à une nouvelle génération de gamins à tenir une clé, à écouter une pompe, à ne pas avoir peur du noir. Il vieillissait doucement.
 
 Chaque soir, il allumait la lampe grise. Il s'asseyait au bord du lit. Il regardait la porte.
 
@@ -78,7 +78,7 @@ Il resta immobile. Il crut que c'était un rêve. Les pas s'arrêtèrent devant 
 
 Il se leva. Il alla ouvrir.
 
-Elle était sur le seuil. Elle avait les cheveux gris, la peau fatiguée, les yeux immenses. Elle portait un manteau trop grand, trempé de neige. Elle tenait, contre sa poitrine, une boîte de fer.
+Elle était sur le seuil. Elle avait les cheveux gris, la peau fatiguée, les yeux immenses. Elle portait un manteau trop grand, trempé de neige, et tenait, contre sa poitrine, une boîte de fer.
 
 Elle dit :
 
@@ -90,7 +90,7 @@ Il dit :
 
 Elle entra. Il referma la porte.
 
-Il ne dit rien d'autre. Il lui retira son manteau, très doucement. Il le suspendit au clou. Il lui prit la boîte des mains, la posa sur la table. Il la regarda. Il la regarda longuement, à la façon dont on regarde un lieu qu'on a gardé, et qu'on retrouve intact.
+Il ne dit rien d'autre et lui retira son manteau, très doucement. Il le suspendit au clou et lui prit la boîte des mains, la posa sur la table. Il la regarda. Il la regarda longuement, à la façon dont on regarde un lieu qu'on a gardé, et qu'on retrouve intact.
 
 Elle dit :
 

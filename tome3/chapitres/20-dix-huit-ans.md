@@ -72,7 +72,7 @@ Ils restèrent seuls dans la grande pièce, devant les restes du gâteau. Elle r
 
 — Oui.
 
-Elle ferma le robinet. Elle s'essuya les mains au torchon. Elle se retourna. Elle avait les joues rouges, de vin ou d'autre chose, et un petit pli, entre les sourcils, qui lui donnait l'air d'une enfant qui apprend un texte difficile.
+Elle ferma le robinet et s'essuya les mains au torchon. Elle se retourna. Elle avait les joues rouges, de vin ou d'autre chose, et un petit pli, entre les sourcils, qui lui donnait l'air d'une enfant qui apprend un texte difficile.
 
 — Tu m'as attendue, dit-elle.
 
@@ -98,13 +98,13 @@ Il ne bougea plus, le torchon à la main. Elle disait les choses sans y penser, 
 
 — Est-ce que tu as peur de moi ?
 
-Il y eut un silence. Dehors, la neige commençait à tomber sur la place. Il la regarda tomber par la fenêtre. Il dit, très bas :
+Il y eut un silence. Dehors, la neige commençait à tomber sur la place. Il la regarda tomber par la fenêtre. Il dit à mi-voix :
 
 — Oui.
 
 — Bon, dit-elle. Moi aussi.
 
-Elle posa le torchon. Elle vint vers lui, lentement. Elle s'arrêta à un pas. Elle ne le toucha pas. Elle dit :
+Elle posa le torchon et vint vers lui, lentement. Elle s'arrêta à un pas et ne le toucha pas. Elle dit :
 
 — Je ne sais pas ce que tu me caches. Je sais que tu me le caches pour me protéger. Je n'aime pas ça. Mais je sais que tu es la seule personne, ici, qui ne m'a jamais demandé de devenir quelqu'un.
 

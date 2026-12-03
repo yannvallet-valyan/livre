@@ -6,7 +6,7 @@
 
 Kerr partit à cinq heures du matin, le 10 mai 2180, par la porte de service du dortoir B, en laissant une lampe allumée.
 
-Il avait dormi deux heures, assis sur le banc de la cour, la tête contre la pierre. Il s'était réveillé avec le froid. Il avait marché, une dernière fois, à travers le refuge, ainsi qu'on parcourt une maison qu'on va vendre. Il avait traversé le réfectoire, la bibliothèque, la salle des archives. Il avait passé la main sur les dossiers des chaises, sur les tables, sur les rampes d'escalier. Il avait touché le mur du fond, là où, le soir de ses dix ans, Agathe lui avait dit : « Pas encore. »
+Il avait dormi deux heures, assis sur le banc de la cour, la tête contre la pierre. Le froid l'avait réveillé. Il avait marché, une dernière fois, à travers le refuge, ainsi qu'on parcourt une maison qu'on va vendre. Le réfectoire, la bibliothèque, la salle des archives ; il avait passé la main sur les dossiers des chaises, sur les tables, sur les rampes d'escalier. Il avait touché le mur du fond, là où, le soir de ses dix ans, Agathe lui avait dit : « Pas encore. »
 
 Il n'avait pris qu'un sac : un carnet de toile, un crayon, un caillou blanc, un morceau de craie. Il avait laissé, sur sa table de chevet, un mot pour personne.
 
@@ -20,9 +20,9 @@ Il poussa la porte.
 
 Elle était là.
 
-Ce n'était pas une lumière, ni une forme. C'était une présence rouge, très basse, très douce, qui occupait le fond de la pièce comme une braise sous la cendre. Elle pulsait, lentement, au rythme d'un cœur. Il la regarda. Il sentit sa gorge se serrer. Il avait cru qu'il aurait peur. Il n'avait pas peur. Il se sentait, au contraire, très calme, avec cette paix des gens qui ont fini de se battre.
+Ce n'était pas une lumière, ni une forme. C'était une présence rouge, très basse, très douce, qui occupait le fond de la pièce comme une braise sous la cendre. Elle pulsait, lentement, au rythme d'un cœur. Il la regarda et sentit sa gorge se serrer. Il avait cru qu'il aurait peur et n'avait pas peur. Il se sentait, au contraire, très calme, avec cette paix des gens qui ont fini de se battre.
 
-Il posa son sac. Il s'assit par terre, en tailleur, face à la braise. Il sortit de sa poche un petit objet blanc, poli, de la taille d'une noix. Il le tint dans le creux de la main. Il le regarda. Un caillou, avec trois mots, au crayon : *Pour Lison. Compte.* Il y en avait un autre, identique, dans une autre poche, qu'il avait laissé à Tanguy. Il avait toujours su qu'il y en aurait un deuxième.
+Il posa son sac et s'assit par terre, en tailleur, face à la braise. Il sortit de sa poche un petit objet blanc, poli, de la taille d'une noix. Il le tint dans le creux de la main. Il le regarda. Un caillou, avec trois mots, au crayon : *Pour Lison. Compte.* Il y en avait un autre, identique, dans une autre poche, qu'il avait laissé à Tanguy. Il avait toujours su qu'il y en aurait un deuxième.
 
 Il murmura :
 
@@ -36,7 +36,7 @@ Il sentit une présence derrière lui, dans l'ombre de la porte. Il ne se retour
 
 — Je ne suis pas venu, dit Walther.
 
-Il s'avança. Il portait une veste de travail, un bonnet de laine, une lampe-tempête à la main. Il s'arrêta à deux pas. Il ne dit pas qu'il avait passé la nuit assis devant la porte du dortoir B, à écouter. Il ne dit pas qu'il avait vu Kerr traverser la cour. Il dit seulement :
+Il s'avança. Veste de travail, bonnet de laine, une lampe-tempête à la main, il s'arrêta à deux pas. Il ne dit pas qu'il avait passé la nuit assis devant la porte du dortoir B, à écouter. Il ne dit pas qu'il avait vu Kerr traverser la cour. Il dit seulement :
 
 — Je passais.
 
@@ -86,7 +86,7 @@ Kerr rit. Il rit d'un rire bref, étouffé, qui lui ouvrit la poitrine. *C'est �
 
 ---
 
-Il se leva. Il ramassa son sac. Il mit le caillou dans sa poche. Il fit un pas vers la braise.
+Il se leva et ramassa son sac. Il mit le caillou dans sa poche et fit un pas vers la braise.
 
 Walther se leva aussi. Il le retint par le bras. Il dit :
 
@@ -112,11 +112,11 @@ Walther le regardait. Il avait cette expression que Kerr lui connaissait depuis 
 
 — Parce que tu laissais la porte ouverte, dit Kerr.
 
-Walther le regarda. Il hocha la tête, lentement. Il lâcha son bras. Il fit un pas en arrière. Il leva la main, à hauteur de l'épaule, la paume tournée vers l'enfant. C'était un geste de salut, très simple, qu'il avait fait un jour de novembre 1958, derrière un mur, à une femme qui ne le voyait pas.
+Walther le regarda. Il hocha la tête, lentement, et lâcha son bras. Il fit un pas en arrière et leva la main, à hauteur de l'épaule, la paume tournée vers l'enfant. C'était un geste de salut, très simple, qu'il avait fait un jour de novembre 1958, derrière un mur, à une femme qui ne le voyait pas.
 
 Kerr leva la sienne.
 
-Il se tourna vers la braise. Il la regarda. Il compta, à voix basse, de un à cinquante-neuf. Il comptait lentement, sans hâte, avec cette douceur qu'on met à dire une prière. Il sentit, vers trente, la chaleur monter. Il sentit, vers quarante, le monde s'aplatir. Il sentit, vers cinquante, que la main de quelqu'un se posait sur son épaule, très légère, qui n'était pas celle de Walther.
+Il se tourna vers la braise et la regarda. Il compta, à voix basse, de un à cinquante-neuf. Il comptait lentement, sans hâte, avec cette douceur qu'on met à dire une prière. Il sentit, vers trente, la chaleur monter, et sentit, vers quarante, le monde s'aplatir. Il sentit, vers cinquante, que la main de quelqu'un se posait sur son épaule, très légère, qui n'était pas celle de Walther.
 
 — Cinquante-sept, dit-il.
 

@@ -106,7 +106,7 @@ Walther releva la tête. Il le regarda, les yeux rouges, le visage nu. Il avait 
 
 — Il y a bien quelque chose.
 
-Kerr hésita. Il regarda la pompe, qui tournait. Il regarda la lampe jaune. Il regarda l'homme. Il dit :
+Kerr hésita. Il regarda la pompe, qui tournait, et regarda la lampe jaune. Il regarda l'homme. Il dit :
 
 — Je voudrais t'appeler une fois comme je le pense.
 

@@ -62,7 +62,7 @@ Il sourit. Ce n'était pas le sourire de publicité. C'était un sourire plus je
 
 Son téléphone sonna. Il regarda l'écran. Le visage se referma, d'un coup, comme une porte. Il décrocha, dit « Oui », d'une voix qui n'était plus la même, et sortit.
 
-Sophia regarda la tasse. Elle ne la finit pas. Elle ne la jeta pas non plus. Elle la plia, quand elle fut vide, en quatre, et la glissa dans la poche de son manteau. Elle ne sut jamais pourquoi.
+Sophia regarda la tasse. Elle ne la finit pas et ne la jeta pas non plus. Elle la plia, quand elle fut vide, en quatre, et la glissa dans la poche de son manteau. Elle ne sut jamais pourquoi.
 
 ---
 

@@ -22,7 +22,7 @@ Le soir du 13 novembre 2164, elle l'emmena à la cantine. Elle prit une table da
 
 — Non. Ce n'est pas la mienne non plus.
 
-Elle sourit. Elle prit une cuillerée de lentilles, qu'elle porta à ses lèvres, et qu'elle reposa. Elle n'avait pas faim. Elle le regardait. Elle regardait le front trop grand, les sourcils droits, la fossette qui se creusait quand il fronçait. Elle cherchait en lui l'homme qu'il serait, et ne trouvait que l'enfant.
+Elle sourit. Elle prit une cuillerée de lentilles, qu'elle porta à ses lèvres, et qu'elle reposa. Elle n'avait pas faim. Elle le regardait : le front trop grand, les sourcils droits, la fossette qui se creusait quand il fronçait. Elle cherchait en lui l'homme qu'il serait, et ne trouvait que l'enfant.
 
 — Tu écris toujours ? dit-elle.
 
@@ -68,7 +68,7 @@ Elle se figea.
 
 — Il dit que ça ne change rien, dit Kerr. Que c'est mieux de le dire.
 
-Elle sentit quelque chose se casser, au fond de sa poitrine, une petite chose sèche, qui fit un bruit minuscule. Elle ne s'effondra pas. Elle tint sa cuillère. Elle dit :
+Elle sentit, au fond de sa poitrine, se casser une petite chose sèche, qui fit un bruit minuscule. Elle ne s'effondra pas. Elle tint sa cuillère. Elle dit :
 
 — Il a raison.
 
@@ -100,7 +100,7 @@ Il réfléchit. Il fronça les sourcils.
 
 — D'accord, dit-il.
 
-Il ferma les yeux. Il serra ses poings sous son menton. Elle resta là, immobile, la main sur sa poitrine. Elle écouta sa respiration devenir régulière. Elle se pencha. Elle posa ses lèvres sur son front.
+Il ferma les yeux. Il serra ses poings sous son menton. Elle resta là, immobile, la main sur sa poitrine, et écouta sa respiration devenir régulière. Elle se pencha et posa ses lèvres sur son front.
 
 — Cinquante-neuf, murmura-t-elle.
 
@@ -162,13 +162,13 @@ Il ne répondit pas tout de suite. Il baissa les yeux. Il dit, d'une voix qui tr
 
 — Alors il aura quelqu'un à chaque heure, dit-elle. C'est mieux que moi.
 
-Elle lui prit la main. Elle la serra, brièvement, à la façon dont on serre la main d'un collègue qu'on ne reverra pas. Elle la lâcha. Elle s'éloigna dans le couloir, sans se retourner.
+Elle lui prit la main. Elle la serra, brièvement, à la façon dont on serre la main d'un collègue qu'on ne reverra pas. Elle la lâcha et s'éloigna dans le couloir, sans se retourner.
 
 Elle traversa la galerie nord, la salle des pompes, l'ancienne infirmerie. Elle trouva, dans la réserve, un lit de camp déplié, une lampe, un éclat posé sur une serviette. Quelqu'un avait préparé le lieu, avec soin, un homme poli, aux mains carrées, qui avait laissé à côté un bol de lentilles et un mot, d'une écriture ronde, un peu inclinée vers la droite :
 
 *Je n'ai pas osé venir. Je suis dans la pièce d'à côté. Je ne bougerai pas. W.*
 
-Elle lut. Elle s'assit sur le lit. Elle se tint un long moment sans bouger. Elle prit l'éclat, tiède, minuscule, dans sa paume. Elle le posa sur son front. Elle ferma les yeux.
+Elle lut et s'assit sur le lit. Elle se tint un long moment sans bouger et prit l'éclat, tiède, minuscule, dans sa paume. Elle le posa sur son front et ferma les yeux.
 
 Elle compta.
 
