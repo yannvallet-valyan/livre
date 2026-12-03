@@ -81,3 +81,17 @@ Même méthode que le tome 1, mais par tic plutôt que chapitre par chapitre (�
 - **Clarté (règle V3.106)** : 28 débuts de scène du T2 (1958 : Iris ou Rose ? Odette ou celle qui l'habite ?) et 27 débuts de chapitre du T3 (Kerr, Sacha, Iris, Agathe, Élise) nomment maintenant le personnage. `18-la-riviere` : « ce fils qui n'était pas le sien ».
 - **Voix d'enfants** : Kerr à 4 et 6 ans (`21`, `23`), Sacha à 7 ans (`24b`) et 11 ans (T2 `22a`) laissent tomber le « ne ».
 - **Reste possible** : une relecture complète chapitre par chapitre (dialogues adultes, incises moyennes, « quelque chose » ≈ 75 par tome, « très bas » ≈ 35).
+
+## Suivi — tomes 2 et 3 (V3.114) : relecture complète
+| Mesure | T2 V3.111 → V3.114 | T3 V3.111 → V3.114 | T1 (repère) |
+|---|---|---|---|
+| « quelque chose » | 74 → 49 | 80 → 51 | — |
+| « très bas » | ≈ 35 → 30 | ≈ 35 → 26 | — |
+| Paragraphes avec 5 phrases ou plus de suite ouvertes par « Il »/« Elle » | 239 → 138 → 91 (deux tomes ensemble) | T2 : 52 · T3 : 39 | 3 |
+| … dont séries de 6 ou plus | 37 → 9 (deux tomes ensemble) | T2 : 4 · T3 : 5 | 0 |
+
+- **Anaphores** : 378 fusions de phrases courtes de même sujet (« Il ouvrit la porte. Il entra. » → « Il ouvrit la porte et entra. »), puis une reprise à la main d'une soixantaine de paragraphes (sujet nommé, participe, ellipse, énumération). Les fusions fautives (temps différents, plus-que-parfait) ont été annulées.
+- **Anaphores gardées volontairement** : le notaire (T2 `13c`, « Il dit que… »), la préfecture (T2 `17`, « Elle dit "cristal" »), Jean (T2 `21-jean`), la colère d'Iris (T3 `12`), les tours de K. (T3 `08`), la chambre de Sacha (T3 `28-la-nuit-de-decembre`), Walther (T3 `35c`, « Il avait cinquante ans. Il en avait cent. »), « Il pleura sur… » (T3 `28`).
+- « Il/Elle dit, très bas : » alterne désormais avec « murmura : » et « dit à mi-voix : ».
+- Fragments « à » / « Et à » laissés par des reprises antérieures réparés (T3 `33`, `34`, `35`, `37d`, `38`, `41`, `41g` ; T2 `32`).
+- T3 `39` : « un garçon irait à l'école…, et qui ne saurait jamais » (relative sans antécédent) → « un garçon partait pour l'école, ce matin-là, qui ne saurait jamais ».

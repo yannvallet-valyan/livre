@@ -10,7 +10,7 @@ Le lundi 19 octobre 2026, à deux heures sept du matin, une femme de trente-sept
 
 Il ne l'avait pas comprise à six ans. Il ne la comprenait pas mieux à vingt-quatre.
 
-Il descendit avant elle. Il avait la clé de Bastien. Il avait aussi, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le bureau le deuxième jour. Il ne savait pas à qui elle avait appartenu. Il la gardait à la façon dont on garde un caillou ramassé sans raison.
+Il descendit avant elle. Il avait la clé de Bastien et, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le bureau le deuxième jour. Il ne savait pas à qui elle avait appartenu. Il la gardait à la façon dont on garde un caillou ramassé sans raison.
 
 La galerie était longue, étroite, blanche de salpêtre. Elle sentait la vase et le fer. À mi-chemin, une ouverture avait été percée dans le mur, une niche carrée, qui donnait sur la paroi : une masse de glaise grise, luisante, couverte de filaments rouges qui couraient comme des veines. Il y avait de la chaleur. Un très faible bourdonnement montait, qu'on ne percevait qu'au bout de quelques minutes, comme on perçoit le bruit de sa propre circulation.
 
@@ -28,7 +28,7 @@ Ils venaient de l'escalier, lents, réguliers, un pas de femme qui compte les ma
 
 Elle entra.
 
-Elle avait un manteau trop grand, des bottes de chantier, une lampe frontale qui éclairait ses mains. Elle avançait sans bruit, très droite. Elle avait des cheveux tirés en arrière, un visage mince, fatigué, d'une beauté d'employée de bureau, de celles qu'on remarque une fois qu'elles sont parties. Elle s'arrêta devant la niche. Elle leva la lampe.
+Elle avait un manteau trop grand, des bottes de chantier, une lampe frontale qui éclairait ses mains. Elle avançait sans bruit, très droite. Les cheveux tirés en arrière, un visage mince, fatigué, d'une beauté d'employée de bureau, de celles qu'on remarque une fois qu'elles sont parties. Elle s'arrêta devant la niche, leva la lampe.
 
 *Sophia.* C'était le nom du corps. Mais ce qu'il vit, dans ces yeux, derrière l'éclat blanc de la frontale, c'était autre chose : une femme à bout de forces, qui avait compris qu'on ne l'attendait nulle part et qui venait quand même.
 
@@ -38,7 +38,7 @@ Il comprit qu'il avait attendu ce visage depuis l'enfance.
 
 Elle resta là une heure.
 
-Il ne bougea pas. Il la regarda poser les paumes à plat contre la paroi, à la façon dont on ausculte. Il la regarda fermer les yeux. Il l'entendit compter, à voix basse. Il l'entendit s'arrêter. Il vit les filaments rouges s'incliner vers elle, tous ensemble, comme des herbes sous le vent, et la glaise devenir lumineuse sous ses mains.
+Il ne bougea pas. Il la regarda poser les paumes à plat contre la paroi, à la façon dont on ausculte. Il la regarda fermer les yeux, l'entendit compter à voix basse, puis s'arrêter. Il vit les filaments rouges s'incliner vers elle, tous ensemble, comme des herbes sous le vent, et la glaise devenir lumineuse sous ses mains.
 
 Vers trois heures, elle se mit à parler.
 

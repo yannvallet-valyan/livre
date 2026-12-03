@@ -72,7 +72,7 @@ Il se tut. Il avait les larmes aux yeux. Il ne les avait pas voulues. Il sentit,
 
 Il comprit ce qu'il venait de faire : il avait laissé Bastien parler.
 
-Quelques minutes. Quatre, peut-être. Il en avait honte. Il ne l'avait jamais fait en quarante-six tours. Il se disait que c'était une imprudence. Il se disait que cela changerait peut-être le cours de la scène. Il ne le dit pas : il savait, depuis quarante-six tours, que cela ne changeait rien. Il l'avait fait pour Bastien. Il n'en avait pas le droit. Il l'avait fait quand même.
+Quelques minutes. Quatre, peut-être. Il en avait honte et ne l'avait jamais fait en quarante-six tours. C'était une imprudence, se disait-il ; cela changerait peut-être le cours de la scène. Il ne le dit pas : il savait, depuis quarante-six tours, que cela ne changeait rien. Il l'avait fait pour Bastien. Il n'en avait pas le droit. Il l'avait fait quand même.
 
 Sophia ne bougeait pas. Elle regardait cet homme gris, aux ongles rongés, qui venait de lui montrer, derrière un bureau de verre, ce qui lui restait d'humain.
 
@@ -82,7 +82,7 @@ Il ne s'y attendait pas. Il eut un petit rire, étouffé, honteux.
 
 — C'est ce que je voulais entendre, dit-il. Ça ne change rien.
 
-Il reprit la voix de Bastien, la bonne, celle du directeur. Il remit le sourire. Il se redressa. Il ouvrit un tiroir. Il en sortit un petit carton de plastique, bleu, avec une photo, un nom, un code-barres. Il le posa sur le buvard, à côté de la feuille.
+Il reprit la voix de Bastien, la bonne, celle du directeur, et remit le sourire. Il se redressa et ouvrit un tiroir. Il en sortit un petit carton de plastique, bleu, avec une photo, un nom, un code-barres. Il le posa sur le buvard, à côté de la feuille.
 
 — Je suis obligé de vous retirer votre badge, dit-il.
 
@@ -98,7 +98,7 @@ Elle le regarda.
 
 — Je crains que vous ne remontiez pas, dit-il.
 
-Elle prit le badge. Elle le regarda un moment, puis le posa sur le bureau, de côté, très exactement, ainsi qu'on pose un objet qui ne sert plus. Elle se leva. Elle ne dit pas merci. Elle ne dit pas non plus qu'elle le détestait. Elle le regarda une dernière fois, avec une espèce de pitié furieuse, d'ennemie qui a reconnu un malade, et sortit.
+Elle prit le badge. Elle le regarda un moment, puis le posa sur le bureau, de côté, très exactement, ainsi qu'on pose un objet qui ne sert plus. Elle se leva sans dire merci, sans dire non plus qu'elle le détestait. Elle le regarda une dernière fois, avec une espèce de pitié furieuse, d'ennemie qui a reconnu un malade, et sortit.
 
 Il resta seul, dans son bureau de verre, avec les deux cartes sur le buvard. Il ne bougea plus.
 

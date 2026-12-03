@@ -6,7 +6,7 @@
 
 Le dernier dimanche de mai 1958, Rose fit le pain comme les autres dimanches, et ne pensa pas une seule fois qu'elle était seule dans son corps.
 
-Elle se leva à quatre heures, avant le coq, avant l'enfant. Elle alluma le poêle avec les sarments de la veille. Elle sortit la pâte du pétrin, où elle avait levé toute la nuit sous un linge, et la retourna sur la table de noyer, d'un coup de reins, comme sa mère le lui avait appris. Elle la travailla en silence. Elle avait les avant-bras blancs jusqu'au coude. Elle aimait cette heure-là : la maison qui dormait, le feu qui prenait, ses propres mains qui savaient sans qu'elle leur demande.
+Elle se leva à quatre heures, avant le coq, avant l'enfant, et alluma le poêle avec les sarments de la veille. Elle sortit la pâte du pétrin, où elle avait levé toute la nuit sous un linge, et la retourna sur la table de noyer, d'un coup de reins, comme sa mère le lui avait appris. Elle la travailla en silence. Elle avait les avant-bras blancs jusqu'au coude. Elle aimait cette heure-là : la maison qui dormait, le feu qui prenait, ses propres mains qui savaient sans qu'elle leur demande.
 
 Jean rentra à cinq heures et demie, du chantier, avec la nuit sur les épaules. C'était un grand garçon maigre de vingt-neuf ans, les épaules rentrées d'avoir porté du bois, le nez fort, le menton un peu fuyant sous la barbe de la nuit. Une mèche brune lui retombait sur le front, qu'il rejetait d'un coup de menton, faute de mains propres.
 
@@ -108,7 +108,7 @@ Elle ne l'ouvrait presque jamais. C'était un petit coffret de bois peint, aux f
 
 Paul aurait eu quatre ans.
 
-Elle prit la mèche entre ses doigts. Elle la tint contre la lumière de la fenêtre. Elle ne pleura pas. Elle ne pleurait plus pour Paul depuis longtemps ; elle avait décidé, un matin, qu'on ne pleure pas devant le pain, et la maison était toujours pleine de pain. Elle le regarda simplement, ce fil de soleil qui restait d'un enfant, et elle pensa, pour la première fois, à l'eau.
+Elle prit la mèche entre ses doigts et la tint contre la lumière de la fenêtre. Elle ne pleura pas. Elle ne pleurait plus pour Paul depuis longtemps ; elle avait décidé, un matin, qu'on ne pleure pas devant le pain, et la maison était toujours pleine de pain. Elle le regarda simplement, ce fil de soleil qui restait d'un enfant, et elle pensa, pour la première fois, à l'eau.
 
 *Ils vont la noyer aussi.* La chambre où il était né. Le berceau qu'on avait descendu au grenier. Le cimetière du Bas, où il dormait dans le coin des enfants, sous un carré de lauze que Jean avait posé lui-même. On avait dit qu'on déplacerait les tombes. On n'avait pas dit lesquelles.
 
@@ -130,11 +130,11 @@ Le soir, Jean repartit au chantier. Il l'embrassa sur le front, sur le seuil, co
 
 — Ferme mieux.
 
-Elle ferma. Elle coucha l'enfant. Elle lui chanta ce qu'elle savait de chanson, c'est-à-dire peu, un air de sa grand-mère qui n'avait pas de paroles. Elle lava les bols. Elle mit la pâte du lendemain à lever sous le linge.
+Elle ferma et coucha l'enfant. Elle lui chanta ce qu'elle savait de chanson, c'est-à-dire peu, un air de sa grand-mère qui n'avait pas de paroles. Elle lava les bols. Elle mit la pâte du lendemain à lever sous le linge.
 
 Avant de monter, elle s'arrêta devant le calendrier des postes, accroché au clou près du poêle. Il était encore ouvert à mai, sur une image de saint Pierre et ses clés. Elle détacha la page, la plia, la garda pour allumer le feu.
 
-Juin apparut. Une Vierge en bleu, les mains jointes, les yeux levés vers quelque chose qu'on ne voyait pas.
+Juin apparut. Une Vierge en bleu, les mains jointes, les yeux levés vers un ciel qu'on ne voyait pas.
 
 Rose la regarda un moment. Elle trouva qu'elle avait l'air d'attendre quelqu'un.
 

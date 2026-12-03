@@ -116,7 +116,7 @@ Ils s'approchèrent, d'un même mouvement. Ils se prirent dans les bras, très f
 
 — Parce que c'est comme ça que ça marche, dit Kerr.
 
-Il avait compris cela, tout à coup, en le disant. Il avait parlé sans réfléchir, la gorge serrée. Il sut, à l'instant, que c'était vrai : que ceux qu'il aimait, quand il partirait, ne garderaient de lui qu'une ombre, une impression, un manque sans nom. Il le savait depuis les carnets. Il le comprenait maintenant, dans son corps. Une femme avait oublié un homme, pendant dix-huit ans. *Voilà donc ce qu'elle a vécu.*
+Il avait compris cela, tout à coup, en le disant, et avait parlé sans réfléchir, la gorge serrée. Il sut, à l'instant, que c'était vrai : que ceux qu'il aimait, quand il partirait, ne garderaient de lui qu'une ombre, une impression, un manque sans nom. Il le savait depuis les carnets. Il le comprenait maintenant, dans son corps. Une femme avait oublié un homme, pendant dix-huit ans. *Voilà donc ce qu'elle a vécu.*
 
 ---
 
@@ -124,9 +124,9 @@ Il resta presque jusqu'au matin.
 
 Ils ne dormirent pas. Ils parlèrent, comme autrefois dans la niche de la galerie sud. Ils se rappelèrent le pot de pâte volé, les dames sans pions, la tour d'aération, le ciel. Ils rirent. Ils pleurèrent. Ils burent trois bouteilles. Tanguy s'endormit sur le banc, vers deux heures, la tête sur l'épaule de Kerr, la bouche ouverte.
 
-Kerr ne fit pas un geste. Il regarda le ciel tourner au-dessus des pommiers. Il compta les étoiles, une à une. Il compta jusqu'à cinquante-neuf. Il s'arrêta.
+Kerr ne fit pas un geste. Il regarda le ciel tourner au-dessus des pommiers et compta les étoiles, une à une. Il compta jusqu'à cinquante-neuf et s'arrêta.
 
-Il dégagea doucement son épaule. Il posa la tête de Tanguy sur un coussin. Il le couvrit d'un plaid. Il se pencha. Il lui murmura à l'oreille, si bas que lui-même n'entendit pas :
+Il dégagea doucement son épaule et posa la tête de Tanguy sur un coussin. Il le couvrit d'un plaid et se pencha. Il lui murmura à l'oreille, si bas que lui-même n'entendit pas :
 
 — Merci.
 
@@ -134,7 +134,7 @@ Il se redressa. Il regarda la maison, la terrasse, les pommiers, le chemin. Il e
 
 Il sortit par la porte du jardin. Il referma sans bruit.
 
-Tanguy se réveilla à sept heures. Il chercha Kerr du regard. Il trouva le caillou, posé sur le banc, avec trois mots. Il ne put pas en détacher les yeux. Il ne savait pas pourquoi il avait pleuré dans son sommeil.
+Tanguy se réveilla à sept heures. Il chercha Kerr du regard et trouva le caillou, posé sur le banc, avec trois mots. Il ne put pas en détacher les yeux. Il ne savait pas pourquoi il avait pleuré dans son sommeil.
 
 Il le mit dans sa poche.
 

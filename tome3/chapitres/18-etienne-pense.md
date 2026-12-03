@@ -6,7 +6,7 @@
 
 Étienne avait soixante-six ans, et il ne comprenait pas pourquoi il avait mal quand il les voyait ensemble.
 
-Il ne le disait à personne. Il ne se le disait pas à lui-même. Il rangeait la douleur dans la catégorie des choses qui viennent avec l'âge, entre les genoux et la mémoire. Il la nommait « fatigue ». Il se disait qu'il était un vieux médecin de campagne, veuf depuis vingt-sept ans, que son fils vivait loin, qu'il n'avait personne, et que c'était normal de s'attacher à deux jeunes gens qui lui faisaient du bien.
+Il ne le disait à personne et ne se le disait pas à lui-même. Il rangeait la douleur dans la catégorie des choses qui viennent avec l'âge, entre les genoux et la mémoire. Il la nommait « fatigue ». Il se disait qu'il était un vieux médecin de campagne, veuf depuis vingt-sept ans, que son fils vivait loin, qu'il n'avait personne, et que c'était normal de s'attacher à deux jeunes gens qui lui faisaient du bien.
 
 Il le pensait, un soir d'octobre 2046, en les regardant de sa fenêtre.
 
@@ -46,7 +46,7 @@ Elle était entrée sans bruit, une tasse à la main. Elle se tenait derrière l
 
 — Je suis médecin, dit-il. C'est une compétence que nous perdons.
 
-Elle sourit. Elle posa la tasse sur le bureau. Elle suivit son regard, vers le lac, vers le muret, vers le garçon. Elle ne dit rien pendant un moment. Puis elle dit :
+Elle sourit et posa la tasse sur le bureau. Elle suivit son regard, vers le lac, vers le muret, vers le garçon, et ne dit rien pendant un moment. Puis elle dit :
 
 — Tu ne l'aimes pas.
 
@@ -88,7 +88,7 @@ Elle sourit. Elle posa la tasse sur le bureau. Elle suivit son regard, vers le l
 
 — Moi aussi, dit-elle, doucement.
 
-Il la regarda. Il vit une jeune fille de dix-neuf ans, dans un manteau d'adulte, avec un grand front et un sourire fermé. Il vit, derrière elle, une autre femme, qu'il n'avait jamais pu nommer. Il eut envie de lui prendre la main. Il se retint.
+Il la regarda. Il vit une jeune fille de dix-neuf ans, dans un manteau d'adulte, avec un grand front et un sourire fermé. Il vit, derrière elle, une autre femme, qu'il n'avait jamais pu nommer, et eut envie de lui prendre la main. Il se retint.
 
 — Je ne dis pas que tu as tort, dit-il. Je dis qu'il faut être prudent.
 

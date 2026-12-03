@@ -10,7 +10,7 @@ C'est ce qu'elle se rappellerait toujours : l'odeur. Une odeur de pain brûlé, 
 
 C'était un mardi de juin 1958. Elle avait trente ans, depuis six jours, dans la tête. Elle en avait vingt-huit dans les mains.
 
-Elle se leva sans bruit. Elle passa devant le miroir de la chambre, vit une jeune femme brune, aux pommettes hautes, aux yeux lourds de sommeil, qui lui ressemblait un peu, d'une façon qu'elle ne put définir. Elle ne chercha pas à comprendre. Elle descendit au fournil. Elle trouva la pâte, levée sous son linge, comme si quelqu'un, dans la nuit, l'avait attendue. Elle la prit entre ses mains. Elle pétrit. Elle sut, à la façon dont ses doigts s'enfonçaient dans la masse, que ce corps savait faire ce qu'elle ne savait pas.
+Elle se leva sans bruit. Elle passa devant le miroir de la chambre, vit une jeune femme brune, aux pommettes hautes, aux yeux lourds de sommeil, qui lui ressemblait un peu, d'une façon qu'elle ne put définir. Elle ne chercha pas à comprendre et descendit au fournil. Elle trouva la pâte, levée sous son linge, comme si quelqu'un, dans la nuit, l'avait attendue. Elle la prit entre ses mains et pétrit. Elle sut, à la façon dont ses doigts s'enfonçaient dans la masse, que ce corps savait faire ce qu'elle ne savait pas.
 
 Elle se mit à pleurer, sans bruit, penchée sur le plan de travail, les mains dans la farine.
 
@@ -24,13 +24,13 @@ Elle avait dessiné des soleils toute son enfance, dans la marge des registres, 
 
 Elle l'avait vu pour la première fois le quatrième jour.
 
-Il traversait la place de l'église avec un contremaître, un plan sous le bras, un pardessus sombre trop chaud pour la saison. Il marchait un peu penché en avant, comme les gens qui lisent en marchant. Il avait trente et un ans. Il avait une casquette de toile qu'il tenait à la main, parce qu'il faisait chaud et qu'il n'osait pas la porter devant les maisons. Il s'arrêta devant la boulangerie. Il demanda, en français, avec un accent qui traînait sur les finales :
+Il traversait la place de l'église avec un contremaître, un plan sous le bras, un pardessus sombre trop chaud pour la saison. Il marchait un peu penché en avant, comme les gens qui lisent en marchant. Trente et un ans, une casquette de toile qu'il tenait à la main, parce qu'il faisait chaud et qu'il n'osait pas la porter devant les maisons. Il s'arrêta devant la boulangerie. Il demanda, en français, avec un accent qui traînait sur les finales :
 
 — Pardon, madame. Auriez-vous une miche pour ces messieurs ?
 
 Elle ne répondit pas.
 
-Elle le regardait. Elle avait attendu ce moment pendant des semaines, dans les couloirs du refuge, avec une peur qu'elle n'avait avouée à personne. Elle s'était dit qu'elle serait sage. Elle s'était dit qu'elle ne le toucherait pas. Elle s'était dit qu'elle ne le reconnaîtrait pas : on ne reconnaît pas un homme qu'on n'a connu que dans le corps d'un autre. Elle se rendit compte, devant la vitrine, qu'elle s'était trompée sur toute la ligne. Il avait ses mains. Il avait sa façon de se tenir, les pieds l'un contre l'autre, le dos droit, la tête un peu inclinée. Il avait, quand il parlait, la même retenue : une pudeur qui demandait pardon d'avoir besoin de pain.
+Elle le regardait. Elle avait attendu ce moment pendant des semaines, dans les couloirs du refuge, avec une peur qu'elle n'avait avouée à personne. Elle s'était dit qu'elle serait sage et s'était dit qu'elle ne le toucherait pas. Elle s'était dit qu'elle ne le reconnaîtrait pas : on ne reconnaît pas un homme qu'on n'a connu que dans le corps d'un autre. Elle se rendit compte, devant la vitrine, qu'elle s'était trompée sur toute la ligne. Il avait ses mains. Il avait sa façon de se tenir, les pieds l'un contre l'autre, le dos droit, la tête un peu inclinée. Il avait, quand il parlait, la même retenue : une pudeur qui demandait pardon d'avoir besoin de pain.
 
 — Madame ?
 
@@ -70,13 +70,13 @@ Elle ne le savait pas par les carnets. Elle le savait par lui. Il lui avait dit,
 
 Elle ne l'avait dit à personne.
 
-Elle avait fait une promesse silencieuse, au refuge, la veille de partir. Elle l'avait faite à l'enfant endormi, dans le dortoir B. Elle lui avait dit à l'oreille : *Je t'aime plus que lui.* Elle avait pleuré, après, au fond de la galerie nord. Elle n'était pas sûre d'avoir dit la vérité.
+Elle avait fait une promesse silencieuse, au refuge, la veille de partir, et l'avait faite à l'enfant endormi, dans le dortoir B. Elle lui avait dit à l'oreille : *Je t'aime plus que lui.* Elle avait pleuré, après, au fond de la galerie nord. Elle n'était pas sûre d'avoir dit la vérité.
 
 ---
 
 Elle rencontra l'autre au lavoir.
 
-Elle l'avait attendue plusieurs nuits. Elle s'était assise sur le rebord du grand bassin, les pieds dans l'eau, la jupe relevée, et avait écouté. Elle avait entendu, à travers le mur de la maison voisine, un chant très bas, qui s'arrêtait toujours au bord du troisième couplet. Elle avait posé la main sur la pierre. Elle avait chanté à son tour, très bas, les mêmes mots, dans la même voix.
+Elle l'avait attendue plusieurs nuits. Elle s'était assise sur le rebord du grand bassin, les pieds dans l'eau, la jupe relevée, et avait écouté. Elle avait entendu, à travers le mur de la maison voisine, un chant très bas, qui s'arrêtait toujours au bord du troisième couplet. La main posée sur la pierre, elle avait chanté à son tour, très bas, les mêmes mots, dans la même voix.
 
 *Elle a mon front.* C'est la première chose qu'elle pensa en la voyant entrer, une nuit de juillet, en châle noir, pieds nus, les tresses défaites sur les épaules. *Elle a le front de maman.*
 
@@ -84,7 +84,7 @@ Elle ne le dit pas. Elle dit : « Vous êtes en retard. » Elle sentit que sa vo
 
 Elles parlèrent. De ce qu'on perdait, le matin. Des mots. Du compte. Elle n'avait pas préparé ce qu'elle dit ensuite. Il y eut un moment, dans la nuit, où l'autre, qui regardait l'eau, dit sans y penser : « Je n'ai jamais connu ma mère. » Elle sentit son cœur se serrer. Elle répondit : « Moi si. » Elle ne dit pas : *je l'ai connue sept ans.* Elle ne dit pas : *elle m'a laissée à un homme qui lavait les bols.* Elle dit : « Elle avait les cheveux ras. »
 
-Elle n'avait pas voulu lui faire de mal. Elle voulait lui donner quelque chose. Elle ne savait pas quoi. Elle décrivit leur mère pendant une heure, de mémoire, sans rien omettre : l'encre noire, les lentilles trop salées, le compte à voix basse. L'autre l'écoutait, très droite, les mains à plat sur les genoux. Elle dit : « Alors c'est la mienne. » Elle ne dit pas : *notre.*
+Elle n'avait pas voulu lui faire de mal et voulait lui laisser un cadeau. Elle ne savait pas quoi. Elle décrivit leur mère pendant une heure, de mémoire, sans rien omettre : l'encre noire, les lentilles trop salées, le compte à voix basse. L'autre l'écoutait, très droite, les mains à plat sur les genoux. Elle dit : « Alors c'est la mienne. » Elle ne dit pas : *notre.*
 
 Elle comprit, à cet instant, qu'elle venait de lui voler quelque chose. Une chose qu'elle n'aurait pas dû avoir : le droit de dire *ma mère* devant elle.
 
@@ -98,7 +98,7 @@ Elle ne l'avait pas décidé ainsi qu'on décide un crime. Elle l'avait décidé
 
 Elle lui dit : « Laissez le lac venir. Je vous dirai comment sauver votre fils. »
 
-Elle ne savait pas comment le sauver. Elle savait seulement qu'on ne le sauvait pas. Elle le savait mieux que personne : elle avait lu, dans les carnets de Sacha, comment on le perdait. Elle ne voulait pas qu'elle y croie. Elle voulait seulement qu'elle s'arrête.
+Elle ne savait pas comment le sauver et savait seulement qu'on ne le sauvait pas. Elle le savait mieux que personne : elle avait lu, dans les carnets de Sacha, comment on le perdait. Elle ne voulait pas qu'elle y croie. Elle voulait seulement qu'elle s'arrête.
 
 Elle vit son visage s'ouvrir, comme celui d'un enfant qui reçoit un cadeau. Elle détourna les yeux.
 
@@ -148,13 +148,13 @@ Il la regarda, avec une expression déconcertée, un peu inquiète, comme on reg
 
 — Non, dit-il. Bien sûr.
 
-Il termina sa soupe. Il se leva. Il la remercia encore. Il sortit. Elle resta debout dans la cuisine, la main à plat sur la table, jusqu'à ce que le bruit de ses pas s'éteigne.
+Il termina sa soupe et se leva. Il la remercia encore et sortit. Elle resta debout dans la cuisine, la main à plat sur la table, jusqu'à ce que le bruit de ses pas s'éteigne.
 
 ---
 
 Elle frappa à la porte de la troisième maison à gauche, le soir du 13 novembre, à minuit moins le quart.
 
-Elle n'avait pas préparé ce qu'elle voulait dire. Elle avait préparé un mot : *pardon.* Elle le dit, sur le seuil, devant une femme petite et brune qui ne lui répondit pas. Elle s'éloigna. Elle fit deux pas. Elle s'arrêta, de dos. Elle dit, de la voix la plus basse :
+Elle n'avait pas préparé ce qu'elle voulait dire. Elle avait préparé un mot : *pardon.* Elle le dit, sur le seuil, devant une femme petite et brune qui ne lui répondit pas. Elle s'éloigna de deux pas, s'arrêta, de dos. Elle dit, de la voix la plus basse :
 
 — Cinquante-neuf.
 
@@ -194,11 +194,11 @@ Elle ne répondit pas. Elle posa le bol sur le sol, à ses pieds.
 
 — Elle me regardait comme vous me regardez.
 
-Il se tut. Elle le vit comprendre, à petits pas, par étapes, comme un homme qui descend un escalier dans le noir. Il dit, très bas :
+Il se tut. Elle le vit comprendre, à petits pas, par étapes, comme un homme qui descend un escalier dans le noir. Il murmura :
 
 — C'était vous.
 
-Elle ne dit rien. Elle le prit dans ses bras. Elle sentit contre elle un corps maigre, tiède, un peu tremblant, qui sentait la sciure, la laine mouillée, le savon noir. Elle dit, dans son épaule, d'une voix qu'elle ne reconnut pas :
+Elle ne dit rien et le prit dans ses bras. Elle sentit contre elle un corps maigre, tiède, un peu tremblant, qui sentait la sciure, la laine mouillée, le savon noir. Elle dit, dans son épaule, d'une voix qu'elle ne reconnut pas :
 
 — Je ne pouvais pas te le dire.
 

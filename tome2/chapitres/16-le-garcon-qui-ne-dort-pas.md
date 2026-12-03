@@ -16,7 +16,7 @@ Elle occupait une chambre mansardée, au-dessus du cabinet, avec un lit de fer, 
 
 Elle se levait à six heures. Elle descendait à la cuisine. Étienne était déjà là, en robe de chambre, devant une cafetière italienne qu'il astiquait comme un trophée. Il lui servait du chocolat chaud, qu'il faisait lui-même, avec du vrai chocolat noir râpé dans du lait entier. Ils mangeaient sans parler. Il lisait le journal, qu'il faisait imprimer chaque nuit par la vieille machine du cabinet parce qu'il refusait de lire sur une montre, en le tenant très loin des yeux, avec des grognements qui voulaient dire *tiens* ou *encore*. Elle regardait par la fenêtre le lac gelé, la brume, le chemin de halage. Elle se disait qu'elle avait trouvé un endroit où l'on pouvait ne pas dire.
 
-Le soir, elle marchait. Elle faisait le tour de la place, puis celui du lac. Elle passait devant la maison blanche des Kerr, devant l'église, devant le café où les hommes jouaient aux cartes. Elle se sentait invisible. Elle s'arrêtait parfois au bord de l'eau et se tenait là, à écouter. Elle cherchait le chant. Il n'y avait pas de chant. Il y avait seulement, sous la glace, un très faible bourdonnement, qu'elle croyait avoir inventé.
+Le soir, elle marchait. Elle faisait le tour de la place, puis celui du lac. Elle passait devant la maison blanche des Kerr, devant l'église, devant le café où les hommes jouaient aux cartes. Elle se sentait invisible et s'arrêtait parfois au bord de l'eau et se tenait là, à écouter. Elle cherchait le chant. Il n'y avait pas de chant. Il y avait seulement, sous la glace, un très faible bourdonnement, qu'elle croyait avoir inventé.
 
 ---
 
@@ -26,7 +26,7 @@ Elle marchait sur le chemin de halage, les mains dans les poches, sans but, parc
 
 Un garçon était assis sur le muret, les jambes ballantes, un caillou à la main.
 
-Il avait dix-sept ans. Il en paraissait vingt-cinq, par une gravité de pasteur, par une façon d'avoir toujours déjà fini la phrase qu'on commençait. Maigre, brun, les tempes un peu creuses, les yeux d'un gris de glaise. Il ne se leva pas. Il ne la regarda pas non plus. Il lança le caillou dans l'eau. Il le fit rebondir sept fois, très régulièrement.
+Il avait dix-sept ans. Il en paraissait vingt-cinq, par une gravité de pasteur, par une façon d'avoir toujours déjà fini la phrase qu'on commençait. Maigre, brun, les tempes un peu creuses, les yeux d'un gris de glaise. Il ne se leva pas et ne la regarda pas non plus. Il lança le caillou dans l'eau et le fit rebondir sept fois, très régulièrement.
 
 — Vous êtes en avance, dit-il.
 

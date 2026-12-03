@@ -106,7 +106,7 @@ Il n'en parla à personne.
 
 Le samedi suivant, le père Combe fit une découverte qu'il tut.
 
-C'était dans le coin des étrangers, au fond du vieux cimetière, là où l'on avait enterré les ouvriers morts en travaillant, sous des croix de bois sans noms. Il y en avait six. Il creusa la première. Il y trouva un homme entier, le visage noir, les mains jointes sur la poitrine, comme neuf, comme endormi, avec les yeux ouverts. Il resta immobile. Il fit un pas en arrière. Il se signa. Il remit la terre.
+C'était dans le coin des étrangers, au fond du vieux cimetière, là où l'on avait enterré les ouvriers morts en travaillant, sous des croix de bois sans noms. Il y en avait six. Il creusa la première. Il y trouva un homme entier, le visage noir, les mains jointes sur la poitrine, comme neuf, comme endormi, avec les yeux ouverts. Il resta immobile, fit un pas en arrière, se signa. Il remit la terre.
 
 Il alla voir l'abbé Perrin, le dimanche, à la sacristie. Il lui dit : « Monsieur le curé, il y en a qui ne pourrissent pas. » L'abbé le regarda, derrière ses lunettes, sans rien dire. Il alla se laver les mains. Il dit, d'une voix de cire :
 
@@ -120,7 +120,7 @@ Il alla voir l'abbé Perrin, le dimanche, à la sacristie. Il lui dit : « Monsi
 
 — Alors Dieu vous bénisse.
 
-Le père Combe resta debout dans la sacristie, les mains pendantes après que le prêtre fut sorti. Il écouta le silence. Il entendit, très loin, sous ses pieds, quelque chose qui ressemblait à un battement.
+Le père Combe resta debout dans la sacristie, les mains pendantes après que le prêtre fut sorti. Il écouta le silence. Il entendit, très loin, sous ses pieds, comme un battement.
 
 ---
 

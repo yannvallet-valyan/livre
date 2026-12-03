@@ -18,7 +18,7 @@ Celui-ci avait levé la cuillère, de lui-même, et cherchait à se rappeler com
 
 — Pardon, madame, dit-il.
 
-Elle ne répondit pas. Il se tourna enfin vers elle, avec une lenteur de myope. Il avait les yeux gris de Tobie, mais un regard d'une douceur qu'elle ne lui connaissait pas, des yeux d'un homme qui n'a pas dormi depuis longtemps et qui n'en tire aucune vanité. Il ne souriait pas. Il s'efforçait seulement de ne pas faire peur.
+Elle ne répondit pas. Il se tourna enfin vers elle, avec une lenteur de myope. Il avait les yeux gris de Tobie, mais un regard d'une douceur qu'elle ne lui connaissait pas, des yeux d'un homme qui n'a pas dormi depuis longtemps et qui n'en tire aucune vanité. Il ne souriait pas et s'efforçait seulement de ne pas faire peur.
 
 — Je crois que je me suis trompé de siècle, dit-il.
 
@@ -34,7 +34,7 @@ Il avait dit cela d'une voix égale, sans emphase, à la façon dont on donne so
 
 — Je ne sais pas ce que c'est. Je sais qu'il y a eu un mur. Il y a eu de l'eau. Il y a eu des voix, très nombreuses, qui disaient mon nom en même temps. Puis j'ai senti qu'on me portait. Longtemps. Je ne saurais dire combien. Et puis ceci.
 
-Il leva la main droite, la retourna devant ses yeux, regarda les doigts, la paume, les ongles. Il avait, dans le geste, quelque chose de si désarmant, de si simple, qu'elle eut envie de lui prendre la main pour l'empêcher de tant s'étonner.
+Il leva la main droite, la retourna devant ses yeux, regarda les doigts, la paume, les ongles. Son geste était si désarmant, de si simple, qu'elle eut envie de lui prendre la main pour l'empêcher de tant s'étonner.
 
 — Ce corps n'est pas à moi, dit-il. Je le sens. Il appartient à quelqu'un qui n'est plus là. Je lui demande pardon. Je ne sais pas à qui m'adresser.
 
@@ -54,7 +54,7 @@ Elle ne s'attendait pas à la question. Personne ne la posait jamais, au refuge,
 
 Il ne dit pas comment. Mais, chaque matin, pendant des années, avant de prendre son service, l'homme du jour descendit jusqu'à la citerne du bas et y resta une minute, debout, à écouter l'eau sonner. Il ne sifflait pas. Il ne savait pas siffler. Il restait là, simplement, pour quelqu'un qui n'y était plus, dans un corps qui ne lui appartenait pas et qu'il rendait, chaque soir, à un autre locataire.
 
-Il ne se plaignit jamais de vivre sous terre. Il avait connu les galeries du chantier, en 1958, et il disait qu'un ingénieur passe la moitié de sa vie dans le noir à vérifier que la lumière tiendra. Il ne montait pas aux corvées de surface ; son service était en bas, aux pompes. Mais une fois par an, le jour le plus long, il demandait à Ruben la clef de la porte des citernes, en plein midi, quand les corvées sont rentrées, et il montait. Il ne s'éloignait pas. Il s'asseyait sur la dernière marche, la porte ouverte derrière lui, et il regardait le ciel une minute, pas davantage, en comptant, comme on compte pour rentrer. Il revenait les yeux rouges. Il disait que c'était la lumière. Les enfants qui l'avaient vu remonter racontaient qu'il avait eu le temps de dire, à voix basse, en allemand, une seule phrase, et qu'elle ressemblait à une prière. C'était le nom des nuages.
+Il ne se plaignit jamais de vivre sous terre. Il avait connu les galeries du chantier, en 1958, et il disait qu'un ingénieur passe la moitié de sa vie dans le noir à vérifier que la lumière tiendra. Il ne montait pas aux corvées de surface ; son service était en bas, aux pompes. Mais une fois par an, le jour le plus long, il demandait à Ruben la clef de la porte des citernes, en plein midi, quand les corvées sont rentrées, et il montait. Il ne s'éloignait pas. Il s'asseyait sur la dernière marche, la porte ouverte derrière lui, et il regardait le ciel une minute, pas davantage, en comptant, comme on compte pour rentrer. Il revenait les yeux rouges et disait que c'était la lumière. Les enfants qui l'avaient vu remonter racontaient qu'il avait eu le temps de dire, à voix basse, en allemand, une seule phrase, et qu'elle ressemblait à une prière. C'était le nom des nuages.
 
 ---
 
@@ -126,7 +126,7 @@ Sa voix avait une pudeur si franche qu'elle eut envie de rire, ou de pleurer. El
 
 — Je serai là, dit Walther.
 
-Il le dit sans y penser. Elle sentit quelque chose, dans sa gorge, se détendre.
+Il le dit sans y penser. Elle sentit sa gorge se détendre.
 
 Elle ne dit pas à Ruben ce soir-là qu'un homme sans nom, dans le corps d'un garçon vidé, lui avait offert une chaise. Elle se promit que ce serait la seule chose qu'elle garderait pour elle.
 

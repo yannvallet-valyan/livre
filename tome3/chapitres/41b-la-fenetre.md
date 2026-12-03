@@ -20,17 +20,17 @@ Il avait vingt-quatre ans d'âge, des carnets entiers appris par cœur, et les m
 
 ---
 
-Il alluma la petite lampe au-dessus de la cuisinière. Il posa le sac sur la table. Il en sortit les lentilles, un oignon, une carotte, une tête d'ail, du cumin. Il posa le tout, un à un, avec soin, ainsi qu'on dispose les instruments d'une opération.
+Il alluma la petite lampe au-dessus de la cuisinière et posa le sac sur la table. Il en sortit les lentilles, un oignon, une carotte, une tête d'ail, du cumin. Il posa le tout, un à un, avec soin, ainsi qu'on dispose les instruments d'une opération.
 
 Il ne savait pas cuisiner. Il avait appris, une fois, dans le refuge, devant la vieille Agathe, qui disait : « On ne cuisine pas pour se nourrir. On cuisine pour que quelqu'un revienne. » Il avait cru à une phrase de vieille femme. Il comprenait, ce soir, qu'elle disait la seule vérité qu'il eût jamais reçue.
 
-Il trouva une casserole dans le placard. Il la remplit. Il lava les lentilles dans une passoire, sous le robinet, en regardant l'eau trouble s'éclaircir. Il coupa l'oignon. Il pleura, comme tout le monde, et il en eut honte, parce qu'il ne pleurait pas pour l'oignon.
+Il trouva une casserole dans le placard et la remplit. Il lava les lentilles dans une passoire, sous le robinet, en regardant l'eau trouble s'éclaircir. Il coupa l'oignon. Il pleura, comme tout le monde, et il en eut honte, parce qu'il ne pleurait pas pour l'oignon.
 
 Il avait lu dans un carnet que la soupe de lentilles était, pour Noé, le goût de l'enfance d'Étienne, l'hôte, dont les souvenirs lui revenaient par bribes, sans qu'il les ait demandés. *Des lentilles au cumin, trop salées.* C'était une des phrases qui l'avaient fait pleurer à dix ans. Il ne savait pas pourquoi.
 
 Il ne savait pas non plus que c'était la phrase de Sophia, plus tard, devant Étienne : *Il mettait trop de sel.* Il ne le saurait que plus tard, dans un autre corps, à la lecture d'une vieille lettre.
 
-Le feu prit. L'eau frémit. Une odeur monta, d'ail, de thym, de cumin. Il se tenait debout, devant la casserole, la cuillère à la main, les yeux fermés. Il goûta. Il rajouta du sel. Il goûta. Il en rajouta encore.
+Le feu prit. L'eau frémit. Une odeur monta, d'ail, de thym, de cumin. Il se tenait debout, devant la casserole, la cuillère à la main, les yeux fermés. Il goûta. Il rajouta du sel et goûta. Il en rajouta encore.
 
 Il sourit, de ce sourire de publicité qui n'était pas le sien, et qui, cette fois, allait à la bouche.
 

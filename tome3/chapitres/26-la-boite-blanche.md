@@ -20,7 +20,7 @@ Il connaissait la suite, et il y alla.
 
 Il fit ce qu'il devait faire : il ne fit rien.
 
-Il se tint dans le salon, près de la fenêtre, les mains dans le dos, avec cette politesse silencieuse qu'il avait portée toute sa vie. Il regarda Lise parler, avec cette fluidité commerciale qui ne sentait pas le mensonge parce qu'elle y croyait. Il regarda Iris l'écouter, les bras croisés, les sourcils froncés. Il regarda Sacha tourner une page.
+Il se tint dans le salon, près de la fenêtre, les mains dans le dos, avec cette politesse silencieuse qu'il avait portée toute sa vie. Il regarda Lise parler, avec cette fluidité commerciale qui ne sentait pas le mensonge parce qu'elle y croyait. Il regarda Iris l'écouter, les bras croisés, les sourcils froncés, et regarda Sacha tourner une page.
 
 Il regarda la boîte blanche sur la table. Un petit logo en forme de feuille. Deux lignes de mentions légales. Une date de péremption. C'était une chose étonnamment légère, pour ce qu'elle contenait.
 
@@ -48,7 +48,7 @@ Il ferma les yeux. Il entendit, derrière ses paupières, le cri de Bastien, tr�
 
 Iris le rejoignit le soir, dans la cabane.
 
-Elle poussa la porte sans frapper. Elle avait les cheveux défaits, les yeux cernés. Elle regarda, un moment, les étagères, les cahiers noirs, le lit de camp. Elle ne dit rien. Elle vint s'asseoir sur le bord du lit, les mains entre les genoux.
+Elle poussa la porte sans frapper. Elle avait les cheveux défaits, les yeux cernés. Elle regarda, un moment, les étagères, les cahiers noirs, le lit de camp, et ne dit rien. Elle vint s'asseoir sur le bord du lit, les mains entre les genoux.
 
 — Tu n'as rien dit, dit-elle.
 
@@ -108,7 +108,7 @@ Elle se retourna. Elle le regarda longuement. Elle eut un sourire, un petit sour
 
 — De me l'avoir dit.
 
-Elle vint vers lui. Elle posa sa main sur sa joue, froide, un peu moite. Elle l'embrassa sur le front, ainsi qu'on embrasse un enfant malade. Elle sortit. Elle laissa la porte entrouverte.
+Elle vint vers lui et posa sa main sur sa joue, froide, un peu moite. Elle l'embrassa sur le front, ainsi qu'on embrasse un enfant malade, et sortit. Elle laissa la porte entrouverte.
 
 Il se tint debout au milieu de la cabane, les yeux sur les cahiers noirs. Il venait de dire la vérité, une fois, par maladresse, et elle l'avait reçue comme un cadeau. C'était le plus cruel des cadeaux.
 

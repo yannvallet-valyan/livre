@@ -6,7 +6,7 @@
 
 Tanguy riait avec tout son corps.
 
-C'était la première chose qu'on remarquait. Il riait des épaules, du ventre, des genoux, des pieds qu'il tapait par terre. Il riait si fort qu'on en oubliait la cause. À huit ans, il riait quand on lui disait qu'il allait tomber ; à douze ans, quand on lui disait qu'il avait tort ; à seize, quand on lui disait qu'il avait raison. Il avait un visage rond, des taches de rousseur jusque dans les oreilles, des cheveux couleur de rouille, qui se dressaient sur son crâne comme des flammes mal éteintes. Il parlait trop. Il mangeait trop. Il aimait trop.
+C'était la première chose qu'on remarquait. Il riait des épaules, du ventre, des genoux, des pieds qu'il tapait par terre. Il riait si fort qu'on en oubliait la cause. À huit ans, il riait quand on lui disait qu'il allait tomber ; à douze ans, quand on lui disait qu'il avait tort ; à seize, quand on lui disait qu'il avait raison. Il avait un visage rond, des taches de rousseur jusque dans les oreilles, des cheveux couleur de rouille, qui se dressaient sur son crâne comme des flammes mal éteintes. Il parlait trop. Il mangeait trop et aimait trop.
 
 Kerr l'aimait ainsi qu'on aime un poêle.
 
@@ -20,7 +20,7 @@ Ils eurent un territoire, comme font les enfants. C'était la galerie sud, un lo
 
 Ils parlaient pendant des heures. Tanguy parlait. Kerr écoutait. Il apprenait, par lui, des choses du refuge qu'il ne connaissait pas : qui couchait avec qui, qui volait des rations, qui avait peur d'être rouillé, qui avait pleuré à l'enterrement d'une vieille cuisinière. Il apprenait que le monde était fait de gens, qu'on pouvait aimer ou détester, et que c'était une chose plus compliquée que des cahiers.
 
-Il aimait cela. Il le cachait. Il se tenait un peu à l'écart, dans le coin de la niche, avec son petit carnet de toile, où il notait en secret ce que lui disait son ami. Il écrivait : *Tanguy dit que Lucie aime Samuel. Tanguy dit que la soupe est trop salée. Tanguy dit que j'ai de beaux yeux.* Il s'arrêtait. Il rayait la dernière ligne. Il la réécrivait en dessous : *Tanguy dit des bêtises.*
+Il aimait cela et le cachait. Il se tenait un peu à l'écart, dans le coin de la niche, avec son petit carnet de toile, où il notait en secret ce que lui disait son ami. Il écrivait : *Tanguy dit que Lucie aime Samuel. Tanguy dit que la soupe est trop salée. Tanguy dit que j'ai de beaux yeux.* Il s'arrêtait. Il rayait la dernière ligne. Il la réécrivait en dessous : *Tanguy dit des bêtises.*
 
 — Qu'est-ce que tu écris ? disait Tanguy.
 
@@ -76,7 +76,7 @@ Ils restèrent ainsi, l'un contre l'autre, la main dans la main, jusqu'à ce que
 
 Il se dit, cette nuit-là, dans son lit, les yeux ouverts : *si je pars, je le perds.*
 
-Il se le dit très clairement. Il le savait depuis longtemps. Il l'avait lu dans les carnets. Il l'avait compris, un jour de six ans, devant une pompe. Mais il avait cru que cela n'arriverait que dans un autre temps, dans un autre corps. Il comprit ce soir-là que le temps, pour lui, ne se divisait pas : qu'il vivait tout à la fois, l'enfant de huit ans qu'on abandonne, le jeune homme qui abandonne, le vieillard qui se souvient. *C'est un luxe. C'est aussi une torture.*
+Il se le dit très clairement. Il le savait depuis longtemps. Il l'avait lu dans les carnets et l'avait compris, un jour de six ans, devant une pompe. Mais il avait cru que cela n'arriverait que dans un autre temps, dans un autre corps. Il comprit ce soir-là que le temps, pour lui, ne se divisait pas : qu'il vivait tout à la fois, l'enfant de huit ans qu'on abandonne, le jeune homme qui abandonne, le vieillard qui se souvient. *C'est un luxe. C'est aussi une torture.*
 
 Il prit son carnet. Il écrivit :
 
@@ -140,6 +140,6 @@ Tanguy le regarda. Il essuya son visage d'un revers de manche.
 
 — Je te le dirai, dit Kerr. Quand ce sera le moment.
 
-Il mentait. Il le savait. Il le regarda, avec ses taches de rousseur, ses cheveux de flamme, ses épaules secouées de sanglots. Il se promit une chose qu'il savait ne pas pouvoir tenir : qu'il serait, pour lui, pendant tout le temps qu'il lui restait, un ami sans secret.
+Il mentait et le savait. Il le regarda, avec ses taches de rousseur, ses cheveux de flamme, ses épaules secouées de sanglots. Il se promit une chose qu'il savait ne pas pouvoir tenir : qu'il serait, pour lui, pendant tout le temps qu'il lui restait, un ami sans secret.
 
 Il tint huit ans. C'était déjà beaucoup.

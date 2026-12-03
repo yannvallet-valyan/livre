@@ -30,7 +30,7 @@ Au bord du canal, à trois cents mètres de là, sur la berge de ciment, un homm
 
 Elle ne cria pas. Elle ne put pas.
 
-Elle tomba à genoux à côté d'eux, dans l'eau qui coulait du pardessus. Elle vit une joue pâle, des cils collés, une bouche bleue. Elle vit le menton, ce menton, qu'elle aurait reconnu entre mille. Elle vit la petite poitrine se soulever d'un coup, comme celle d'un noyé qu'on rappelle, et un jet d'eau grise sortir des lèvres. Puis un cri, un seul, rauque, outragé, un cri de nouveau-né qui découvre la lumière.
+Elle tomba à genoux à côté d'eux, dans l'eau qui coulait du pardessus, et vit une joue pâle, des cils collés, une bouche bleue. Elle vit le menton, ce menton, qu'elle aurait reconnu entre mille. Elle vit la petite poitrine se soulever d'un coup, comme celle d'un noyé qu'on rappelle, et un jet d'eau grise sortir des lèvres. Puis un cri, un seul, rauque, outragé, un cri de nouveau-né qui découvre la lumière.
 
 Elle prit son fils.
 
@@ -70,7 +70,7 @@ Odette marchait derrière elle, à dix pas, sans oser s'approcher. Elle avait ce
 
 — Je sais.
 
-Elle ne leva pas la voix. Elle n'avait pas de colère. Elle n'avait que cette froideur très claire des gens qui viennent de frôler le pire, et qui n'ont plus rien à dire aux autres. Elle regarda Odette, sans haine, sans pitié. Elle vit une femme pâle, les mains tremblantes, les yeux rougis. Elle vit aussi, à l'arrière-plan, comme à travers une vitre, une autre femme, plus vieille, plus fatiguée, qui la regardait avec une angoisse d'un autre âge.
+Elle ne leva pas la voix. Elle n'avait pas de colère. Elle n'avait que cette froideur très claire des gens qui viennent de frôler le pire, et qui n'ont plus rien à dire aux autres. Elle regarda Odette, sans haine, sans pitié : une femme pâle, les mains tremblantes, les yeux rougis. Elle vit aussi, à l'arrière-plan, comme à travers une vitre, une autre femme, plus vieille, plus fatiguée, qui la regardait avec une angoisse d'un autre âge.
 
 — Rentre chez toi, dit-elle.
 
@@ -78,7 +78,7 @@ Elle ne leva pas la voix. Elle n'avait pas de colère. Elle n'avait que cette fr
 
 — Rentre.
 
-Odette ne fit pas un geste. Elle ouvrit la bouche, comme pour dire quelque chose, puis la referma. Elle fit un pas en arrière. Elle regarda l'enfant, qui dormait déjà, la joue contre l'épaule de sa mère, les cheveux collés, un peu bleu autour des lèvres. Elle dit seulement :
+Odette ne fit pas un geste. Elle ouvrit la bouche, puis la referma, et fit un pas en arrière. Elle regarda l'enfant, qui dormait déjà, la joue contre l'épaule de sa mère, les cheveux collés, un peu bleu autour des lèvres. Elle dit seulement :
 
 — Réchauffe-le vite.
 
@@ -90,7 +90,7 @@ Jean rentra à la nuit. Il la trouva dans la même position, les yeux rouges, le
 
 Au fond d'elle, Iris regardait.
 
-Elle avait vu l'enfant couler. Elle avait vu l'homme le sauver. Elle avait vu Rose l'embrasser, et son mari lui tenir la main, et elle comprit ce qu'elle avait fait en prenant un jour. Elle avait failli tuer Anselme, le père de sa mère, le seul qui fît que sa mère eût existé, qu'elle eût existé elle-même, qu'il y eût eu un Sacha à pleurer.
+Elle avait vu l'enfant couler et avait vu l'homme le sauver. Elle avait vu Rose l'embrasser, et son mari lui tenir la main, et elle comprit ce qu'elle avait fait en prenant un jour. Elle avait failli tuer Anselme, le père de sa mère, le seul qui fît que sa mère eût existé, qu'elle eût existé elle-même, qu'il y eût eu un Sacha à pleurer.
 
 Un homme qu'elle prenait pour un ennemi venait de la sauver d'elle-même.
 

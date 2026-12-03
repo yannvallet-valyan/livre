@@ -28,7 +28,7 @@ Il alla au bureau. Il y trouva des choses qu'il n'avait pas laissées. Le cahier
 
 Il ne dit rien à personne. Il ne savait pas quoi dire.
 
-Il se rappela vaguement que, la veille, il avait reçu quelqu'un. Un homme du ministère, ou de l'ARS. Un homme poli, avec qui il avait parlé longtemps. Il ne savait plus le sujet. Il ne se rappelait pas non plus avoir mangé, avoir téléphoné, avoir décroché. Il avait des trous. Il en avait de plus en plus. Il les mettait sur le compte du chagrin, du travail, de l'âge. Il avait trente-cinq ans.
+Il se rappela vaguement que, la veille, il avait reçu quelqu'un. Un homme du ministère, ou de l'ARS. Un homme poli, avec qui il avait parlé longtemps. Il ne savait plus le sujet et ne se rappelait pas non plus avoir mangé, avoir téléphoné, avoir décroché. Il avait des trous et en avait de plus en plus. Il les mettait sur le compte du chagrin, du travail, de l'âge. Il avait trente-cinq ans.
 
 Il se regarda dans la glace des toilettes. Il vit un homme aux tempes déjà grises, au visage lisse, un peu trop attentif. Il se dit : *c'est moi.* *C'est vraiment moi ?*
 
@@ -40,7 +40,7 @@ Il y pensait tout le temps, comme on pense à une dent qui manque. Il revoyait u
 
 Il avait voulu oublier ces trois minutes. Il avait fondé Léthé pour cela, il l'avait dit un jour à un journaliste, avec un sourire. Il avait cherché pendant quatre ans une molécule capable de retirer un souvenir précis, ainsi qu'on enlève une écharde. Il avait fini par comprendre qu'on ne retirait pas un souvenir sans toucher à ce qu'il tenait.
 
-Il avait sa photographie sur le bureau. Il la retournait chaque matin, face contre le bois. Il ne supportait pas de la voir. Il ne supportait pas non plus de ne pas la savoir là.
+Il avait sa photographie sur le bureau et la retournait chaque matin, face contre le bois. Il ne supportait pas de la voir et ne supportait pas non plus de ne pas la savoir là.
 
 Ce matin-là, elle était à l'endroit.
 

@@ -8,7 +8,7 @@ Sacha prit sa première pastille un mardi de février, à dix-huit heures douze,
 
 Il ne le dirait à personne. Il avait quatorze ans, en février 2064, et il savait depuis longtemps que ce qu'on voulait lui cacher était précisément ce qu'il devait connaître. La directrice avait fait une annonce, le lundi, dans la cour : un complément, pour le sommeil, offert par un laboratoire, distribué le soir à l'infirmerie, à qui voulait. Tout le monde en prenait. On les appelait « les douces », comme on dit les vitamines ; les parents des autres les achetaient déjà en pharmacie, et personne, dans la file, ne trouvait étrange qu'on donne aux enfants quelque chose pour mieux oublier leurs rêves. L'infirmière tendait une petite boîte blanche, avec un logo en forme de feuille, et une pastille ronde, qu'on mettait sous la langue. Il avait reconnu la boîte. Il l'avait déjà vue une fois, posée sur une table de salon, entre deux tasses de thé.
 
-Il avait vu Lise, six mois plus tôt. Elle était venue, un après-midi de septembre, dans la petite maison de la rue des Fontaines, avec un chemisier sans pli et un sourire trop doux. Elle avait parlé avec sa mère, dans le salon, pendant une heure. Il avait fait semblant de lire. Il avait tout entendu. Il avait entendu : « Léthé 2 », « traitement doux », « apaisement », « mémoire ». Il avait entendu sa mère dire non, et son père, Théo, ne rien dire.
+Il avait vu Lise, six mois plus tôt. Elle était venue, un après-midi de septembre, dans la petite maison de la rue des Fontaines, avec un chemisier sans pli et un sourire trop doux. Elle avait parlé avec sa mère, dans le salon, pendant une heure. Il avait fait semblant de lire et avait tout entendu. Il avait entendu : « Léthé 2 », « traitement doux », « apaisement », « mémoire ». Il avait entendu sa mère dire non, et son père, Théo, ne rien dire.
 
 Il avait compris que son père ne disait rien parce que c'était sa façon de dire oui.
 
@@ -30,15 +30,15 @@ Il y eut d'abord un calme.
 
 Un grand calme, très doux, très bas, comme si on avait baissé le son du monde. Les pensées ralentirent. Les voix se turent, une à une. Il crut entendre, dans le lointain, un chant d'oiseau. *C'est ça, la paix.* *Je ne savais pas que ça existait.*
 
-Puis il sentit quelque chose se détacher.
+Puis il sentit un lien se détacher.
 
 Ce n'était pas un souvenir. C'était un lien. Un fil fin, très long, qui partait de sa nuque, remontait vers un point indistinct, très loin, et qu'il n'avait jamais vu parce qu'il était trop habitué à le porter. Il le sentit se tendre. Il le sentit céder. Il pensa, avec une lucidité effrayante : *je suis en train de me couper de quelqu'un.*
 
-Il rentra à pied, sous la pluie, sans courir. Il ne monta pas dans sa chambre. Il traversa le jardin. Il appela, devant la porte de l'atelier :
+Il rentra à pied, sous la pluie, sans courir, et ne monta pas dans sa chambre. Il traversa le jardin. Il appela, devant la porte de l'atelier :
 
 — Papa.
 
-Il poussa la porte. Il trouva Théo assis à la table, devant un cahier ouvert. Il avait les épaules affaissées, le visage creusé. Il leva les yeux. Il le regarda entrer. Il ne dit rien.
+Il poussa la porte et trouva Théo assis à la table, devant un cahier ouvert. Il avait les épaules affaissées, le visage creusé. Il leva les yeux. Il le regarda entrer et ne dit rien.
 
 — Je l'ai prise, dit Sacha.
 
@@ -56,7 +56,7 @@ Il poussa la porte. Il trouva Théo assis à la table, devant un cahier ouvert. 
 
 — Parce que c'est toi, dit Théo. Et que c'est ta vie.
 
-Sacha s'arrêta. Il resta debout, sur le seuil, dans la lumière rase du soir. Il eut le sentiment de n'avoir jamais vu cet homme. Il vit sa fatigue. Il vit, au coin des yeux, de très petites rides, qu'il n'aurait pas dû avoir à trente-cinq ans. Il vit ses mains, tremblantes sur le cahier.
+Sacha s'arrêta. Il resta debout, sur le seuil, dans la lumière rase du soir, et eut le sentiment de n'avoir jamais vu cet homme. Il vit sa fatigue. Il vit, au coin des yeux, de très petites rides, qu'il n'aurait pas dû avoir à trente-cinq ans. Il vit ses mains, tremblantes sur le cahier.
 
 — Tu sais ce que ça fait ? dit-il.
 
@@ -66,7 +66,7 @@ Sacha s'arrêta. Il resta debout, sur le seuil, dans la lumière rase du soir. I
 
 — Parce que je l'ai donnée, une fois, dit Théo. Il y a longtemps. À quelqu'un qui me faisait confiance.
 
-Sacha ne comprit pas. Il ne chercha pas à comprendre. Il s'approcha. Il s'agenouilla à côté de la chaise. Il posa la tête sur les genoux de son père, comme il le faisait enfant. Il sentit la main de Théo se poser sur ses cheveux, hésitante, puis plus ferme.
+Sacha ne comprit pas. Il ne chercha pas à comprendre et s'approcha. Il s'agenouilla à côté de la chaise. Il posa la tête sur les genoux de son père, comme il le faisait enfant. Il sentit la main de Théo se poser sur ses cheveux, hésitante, puis plus ferme.
 
 Ils ne bougèrent plus.
 
@@ -96,9 +96,9 @@ La main s'arrêta sur ses cheveux. Il y eut un silence, d'une espèce particuli�
 
 — Je t'aime, dit Théo, très bas. Je t'aime, Sacha. Je t'ai aimé avant que tu naisses.
 
-Il pleurait. Sacha le sentit, aux secousses de la main. Il resta immobile, la joue contre la laine du pantalon. Il ferma les yeux. Il compta : un, deux, trois. Il compta jusqu'à cinquante-neuf. Quand il arriva au bout, il s'arrêta.
+Il pleurait. Sacha le sentit, aux secousses de la main. Il resta immobile, la joue contre la laine du pantalon, et ferma les yeux. Il compta : un, deux, trois. Il compta jusqu'à cinquante-neuf. Quand il arriva au bout, il s'arrêta.
 
-Dans le calme de ses pensées, il y avait, à présent, quelque chose qui manquait. Il le sentit comme on sent une dent qui s'en va. Il venait de perdre, pour toujours, une voix. Et pourtant il n'était plus seul.
+Dans le calme de ses pensées, il y avait, à présent, un manque. Il le sentit comme on sent une dent qui s'en va. Il venait de perdre, pour toujours, une voix. Et pourtant il n'était plus seul.
 
 Il ne le dit pas.
 

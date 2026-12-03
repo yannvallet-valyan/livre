@@ -84,7 +84,7 @@ Le soixantième ne vint pas. Elle ne l'entendit pas. Elle crut l'entendre.
 
 Au matin, Sacha était vide.
 
-Il ne s'était pas réveillé. Il respirait, les yeux ouverts, dans le lit défait. Il ne cligna pas quand elle l'appela. Il ne tourna pas la tête. Étienne vint, l'ausculta longuement, le front plissé. Il ne dit rien. Il posa la main sur la joue de l'enfant. Il sortit.
+Il ne s'était pas réveillé et respirait, les yeux ouverts, dans le lit défait. Il ne cligna pas quand elle l'appela et ne tourna pas la tête. Étienne vint, l'ausculta longuement, le front plissé. Il ne dit rien. Il posa la main sur la joue de l'enfant. Il sortit.
 
 Théo était assis près du lit, les mains jointes, le visage gris. Il avait veillé toute la nuit. Il leva les yeux vers elle quand elle entra, et elle comprit qu'il savait qu'elle savait. Il ne dit rien. Elle ne dit rien non plus. Elle aurait voulu hurler. Elle n'en eut pas la force, ni le droit : il y avait entre eux, sur ce lit, un petit garçon qui ne les regardait plus.
 
@@ -96,7 +96,7 @@ Théo se tenait à côté d'elle. Il ne la toucha pas. Il regardait le cercueil 
 
 Il vint à deux heures du matin, la nuit de l'enterrement, frapper à la porte du cabinet.
 
-Étienne ne dormait pas. Il était assis dans son bureau, sous la lampe, le manteau sur les épaules, devant un dossier qu'il ne lisait pas. Il avait soigné, ce jour-là, pour la dernière fois peut-être, un enfant de quinze ans. Il avait conduit le corbillard à pied, derrière le cercueil, par le chemin de la chapelle. Il avait vu la terre tomber sur le bois, très lentement, comme du sucre. Il avait dit les mots qu'on dit. Il n'avait pas pleuré. Il avait quatre-vingt-cinq ans, une main qui tremblait, et le sentiment d'avoir perdu, en une semaine, la dernière partie de sa vie qui comptait.
+Étienne ne dormait pas. Il était assis dans son bureau, sous la lampe, le manteau sur les épaules, devant un dossier qu'il ne lisait pas. Il avait soigné, ce jour-là, pour la dernière fois peut-être, un enfant de quinze ans. Il avait conduit le corbillard à pied, derrière le cercueil, par le chemin de la chapelle. La terre était tombée sur le bois, très lentement, comme du sucre ; il avait dit les mots qu'on dit, sans pleurer. Il avait quatre-vingt-cinq ans, une main qui tremblait, et le sentiment d'avoir perdu, en une semaine, la dernière partie de sa vie qui comptait.
 
 Il ouvrit. Théo se tenait sur le seuil, en manteau sombre, tête nue, un petit sac de toile à la main. Il avait l'air très las. Il avait l'air d'un homme qui vient de marcher très longtemps.
 

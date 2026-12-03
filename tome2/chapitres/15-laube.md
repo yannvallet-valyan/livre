@@ -76,11 +76,11 @@ Il hésita. Depuis le retour de la prison, une pudeur nouvelle s'était glissée
 
 Elle ne mentait pas. Elle sentit, sous son sternum, la poussée furieuse de Rose qui s'agitait au fond d'elle, comme une noyée qui touche le fond, et elle comprit qu'elle devait choisir, là, maintenant, avant que Jean ne se lève, avant que l'autre ne se réveille.
 
-Elle pouvait rester. Elle pouvait prendre le jour, puis le suivant, puis tous ceux qu'il restait. Elle pouvait arrêter le chantier. Elle pouvait sauver Sacha, peut-être. Elle pouvait ne plus jamais redormir.
+Elle pouvait rester et pouvait prendre le jour, puis le suivant, puis tous ceux qu'il restait. Elle pouvait arrêter le chantier et pouvait sauver Sacha, peut-être. Elle pouvait ne plus jamais redormir.
 
 Elle pouvait voler une vie à une femme qui n'avait rien fait.
 
-Elle resta à la fenêtre une heure entière. Elle regarda le soleil monter sur la crête. Elle regarda un chien traverser la place. Elle regarda Jean s'habiller, boire son café, enfiler ses bottes.
+Elle resta à la fenêtre une heure entière et regarda le soleil monter sur la crête. Elle regarda un chien traverser la place et regarda Jean s'habiller, boire son café, enfiler ses bottes.
 
 Quand il fut sorti, elle retourna au lit. Elle s'allongea, ferma les yeux, et dit, à voix très basse, à la femme qui dormait en dessous :
 

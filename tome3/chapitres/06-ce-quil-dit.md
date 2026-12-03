@@ -76,7 +76,7 @@ Il leva les yeux. Ils étaient gris, d'un gris de glaise, très calmes. Il avait
 
 — Il faut que ce soit toi, dit-il.
 
-Le silence qui suivit fut de ceux qu'on entend dans les os. Iris recula d'un pas, puis d'un autre, jusqu'à toucher le mur. Elle avait de la craie plein les doigts, qu'elle serra dans ses poings, comme pour y retenir quelque chose.
+Le silence qui suivit fut de ceux qu'on entend dans les os. Iris recula d'un pas, puis d'un autre, jusqu'à toucher le mur. Elle avait de la craie plein les doigts, qu'elle serra dans ses poings, comme pour ne rien laisser échapper.
 
 — Tu es fou, dit-elle.
 
@@ -130,6 +130,6 @@ Il ne dit rien. Il resta assis, les mains sur les genoux, avec une expression qu
 
 — Je ne le chercherai pas, dit Sacha. Mais je ne pourrai pas l'empêcher de me manquer.
 
-Elle sortit sans répondre. Elle passa devant Ruben, qui ne leva pas les yeux, dans le couloir. Elle monta à la salle des archives, ferma la porte, s'assit dans le noir, la craie entre les doigts. Elle compta, toute la nuit, jusqu'à cinquante-neuf, et elle recommença.
+Elle sortit sans répondre et passa devant Ruben, qui ne leva pas les yeux, dans le couloir. Elle monta à la salle des archives, ferma la porte, s'assit dans le noir, la craie entre les doigts. Elle compta, toute la nuit, jusqu'à cinquante-neuf, et elle recommença.
 
 Elle ne retourna pas dans la salle du fond. Elle n'y remit pas les pieds de onze mois.

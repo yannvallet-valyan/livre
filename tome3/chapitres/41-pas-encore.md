@@ -80,7 +80,7 @@ Il y alla à pied, en trois heures de marche lente. Il aimait cela, marcher, qua
 
 Il arriva au bord de l'eau vers seize heures.
 
-Le lac était gris, immobile, sans une ride. Une brume légère flottait au ras de la surface. Il s'assit sur la berge, sur une pierre plate. Il sortit de sa poche son carnet de toile. Il l'ouvrit à la dernière page écrite. Il lut, de sa propre écriture : *Je me souviendrai de l'oiseau. Je ne me souviendrai pas du reste.* Il sourit. Il tourna la page.
+Le lac était gris, immobile, sans une ride. Une brume légère flottait au ras de la surface. Il s'assit sur la berge, sur une pierre plate, et sortit de sa poche son carnet de toile. Il l'ouvrit à la dernière page écrite. Il lut, de sa propre écriture : *Je me souviendrai de l'oiseau. Je ne me souviendrai pas du reste.* Il sourit. Il tourna la page.
 
 Il écrivit, très lentement, avec son crayon, entre le pouce et le majeur :
 

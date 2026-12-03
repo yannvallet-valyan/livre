@@ -6,15 +6,15 @@
 
 Mathis Delorme tenait un cahier depuis l'âge de neuf ans.
 
-Il l'avait commencé à Vallorce, un soir de pluie, au dos de la carte postale de Marseille que lui avait envoyée son père. Il avait écrit, de sa grosse écriture d'enfant : *Aujourd'hui j'ai vu deux dames dans les yeux de la maîtresse.* Il avait noté ensuite d'autres choses, au fil des années, sans y réfléchir : des rêves, des phrases surprises, des visages. Il notait ce que les autres ne voulaient pas voir. Il disait que c'était une manie. Il avait cinquante cahiers, maintenant, qu'il gardait dans la cave de la mairie, sous un drap, dans une malle de cuir.
+Il l'avait commencé à Vallorce, un soir de pluie, au dos de la carte postale de Marseille que lui avait envoyée son père. Il avait écrit, de sa grosse écriture d'enfant : *Aujourd'hui j'ai vu deux dames dans les yeux de la maîtresse.* Il avait noté ensuite d'autres choses, au fil des années, sans y réfléchir : des rêves, des phrases surprises, des visages. Il notait ce que les autres ne voulaient pas voir et disait que c'était une manie. Il avait cinquante cahiers, maintenant, qu'il gardait dans la cave de la mairie, sous un drap, dans une malle de cuir.
 
-Il avait quarante-trois ans, en cet hiver de 2060. Il était secrétaire de mairie. Il avait des lunettes de myope, un début de ventre, une gentillesse que les gens prenaient pour de la faiblesse. Il était célibataire. Il disait qu'il attendait quelqu'un. Il ne précisait pas qui.
+Il avait quarante-trois ans, en cet hiver de 2060. Il était secrétaire de mairie. Il avait des lunettes de myope, un début de ventre, une gentillesse que les gens prenaient pour de la faiblesse. Il était célibataire. Il disait qu'il attendait quelqu'un et ne précisait pas qui.
 
 Il marchait, la nuit, depuis trois semaines.
 
 ---
 
-Il l'avait fait pour la première fois par insomnie. Il était sorti de chez lui vers deux heures, en manteau, sans but. Il avait longé le lac, pris le chemin de halage, atteint le ponton. Il s'était assis au bout, les jambes pendantes au-dessus de l'eau. Il avait regardé les étoiles. Il avait pensé à son père, qu'il n'avait pas revu depuis trente ans, et à sa mère, qui s'était remise à croire en Dieu.
+Il l'avait fait pour la première fois par insomnie. Il était sorti de chez lui vers deux heures, en manteau, sans but. Il avait longé le lac, pris le chemin de halage, atteint le ponton, et s'était assis au bout, les jambes pendantes au-dessus de l'eau. Il avait regardé les étoiles. Il avait pensé à son père, qu'il n'avait pas revu depuis trente ans, et à sa mère, qui s'était remise à croire en Dieu.
 
 Puis il avait vu quelqu'un.
 
@@ -58,7 +58,7 @@ Elle ferma les yeux. Il vit ses épaules se raidir, très légèrement, comme so
 
 — Parce que si je sais, je ne pourrai plus l'aimer.
 
-Il la regarda. Il vit, sur son visage, une chose qu'il n'avait jamais vue chez elle : une fatigue immense, très calme, d'enfant qui a trop veillé. Il posa sa main sur la sienne. Il ne dit rien. Il ne dit pas : *je te comprends.* Il dit seulement :
+Il la regarda. Il vit, sur son visage, une chose qu'il n'avait jamais vue chez elle : une fatigue immense, très calme, d'enfant qui a trop veillé. Il posa sa main sur la sienne et ne dit rien. Il ne dit pas : *je te comprends.* Il dit seulement :
 
 — Alors ne sache pas.
 
@@ -102,7 +102,7 @@ Il rentra de l'école à cinq heures, avec son cartable sur le dos, un pansement
 
 — Oui. Surtout les lacs.
 
-Il regardait son pain. Elle le contempla : le front trop grand, les sourcils droits, les cheveux dans le cou. Le grain de beauté, au coin de la paupière. Elle chercha, en lui, quelque chose de Théo. Elle ne trouva que lui-même, un enfant sérieux, un peu pâle, qui avait grandi trop vite.
+Il regardait son pain. Elle le contempla : le front trop grand, les sourcils droits, les cheveux dans le cou. Le grain de beauté, au coin de la paupière. Elle chercha, en lui, un trait de Théo. Elle ne trouva que lui-même, un enfant sérieux, un peu pâle, qui avait grandi trop vite.
 
 — Sacha.
 
@@ -160,7 +160,7 @@ Il ne le dit pas méchamment. Il le dit.
 
 — Il est là maintenant, dit Sacha. Mais il ne sera pas là après.
 
-Elle se leva, d'un coup. Elle alla à l'évier, ouvrit le robinet, se mouilla les mains. Elle les garda sous l'eau très froide, jusqu'à ne plus les sentir. Elle regardait la fenêtre, le jardin, la cabane de bois où Théo passait ses nuits. *Il a douze ans. Il invente. Tout enfant sensible invente des malheurs.* Elle se le répéta, trois fois, sans y croire.
+Elle se leva, d'un coup, et alla à l'évier, ouvrit le robinet, se mouilla les mains. Elle les garda sous l'eau très froide, jusqu'à ne plus les sentir. Elle regardait la fenêtre, le jardin, la cabane de bois où Théo passait ses nuits. *Il a douze ans. Il invente. Tout enfant sensible invente des malheurs.* Elle se le répéta, trois fois, sans y croire.
 
 — Maman.
 
@@ -180,7 +180,7 @@ Elle se retourna. Il la regardait, tranquille, un petit garçon en pull rouge, l
 
 ---
 
-Elle alla trouver Théo, ce soir-là, dans l'atelier. Elle ne frappa pas. Il était assis à sa table, penché sur un cahier, sa lampe à pétrole allumée. Il leva la tête. Il referma le cahier, d'un geste lent, sans précipitation. Il lui sourit.
+Elle alla trouver Théo, ce soir-là, dans l'atelier. Elle ne frappa pas. Il était assis à sa table, penché sur un cahier, sa lampe à pétrole allumée. Il leva la tête. Il referma le cahier, d'un geste lent, sans précipitation, et lui sourit.
 
 — Il t'a parlé.
 

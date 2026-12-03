@@ -10,7 +10,7 @@ Elles se connaissaient depuis l'école primaire de la Croix-Rousse. Elles avaien
 
 Le samedi 14 juillet 2040, cinq jours après ses treize ans, Iris dormit pour la première fois chez une amie. Sophia, après des années de refus, avait fini par céder. Elle avait posé une condition : qu'on ne dorme pas dans la même pièce. Iris était montée dormir au salon, sur le canapé-lit, un livre sur la poitrine. Lise, dans sa chambre, avait branché le téléphone sur la table de nuit.
 
-Elle n'aurait pas su dire pourquoi. Elle avait entendu dire par la mère d'une copine que certains enfants parlaient dans leur sommeil comme des radios. Elle voulait rire. Elle voulait raconter. Elle voulait être, au lundi, la fille qui sait.
+Elle n'aurait pas su dire pourquoi. Elle avait entendu dire par la mère d'une copine que certains enfants parlaient dans leur sommeil comme des radios. Elle voulait rire et voulait raconter. Elle voulait être, au lundi, la fille qui sait.
 
 ---
 
@@ -52,7 +52,7 @@ Antoine Marchand avait quarante-six ans, des lunettes sans monture et une carri�
 
 — Je ne sais pas, dit Lise. Je l'ai juste branché.
 
-Antoine ne répondit pas tout de suite. Il fit ce qu'il faisait quand quelque chose l'intéressait, trop et trop vite : il ôta ses lunettes et se frotta l'arête du nez.
+Antoine ne répondit pas tout de suite. Il fit ce qu'il faisait quand une affaire l'intéressait, trop et trop vite : il ôta ses lunettes et se frotta l'arête du nez.
 
 — Tu peux m'envoyer ça ? dit-il.
 
@@ -74,7 +74,7 @@ Elle n'en parla jamais à Iris. Elle continua à la protéger dans la cour, à l
 
 Lise ne dormit pas cette nuit-là.
 
-Elle resta dans son lit, les yeux ouverts, à regarder le plafond. Elle avait la gorge sèche. Elle se répétait que ce n'était rien : un enregistrement, une blague, un jeu d'enfant. Elle se disait que son père avait raison, que cela pourrait aider. Elle se disait que son amie avait besoin de soins, qu'on ne lui voulait que du bien. Elle le crut presque. Elle se leva à trois heures, descendit à la cuisine, but un verre d'eau.
+Elle resta dans son lit, les yeux ouverts, à regarder le plafond. La gorge sèche, elle se répétait que ce n'était rien : un enregistrement, une blague, un jeu d'enfant. Son père avait raison, cela pourrait aider ; son amie avait besoin de soins ; on ne lui voulait que du bien. Elle le crut presque. Elle se leva à trois heures, descendit à la cuisine, but un verre d'eau.
 
 Dans la pénombre, elle vit la lumière du bureau de son père, sous la porte. Elle s'approcha. Elle l'entendit parler, à voix basse, au téléphone. Il disait : « Oui. Je l'ai. Elle est mineure. Mais la mère ne sait pas. » Il disait : « Non, je ne peux pas vous donner d'adresse. Je vous enverrai le fichier. » Il disait : « Trois mille ? Cinq mille. Pour le protocole. » D'un coup, sans comprendre, elle sut qu'il vendait quelque chose.
 

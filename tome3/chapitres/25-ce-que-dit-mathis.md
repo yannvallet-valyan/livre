@@ -6,25 +6,25 @@
 
 Ce fut un soir de décembre 2163 qu'Iris du présent décida de partir.
 
-Elle ne le décida pas ainsi qu'on décide d'un voyage. Elle le comprit, un peu à la façon dont on comprend qu'on a mal : par la répétition d'un détail. Elle était assise dans la salle des archives, devant un registre, une lampe, une tasse de lentilles refroidie. Elle lisait, sans le lire, une liste de noms. Elle tourna la page. Elle tomba sur une ligne. *Mathis Delorme, 9 ans, hôte probable de la voyageuse I.*
+Elle ne le décida pas ainsi qu'on décide d'un voyage. Elle le comprit, un peu à la façon dont on comprend qu'on a mal : par la répétition d'un détail. Elle était assise dans la salle des archives, devant un registre, une lampe, une tasse de lentilles refroidie. Elle lisait, sans le lire, une liste de noms. Elle tourna la page et tomba sur une ligne. *Mathis Delorme, 9 ans, hôte probable de la voyageuse I.*
 
 Elle la regarda.
 
-Elle l'avait déjà lue. Elle l'avait lue vingt fois, dans les carnets de Sacha, dans les listes d'Oriane, dans la marge d'une carte. Elle n'avait jamais osé la regarder en face. Elle savait ce que cela voulait dire. Elle savait depuis ses vingt ans qu'on lui proposerait, un jour, de remonter par le sang jusqu'à un garçon de neuf ans, dans un village de montagne, à la veille d'un grand événement. Elle savait qu'elle y trouverait sa mère.
+Elle l'avait déjà lue. Elle l'avait lue vingt fois, dans les carnets de Sacha, dans les listes d'Oriane, dans la marge d'une carte. Elle n'avait jamais osé la regarder en face et savait ce que cela voulait dire. Elle savait depuis ses vingt ans qu'on lui proposerait, un jour, de remonter par le sang jusqu'à un garçon de neuf ans, dans un village de montagne, à la veille d'un grand événement. Elle savait qu'elle y trouverait sa mère.
 
 Elle l'avait repoussé. Elle avait dit : *non.* Elle avait dit : *plus tard.* Elle avait dit : *j'ai un enfant.*
 
-Elle ferma le registre. Elle posa les mains à plat sur la couverture. Elle écouta le silence du refuge, le goutte-à-goutte d'une conduite, le pas lointain d'un technicien. Elle se dit : *j'ai trente-trois ans.*
+Elle ferma le registre et posa les mains à plat sur la couverture. Elle écouta le silence du refuge, le goutte-à-goutte d'une conduite, le pas lointain d'un technicien. Elle se dit : *j'ai trente-trois ans.*
 
 ---
 
 Il y avait des matins où elle regardait son fils sans le voir.
 
-Il avait sept ans. Il avait un front trop grand, des sourcils droits, des genoux couverts de croûtes. Il tenait son crayon entre le pouce et le majeur. Il écrivait avec une régularité de moine. Il comptait, à voix basse, en marchant, jusqu'à cinquante-neuf. Elle l'aimait de tout son corps, avec une violence qui l'effrayait. Elle l'aimait comme on aime une chose qu'on a décidé de ne pas garder.
+Il avait sept ans. Il avait un front trop grand, des sourcils droits, des genoux couverts de croûtes. Il tenait son crayon entre le pouce et le majeur et écrivait avec une régularité de moine. Il comptait, à voix basse, en marchant, jusqu'à cinquante-neuf. Elle l'aimait de tout son corps, avec une violence qui l'effrayait. Elle l'aimait comme on aime une chose qu'on a décidé de ne pas garder.
 
 Elle le savait depuis qu'elle l'avait mis au monde : qu'elle ne le verrait pas grandir.
 
-Elle ne savait pas pourquoi. Elle n'avait pas de preuve. Elle avait seulement, dans le ventre, la certitude sèche d'un animal qui sent venir l'orage. Elle se disait que c'était le contrecoup, la fatigue, la peur. Elle se disait que toutes les mères pensaient cela. Elle regardait l'enfant dormir, elle lui chantait deux couplets, et elle se disait : *ce n'est pas vrai.*
+Elle ne savait pas pourquoi et n'avait pas de preuve. Elle avait seulement, dans le ventre, la certitude sèche d'un animal qui sent venir l'orage. Elle se disait que c'était le contrecoup, la fatigue, la peur. Elle se disait que toutes les mères pensaient cela. Elle regardait l'enfant dormir, elle lui chantait deux couplets, et elle se disait : *ce n'est pas vrai.*
 
 Mais il y avait cette ligne. *Mathis Delorme, hôte probable.* Et sous la ligne, la phrase du carnet de Sacha, que Ruben n'avait pas eu le temps de lui cacher : *Elle part le 14 novembre 2164. Elle ne reviendra pas.*
 
@@ -34,7 +34,7 @@ Elle l'avait lue en 2159. Elle avait pensé : *c'est faux.* Elle avait pensé : 
 
 Elle alla trouver Walther un soir de décembre, dans la salle des pompes.
 
-Il était accroupi devant une vanne, une clé dans la main, un front plissé qui lui donnait l'air d'un écolier. Il leva la tête. Il sourit. Il avait un sourire très doux, un peu en biais, qu'elle aimait plus que tout le reste. Il dit :
+Il était accroupi devant une vanne, une clé dans la main, un front plissé qui lui donnait l'air d'un écolier. Il leva la tête et sourit, d'un sourire très doux, un peu en biais, qu'elle aimait plus que tout le reste. Il dit :
 
 — Vous avez une mauvaise mine.
 
@@ -44,7 +44,7 @@ Il était accroupi devant une vanne, une clé dans la main, un front plissé qui
 
 — Non.
 
-Il se redressa. Il s'essuya les mains à un chiffon. Il ne dit rien. Il attendit, comme il attendait toujours : en se tenant un peu à distance, avec une politesse qui ressemblait à de la peur.
+Il se redressa et s'essuya les mains à un chiffon. Il ne dit rien. Il attendit, comme il attendait toujours : en se tenant un peu à distance, avec une politesse qui ressemblait à de la peur.
 
 — Je vais partir, dit-elle.
 
@@ -90,7 +90,7 @@ Il ne répondit pas. Il avait les yeux humides. Il regarda ses mains.
 
 — Je ne sais pas, dit-il. Je suis ingénieur. Je ne vois que des courbes.
 
-Elle sourit, malgré elle. Elle s'approcha. Elle posa sa main sur sa joue, un instant, comme elle le faisait rarement. Elle dit :
+Elle sourit, malgré elle, et s'approcha. Elle posa sa main sur sa joue, un instant, comme elle le faisait rarement. Elle dit :
 
 — Je voudrais que tu me dises de rester.
 

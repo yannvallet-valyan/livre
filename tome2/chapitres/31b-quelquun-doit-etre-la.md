@@ -6,7 +6,7 @@
 
 À cinq heures cinquante, Walther Kerr se réveilla.
 
-Il ne dormait pas. Il se réveilla comme on remonte d'une plongée trop longue, par à-coups, avec le sentiment très net d'avoir été absent d'un endroit où l'on avait pourtant besoin de lui. Il était debout, au pied du mur. Il tenait un petit boîtier dans la main gauche, qui bourdonnait, et un crayon dans la main droite. Il ne se rappelait pas les avoir pris. Il ne se rappelait pas non plus avoir quitté la baraque.
+Il ne dormait pas. Il se réveilla comme on remonte d'une plongée trop longue, par à-coups, avec le sentiment très net d'avoir été absent d'un endroit où l'on avait pourtant besoin de lui. Il était debout, au pied du mur. Il tenait un petit boîtier dans la main gauche, qui bourdonnait, et un crayon dans la main droite. Il ne se rappelait pas les avoir pris et ne se rappelait pas non plus avoir quitté la baraque.
 
 Il regarda sa montre. Il regarda le ciel, qui blanchissait à l'est, derrière la crête. Il comprit en un instant qu'il avait perdu une nuit.
 
@@ -54,25 +54,25 @@ Il s'assit à la place vide, celle qu'on avait laissée tirée, au bout de la ta
 
 Il n'y avait personne pour lui répondre. Il n'en attendait pas.
 
-Il resta là une heure, peut-être plus. Il entendit la fontaine se taire. Il entendit un chien qui hurlait, très loin, dans les hauteurs. Il parla à la pièce vide, à mi-voix, avec cette douceur de ceux qui n'ont plus rien à gagner. Il dit : « Je suis désolé, madame Roch. » Il dit : « J'ai fait de mon mieux. » Il dit : « Ce n'était pas assez. » Il dit : « J'aurais voulu vous dire autre chose. » Il ne dit pas quoi.
+Il resta là une heure, peut-être plus, et entendit la fontaine se taire. Il entendit un chien qui hurlait, très loin, dans les hauteurs. Il parla à la pièce vide, à mi-voix, avec cette douceur de ceux qui n'ont plus rien à gagner. Il dit : « Je suis désolé, madame Roch. » Il dit : « J'ai fait de mon mieux. » Il dit : « Ce n'était pas assez. » Il dit : « J'aurais voulu vous dire autre chose. » Il ne dit pas quoi.
 
 Et une lettre, restée dans le tiroir du bas de la baraque, sous les plans, avec son timbre et son adresse. *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich.* Il savait qu'il ne la posterait pas. Il posa la main sur sa poitrine, à l'endroit où l'on garde une médaille, comme si elle y était.
 
 Il pensa : *quelqu'un doit être là.*
 
-Il l'avait dit à Rose, un jour d'octobre, sur le palier d'un notaire. Il ne l'avait pas dit pour elle. Il l'avait dit pour lui, pour avoir une raison. Il se demanda, à cet instant, s'il n'avait pas choisi sa propre fin le jour où il avait prononcé la phrase.
+Il l'avait dit à Rose, un jour d'octobre, sur le palier d'un notaire, et ne l'avait pas dit pour elle. Il l'avait dit pour lui, pour avoir une raison. Il se demanda, à cet instant, s'il n'avait pas choisi sa propre fin le jour où il avait prononcé la phrase.
 
 ---
 
 L'eau arriva à huit heures.
 
-Elle vint d'abord par la porte, un mince filet gris, qui se faufila sur le seuil, entre les dalles, avec une patience d'animal. Elle s'étala sur le plancher. Elle tâta les pieds de la table. Elle monta, d'un doigt, puis d'une main, toute la matinée. Elle toucha ses souliers vers midi.
+Elle vint d'abord par la porte, un mince filet gris, qui se faufila sur le seuil, entre les dalles, avec une patience d'animal. Elle s'étala sur le plancher. Elle tâta les pieds de la table et monta, d'un doigt, puis d'une main, toute la matinée. Elle toucha ses souliers vers midi.
 
 Il ne bougea pas.
 
 Il regardait la lampe à pétrole, au milieu de la table, dont la flamme tremblait. Elle allait s'éteindre, croyait-il. Elle ne s'éteignit pas tout de suite. L'eau lui prit les chevilles, les genoux. Elle était froide, comme une main qui se serre. Elle sentait la terre retournée, le fer, la glaise. Elle avait un goût de métal qui lui monta jusqu'à la gorge.
 
-Il vit alors, dans l'eau claire qui montait à ses pieds, quelque chose briller. Une ligne fine, rouge, presque brune, qui courait sous la surface comme une veine sous la peau. Puis une autre. Puis un nœud de lignes, gros comme un poing, qui s'approchait de lui, en tournant doucement, avec une sorte de curiosité.
+Il vit alors, dans l'eau claire qui montait à ses pieds, un objet briller. Une ligne fine, rouge, presque brune, qui courait sous la surface comme une veine sous la peau. Puis une autre. Puis un nœud de lignes, gros comme un poing, qui s'approchait de lui, en tournant doucement, avec une sorte de curiosité.
 
 Il n'eut pas peur.
 
@@ -84,7 +84,7 @@ Il resta assis, les mains posées de part et d'autre de son assiette, dans le no
 
 — Je suis là.
 
-Il n'y eut pas de réponse. Il n'y eut qu'un très léger murmure, dans l'eau, qui ressemblait à un chant sans mélodie. Il crut y reconnaître son propre nom. Il crut y reconnaître, dessous, très loin, d'autres voix, des centaines, qui disaient en même temps quelque chose qu'il ne comprit pas.
+Il n'y eut pas de réponse. Il n'y eut qu'un très léger murmure, dans l'eau, qui ressemblait à un chant sans mélodie. Il crut y reconnaître son propre nom. Il crut y reconnaître, dessous, très loin, d'autres voix, des centaines, qui disaient en même temps des mots qu'il ne comprit pas.
 
 Il ferma les yeux.
 

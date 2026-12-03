@@ -6,7 +6,7 @@
 
 Kerr ouvrit les yeux dans un corps qui ne criait pas.
 
-C'était ce qu'il avait attendu, et il en fut bouleversé. Il n'y avait personne. Il n'y avait pas de poussée, pas de plainte, pas de parois contre lesquelles on se cogne. Il y avait un grand vide, très doux, tiède, comme une pièce où l'on aurait ouvert toutes les fenêtres. Il y respira. Il leva les mains. Elles étaient fines, longues, un peu pâles. Elles tremblaient, très légèrement. Il les regarda comme un homme qui vient d'obtenir quelque chose qu'il redoutait.
+C'était ce qu'il avait attendu, et il en fut bouleversé. Il n'y avait personne. Il n'y avait pas de poussée, pas de plainte, pas de parois contre lesquelles on se cogne. Il y avait un grand vide, très doux, tiède, comme une pièce où l'on aurait ouvert toutes les fenêtres. Il y respira. Il leva les mains. Elles étaient fines, longues, un peu pâles. Elles tremblaient, très légèrement. Il les regarda comme un homme qui vient d'obtenir ce qu'il redoutait.
 
 *C'est le seul corps où je n'ai volé personne,* pensa-t-il.
 
@@ -14,7 +14,7 @@ Il se rendit compte, une seconde plus tard, que c'était faux.
 
 Il avait volé Théo. Il l'avait volé à seize ans, un soir d'anniversaire, avec un cachet blanc et une bougie. Il l'avait volé en lui disant qu'il pouvait avoir confiance. Il avait seulement attendu que le garçon soit parti, très loin, au fond d'un endroit où personne ne le chercherait, pour entrer dans la maison vide. Il était un cambrioleur poli, qui essuie ses pieds avant de franchir le seuil.
 
-Il s'assit sur le lit. Il regarda la chambre : les murs gris, le bureau de verre, la bibliothèque bien rangée, la photographie d'un petit garçon en maillot rayé, sur un ponton, qui riait. Il la prit. Il la retourna. Au verso, d'une écriture ronde, d'enfant : *Pour mon frère, que je n'ai pas connu.*
+Il s'assit sur le lit. Il regarda la chambre : les murs gris, le bureau de verre, la bibliothèque bien rangée, la photographie d'un petit garçon en maillot rayé, sur un ponton, qui riait. Il la prit et la retourna. Au verso, d'une écriture ronde, d'enfant : *Pour mon frère, que je n'ai pas connu.*
 
 Il demeura immobile. Il la reposa face contre le bois.
 
@@ -46,7 +46,7 @@ Bastien le regarda. Il vit un garçon mince, aux yeux gris, qu'il avait déjà v
 
 — Je sais, dit le garçon. Ça reviendra peut-être.
 
-Il tendit la main. Il la posa sur celle du vieil homme, qui était froide, tachée, parcourue de petites veines bleues. Bastien le regarda faire, avec un étonnement muet. Il sentit, sous la peau fine du garçon, quelque chose qui tremblait.
+Il tendit la main. Il la posa sur celle du vieil homme, qui était froide, tachée, parcourue de petites veines bleues. Bastien le regarda faire, avec un étonnement muet. Il sentit, sous la peau fine du garçon, un tremblement.
 
 — Tu pleures, dit-il.
 
@@ -68,7 +68,7 @@ Il ne lui dit jamais qu'il avait été lui.
 
 Il rencontra Iris le premier dimanche de mars.
 
-Il l'attendait depuis vingt ans. Il avait lu son visage dans les carnets de K., cent fois, de la plume d'un fils qui l'avait aimée : *front trop grand, sourcils droits, un grain de beauté au coin de la paupière gauche.* Il avait appris ces traits comme on apprend un poème. Il s'était juré de ne pas la reconnaître. Il s'était juré qu'il ne la regarderait pas trop.
+Il l'attendait depuis vingt ans. Il avait lu son visage dans les carnets de K., cent fois, de la plume d'un fils qui l'avait aimée : *front trop grand, sourcils droits, un grain de beauté au coin de la paupière gauche.* Il avait appris ces traits comme on apprend un poème. Il s'était juré de ne pas la reconnaître et s'était juré qu'il ne la regarderait pas trop.
 
 Il était assis sur le muret du lac, un caillou à la main, quand elle apparut sur le chemin de halage. Elle marchait les mains dans les poches, sans but, avec la lenteur de ceux qui ne savent pas où ils vont. Elle avait dix-huit ans. Elle avait un manteau trop grand, des cheveux tirés en arrière, une façon de tenir le menton qui lui rappela tout à coup, avec une violence absurde, un autre menton, minuscule, dans une couverture bleue.
 
@@ -84,7 +84,7 @@ Il avait prononcé la phrase sans la préparer. Il la regretta aussitôt. Elle n
 
 — Rien. Je vous attendais plus tard.
 
-Il se retourna, enfin. Il la vit. Il vit le front trop grand, les sourcils droits, le grain de beauté. Il vit, derrière, un visage très jeune, très las, qui avait perdu quelqu'un et ne le savait pas encore. Il sentit le sol bouger sous lui. Il comprit, avec une précision d'horloger, que cette femme, qui avait dix-huit ans, serait un jour la mère de l'homme qui s'appelait Sacha.
+Il se retourna, enfin, et la vit. Le front trop grand, les sourcils droits, le grain de beauté ; et, derrière, un visage très jeune, très las, qui avait perdu quelqu'un et ne le savait pas encore. Il sentit le sol bouger sous lui. Il comprit, avec une précision d'horloger, que cette femme, qui avait dix-huit ans, serait un jour la mère de l'homme qui s'appelait Sacha.
 
 *Ne la regarde pas comme ça.*
 

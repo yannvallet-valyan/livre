@@ -22,17 +22,17 @@ Elle servit la soupe à trois. Les deux autres assiettes restèrent vides. Elle 
 
 Elle avait, tout au fond d'elle, comme un petit poids, très doux, très chaud, qui ne bougeait plus. Elle l'avait senti à l'instant où l'eau avait couvert la première maison. Elle ne savait pas son nom. Elle ne chercha pas à le savoir. Elle sut seulement que quelqu'un dormait là, qui ne s'éveillerait plus, et qu'elle serait, jusqu'au bout, la gardienne de cette chose-là.
 
-Elle chantait pour son fils, le soir. Elle chantait deux couplets. Elle ne savait pas pourquoi elle s'arrêtait. Elle ouvrait la bouche, le souffle venait, et le mot manquait.
+Elle chantait pour son fils, le soir, et chantait deux couplets. Elle ne savait pas pourquoi elle s'arrêtait et ouvrait la bouche, le souffle venait, et le mot manquait.
 
 ---
 
 Il y eut, entre-temps, des jours.
 
-Le premier hiver, au Haut, le poêle fuma. L'appartement était mal isolé, humide, trop petit pour leurs meubles ; on y vécut serrés, toute une vie, sans jamais dire que c'était provisoire. Jean travailla à la scierie de Chambéry, puis dans une carrière, puis dans le bâtiment. Il rentrait tard, le dimanche, avec les mains qui saignaient. Il ne se plaignait pas. Il ne s'est jamais plaint. Il tenait ce qu'on lui avait appris : qu'un homme ne se plaint pas, qu'il se tait, qu'il fait.
+Le premier hiver, au Haut, le poêle fuma. L'appartement était mal isolé, humide, trop petit pour leurs meubles ; on y vécut serrés, toute une vie, sans jamais dire que c'était provisoire. Jean travailla à la scierie de Chambéry, puis dans une carrière, puis dans le bâtiment. Il rentrait tard, le dimanche, avec les mains qui saignaient, et ne se plaignait pas. Il ne s'est jamais plaint. Il tenait ce qu'on lui avait appris : qu'un homme ne se plaint pas, qu'il se tait, qu'il fait.
 
-Le 2 décembre 1959, au soir, le barrage de Malpasset céda, au-dessus de Fréjus. La radio parla d'un mur d'eau de quarante mètres, d'une ville noyée en pleine nuit, de plus de quatre cents morts. Rose écouta tout, debout, une main sur le buffet. Puis elle alla à la fenêtre et regarda le lac de Vallorce, immobile sous la lune, et le mur blanc qui le tenait. Elle se rappela l'ingénieur qui disait l'avoir calculé trois fois. Elle ne sut pas si cela la rassurait. Elle ne dormit pas de la nuit. Elle compta, et vers le matin elle s'arrêta, comme toujours, avant la fin.
+Le 2 décembre 1959, au soir, le barrage de Malpasset céda, au-dessus de Fréjus. La radio parla d'un mur d'eau de quarante mètres, d'une ville noyée en pleine nuit, de plus de quatre cents morts. Rose écouta tout, debout, une main sur le buffet. Puis elle alla à la fenêtre et regarda le lac de Vallorce, immobile sous la lune, et le mur blanc qui le tenait. Elle se rappela l'ingénieur qui disait l'avoir calculé trois fois et ne sut pas si cela la rassurait. Elle ne dormit pas de la nuit et compta, et vers le matin elle s'arrêta, comme toujours, avant la fin.
 
-Rose eut un autre enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean. Elle ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus.
+Rose eut un autre enfant en 1961, une fille, qui ne vécut pas. Elle ne le dit à personne, sauf à Jean, et ne pleura pas. Elle posa, le soir, sur la table, une sixième assiette, qu'elle débarrassa le lendemain sans y avoir touché. Elle ne le refit plus.
 
 Elle avait des absences, parfois. Elle s'arrêtait au milieu d'un geste, une louche à la main, et regardait devant elle, la bouche entrouverte, avec une expression de très grande attention, comme quelqu'un qui écoute à travers un mur. Jean ne disait rien. Il lui prenait la louche, doucement. Il lui disait : « Rose. » Elle revenait. Elle disait : « Je l'entends encore. »
 
@@ -64,9 +64,9 @@ Il ne dit plus rien. Il mourut à six heures, quand la lumière entrait.
 
 Il y eut, en 1980, un lundi d'octobre où l'on vida le lac.
 
-Elle monta sur le barrage avec les autres. Elle se tint sur le parapet, les mains à plat sur la pierre, les cheveux blancs coupés ras, et regarda l'eau descendre. Elle ne dit rien. Elle regarda apparaître, au bout de douze jours, la troisième maison à gauche. Elle pleura. Les ouvriers qui fouillèrent la cuisine n'y trouvèrent qu'une table de noyer, cinq assiettes et, sur une chaise, une fine poussière rouge que la pluie emporta. Son fils, à côté d'elle, bottes aux pieds, pelle à la main, ne la consola pas. Il regardait ailleurs.
+Elle monta sur le barrage avec les autres. Elle se tint sur le parapet, les mains à plat sur la pierre, les cheveux blancs coupés ras, et regarda l'eau descendre. Elle ne dit rien et regarda apparaître, au bout de douze jours, la troisième maison à gauche. Elle pleura. Les ouvriers qui fouillèrent la cuisine n'y trouvèrent qu'une table de noyer, cinq assiettes et, sur une chaise, une fine poussière rouge que la pluie emporta. Son fils, à côté d'elle, bottes aux pieds, pelle à la main, ne la consola pas. Il regardait ailleurs.
 
-Elle ne lui dit pas que, sous la glaise, quelqu'un attendait. Elle n'osa pas. Elle avait senti, depuis vingt-deux ans, dans le fond d'elle, quelqu'un dormir. Elle avait senti, ce matin-là, au moment où il toucherait la veine, ce quelqu'un tressaillir, comme une bête qu'on caresse. Elle ouvrit la bouche. Elle voulut crier : *Anselme, ne touche pas.* Elle ne le fit pas. Elle savait qu'on ne crie pas à un fils ce qu'il faut qu'il fasse.
+Elle ne lui dit pas que, sous la glaise, quelqu'un attendait, et n'osa pas. Elle avait senti, depuis vingt-deux ans, dans le fond d'elle, quelqu'un dormir. Et ce matin-là, au moment où il toucherait la veine, elle avait senti ce quelqu'un tressaillir, comme une bête qu'on caresse. Elle ouvrit la bouche. Elle voulut crier : *Anselme, ne touche pas.* Elle ne le fit pas. Elle savait qu'on ne crie pas à un fils ce qu'il faut qu'il fasse.
 
 Elle serra le parapet. Elle ferma les yeux.
 

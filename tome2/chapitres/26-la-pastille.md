@@ -76,7 +76,7 @@ Elle emmena Sacha chez Étienne, le jour même.
 
 Il l'ausculta. Il lui fit lever les bras, tourner la tête, fixer la lumière. Il lui demanda des choses simples : la date, le jour de la semaine, le nom du maire. L'enfant répondit avec précision, d'une voix claire. Il se trompa une seule fois, pour le nom d'une rue. Étienne le regarda, le front plissé, sans rien dire.
 
-Il lui demanda de dessiner. Il lui tendit un crayon et une feuille. Sacha prit le crayon entre le pouce et le majeur. Il traça un cercle, un carré. Il hésita, la mine du crayon contre le papier. Il leva la tête, puis le baissa. Il dessina une maison.
+Il lui demanda de dessiner. Il lui tendit un crayon et une feuille. Sacha prit le crayon entre le pouce et le majeur. Il traça un cercle, un carré, et hésita, la mine du crayon contre le papier. Il leva la tête, puis le baissa, et dessina une maison.
 
 Le trait n'était plus tout à fait net. Il tremblait, très légèrement, à la fin des lignes, comme la main d'un vieillard.
 
@@ -128,7 +128,7 @@ Il reposa son crayon. Il le posa très exactement, parallèle au bord du cahier,
 
 — Je ne pouvais pas, dit-il. Il faut qu'il la prenne.
 
-Elle le regarda. Elle ne comprit pas. Elle ne voulut pas comprendre. Elle attendit qu'il dise autre chose. Qu'il dise : *c'est une erreur.* Qu'il dise : *je vais l'arrêter.* Qu'il dise : *je suis désolé.* Il dit :
+Elle le regarda et ne comprit pas. Elle ne voulut pas comprendre et attendit qu'il dise autre chose. Qu'il dise : *c'est une erreur.* Qu'il dise : *je vais l'arrêter.* Qu'il dise : *je suis désolé.* Il dit :
 
 — Je t'aime. Je t'ai toujours aimée. Je ne peux rien faire d'autre.
 

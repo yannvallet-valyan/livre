@@ -26,7 +26,7 @@ Elle tourna les pages, de plus en plus vite. Elle cherchait sa propre naissance.
 
 *9 juillet. 3 h 10. Fille. 3,1 kg. Je ne l'ai pas choisie. Je la garde.*
 
-Elle relut la ligne. Elle la relut encore. Elle sentit sa gorge se fermer, d'un coup, comme une vanne. Elle ne pleura pas. Elle n'avait pas pleuré à l'enterrement, ni dans le train, ni en arrivant devant ce cabinet où le médecin de la lettre n'était pas celui qu'elle attendait. Elle referma le carnet. Elle le posa à plat sur ses genoux, les deux mains dessus, et resta ainsi jusqu'à ce que la pluie cesse sur le toit.
+Elle relut la ligne et la relut encore. Elle sentit sa gorge se fermer, d'un coup, comme une vanne, et ne pleura pas. Elle n'avait pas pleuré à l'enterrement, ni dans le train, ni en arrivant devant ce cabinet où le médecin de la lettre n'était pas celui qu'elle attendait. Elle referma le carnet. Elle le posa à plat sur ses genoux, les deux mains dessus, et resta ainsi jusqu'à ce que la pluie cesse sur le toit.
 
 *Je ne l'ai pas choisie.* Elle l'avait toujours su. Elle ne l'avait jamais lu.
 
@@ -52,7 +52,7 @@ Iris regarda longtemps la page blanche du 17 et du 18. Elle passa le doigt dessu
 
 Elle descendit au lac en fin d'après-midi, sans parapluie, le carnet dans la poche de son manteau.
 
-Théo était sur le muret. Il y était presque toujours, à cette heure, avec un livre qu'il ne lisait pas. Il leva la tête en la voyant. Il vit son visage. Il referma le livre.
+Théo était sur le muret. Il y était presque toujours, à cette heure, avec un livre qu'il ne lisait pas. Il leva la tête en la voyant. Il vit son visage et referma le livre.
 
 — Tu as ouvert la valise, dit-il.
 

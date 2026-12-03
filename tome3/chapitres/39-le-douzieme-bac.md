@@ -58,7 +58,7 @@ C'était la formule exacte de sa condition. Il la connaissait depuis l'enfance, 
 
 Il sortit de la salle de culture. Il referma la porte à clé. Dans la galerie, la veille, un technicien l'avait salué : « Bonne nuit, monsieur le directeur. » Il avait répondu : « Bonne nuit. »
 
-Il monta l'escalier de fer. Il sortit à l'air libre. Le ciel était gris, mouillé, immense. Il resta un moment sur le perron, à respirer, la main sur la rampe. Quelque part, un garçon irait à l'école, ce matin-là, à quelque cinquante kilomètres de là, et qui ne saurait jamais qu'il était, d'une certaine façon, l'enfant de ce geste.
+Il monta l'escalier de fer et sortit à l'air libre. Le ciel était gris, mouillé, immense. Il resta un moment sur le perron, à respirer, la main sur la rampe. Quelque part, à une cinquantaine de kilomètres, un garçon partait pour l'école, ce matin-là, qui ne saurait jamais qu'il était, d'une certaine façon, l'enfant de ce geste.
 
 *C'est un garçon.*
 

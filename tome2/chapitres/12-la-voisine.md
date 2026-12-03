@@ -50,7 +50,7 @@ Rose aurait voulu pouvoir mentir.
 
 Elle ne l'avait jamais su. Elle avait grandi avec la certitude que les mensonges, comme les péchés, laissent des traces sur le visage, qu'on les lit dans les yeux, dans les doigts, dans une certaine façon de tenir ses mains. Elle regarda les siennes. Elles étaient blanches de farine. Elles ne tremblaient pas. *Je suis innocente.* Puis, aussitôt : *non.* Elle avait déjà compris, sans le dire, que quelque chose en elle avait agi sans son aveu, qu'une part d'elle-même, qu'elle ne connaissait pas, avait dévissé des boulons, arpenté la vallée, regardé des hommes dormir.
 
-Elle se souvint des nuits. Elle se rappela des matins où elle s'éveillait avec des genoux écorchés, des chevilles boueuses, des muscles douloureux, des heures d'absence qu'elle n'avait pas voulu compter. Elle ne les avait pas niés. Elle les avait rangés.
+Elle se souvint des nuits. Elle se rappela des matins où elle s'éveillait avec des genoux écorchés, des chevilles boueuses, des muscles douloureux, des heures d'absence qu'elle n'avait pas voulu compter. Elle ne les avait pas niés et les avait rangés.
 
 *C'est toi,* pensa-t-elle, à l'adresse de personne.
 
@@ -96,7 +96,7 @@ Jean se tourna vers Rose. Il ne la prit pas dans ses bras. Il ne dit pas qu'il l
 
 — Le petit mange de la compote le soir. Pas de sel dans la soupe. Si tu as peur la nuit, ferme à clé.
 
-Elle voulut lui répondre. Elle regarda les poignets de son mari dans le fer. Elle regarda le gendarme, qui détournait la tête. Elle regarda par la fenêtre, à travers la cour, le mur d'Odette Girard, et il lui sembla qu'à travers la pierre une femme écoutait, immobile, les mains dans la farine.
+Elle voulut lui répondre et regarda les poignets de son mari dans le fer. Elle regarda le gendarme, qui détournait la tête. Elle regarda par la fenêtre, à travers la cour, le mur d'Odette Girard, et il lui sembla qu'à travers la pierre une femme écoutait, immobile, les mains dans la farine.
 
 ---
 

@@ -56,7 +56,7 @@ Elle ne répondit pas. Elle referma doucement le registre. Elle le serra contre 
 
 — Qui est mon père ?
 
-Elle ne dit rien. Elle sentit, dans sa poitrine, une pierre s'alourdir. Elle avait promis. Elle avait promis à Iris, devant une porte, sans lui en demander la raison : *s'il vous arrive quelque chose, je le garde.* Elle avait promis aussi, à voix basse, à un autre, qui se tenait toujours un peu en retrait, avec un cahier : *je ne dirai rien.* Elle n'avait pas promis de mentir.
+Elle ne dit rien et sentit, dans sa poitrine, une pierre s'alourdir. Elle avait promis. Elle avait promis à Iris, devant une porte, sans lui en demander la raison : *s'il vous arrive quelque chose, je le garde.* Elle avait promis aussi, à voix basse, à un autre, qui se tenait toujours un peu en retrait, avec un cahier : *je ne dirai rien.* Elle n'avait pas promis de mentir.
 
 — Tu as deux hommes qui t'aiment, dit-elle.
 
@@ -94,7 +94,7 @@ Elle ne répondit pas. Elle ne le contredit pas. Elle sentit le piège du silenc
 
 Elle le regarda. Elle comprit qu'il avait fait un choix : celui de croire à l'histoire la plus simple, la plus triste, et qu'il y tiendrait jusqu'à ce qu'on lui en donne une autre. Elle voulut lui dire : *non. C'est faux.* Elle ouvrit la bouche. Elle la referma.
 
-Elle venait de comprendre quelque chose qu'elle n'oublierait pas : qu'on peut protéger un enfant d'une vérité en lui laissant un mensonge raisonnable, et qu'on ne se le pardonne pas.
+Elle venait de comprendre une chose qu'elle n'oublierait pas : qu'on peut protéger un enfant d'une vérité en lui laissant un mensonge raisonnable, et qu'on ne se le pardonne pas.
 
 ---
 
@@ -122,7 +122,7 @@ Elle l'avait pris dans un tiroir de la salle des archives, où Iris l'avait lais
 
 — Je ne sais pas.
 
-L'enfant resta pensif. Il prit le carnet. Il le tint entre ses mains, comme on tient un objet qu'on ne sait pas encore manier. Il l'ouvrit au hasard. Il lut, du bout des lèvres, une ligne.
+L'enfant resta pensif. Il prit le carnet. Il le tint entre ses mains, comme on tient un objet qu'on ne sait pas encore manier. Il l'ouvrit au hasard et lut, du bout des lèvres, une ligne.
 
 *Je n'ai pas le droit de lui parler. Pas encore.*
 
@@ -130,7 +130,7 @@ L'enfant resta pensif. Il prit le carnet. Il le tint entre ses mains, comme on t
 
 — À toi, peut-être.
 
-Il leva les yeux. Il la regarda. Elle vit, dans le gris très pâle de ses prunelles, quelque chose qu'elle n'avait jamais vu chez un enfant : une patience d'adulte, qui avait déjà décidé d'attendre.
+Il leva les yeux. Il la regarda. Elle vit, dans le gris très pâle de ses prunelles, ce qu'elle n'avait jamais vu chez un enfant : une patience d'adulte, qui avait déjà décidé d'attendre.
 
 — Je peux le garder ? dit-il.
 

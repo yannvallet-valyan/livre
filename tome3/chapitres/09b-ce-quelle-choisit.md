@@ -20,7 +20,7 @@ Elle ne dit rien. Elle attendit.
 
 — Je ne sais pas si c'était de l'amour. C'était le besoin d'être jugé par quelqu'un qui n'aurait pas peur de moi.
 
-Elle le regarda. Elle comprit qu'il venait de lui dire la chose la plus intime qu'il possédait. Elle sentit, au fond d'elle, quelque chose d'inconnu se mettre à travailler : une envie de protéger, non pas d'aimer, mais de ne pas décevoir.
+Elle le regarda. Elle comprit qu'il venait de lui dire la chose la plus intime qu'il possédait. Elle sentit, au fond d'elle, un sentiment inconnu se mettre à travailler : une envie de protéger, non pas d'aimer, mais de ne pas décevoir.
 
 — Qu'est-ce qu'elle est devenue ? dit-elle.
 

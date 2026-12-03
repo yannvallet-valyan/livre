@@ -20,7 +20,7 @@ Ce fut d'abord un goût de métal, au fond de la bouche. Puis la sensation que l
 
 Il ne la vit pas longtemps. Un autre lieu s'ouvrait en lui.
 
-C'était une salle sans murs, d'un blanc de lait. Il n'y avait ni sol ni plafond, seulement une lumière uniforme et, au centre, posé sur rien, un bloc de verre rouge, taillé en pointe. Le cristal. Il le connaissait. Il l'avait vu en rêve. Il l'avait vu sous la forme d'une voix. Il l'avait vu, une fois, à travers les yeux d'un autre.
+C'était une salle sans murs, d'un blanc de lait. Il n'y avait ni sol ni plafond, seulement une lumière uniforme et, au centre, posé sur rien, un bloc de verre rouge, taillé en pointe. Le cristal. Il le connaissait et l'avait vu en rêve. Il l'avait vu sous la forme d'une voix et l'avait vu, une fois, à travers les yeux d'un autre.
 
 Deux femmes se tenaient devant le cristal.
 
@@ -42,7 +42,7 @@ La première parla.
 
 — Quelqu'un qui est passé avant toi.
 
-L'autre ne répondit pas. Elle regarda le cristal. Elle dit, très bas :
+L'autre ne répondit pas. Elle regarda le cristal. Elle dit à mi-voix :
 
 — Il y a un nom.
 
@@ -101,7 +101,7 @@ Il y eut un silence, très long, plein, vibrant. Les deux femmes se regardèrent
 
 ---
 
-Kerr sentit quelque chose se rompre.
+Kerr sentit un fil se rompre.
 
 Ce ne fut pas un bruit. Ce fut un relâchement, comme un nœud qui cède. Il lui sembla que toute sa vie, depuis l'enfance, il avait porté une charge sur le dos, un poids dont il ne savait pas le nom. Et que, tout à coup, on la lui retirait, par en haut, doucement, avec les doigts.
 
@@ -115,7 +115,7 @@ L'autre, un instant plus tard, comme une ombre portée :
 
 *Pardonne-nous.*
 
-Il ne put pas répondre. Il leva la main. Il voulut dire quelque chose. Il ne trouva pas.
+Il ne put pas répondre et leva la main. Il voulut parler et ne trouva pas.
 
 Quand le goût de métal le quitta, il était toujours assis sur la marche de fer, le téléphone sur son genou. Le bruit était revenu. Les hommes en combinaison s'agitaient. Sophia était assise par terre, au milieu des tuyaux, le visage tourné vers le mur, immobile, souriante, les yeux noyés de larmes.
 

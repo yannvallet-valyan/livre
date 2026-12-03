@@ -26,7 +26,7 @@ Il tourna la page, lentement. Rien. Il revint. Les deux lignes y étaient toujou
 
 *Tu n'es pas obligé.*
 
-Il prit le crayon. Il le tint, entre le pouce et le majeur. Il hésita. Il écrivit :
+Il prit le crayon et le tint, entre le pouce et le majeur. Il hésita. Il écrivit :
 
 *Pardon.*
 
@@ -36,7 +36,7 @@ Il écrivit, en dessous :
 
 *Je ne peux pas te le dire.*
 
-Il s'arrêta. Il sentit, à l'intérieur de lui, un mouvement, comme une présence qui se redressait. Il referma les yeux. Il laissa sa main aller.
+Il s'arrêta. Il sentit, à l'intérieur de lui, un mouvement, comme une présence qui se redressait. Il referma les yeux et laissa sa main aller.
 
 Elle écrivit seule. Il la regarda faire, avec un étonnement immense. Elle traçait, d'un trait lent, des lettres qu'il ne reconnaissait pas, qui n'étaient ni les siennes ni celles de l'autre. C'était une écriture de passage, entre deux hommes.
 

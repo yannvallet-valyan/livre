@@ -6,7 +6,7 @@
 
 En août, elle cessa de dormir.
 
-Elle n'en tirait aucune gloire. C'était une nécessité de comptable : il y avait trois mois avant la vanne, quatre-vingts nuits à peu près, et chacune comptait. Elle ne pouvait pas se permettre de les passer à rêver. Elle se couchait à neuf heures, la main d'Anselme dans la sienne, pendant que Jean prenait son poste de nuit au chantier. Elle fermait les yeux, comptait jusqu'à cinquante-neuf. Elle sentait Rose glisser, avec ce soupir d'enfant qui se rend. Puis elle se relevait, sans bruit, et allait voir ce qu'on faisait de la vallée.
+Elle n'en tirait aucune gloire. C'était une nécessité de comptable : il y avait trois mois avant la vanne, quatre-vingts nuits à peu près, et chacune comptait. Elle ne pouvait pas se permettre de les passer à rêver. Elle se couchait à neuf heures, la main d'Anselme dans la sienne, pendant que Jean prenait son poste de nuit au chantier. Elle fermait les yeux, comptait jusqu'à cinquante-neuf, et sentait Rose glisser, avec ce soupir d'enfant qui se rend. Puis elle se relevait, sans bruit, et allait voir ce qu'on faisait de la vallée.
 
 On la vidait. Il n'y avait pas d'autre mot. On avait détourné la rivière dans un tunnel de béton, et ce qui restait du fond, la glaise grasse des jardins, des prés, de la place de l'église, on le décapait à la pelle mécanique, par bandes. La nuit, les camions roulaient avec leurs projecteurs, et la vallée était pleine de lumière jaune, de poussière et de cris de contremaîtres. Les maisons restaient debout, avec leurs volets, leurs numéros peints à la chaux, qu'on abattrait en septembre.
 
@@ -46,7 +46,7 @@ Elle ne répondit pas. Il sourit, tristement, comme un homme qui connaît d'avan
 
 Elle voulut lui dire qu'elle l'aimait. Elle ne le put pas. Ce n'était pas à elle de le dire : c'était le corps de Rose qu'il aimait, et elle l'habitait comme une voleuse, une soirée de plus.
 
-Elle se détourna. Elle prit l'enfant. Elle chanta, très bas, les deux couplets qu'elle connaissait. Elle ne s'aperçut pas que Jean ne bougeait plus, derrière elle, qu'il écoutait, qu'il avait la main devant la bouche, comme un homme qui entend, à travers un mur, quelqu'un qu'il avait cru mort.
+Elle se détourna et prit l'enfant. Elle chanta à mi-voix, les deux couplets qu'elle connaissait. Elle ne s'aperçut pas que Jean ne bougeait plus, derrière elle, qu'il écoutait, qu'il avait la main devant la bouche, comme un homme qui entend, à travers un mur, quelqu'un qu'il avait cru mort.
 
 ---
 
@@ -60,7 +60,7 @@ Elle ne voulait pas le comprendre. Cela l'empêchait de haïr.
 
 Elle apprit aussi la baraque des ingénieurs, un baraquement de planches, avec trois fenêtres, une lampe allumée toute la nuit et une cheminée de tôle. On y voyait, par les carreaux, des tables couvertes de plans, des règles, des tasses de café froid. Walther y travaillait jusqu'à tard, courbé, une cigarette éteinte aux lèvres. Au mur pendait un grand portrait de la reine d'Angleterre, découpé dans un magazine, que quelqu'un avait mis là par plaisanterie et que personne n'avait enlevé.
 
-Un soir, elle le vit sortir et se tenir sur le seuil, à contempler la vallée. Il resta ainsi un quart d'heure. Il ne bougeait pas. Il avait la tête levée vers les étoiles, avec une expression d'enfant. Il murmura quelque chose, qu'elle n'entendit pas. Un chant, peut-être. Un psaume.
+Un soir, elle le vit sortir et se tenir sur le seuil, à contempler la vallée. Il resta ainsi un quart d'heure. Il ne bougeait pas. Il avait la tête levée vers les étoiles, avec une expression d'enfant. Il murmura des mots qu'elle n'entendit pas. Un chant, peut-être. Un psaume.
 
 Son fils lui revint, sans raison. Elle chercha son nom, et ne le trouva pas. Elle éprouva une peur très brève, très pure, et elle se détourna.
 
@@ -80,7 +80,7 @@ Il se retourna. Elle se jeta au sol, la joue contre la poussière, les mains sur
 
 Elle ne bougea pas pendant une heure.
 
-*Il savait mon nom.* Et aussitôt : *il ne savait pas que c'était moi. Il parlait à elle. À Rose.* Et elle comprit, d'un coup, ce que cela voulait dire : cet homme aimait Rose, ou plutôt, il aimait quelque chose en elle qu'il ne pouvait ni dire ni ravoir, et qui, chaque soir, descendait au pied du mur pour demander pardon à la terre qu'on lui faisait noyer.
+*Il savait mon nom.* Et aussitôt : *il ne savait pas que c'était moi. Il parlait à elle. À Rose.* Et elle comprit, d'un coup, ce que cela voulait dire : cet homme aimait Rose, ou plutôt, il aimait en elle une part qu'il ne pouvait ni dire ni ravoir, et qui, chaque soir, descendait au pied du mur pour demander pardon à la terre qu'on lui faisait noyer.
 
 Elle ne savait pas si elle devait le haïr ou le plaindre.
 

@@ -74,7 +74,7 @@ Il se leva brusquement. Il alla jusqu'à la porte, tourna le dos, resta debout, 
 
 — Non, dit l'homme. C'est la poussière.
 
-Il se tourna. Il avait les yeux rouges, et il souriait. Il s'accroupit devant la chaise. Il prit les deux mains de l'enfant dans les siennes, une seconde, sans les serrer. Il dit :
+Il se tourna. Les yeux rouges, il souriait. Il s'accroupit devant la chaise. Il prit les deux mains de l'enfant dans les siennes, une seconde, sans les serrer. Il dit :
 
 — Tu écris très bien.
 
@@ -114,7 +114,7 @@ Il avait dit le mot sans y penser. Il se figea. L'homme se figea aussi. Ils rest
 
 — Moi non plus, dit l'homme.
 
-Il se pencha. Il reprit son tournevis. Il dévissa une vis, la reposa. Il dit, sans lever les yeux, d'une voix très basse :
+Il se pencha et reprit son tournevis. Il dévissa une vis, la reposa. Il dit, sans lever les yeux, d'une voix très basse :
 
 — Tu peux m'appeler comme tu veux.
 

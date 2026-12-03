@@ -58,7 +58,7 @@ L'enfant resta un long moment silencieux. Il regarda l'eau. Il dit enfin :
 
 Kerr ne répondit pas. Il le serra contre lui. Il sentit ses petits bras s'agripper à sa veste. *Je ne reste pas,* pensa-t-il. *Je ne reste pas, et un jour il le saura.*
 
-Il se rendait compte que l'enfant, sans rien en dire, avait toujours senti quelque chose. Il le regardait parfois d'un regard très long, direct, sans reproche, qui disait : *tu n'es pas tout à fait mon père.* Il ne le disait pas. Il se contentait de lui prendre la main, les soirs d'hiver, quand ils rentraient du lac.
+Il se rendait compte que l'enfant, sans rien en dire, avait toujours senti la présence. Il le regardait parfois d'un regard très long, direct, sans reproche, qui disait : *tu n'es pas tout à fait mon père.* Il ne le disait pas. Il se contentait de lui prendre la main, les soirs d'hiver, quand ils rentraient du lac.
 
 C'était cela, la pire des tendresses : celle qui accepte d'avance.
 

@@ -16,7 +16,7 @@ Elles s'assirent sur un banc des quais du Rhône, à l'ombre d'un platane. Le fl
 
 — Elle n'aime pas qu'on le sache.
 
-Iris mangea. Elle regarda l'eau. Elle avait les genoux écorchés, les cheveux dans le cou, et au coin de l'œil gauche, minuscule, ce grain de beauté qu'on lui avait toujours dit de ne pas toucher. Elle sentait le soleil sur ses épaules. Elle se sentait, pour la première fois depuis longtemps, tranquille. Elle ne s'était pas aperçue que sa grand-mère ne mangeait pas.
+Iris mangea. Elle regarda l'eau. Elle avait les genoux écorchés, les cheveux dans le cou, et au coin de l'œil gauche, minuscule, ce grain de beauté qu'on lui avait toujours dit de ne pas toucher. Elle sentait le soleil sur ses épaules et se sentait, pour la première fois depuis longtemps, tranquille. Elle ne s'était pas aperçue que sa grand-mère ne mangeait pas.
 
 — Tu comptes, la nuit, dit Hélène.
 

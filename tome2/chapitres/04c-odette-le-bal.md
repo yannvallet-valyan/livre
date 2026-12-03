@@ -6,7 +6,7 @@
 
 Odette n'avait pas voulu venir. Elle était venue quand même.
 
-Odette Girard se tenait à l'ombre du contrefort, sous le tilleul le plus vieux de la place, son verre de vin dans la main et son tablier gris sur la robe. Elle ne dansait pas. Elle regardait. Sous les lampions de papier, cent cinquante personnes qui riaient trop fort, qui buvaient trop vite, qui s'embrassaient sans honte, avec cette gaieté un peu folle des gens qui savent. Elle les connaissait tous. Elle les connaissait mieux qu'eux-mêmes ne se connaissaient. Elle savait qui, dans dix ans, ne serait plus là. Elle savait qui oublierait. Elle savait qui, le 14 novembre, pleurerait en silence dans un camion.
+Odette Girard se tenait à l'ombre du contrefort, sous le tilleul le plus vieux de la place, son verre de vin dans la main et son tablier gris sur la robe. Elle ne dansait pas. Elle regardait. Sous les lampions de papier, cent cinquante personnes qui riaient trop fort, qui buvaient trop vite, qui s'embrassaient sans honte, avec cette gaieté un peu folle des gens qui savent. Elle les connaissait tous et les connaissait mieux qu'eux-mêmes ne se connaissaient. Elle savait qui, dans dix ans, ne serait plus là, et savait qui oublierait. Elle savait qui, le 14 novembre, pleurerait en silence dans un camion.
 
 Elle le savait depuis qu'elle était arrivée, en juin, dans le corps de cette boulangère de vingt-huit ans. Elle avait cru pouvoir l'oublier. On n'oublie pas ce genre de savoir. On le range, on le recouvre d'un linge, on le laisse lever, comme une pâte.
 
@@ -18,7 +18,7 @@ Elle le regarda. Elle resta immobile.
 
 Celle qui habitait Odette avait eu peur de ce moment, avant de partir.
 
-Elle l'avait imaginé de mille façons, dans les nuits du refuge, à la lueur d'une lampe à huile. Elle se rappelait avoir lu dans un carnet un passage, d'une écriture fine, qui disait : *Elle sera là, l'été. Elle ne dormira pas. Elle fera tout pour empêcher ce qu'elle ne peut pas empêcher.* Elle s'était dit qu'elle saurait quoi faire. Elle avait appris par cœur ce qu'il fallait dire, ce qu'il fallait taire. Elle avait préparé des phrases, des gestes, des mensonges.
+Elle l'avait imaginé de mille façons, dans les nuits du refuge, à la lueur d'une lampe à huile. Elle se rappelait avoir lu dans un carnet un passage, d'une écriture fine, qui disait : *Elle sera là, l'été. Elle ne dormira pas. Elle fera tout pour empêcher ce qu'elle ne peut pas empêcher.* Elle s'était dit qu'elle saurait quoi faire. Elle avait appris par cœur ce qu'il fallait dire, ce qu'il fallait taire, et avait préparé des phrases, des gestes, des mensonges.
 
 Elle n'avait pas prévu cela : la joie de Rose.
 
@@ -32,7 +32,7 @@ Elle ne le dirait jamais.
 
 Quand Rose s'approcha du banc, elle fit un pas de plus dans l'ombre.
 
-Elle ne voulait pas parler. Elle voulait seulement regarder. Elle vit Rose se pencher sur l'enfant, lui toucher la nuque, lui poser un baiser sur la tempe. Elle vit ses mains, rouges, abîmées, qui rangeaient la couverture avec une douceur de mère. Elle se rappela soudain, avec une netteté d'hallucination, d'autres mains, dans un autre temps, qui lui avaient ainsi rangé une couverture. Elle ne se rappela pas à qui elles avaient appartenu.
+Elle ne voulait pas parler et voulait seulement regarder. Elle vit Rose se pencher sur l'enfant, lui toucher la nuque, lui poser un baiser sur la tempe. Elle vit ses mains, rouges, abîmées, qui rangeaient la couverture avec une douceur de mère. Elle se rappela soudain, avec une netteté d'hallucination, d'autres mains, dans un autre temps, qui lui avaient ainsi rangé une couverture. Elle ne se rappela pas à qui elles avaient appartenu.
 
 Elle s'entendit parler.
 
@@ -60,12 +60,12 @@ Elle partit. Elle ne se retourna pas.
 
 ---
 
-Odette remonta par la rue de l'église, jusqu'à sa boulangerie. Elle alluma une lampe. Elle sortit le levain, les sacs de farine, le sel. Elle commença les fournées de la nuit, comme elle le faisait tous les soirs, avec une précision d'automate. Elle pétrissait, à pleines mains, avec la hargne de ceux qui ne veulent pas penser. Elle cherchait, dans le geste, une espèce d'oubli.
+Odette remonta par la rue de l'église, jusqu'à sa boulangerie. Elle alluma une lampe et sortit le levain, les sacs de farine, le sel. Elle commença les fournées de la nuit, comme elle le faisait tous les soirs, avec une précision d'automate. Elle pétrissait, à pleines mains, avec la hargne de ceux qui ne veulent pas penser. Elle cherchait, dans le geste, une espèce d'oubli.
 
 Elle ne le trouva pas. Il lui restait la voix de Rose, qui chantait, et celle qu'on entendait par instants à travers le mur, la nuit : une voix rauque, très basse, qui chantait deux couplets. Elle posa ses mains à plat sur le plan de travail, le front sur le bois, les épaules secouées.
 
 Elle pleura. Elle pleura sans bruit, avec le dos, comme on rit.
 
-Quand elle releva la tête, il y avait de la farine sur sa joue. Elle s'essuya. Elle regarda la pâte. Elle sourit, tristement. Elle avait, sans s'en apercevoir, tracé du bout du doigt, dans la farine, un petit chiffre.
+Quand elle releva la tête, il y avait de la farine sur sa joue. Elle s'essuya et regarda la pâte. Elle sourit, tristement. Elle avait, sans s'en apercevoir, tracé du bout du doigt, dans la farine, un petit chiffre.
 
 *59.*

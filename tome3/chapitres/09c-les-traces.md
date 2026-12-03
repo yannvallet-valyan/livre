@@ -22,7 +22,7 @@ Il y eut d'autres traces.
 
 Un muscle, à l'épaule droite, qui lui faisait mal au réveil, comme après un effort qu'il n'avait pas fait. Une coupure au pouce, fraîche, nette, de celles qu'on se fait avec une lame de tournevis. Un matin, ou plutôt un soir, une phrase qu'il trouva dans sa propre bouche en se réveillant, à moitié dite, avec des consonnes qui n'étaient pas les siennes : *… le joint est à l'envers…*
 
-Il eut peur, cette nuit-là. Il crut que la Rouille revenait le prendre, qu'elle effaçait Tobie et le reste, qu'il perdait des heures comme les autres perdaient des noms. Il descendit à la salle du fond. Il relut ses carnets jusqu'à l'aube. Il n'y trouva rien. Aucun tour ne disait : *le corps travaille sans lui.*
+Il eut peur, cette nuit-là. Il crut que la Rouille revenait le prendre, qu'elle effaçait Tobie et le reste, qu'il perdait des heures comme les autres perdaient des noms. Il descendit à la salle du fond et relut ses carnets jusqu'à l'aube. Il n'y trouva rien. Aucun tour ne disait : *le corps travaille sans lui.*
 
 Il trouva seulement, sur la table, en remontant, un bol de lentilles qu'il n'avait pas demandé. Elles étaient trop salées. Elles étaient encore tièdes.
 
@@ -30,7 +30,7 @@ Il trouva seulement, sur la table, en remontant, un bol de lentilles qu'il n'ava
 
 Et puis il y eut Iris.
 
-Elle ne lui parlait plus guère depuis la salle du fond, depuis les dix minutes devenues une heure, depuis le *pas encore* qu'elle lui avait laissé comme un caillou dans une chaussure. Elle le croisait le soir, dans les couloirs, à l'heure où il reprenait le corps. Elle baissait les yeux. Elle passait.
+Elle ne lui parlait plus guère depuis la salle du fond, depuis les dix minutes devenues une heure, depuis le *pas encore* qu'elle lui avait laissé comme un caillou dans une chaussure. Elle le croisait le soir, dans les couloirs, à l'heure où il reprenait le corps. Elle baissait les yeux et passait.
 
 À l'automne 2154, elle cessa de baisser les yeux.
 
@@ -64,7 +64,7 @@ Il le fit avec méthode, comme il faisait tout, en dressant deux colonnes sur un
 
 *Ce que je crois : elle vient le voir, le jour. Elle le soigne. Elle l'emmène avec elle, comme on emmène un rouillé qui a encore des mains, et elle lui fait faire de petits travaux. Elle prend soin de ce corps parce qu'elle sait que c'est le mien la nuit.*
 
-Il relut la colonne de droite. Il la trouva belle. Il la trouva logique. Il sentit, pour la première fois depuis deux ans, quelque chose se desserrer sous son sternum.
+Il relut la colonne de droite et la trouva belle. Il la trouva logique. Il sentit, pour la première fois depuis deux ans, un nœud se desserrer sous son sternum.
 
 Il ajouta, plus bas, d'une écriture qui tremblait un peu :
 
@@ -76,7 +76,7 @@ Il ne barra pas la ligne. Il aurait dû. Il la relirait, cinq ans plus tard, dan
 
 L'hiver passa. Le printemps. L'été 2155.
 
-Il vécut ces mois-là dans une sorte d'attente heureuse, la plus douce qu'il eût connue. Il ne demandait rien. Il ne la cherchait pas. Il se contentait de ce qu'elle lui laissait : un regard dans le couloir, un bol posé sur la table, une fois, en juin, un dessin à la craie sur le mur de la salle du fond, des étoiles reliées par des traits, une constellation qu'il ne reconnut pas. Il la regarda toute la nuit. Il ne l'effaça pas.
+Il vécut ces mois-là dans une sorte d'attente heureuse, la plus douce qu'il eût connue. Il ne demandait rien. Il ne la cherchait pas. Il se contentait de ce qu'elle lui laissait : un regard dans le couloir, un bol posé sur la table, une fois, en juin, un dessin à la craie sur le mur de la salle du fond, des étoiles reliées par des traits, une constellation qu'il ne reconnut pas. Il la regarda toute la nuit et ne l'effaça pas.
 
 Il écrivait moins. Il mesurait moins. Il lui arrivait de rester assis dans la salle du fond, la lampe éteinte, à ne rien faire, à écouter le refuge dormir, et de penser : *c'est donc ça.* Il n'aurait pas su dire quoi.
 
@@ -120,7 +120,7 @@ Il se leva. Il posa une main sur l'épaule de Sacha, une seconde. Il sortit.
 
 Sacha resta seul.
 
-Il fut jaloux. Il ne s'y attendait pas, et la jalousie le prit avec une précision de lame : un homme sans visage, quelque part dans le refuge, qui avait eu le jour, qui l'avait eue, elle. Il les imagina. Il ne put pas les imaginer. Il ne connaissait personne, au refuge, qu'elle regardât ainsi. Il passa en revue les techniciens, les archivistes, les gardiens des citernes. Il n'en trouva aucun.
+Il fut jaloux. Il ne s'y attendait pas, et la jalousie le prit avec une précision de lame : un homme sans visage, quelque part dans le refuge, qui avait eu le jour, qui l'avait eue, elle. Il les imagina et ne put pas les imaginer : il ne connaissait personne, au refuge, qu'elle regardât ainsi. Les techniciens, les archivistes, les gardiens des citernes : il les passa en revue sans en trouver un seul.
 
 Il ne restait que le corps.
 

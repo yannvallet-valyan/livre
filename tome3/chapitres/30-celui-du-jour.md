@@ -6,7 +6,7 @@
 
 Le lendemain du départ d'Iris, Walther se leva à l'heure habituelle, et ne sut pas quoi faire de ses mains.
 
-Il alla à la salle des pompes. Il regarda la vanne qu'il avait réparée la veille. Il passa le pouce sur le joint, vérifia le serrage, le desserra, le resserra. Il fit trois fois le tour de la machine. Il nota, dans un petit carnet, des chiffres qui n'avaient aucun intérêt. Il se rendit compte, à dix heures, qu'il n'avait rien mangé. Il se rendit compte, à midi, qu'il n'en avait pas envie.
+Il alla à la salle des pompes et regarda la vanne qu'il avait réparée la veille. Il passa le pouce sur le joint, vérifia le serrage, le desserra, le resserra. Il fit trois fois le tour de la machine, nota, dans un petit carnet, des chiffres qui n'avaient aucun intérêt, et se rendit compte, à dix heures, qu'il n'avait rien mangé. Il se rendit compte, à midi, qu'il n'en avait pas envie.
 
 Sur l'établi traînait une petite chose : une cuillère de bois, que Kerr avait taillée l'année précédente, avec un canif, pour sa mère. Elle l'avait oubliée là. Il la prit. Il la regarda longuement. Il la reposa.
 
@@ -32,9 +32,9 @@ Walther ne répondit pas. Il avait envie de s'asseoir. Il s'appuya à l'établi.
 
 — Je sais. Mais pas « demain » comme demain.
 
-Il avait dit cela d'une voix un peu étranglée, sans pleurer. Il se tint debout, les mains le long du corps. Walther le regarda. Il vit un petit garçon aux joues creuses, au front trop grand, qui tenait dans la main un carnet de toile gris, aux coins roulés. Il sentit quelque chose se fendre en lui, à l'endroit où il n'avait pas le droit.
+Il avait dit cela d'une voix un peu étranglée, sans pleurer. Il se tint debout, les mains le long du corps. Walther le regarda. Il vit un petit garçon aux joues creuses, au front trop grand, qui tenait dans la main un carnet de toile gris, aux coins roulés. Il sentit une fêlure s'ouvrir en lui, à l'endroit où il n'avait pas le droit.
 
-Il s'accroupit. Il se mit à la hauteur de l'enfant. Il ne le prit pas dans ses bras. Il dit :
+Il s'accroupit et se mit à la hauteur de l'enfant. Il ne le prit pas dans ses bras. Il dit :
 
 — Tu veux m'aider ?
 
@@ -100,7 +100,7 @@ Ils riaient encore quand Agathe ouvrit la porte. Elle les regarda, l'un et l'aut
 
 Il apprit à être un père ainsi qu'on apprend à marcher sur la glace : en regardant ses pieds.
 
-Il n'avait jamais été un père. Il avait été un fils, un frère, un ingénieur. Il avait eu un père qui lui disait de lire avant de signer. Il se rappelait mal cet homme, sa barbe, sa voix, sa manière de lui poser la main sur l'épaule en disant « Walther ». Il aurait voulu pouvoir faire de même. Il n'osait pas.
+Il n'avait jamais été un père et avait été un fils, un frère, un ingénieur. Il avait eu un père qui lui disait de lire avant de signer. Il se rappelait mal cet homme, sa barbe, sa voix, sa manière de lui poser la main sur l'épaule en disant « Walther ». Il aurait voulu pouvoir faire de même et n'osait pas.
 
 Il se mit à tenir un cahier, lui aussi. Il y notait ce qu'il savait de l'enfant. *Kerr mange les lentilles sans sel. Kerr compte en marchant. Kerr se tient les mains dans le dos quand il a peur. Kerr dit « pardon » aux portes.* Il le relut, un soir, à la lueur d'une lampe. Il saisit qu'il avait écrit son propre portrait.
 

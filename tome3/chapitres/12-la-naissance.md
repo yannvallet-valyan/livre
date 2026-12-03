@@ -10,7 +10,7 @@ Ce n'était pas une panne. Au refuge, on appelait cela *la coupure*, parce que l
 
 Iris ne l'avait pas pu.
 
-Ruben l'entendit à deux heures dix, dans le dortoir B, par la cloison. Il avait trente-neuf ans, une toux qui ne le quittait plus, et une habitude de dormir tout habillé, ses lunettes de fil de fer sur la table de chevet. Il se leva sans réfléchir. Il prit une bougie, des allumettes, un linge. Il ne s'étonna pas de ce qu'il allait trouver. Il avait compris, depuis des mois, qu'elle attendait, à la façon dont elle posait la main sur son ventre quand elle croyait n'être vue de personne.
+Ruben l'entendit à deux heures dix, dans le dortoir B, par la cloison. Il avait trente-neuf ans, une toux qui ne le quittait plus, et une habitude de dormir tout habillé, ses lunettes de fil de fer sur la table de chevet. Il se leva sans réfléchir. Il prit une bougie, des allumettes, un linge, et ne s'étonna pas de ce qu'il allait trouver. Il avait compris, depuis des mois, qu'elle attendait, à la façon dont elle posait la main sur son ventre quand elle croyait n'être vue de personne.
 
 Elle était sur le sol, adossée à son lit, les cheveux collés aux tempes, la bouche ouverte sur un souffle qui n'arrivait pas. Elle leva la tête. Elle essaya de sourire.
 
@@ -22,7 +22,7 @@ Elle était sur le sol, adossée à son lit, les cheveux collés aux tempes, la 
 
 — J'étais couché habillé, dit Ruben. Respire.
 
-Il s'agenouilla. Il posa la bougie sur la table de nuit, la glissa dans une tasse. Il fit chauffer de l'eau sur un réchaud, dans une casserole cabossée, avec les gestes d'un technicien qui n'a jamais fait cela et qui l'a lu quatre fois. Il avait lu, dans un registre, qu'il fallait de la chaleur, des linges propres, du calme. Il n'avait pas lu qu'il aurait peur.
+Il s'agenouilla. La bougie, il la posa sur la table de nuit, dans une tasse. Il fit chauffer de l'eau sur un réchaud, dans une casserole cabossée, avec les gestes d'un technicien qui n'a jamais fait cela et qui l'a lu quatre fois. Il avait lu, dans un registre, qu'il fallait de la chaleur, des linges propres, du calme. Il n'avait pas lu qu'il aurait peur.
 
 — Où est-il ? dit-il.
 
@@ -52,7 +52,7 @@ Elle ne cria presque pas. Elle serra les dents, serra la main de Ruben, serra le
 
 Puis il y eut un bruit mouillé, très court, et un autre qui n'était pas à elle.
 
-Il tendit les mains. Il reçut quelque chose de chaud, de lourd, de vivant, qui criait. Il le regarda, à la lueur de la bougie, avec un respect qui lui coupa le souffle. C'était un petit garçon, tout rouge, les poings serrés sous le menton, qui ouvrait la bouche sur un cri de colère. Il avait les yeux fermés. Il avait le front trop grand pour sa figure.
+Il tendit les mains. Il reçut un poids chaud, lourd, vivant, qui criait. Il le regarda, à la lueur de la bougie, avec un respect qui lui coupa le souffle. C'était un petit garçon, tout rouge, les poings serrés sous le menton, qui ouvrait la bouche sur un cri de colère. Il avait les yeux fermés. Il avait le front trop grand pour sa figure.
 
 Ruben sentit les larmes lui monter. Il les laissa couler.
 
@@ -64,7 +64,7 @@ Ruben sentit les larmes lui monter. Il les laissa couler.
 
 — Montre-le-moi.
 
-Il le lui posa sur la poitrine. Elle le prit, d'une main qui tremblait. Elle le regarda un long moment, sans un mot. Elle ne pleura pas. Elle posa ses lèvres sur le front de l'enfant. Elle dit, très bas, dans l'oreille minuscule :
+Il le lui posa sur la poitrine. Elle le prit, d'une main qui tremblait, et le regarda un long moment, sans un mot. Elle ne pleura pas et posa ses lèvres sur le front de l'enfant. Elle dit, très bas, dans l'oreille minuscule :
 
 — Bonjour, Kerr.
 
@@ -86,13 +86,13 @@ Il avait posé la question par réflexe. Il connaissait Tobie. Il connaissait au
 
 Walther regarda Iris. Elle lui rendit son regard. Elle ne dit rien. Elle le laissa entrer.
 
-Il traversa la pièce, à petits pas. Il s'agenouilla à côté du lit. Il demeura un moment à regarder l'enfant, qui s'était endormi contre la poitrine de sa mère, la bouche entrouverte. Il ne le toucha pas. Il avança seulement la main, très lentement, jusqu'à lui effleurer les cheveux, qui étaient très noirs, très fins, collés sur le crâne.
+Il traversa la pièce, à petits pas, et s'agenouilla à côté du lit. Il demeura un moment à regarder l'enfant, qui s'était endormi contre la poitrine de sa mère, la bouche entrouverte. Il ne le toucha pas. Il avança seulement la main, très lentement, jusqu'à lui effleurer les cheveux, qui étaient très noirs, très fins, collés sur le crâne.
 
 — Il est… dit-il.
 
 Il ne finit pas sa phrase. Il se mit à pleurer, sans bruit, avec les épaules, comme les hommes pleurent quand ils ont trop de choses à dire.
 
-Ruben comprit alors. Il comprit tout, d'un seul regard : le garçon vide qui s'était levé un matin pour aider une femme, l'accent, la douceur, l'âge de l'âme dans le corps d'un enfant. Il comprit ce qu'il avait toujours su sans oser le penser. Il se leva. Il alla à la porte. Il la ferma, doucement, et resta de l'autre côté, adossé au mur, dans le couloir désert, à regarder le plafond.
+Ruben comprit alors. Il comprit tout, d'un seul regard : le garçon vide qui s'était levé un matin pour aider une femme, l'accent, la douceur, l'âge de l'âme dans le corps d'un enfant. Il comprit ce qu'il avait toujours su sans oser le penser. Il se leva et alla à la porte. Il la ferma, doucement, et resta de l'autre côté, adossé au mur, dans le couloir désert, à regarder le plafond.
 
 Il ne dit rien. Il n'en parla à personne.
 
@@ -104,11 +104,11 @@ Il eut honte, une seconde, de s'être autant réjoui.
 
 Sacha arriva le soir, à l'heure habituelle, par le couloir sud.
 
-Il avait entendu la nouvelle dans la galerie, d'un technicien. Il avait couru. Il entra dans le dortoir B à neuf heures, essoufflé, les cheveux ébouriffés, avec dans les yeux l'éclat d'un homme qui vient d'apprendre qu'un siècle a pris fin. Il s'arrêta devant le berceau. Il ne bougea plus.
+Il avait entendu la nouvelle dans la galerie, d'un technicien, et avait couru. Il entra dans le dortoir B à neuf heures, essoufflé, les cheveux ébouriffés, avec dans les yeux l'éclat d'un homme qui vient d'apprendre qu'un siècle a pris fin. Il s'arrêta devant le berceau. Il ne bougea plus.
 
 L'enfant dormait sur le dos, les poings serrés sous le menton.
 
-Iris, assise sur son lit, un châle sur les épaules, le regardait faire. Elle n'avait pas dormi. Elle avait les yeux creux, la peau grise, une expression d'une fatigue infinie. Elle ne lui sourit pas. Elle attendit.
+Iris, assise sur son lit, un châle sur les épaules, le regardait faire. Elle n'avait pas dormi et avait les yeux creux, la peau grise, une expression d'une fatigue infinie. Elle ne lui sourit pas et attendit.
 
 — Il est né, dit-il.
 
@@ -122,7 +122,7 @@ Iris, assise sur son lit, un châle sur les épaules, le regardait faire. Elle n
 
 — Non.
 
-Il tendit la main. Il ne toucha pas l'enfant. Il la tint un instant au-dessus de son front, comme on tient la main au-dessus d'un objet qui pourrait se briser. Il dit, d'une voix altérée :
+Il tendit la main et ne toucha pas l'enfant. Il la tint un instant au-dessus de son front, comme on tient la main au-dessus d'un objet qui pourrait se briser. Il dit, d'une voix altérée :
 
 — Je ne sais pas ce qu'il faut dire.
 

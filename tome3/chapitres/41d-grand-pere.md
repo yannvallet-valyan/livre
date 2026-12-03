@@ -50,7 +50,7 @@ Il vint, quelques secondes plus tard, sous la forme d'un souffle étranglé. No�
 
 — Parce que c'est vous qui me l'avez donné.
 
-Il se leva. Il fit le tour de la table. Il s'arrêta à un mètre. Il avait, sur le visage, une expression qu'aucun des deux ne lui avait vue, et que Kerr, derrière, depuis le fond du corps, regardait avec une pitié immense. Il dit, d'une voix cassée, presque inaudible :
+Il se leva et fit le tour de la table. Il s'arrêta à un mètre. Il avait, sur le visage, une expression qu'aucun des deux ne lui avait vue, et que Kerr, derrière, depuis le fond du corps, regardait avec une pitié immense. Il dit, d'une voix cassée, presque inaudible :
 
 — Grand-père.
 

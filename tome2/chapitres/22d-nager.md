@@ -6,7 +6,7 @@
 
 L'été de 2063, Sacha apprit à nager, et ce fut la dernière chose que son père lui apprit.
 
-Il avait treize ans. Il avait grandi d'un coup, au printemps, de cette croissance brutale qui rend les garçons maladroits et les fait se cogner aux chambranles. Il avait des bras trop longs, des genoux pointus, une voix qui hésitait entre deux registres et qu'il évitait d'utiliser. Il passait ses journées au bord du lac, sous le saule creux, à lire. Il ne se baignait pas. Il disait que l'eau était froide. Il disait qu'elle sentait le fer. Il disait, quand on insistait, qu'il savait flotter et que cela suffisait.
+Il avait treize ans. Il avait grandi d'un coup, au printemps, de cette croissance brutale qui rend les garçons maladroits et les fait se cogner aux chambranles. Des bras trop longs, des genoux pointus, une voix qui hésitait entre deux registres et qu'il évitait d'utiliser. Il passait ses journées au bord du lac, sous le saule creux, à lire. Il ne se baignait pas. L'eau était froide, disait-il ; elle sentait le fer ; et, quand on insistait, qu'il savait flotter et que cela suffisait.
 
 Iris savait pourquoi il ne voulait pas apprendre. Elle ne le dit à personne.
 
@@ -74,7 +74,7 @@ Sacha eut un petit rire, malgré lui, bref, qui lui échappa par le nez.
 
 — Tous les jours.
 
-Le garçon se tut. Il balança les jambes. Il dit, très bas :
+Le garçon se tut. Il balança les jambes. Il dit à mi-voix :
 
 — Je ne veux pas que tu partes.
 
@@ -138,7 +138,7 @@ Théo ne répondit pas tout de suite. Iris, au bout du ponton, vit ses mains se 
 
 Sacha le regarda encore un instant. Puis il se retourna, et il partit.
 
-Il nageait mal. Il nageait lentement, la tête trop haute, les bras trop raides. Mais il nageait. Iris le suivit des yeux, la main serrée sur la serviette, en comptant sans le vouloir. À trente, il était à mi-chemin. À quarante-cinq, il touchait la bouée. Il s'y accrocha, s'y hissa à moitié, et leva un bras, triomphant, en criant quelque chose que le vent emporta.
+Il nageait mal. Il nageait lentement, la tête trop haute, les bras trop raides. Mais il nageait. Iris le suivit des yeux, la main serrée sur la serviette, en comptant sans le vouloir. À trente, il était à mi-chemin. À quarante-cinq, il touchait la bouée. Il s'y accrocha, s'y hissa à moitié, et leva un bras, triomphant, en criant des mots que le vent emporta.
 
 Théo leva la main, paume ouverte.
 

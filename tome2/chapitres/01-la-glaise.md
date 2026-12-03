@@ -8,7 +8,7 @@ L'odeur vint avant tout le reste. De la lessive à la cendre, un fond de lait to
 
 Elle resta immobile. *Compte.*
 
-Elle avait traversé quelque chose. Elle ne savait pas quoi. Elle se rappelait une cuisine, une lampe, une main d'homme âgé sur la sienne, un front brûlant sous un petit éclat rouge. Elle se rappelait être descendue à travers des couches de sommeil de plus en plus épaisses. Il y avait eu des voix de femmes qu'elle n'avait jamais entendues et qui l'appelaient par son nom, des nuits qui se superposaient comme des draps étendus. À la fin, plus rien ne lui appartenait, sinon une phrase, apprise par cœur, recopiée trois fois à l'encre pour la tenir. *À soixante, le corps comprend que tu restes.*
+Elle avait traversé quelque chose et ne savait pas quoi. Elle se rappelait une cuisine, une lampe, une main d'homme âgé sur la sienne, un front brûlant sous un petit éclat rouge. Elle se rappelait être descendue à travers des couches de sommeil de plus en plus épaisses. Il y avait eu des voix de femmes qu'elle n'avait jamais entendues et qui l'appelaient par son nom, des nuits qui se superposaient comme des draps étendus. À la fin, plus rien ne lui appartenait, sinon une phrase, apprise par cœur, recopiée trois fois à l'encre pour la tenir. *À soixante, le corps comprend que tu restes.*
 
 Elle ne se rappelait plus de qui était l'écriture.
 
@@ -32,7 +32,7 @@ Elle porta la main à sa bouche. Ce ne fut pas sa main. Courte, large, des ongle
 
 Quarante. Quarante et un.
 
-Elle voulut dire le nom de son fils, pour l'avoir à voix haute, pour s'accrocher. Elle le chercha. Il était là, juste derrière quelque chose, comme un objet tombé derrière un meuble : elle en voyait le contour, la première lettre, peut-être. Rien d'autre. Elle savait seulement qu'il avait quinze ans, qu'il avait tenu un crayon entre le pouce et le majeur. Et elle venait de laisser un vieux médecin ouvrir le crâne de son fils, de ses mains douces, parce qu'elle le lui avait demandé. Lui ne savait pas pourquoi.
+Elle voulut dire le nom de son fils, pour l'avoir à voix haute, pour s'accrocher. Elle le chercha. Il était là, juste derrière, comme un objet tombé derrière un meuble : elle en voyait le contour, la première lettre, peut-être. Rien d'autre. Elle savait seulement qu'il avait quinze ans, qu'il avait tenu un crayon entre le pouce et le majeur. Et elle venait de laisser un vieux médecin ouvrir le crâne de son fils, de ses mains douces, parce qu'elle le lui avait demandé. Lui ne savait pas pourquoi.
 
 *Non.* Elle ne pensa pas plus loin. Elle compta.
 

@@ -6,7 +6,7 @@
 
 Hélène Varenne mourut le 8 mars 2041, à quatre heures de l'après-midi, par un jour de grésil, dans son lit de fer peint, sous le crucifix qu'elle n'avait jamais enlevé.
 
-Elle avait refusé l'hôpital. Elle avait dit au médecin : « Je suis chez moi. » Il avait haussé les épaules, laissé une ordonnance, promis de repasser. Elle avait gardé ses lunettes, son tricot, sa théière sur la table de nuit. Elle respirait avec un bruit de papier froissé. Elle avait quatre-vingt-un ans. Elle n'avait jamais eu l'air si petite.
+Elle avait refusé l'hôpital. Elle avait dit au médecin : « Je suis chez moi. » Il avait haussé les épaules, laissé une ordonnance, promis de repasser. Elle avait gardé ses lunettes, son tricot, sa théière sur la table de nuit. Elle respirait avec un bruit de papier froissé. Elle avait quatre-vingt-un ans et n'avait jamais eu l'air si petite.
 
 Iris s'assit à son chevet à la sortie du collège. Elle avait treize ans. Elle posa son cartable. Elle prit la main de la vieille femme, qui était froide, sèche, tachée de brun. Elle la tint sans parler. Sophia, dans la cuisine, faisait chauffer de l'eau pour la quatrième fois. Elle ne savait plus que faire de ses mains.
 
@@ -30,7 +30,7 @@ Elle ferma les yeux. Elle avait un sourire un peu égaré, d'enfant qui écoute 
 
 — Tu sais.
 
-Iris hésita. Elle regarda le visage creusé, les paupières bleues, la bouche entrouverte. Elle avait toujours chanté pour elle seule, dans les nuits de la Croix-Rousse, quand les voix se taisaient. Elle ne l'avait jamais fait devant quelqu'un. Elle se pencha. Elle chanta, très bas, les deux couplets.
+Iris hésita. Elle regarda le visage creusé, les paupières bleues, la bouche entrouverte. Elle avait toujours chanté pour elle seule, dans les nuits de la Croix-Rousse, quand les voix se taisaient. Elle ne l'avait jamais fait devant quelqu'un. Elle se pencha. Elle chanta à mi-voix, les deux couplets.
 
 *Dors, la rivière, dors sous le pont,*
 *la lune a mis ses bas de coton,*
@@ -109,7 +109,7 @@ Elle mourut une demi-heure plus tard, sans bruit.
 
 Iris le comprit en voyant Sophia lever la tête. À l'extérieur, le grésil cessa de taper aux vitres : un silence brusque, très pur, comme celui qui suit une dernière note. Elle resta immobile. Elle regarda le visage de sa grand-mère, soudain lisse, très jeune, d'une paix d'enfant.
 
-Elle n'avait pas peur. Elle avait connu des mots plus durs. Elle posa ses lèvres sur le front de la morte. Elle y sentit un goût de thé, de laine, de très vieux papier.
+Elle n'avait pas peur et avait connu des mots plus durs. Elle posa ses lèvres sur le front de la morte. Elle y sentit un goût de thé, de laine, de très vieux papier.
 
 Elle dit à voix basse, pour que sa mère n'entende pas :
 

@@ -46,7 +46,7 @@ Il rit, très doucement. Elle sentit contre son flanc le tressaillement de son �
 
 — Non, dit Jean. Jamais.
 
-Elle ne dit rien. Elle chercha sa main sous la couverture, la trouva, la prit. Elle la tint un moment. Elle la porta à ses lèvres. Elle embrassa les phalanges, une à une, avec une lenteur de prière.
+Elle ne dit rien et chercha sa main sous la couverture, la trouva, la prit. Elle la tint un moment et la porta à ses lèvres. Elle embrassa les phalanges, une à une, avec une lenteur de prière.
 
 ---
 
@@ -58,7 +58,7 @@ Il l'appela par son nom, très bas, à l'oreille.
 
 *Rose.*
 
-Elle ne dit rien. Elle l'étreignit plus fort. Elle sentit, tout au fond d'elle, très loin, quelqu'un qui détournait les yeux avec une délicatesse infinie, qui se tenait dans un coin de l'ombre, les mains sur la bouche, comme une enfant qui a eu le malheur de pousser une porte. Elle sentit qu'on lui rendait cette nuit tout entière.
+Elle ne dit rien et l'étreignit plus fort. Elle sentit, tout au fond d'elle, très loin, quelqu'un qui détournait les yeux avec une délicatesse infinie, qui se tenait dans un coin de l'ombre, les mains sur la bouche, comme une enfant qui a eu le malheur de pousser une porte. Elle sentit qu'on lui rendait cette nuit tout entière.
 
 *Merci.*
 

@@ -96,7 +96,7 @@ Il dit :
 
 — Je viendrai.
 
-C'était vrai. Il y serait. Il serait là, au fond de la salle, le 14 mai 2177, en veste neuve, une fleur à la boutonnière. Il porterait la bague. Il se tiendrait droit. Il verrait Tanguy pleurer, devant l'officiant, en riant, et il penserait : *c'est donc ça, un jour qu'on voudrait garder.*
+C'était vrai. Il y serait. Il serait là, au fond de la salle, le 14 mai 2177, en veste neuve, une fleur à la boutonnière. Il porterait la bague et se tiendrait droit. Il verrait Tanguy pleurer, devant l'officiant, en riant, et il penserait : *c'est donc ça, un jour qu'on voudrait garder.*
 
 Il le garderait.
 
@@ -140,7 +140,7 @@ Kerr resta un moment sans répondre. La pluie s'était changée en bruine. Il re
 
 — De rester.
 
-Tanguy le regarda. Il ne rit pas. Il passa le bras autour de ses épaules, et ils restèrent côte à côte, trempés, devant l'étang, dans la nuit. Il dit, très bas :
+Tanguy le regarda. Il ne rit pas. Il passa le bras autour de ses épaules, et ils restèrent côte à côte, trempés, devant l'étang, dans la nuit. Il dit à mi-voix :
 
 — Alors reste.
 

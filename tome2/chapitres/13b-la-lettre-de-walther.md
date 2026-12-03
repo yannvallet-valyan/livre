@@ -67,7 +67,7 @@
 
 Il relut la lettre trois fois, à la lueur de la lampe.
 
-Il la plia en quatre. Il la glissa dans une enveloppe, écrivit l'adresse — *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich* —, y colla un timbre. Il la posa sur le coin du bureau. Il resta à la regarder.
+Il la plia en quatre. Il la glissa dans une enveloppe, écrivit l'adresse — *Mme Margrit Brunner, Bahnhofstrasse 14, Zürich* —, y colla un timbre. Il la posa sur le coin du bureau et resta à la regarder.
 
 Le lendemain matin, il la reprit, sans l'ouvrir. Il la rangea dans le tiroir du bas, sous les plans, avec le portefeuille de son père, un canif, une photographie d'enfants sur une plage.
 

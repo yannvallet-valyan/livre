@@ -66,7 +66,7 @@ Lise ne sourit pas. Elle ouvrit sa mallette, en sortit une petite boîte blanche
 
 — Garde-la. Tu n'es pas obligée.
 
-Elle se leva. Elle serra la main de Théo, qui ne la lui rendit qu'à moitié. Elle caressa les cheveux de Sacha, sans qu'il lève les yeux de son livre. Elle partit sans plus rien dire.
+Elle se leva et serra la main de Théo, qui ne la lui rendit qu'à moitié. Elle caressa les cheveux de Sacha, sans qu'il lève les yeux de son livre. Elle partit sans plus rien dire.
 
 ---
 
@@ -112,7 +112,7 @@ Il s'arrêta.
 
 *Ce n'est pas un hôte. C'est un garçon de dix-sept ans que son père a vidé. Il s'appelait Théo. Je ne dois pas l'oublier.*
 
-Il posa le crayon. Il ferma les yeux. Il se rappela le premier jour, en 2046, dans la maison blanche, quand il s'était réveillé dans ce corps maigre, aux membres lisses, aux yeux d'enfant. Il se rappela le silence : un silence parfait, sans cri, sans plainte. Il avait compris alors que personne n'était à l'intérieur. Qu'il n'avait volé personne. Il avait senti, avec une joie atroce, qu'il pouvait enfin respirer sans faire de mal.
+Il posa le crayon et ferma les yeux. Il se rappela le premier jour, en 2046, dans la maison blanche, quand il s'était réveillé dans ce corps maigre, aux membres lisses, aux yeux d'enfant. Il se rappela le silence : un silence parfait, sans cri, sans plainte. Il avait compris alors que personne n'était à l'intérieur. Qu'il n'avait volé personne. Il avait senti, avec une joie atroce, qu'il pouvait enfin respirer sans faire de mal.
 
 Il n'avait pas pensé que cette absence aurait une odeur.
 
@@ -122,11 +122,11 @@ Il se leva. Il alla à la fenêtre. Dans le jardin, la lune éclairait la maison
 
 *Dors, la rivière, dors sous le pont.*
 
-Il resta immobile. Il la regarda faire. Il s'appuya contre la planche, le front contre le verre froid, les mains à plat de part et d'autre. Il resta ainsi, dans la même position, comme un homme qui prie.
+Il resta immobile et la regarda faire. Il s'appuya contre la planche, le front contre le verre froid, les mains à plat de part et d'autre. Il resta ainsi, dans la même position, comme un homme qui prie.
 
 Il pensa à ce qu'il lui devait.
 
-Il lui devait tout. Il lui devait le seul temps où il avait été heureux. Il lui devait un fils, qu'il n'avait pas demandé. Il lui devait de n'avoir pas su, ni dit, ni refusé. Il lui devait de la regarder vieillir, à rebours, sans jamais pouvoir lui dire que chacun de ses cheveux blancs était un chapitre qu'il avait lu.
+Il lui devait tout et lui devait le seul temps où il avait été heureux. Il lui devait un fils, qu'il n'avait pas demandé, et lui devait de n'avoir pas su, ni dit, ni refusé. Il lui devait de la regarder vieillir, à rebours, sans jamais pouvoir lui dire que chacun de ses cheveux blancs était un chapitre qu'il avait lu.
 
 Et à ce qu'il allait lui faire.
 
@@ -134,7 +134,7 @@ La nuit du 11 au 12 décembre 2065, il le savait depuis toujours, il s'assiérai
 
 — Je suis désolé, dit-il à voix haute, à la vitre.
 
-Elle ne l'entendit pas. Elle s'essuya les mains. Elle éteignit la lampe. Elle monta se coucher.
+Elle ne l'entendit pas et s'essuya les mains. Elle éteignit la lampe et monta se coucher.
 
 Il resta seul dans la cabane, sous la clarté de la lune. Il rouvrit le cahier. Il écrivit, très lentement, d'une main qui tremblait pour la première fois :
 

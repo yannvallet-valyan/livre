@@ -118,13 +118,13 @@ Elle ne demanda pas ce que cela voulait dire. Elle resta dans ses bras, comme qu
 
 Elle garda le caillou toute sa vie.
 
-Elle l'emporta quand elle quitta le refuge, à vingt-deux ans, pour suivre un homme qu'elle avait épousé, un horloger de la vallée. Elle le posa sur sa table de chevet, dans une maison claire, au bord d'une rivière. Elle eut deux enfants, un garçon et une fille. Elle leur montra le caillou, un soir d'orage. Elle leur dit : « Il y a un monsieur qui l'a donné à votre grand-père. Il disait qu'on peut tenir. »
+Elle l'emporta quand elle quitta le refuge, à vingt-deux ans, pour suivre un homme qu'elle avait épousé, un horloger de la vallée. Elle le posa sur sa table de chevet, dans une maison claire, au bord d'une rivière. Elle eut deux enfants, un garçon et une fille, et leur montra le caillou, un soir d'orage. Elle leur dit : « Il y a un monsieur qui l'a donné à votre grand-père. Il disait qu'on peut tenir. »
 
 Ils demandèrent : « Tenir quoi ? »
 
 Elle dit : « Je ne sais pas. Mais c'est important. »
 
-Elle mourut à quatre-vingt-un ans, dans son lit, entourée de petits-enfants. Elle avait, dans sa main fermée, un caillou blanc, que personne ne lui retira. Elle ne parla plus pendant ses dernières heures. Elle compta, à voix basse, avec une patience infinie, de un à cinquante-neuf.
+Elle mourut à quatre-vingt-un ans, dans son lit, entourée de petits-enfants. Elle avait, dans sa main fermée, un caillou blanc, que personne ne lui retira. Elle ne parla plus pendant ses dernières heures et compta, à voix basse, avec une patience infinie, de un à cinquante-neuf.
 
 Quand elle arriva au bout, elle s'arrêta.
 

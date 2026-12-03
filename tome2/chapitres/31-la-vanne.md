@@ -66,7 +66,7 @@ Il se redressa sur les genoux de sa mère, les cheveux collés d'un côté. Il r
 
 — Je suis là, dit Rose.
 
-Il leva les yeux vers elle. Il la regarda, sérieusement. Il tendit la main, la posa sur sa joue. Il dit :
+Il leva les yeux vers elle et la regarda, sérieusement. Il tendit la main, la posa sur sa joue. Il dit :
 
 — Tu pleures pas.
 
@@ -78,7 +78,7 @@ Rose se figea. Elle ne répondit pas. Elle serra l'enfant contre elle, plus fort
 
 *Il l'a entendue.* Elle pensa : *il l'a toujours entendue.*
 
-Elle le berça. Elle chanta, très bas, sans pouvoir s'arrêter, les deux couplets qu'elle ne s'était jamais appris. Quand elle arriva au bout du deuxième, elle se détendit, comme une main qui se relâche. Elle se tut. Elle n'essaya pas de chanter le troisième.
+Elle le berça. Elle chanta à mi-voix, sans pouvoir s'arrêter, les deux couplets qu'elle ne s'était jamais appris. Quand elle arriva au bout du deuxième, elle se détendit, comme une main qui se relâche. Elle se tut. Elle n'essaya pas de chanter le troisième.
 
 ---
 

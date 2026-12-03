@@ -24,7 +24,7 @@ Il sourit. C'était un sourire qu'elle n'aimait pas toujours : trop mesuré, tro
 
 ---
 
-Bastien Kerr les reçut dans un salon blanc, aux murs nus, avec deux canapés de cuir clair, un piano à queue fermé, une grande baie vitrée qui donnait sur le lac. Il avait cinquante-cinq ans. Il avait les cheveux gris, courts, la peau lisse, d'une propreté presque transparente, et ces yeux d'un bleu très pâle qui ne se fixaient jamais. Il se leva. Il lui tendit la main, avec ce sourire de publicité qu'on lui connaissait.
+Bastien Kerr les reçut dans un salon blanc, aux murs nus, avec deux canapés de cuir clair, un piano à queue fermé, une grande baie vitrée qui donnait sur le lac. Il avait cinquante-cinq ans. Il avait les cheveux gris, courts, la peau lisse, d'une propreté presque transparente, et ces yeux d'un bleu très pâle qui ne se fixaient jamais. Il se leva et lui tendit la main, avec ce sourire de publicité qu'on lui connaissait.
 
 — Mademoiselle Varenne. Je suis ravi.
 
@@ -34,7 +34,7 @@ Bastien Kerr les reçut dans un salon blanc, aux murs nus, avec deux canapés de
 
 Théo n'avait jamais parlé de lui. Iris le savait. À la façon dont il prononça la phrase, il l'avait dite cent fois, à cent autres personnes, sans plus y croire qu'à une formule de cuisine.
 
-Ils dînèrent à huit heures dans une salle à manger aussi blanche que le salon, autour d'une table de verre trop grande pour trois. Une domestique silencieuse, qu'on appelait Madame Aubert, servit une soupe froide, un poisson, des légumes vapeur. Sur la table, une carafe d'eau, pas de vin. Bastien mangeait avec une lenteur de métronome. Il posait sa fourchette entre chaque bouchée, s'essuyait les lèvres, reprenait. Il parlait peu. Il posait des questions courtoises : d'où elle venait, ce qu'elle faisait, si elle se plaisait. Il n'écoutait pas les réponses.
+Ils dînèrent à huit heures dans une salle à manger aussi blanche que le salon, autour d'une table de verre trop grande pour trois. Une domestique silencieuse, qu'on appelait Madame Aubert, servit une soupe froide, un poisson, des légumes vapeur. Sur la table, une carafe d'eau, pas de vin. Bastien mangeait avec une lenteur de métronome. Il posait sa fourchette entre chaque bouchée, s'essuyait les lèvres, reprenait, et parlait peu. Il posait des questions courtoises : d'où elle venait, ce qu'elle faisait, si elle se plaisait. Il n'écoutait pas les réponses.
 
 Elle remarqua, au fond de la salle, sur une console, une photographie. Un petit garçon de cinq ans, en maillot rayé, sur un ponton, qui riait en tendant un caillou blanc. Le cadre était d'argent. Le verre était très propre.
 
@@ -72,7 +72,7 @@ Ils prirent le café au salon. Bastien s'assit sur le canapé, les mains croisé
 
 — Il n'y en a jamais assez.
 
-Il but une gorgée. Il resta ainsi, immobile, le regard fixé sur l'eau grise. Il dit, très bas :
+Il but une gorgée. Il resta ainsi, immobile, le regard fixé sur l'eau grise. Il murmura :
 
 — Je dors près des bacs, vous savez. Au laboratoire. J'ai un lit de camp, à côté du numéro sept. Théo ne vous l'a pas dit ?
 

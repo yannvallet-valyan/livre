@@ -8,7 +8,7 @@ Tanguy mourut à soixante-douze ans, un matin de juin 2229, sur un banc, devant 
 
 Il avait vieilli à la façon dont on s'attendait qu'il vieillisse : en riant. Il avait gardé le visage rond, les taches de rousseur, que le temps avait multipliées jusqu'à en faire une carte. Ses cheveux étaient devenus d'un blanc de lait. Il avait perdu quelques dents, un peu d'équilibre, la plupart de ses souvenirs. Il avait gardé le reste : la voix, trop forte ; les bras, trop larges ; ce besoin de toucher les gens quand il leur parlait. Les soirs d'été, il montrait aux petits, au-dessus de la crête, une étoile qui avançait toute seule, un peu plus faible chaque année. « Ceux d'en haut, disait-il. Ils comptent, eux aussi. » Il ne savait plus qui le lui avait appris.
 
-On disait de lui, au refuge, qu'il avait « un trou ». Quelque part, dans les années de sa jeunesse, il manquait un morceau. Il ne savait pas lequel. Il parlait de sa mère, de ses noces, de la naissance de Lison. Il parlait d'un jardin, d'un pommier, d'une niche dans une galerie, avec une lampe et un jeu de dames sans pions. Il disait : « J'avais un ami. » On lui demandait : « Comment il s'appelait ? » Il répondait : « Je ne sais pas. Je ne sais plus. » Il souriait, un peu tristement, comme quelqu'un qui cherche ses lunettes sur son nez.
+On disait de lui, au refuge, qu'il avait « un trou ». Quelque part, dans les années de sa jeunesse, il manquait un morceau. Il ne savait pas lequel et parlait de sa mère, de ses noces, de la naissance de Lison. Il parlait d'un jardin, d'un pommier, d'une niche dans une galerie, avec une lampe et un jeu de dames sans pions. Il disait : « J'avais un ami. » On lui demandait : « Comment il s'appelait ? » Il répondait : « Je ne sais pas. Je ne sais plus. » Il souriait, un peu tristement, comme quelqu'un qui cherche ses lunettes sur son nez.
 
 Lison avait gardé le caillou blanc. Elle le prêtait, chaque été, à l'un des petits, quand on les montait voir leur arrière-grand-père, avec mille recommandations.
 
@@ -42,7 +42,7 @@ Tanguy ferma les yeux. Il sourit.
 
 — Alors pourquoi Mamie a le caillou ?
 
-Il rouvrit les yeux. Il regarda l'enfant, ses petites mains, son front têtu. Il prit le galet blanc, poli, usé, que le petit serrait dans son poing depuis le matin. Il le tint un moment, puis le reposa dans sa paume. L'enfant le regarda avec un respect extrême.
+Il rouvrit les yeux et regarda l'enfant, ses petites mains, son front têtu. Il prit le galet blanc, poli, usé, que le petit serrait dans son poing depuis le matin. Il le tint un moment, puis le reposa dans sa paume. L'enfant le regarda avec un respect extrême.
 
 — Parce que je ne l'ai pas oublié tout à fait, dit-il.
 
@@ -84,13 +84,13 @@ L'enfant ferma les yeux. Il compta, à voix haute, de sa petite voix pointue, av
 
 — Qui ?
 
-Tanguy regarda le ciel. Il était très clair, d'un bleu sans nuage. Un oiseau passait, très haut. Il sentit, dans sa poitrine, quelque chose qui se déliait, doucement, comme un nœud qu'on défait.
+Tanguy regarda le ciel. Il était très clair, d'un bleu sans nuage. Un oiseau passait, très haut. Il sentit, dans sa poitrine, un lien qui se déliait, doucement, comme un nœud qu'on défait.
 
 — Je ne sais pas, dit-il. Mais je crois qu'il va venir.
 
-Il referma les yeux. Il sentit le poids de l'enfant sur ses genoux. Il sentit le soleil sur son visage. Il sentit la chaleur, à côté de lui, sur le banc : quelqu'un s'était assis. Il n'avait entendu aucun pas.
+Il referma les yeux et sentit le poids de l'enfant sur ses genoux. Il sentit le soleil sur son visage. Il sentit la chaleur, à côté de lui, sur le banc : quelqu'un s'était assis. Il n'avait entendu aucun pas.
 
-Il ne regarda pas. Il dit, très bas :
+Il ne regarda pas. Il murmura :
 
 — Tu es en retard.
 
@@ -128,7 +128,7 @@ Il y eut un silence. L'oiseau avait disparu. Le petit Léo, sur ses genoux, comp
 
 — De rester.
 
-Tanguy sourit. Il avait les yeux fermés, le visage tourné vers le soleil. Il ne dit rien. Il sentit une main chaude se poser sur la sienne, sur le banc. Il la serra.
+Tanguy sourit. Il avait les yeux fermés, le visage tourné vers le soleil. Il ne dit rien. Il sentit une main chaude se poser sur la sienne, sur le banc, et la serra.
 
 Quand Lison vint chercher l'enfant, à midi, elle trouva son père assis, la tête penchée en arrière, les mains ouvertes, un sourire immense sur le visage. Le petit comptait toujours, à côté de lui, sans s'être aperçu de rien.
 

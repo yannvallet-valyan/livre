@@ -122,7 +122,7 @@ Elle s'arrêta au coin de la rue.
 
 Une silhouette l'attendait, sous le réverbère. Un homme, debout, les mains dans les poches, la tête nue. Il avait un manteau sombre, une démarche de pasteur, une façon de se tenir très droit. Iris reconnut Théo.
 
-Il s'avança d'un pas. Il dit quelque chose. Iris ne l'entendit pas. Lise se figea. Il y eut un silence. Puis Théo tendit la main, très lentement, et lui posa sur l'épaule un objet léger, que la nuit empêcha de voir.
+Il s'avança d'un pas. Il dit un mot. Iris ne l'entendit pas. Lise se figea. Il y eut un silence. Puis Théo tendit la main, très lentement, et lui posa sur l'épaule un objet léger, que la nuit empêcha de voir.
 
 Lise tourna la tête. Elle regarda Iris, de loin. Elle leva la main, un geste très las, qui ressemblait à un adieu. Puis elle suivit Théo, sans résister, vers la rue du lac.
 
@@ -138,7 +138,7 @@ Théo rentra à minuit, seul. Il enleva son manteau, le posa sur le dossier d'un
 
 — De se défaire de quoi ?
 
-Il ne répondit pas. Il vint se placer devant elle. Il lui prit le visage entre les mains. Il dit, très doucement :
+Il ne répondit pas et vint se placer devant elle. Il lui prit le visage entre les mains. Il dit, très doucement :
 
 — Je te demande une seule chose. Ne lui en veux pas.
 

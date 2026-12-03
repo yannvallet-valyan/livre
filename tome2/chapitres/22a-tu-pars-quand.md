@@ -148,7 +148,7 @@ Elle monta les dernières marches en faisant craquer le bois, exprès. Quand ell
 
 — Il triche, dit Sacha. Il me laisse gagner.
 
-Elle posa le linge sur la chaise. Elle mit la soupe à chauffer. Elle ne leur dit rien de ce qu'elle avait entendu. Elle ne le dit jamais à personne.
+Elle posa le linge sur la chaise et mit la soupe à chauffer. Elle ne leur dit rien de ce qu'elle avait entendu et ne le dit jamais à personne.
 
 ---
 
@@ -174,7 +174,7 @@ Elle sentit son bras se crisper autour d'elle. Elle compta trois battements de s
 
 — Non, dit Théo.
 
-Elle se retourna. Elle chercha son visage, dans l'obscurité, du bout des doigts. Elle trouva sa joue. Elle était mouillée.
+Elle se retourna et chercha son visage, dans l'obscurité, du bout des doigts. Elle trouva sa joue. Elle était mouillée.
 
 Elle ne posa pas d'autre question. Elle avait trente-quatre ans, un fils qui gardait le pain d'un mort, un homme qui pleurait sans bruit dans son lit, et elle décida, cette nuit-là, avec une lucidité dont elle eut honte toute sa vie, qu'elle préférait ne pas savoir.
 
