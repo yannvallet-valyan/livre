@@ -64,7 +64,7 @@ Il y arriva vers quatre heures. La lune, à son dernier quartier, était haute a
 
 Il s'assit sur le muret. Il regarda l'eau.
 
-Il avait sous les yeux un autre lac : une plage, à Annecy, en août 2022, et un petit corps sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Cet homme-là, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. *Je lui dois trois minutes.*
+Il avait sous les yeux un autre lac : une plage, à Annecy, en août 2022, et un petit corps sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Et il y avait cet homme-là, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. *Je lui dois trois minutes.*
 
 Il se leva. Il enleva son manteau. Il le plia, avec soin, sur le muret. Il posa dessus ses souliers, ses chaussettes, sa montre. Il garda son pantalon et sa chemise. Il avança, pieds nus, sur les planches du ponton. Elles étaient froides, mouillées de gel. Il s'arrêta au bout.
 

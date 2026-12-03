@@ -200,7 +200,7 @@ Iris, au fond d'elle, avait tout lu. Elle ne trouva pas à redire.
 
 Elles se parlèrent beaucoup, ensuite, dans les jours qui suivirent. Elles ne se parlaient pas à voix haute, à cause de Jean. Elles se parlaient dans la tête, en silence, à l'envers des gestes, par bribes, comme deux sœurs qui partagent un lit. Rose pétrissait. Iris écoutait. Rose lavait. Iris corrigeait un mot. Rose disait : « Tais-toi. » Iris se taisait.
 
-Elle apprit des choses que nul ne lui avait dites.
+Iris apprit des choses que nul ne lui avait dites.
 
 Elle apprit que Rose détestait les oignons, qu'elle en mangeait pourtant à chaque repas, par devoir. Que son père l'avait appelée « Rosette » jusqu'à sa mort, et qu'elle ne le supportait pas. Que sa plus grande peur n'était pas de perdre sa maison, mais de ne pas savoir où mourir. Qu'elle avait aimé un garçon, avant Jean, un berger du nom d'Émile, mort en Indochine, qui lui avait offert une bague de laiton. Qu'elle l'avait gardée sous le plancher, dans un mouchoir. Qu'elle ne l'avait jamais dit.
 

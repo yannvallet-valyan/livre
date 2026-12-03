@@ -338,3 +338,16 @@ Le T3 avait des repères en italique ; ils sont convertis au format `####` du T1
 
 ## Séance 4 — Lisibilité des trois Iris et style (V3.111)
 Question de l'auteur : « Le lecteur peut-il suivre ? » Diagnostic : le T3 l'expliquait bien (`06`), mais trois points faibles. (1) T2 `01` s'ouvre sur « Iris » en 1958 : un lecteur du T1 pense à l'enfant à la craie de 2130 ; rien ne disait avant `07` qu'il s'agit d'une autre femme, née en 2027. (2) Le même prénom n'était pas justifié (Sophia : « Ça m'est venu »). (3) Au T3, l'archiviste réapparaît (`03`) juste après la mort de l'Iris du T2, et la scène du cristal (`40`) ne disait pas laquelle était laquelle. Corrections : voir `canon.md` (V3.111). Style : voir `revision-stylistique.md`.
+
+## Séance 5 — Vérifications (V3.113)
+- **Repères `####`** (T2 67, T3 70) comparés aux années citées dans chaque chapitre : tous cohérents (les autres années sont des souvenirs ou des projections). Les deux Annecy sont distincts : noyade du premier Théo (août 2022, T3 `04`, `29`) et heure rendue à Bastien avec le second Théo (14 août 2032, T3 `15e`).
+- **Âges** : script sur toutes les phrases « Nom + N ans » contre `chronologie-trilogie.md` §1 → aucun écart réel (seulement des retours en arrière, des durées et des âges de 2026).
+- **Annexe `43-annexe-le-cristal.md`** contre les 13 règles : conforme (sang/passé, Rouille/avenir, consentement, briser/noyer, 1958-1980-2026). Corrigé : « Elle protège encore les hôtes » → « Cette fausse règle protège… ».
+- **Clarté au milieu des scènes** (paragraphe en « Il/Elle » après un paragraphe qui nomme les deux occupants d'un corps) : 16 reprises nommées (Iris/Rose en 1958, Mathis, Kerr/Bastien, Ruben, Walther, Iris dans Mathis).
+- T3 `29` : phrase sans verbe réparée (« Et il y avait cet homme-là… »).
+- **Rendu** : site (capture mobile) et EPUB : repère en italique centré, note de K. en italique, aucune erreur console.
+
+### Reste à faire
+1. Relecture stylistique complète, chapitre par chapitre, des T2 et T3 (« quelque chose » ≈ 75 par tome, « très bas » ≈ 35, incises moyennes, dialogues d'adultes à maximes).
+2. Points ouverts laissés volontairement (décision de l'auteur) : lampe de Rose retrouvée en 2026 sans origine ; « un garçon qui irait à l'école » (T3 `39`) ; nuits de K. dans Walther en 1958 (tours superposés).
+3. Notes de l'auteur `99-note-de-lauteur.md` (T2, T3) non relues.

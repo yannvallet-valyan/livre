@@ -10,7 +10,7 @@ Ce n'était pas une machine compliquée : un moteur diesel de la taille d'une ar
 
 Elle prit la clé. Elle dévissa six boulons sur douze. Les mains de Rose, qui avaient tordu tant de draps, y mettaient une force dont Iris n'aurait pas été capable seule, et elle sentit, avec une honte sourde, que le corps y prenait plaisir.
 
-Elle remit la clé au clou. Elle rentra par le talus, courbée, une main sur la bouche pour ne pas rire, ou pour ne pas pleurer. Elle ne sut pas lequel.
+Iris remit la clé au clou. Elle rentra par le talus, courbée, une main sur la bouche pour ne pas rire, ou pour ne pas pleurer. Elle ne sut pas lequel.
 
 ---
 

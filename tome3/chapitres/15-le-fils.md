@@ -10,7 +10,7 @@ C'était la phrase qu'il se répétait, certains soirs, quand le lac prenait la 
 
 Théo naquit le 14 janvier 2029, à Genève, d'une femme que Bastien avait à peine connue. Elle s'appelait Mélanie. Elle l'avait quitté deux mois après la naissance, avec un chèque et une lettre. On lui avait confié l'enfant dans une couverture bleue, à la clinique, un matin de brouillard. Kerr l'avait pris dans ses bras. Il avait trente-huit ans, dans le corps de Bastien, et vingt-sept dans la tête. Il n'avait jamais tenu de nouveau-né. Il avait senti, contre sa poitrine, un petit cœur qui battait très vite, et il avait pensé, très clairement : *je suis en train de commettre un crime.*
 
-Il l'éleva.
+Kerr l'éleva.
 
 Il le fit à la façon dont on remplit un contrat : avec soin, avec méthode. Il lui apprit à marcher, à parler, à lire. Il lui apprit la politesse : un sourire ajusté, un salut précis, un « merci » à chaque porte. Il l'emmenait au bord du lac, le dimanche, lui montrait comment faire rebondir un caillou. Il lui racontait des histoires de poissons qui parlent. Il restait des soirs entiers assis au bord de son lit, la main sur sa poitrine, à compter ses souffles. L'enfant s'endormait en l'appelant « papa ».
 
@@ -72,7 +72,7 @@ Le garçon la prit. Il l'avala, avec un peu d'eau. Il leva les yeux. Il sourit, 
 
 Kerr sortit dans le couloir. Il s'adossa au mur. Il demeura immobile, le front contre la pierre, à écouter, très loin dans sa poitrine, un petit cri étouffé. Bastien hurlait. Il ne savait pas pourquoi. Il savait seulement que quelque chose d'irréparable venait d'être commis, et qu'il n'avait pas le droit de l'arrêter.
 
-Il ne se pardonna jamais ce soir-là. Il le fit pourtant, cent fois, pendant un an.
+Kerr ne se pardonna jamais ce soir-là. Il le fit pourtant, cent fois, pendant un an.
 
 Les pilules firent leur travail. Un matin de janvier 2046, le garçon ne reconnut plus personne. Il resta assis au bout de la table, une cuillère à la main, les yeux grands ouverts sur un monde où plus personne n'habitait. Alors Kerr s'approcha. Il lui prit la main. Il la tint longtemps.
 

@@ -142,7 +142,7 @@ Elle ne s'est jamais dit la vérité : qu'elle avait cru, parce que c'était la 
 
 Odette posa sa main sur la sienne. Une main de boulangère, rêche, sèche, aux articulations épaisses. Iris sentit sous la paume le pouls : un battement lent, régulier, qui comptait. Cinquante-neuf. Elle s'arrêta de respirer. Le pouls marqua un temps, un vide, la place exacte d'une marche manquante, puis reprit, comme celui de quelqu'un qui ne connaît pas la suite.
 
-Elle retira sa main.
+Iris retira sa main.
 
 — Qu'est-ce que vous êtes ? demanda-t-elle.
 

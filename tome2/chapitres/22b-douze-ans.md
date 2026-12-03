@@ -22,7 +22,7 @@ Une silhouette se tenait, à vingt mètres de lui, sur la berge, immobile. Un ho
 
 Il le reconnut. C'était Théo Kerr. C'était le compagnon d'Iris. Un homme qu'il avait toujours trouvé étrange, d'une politesse impeccable, avec cette façon de vous regarder comme s'il vous retrouvait après une longue absence.
 
-Il resta immobile. Il resta là, dans l'ombre du ponton, jusqu'à l'aube. Il vit Théo parler une heure, s'asseoir sur un rocher, ouvrir un petit cahier, y écrire. Il le vit lever les yeux vers la lune, comme quelqu'un qui compte.
+Mathis resta immobile. Il resta là, dans l'ombre du ponton, jusqu'à l'aube. Il vit Théo parler une heure, s'asseoir sur un rocher, ouvrir un petit cahier, y écrire. Il le vit lever les yeux vers la lune, comme quelqu'un qui compte.
 
 Il rentra chez lui à six heures. Il ouvrit son cahier. Il écrivit :
 

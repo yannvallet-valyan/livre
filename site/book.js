@@ -13664,7 +13664,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle avait fini par laisser des mots sur le mur, en ôtant de son écriture toutes les lettres qui l'auraient trahie. *Le lait a tourné. Anselme a de la fièvre à gauche, la joue.* Le lendemain matin, une autre main avait répondu, au charbon, d'une écriture appliquée, un peu raide : *Je sais.*"
+     "s": "Iris avait fini par laisser des mots sur le mur, en ôtant de son écriture toutes les lettres qui l'auraient trahie. *Le lait a tourné. Anselme a de la fièvre à gauche, la joue.* Le lendemain matin, une autre main avait répondu, au charbon, d'une écriture appliquée, un peu raide : *Je sais.*"
     },
     {
      "t": "p",
@@ -15219,7 +15219,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle savait désormais quelle marche de l'escalier craquait. Elle savait quelle fenêtre fermait mal. Elle avait appris à ne pas heurter le seau d'eau, à poser le pied à plat sur le troisième carreau. Elle avait appris que, vers trois heures, un renard traversait la cour, que les poules l'entendaient et se taisaient. Elle connaissait le bruit du vent dans la gouttière, qui ressemblait à un soupir de vieille. Elle commençait à aimer la maison."
+     "s": "Iris savait désormais quelle marche de l'escalier craquait. Elle savait quelle fenêtre fermait mal. Elle avait appris à ne pas heurter le seau d'eau, à poser le pied à plat sur le troisième carreau. Elle avait appris que, vers trois heures, un renard traversait la cour, que les poules l'entendaient et se taisaient. Elle connaissait le bruit du vent dans la gouttière, qui ressemblait à un soupir de vieille. Elle commençait à aimer la maison."
     },
     {
      "t": "p",
@@ -17343,7 +17343,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle remit la clé au clou. Elle rentra par le talus, courbée, une main sur la bouche pour ne pas rire, ou pour ne pas pleurer. Elle ne sut pas lequel."
+     "s": "Iris remit la clé au clou. Elle rentra par le talus, courbée, une main sur la bouche pour ne pas rire, ou pour ne pas pleurer. Elle ne sut pas lequel."
     },
     {
      "t": "hr"
@@ -17779,7 +17779,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle retira sa main."
+     "s": "Iris retira sa main."
     },
     {
      "t": "p",
@@ -20046,7 +20046,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle prit Anselme dans ses bras. Il dormait encore, le front contre son épaule, les poings serrés sous le menton."
+     "s": "Iris prit Anselme dans ses bras. Il dormait encore, le front contre son épaule, les poings serrés sous le menton."
     },
     {
      "t": "p",
@@ -21913,7 +21913,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle apprit des choses que nul ne lui avait dites."
+     "s": "Iris apprit des choses que nul ne lui avait dites."
     },
     {
      "t": "p",
@@ -22802,7 +22802,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il resta immobile. Il resta là, dans l'ombre du ponton, jusqu'à l'aube. Il vit Théo parler une heure, s'asseoir sur un rocher, ouvrir un petit cahier, y écrire. Il le vit lever les yeux vers la lune, comme quelqu'un qui compte."
+     "s": "Mathis resta immobile. Il resta là, dans l'ombre du ponton, jusqu'à l'aube. Il vit Théo parler une heure, s'asseoir sur un rocher, ouvrir un petit cahier, y écrire. Il le vit lever les yeux vers la lune, comme quelqu'un qui compte."
     },
     {
      "t": "p",
@@ -27692,7 +27692,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle chercha le nom de son fils. Il n'y était pas. Elle ne trouva que le contour, la forme, la première lettre, peut-être. Elle ne le retrouverait pas. Cela n'avait plus d'importance : il le portait quelque part, ailleurs, dans la roche, dans la nuit, avec cette lampe dont elle avait oublié qu'elle l'avait reçue."
+     "s": "Iris chercha le nom de son fils. Il n'y était pas. Elle ne trouva que le contour, la forme, la première lettre, peut-être. Elle ne le retrouverait pas. Cela n'avait plus d'importance : il le portait quelque part, ailleurs, dans la roche, dans la nuit, avec cette lampe dont elle avait oublié qu'elle l'avait reçue."
     },
     {
      "t": "p",
@@ -29737,7 +29737,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il les lui avait rendues. Une seconde. Le temps que Bastien lève la main devant son visage, la regarde, la tourne, éclate en sanglots. Puis il les avait reprises. Il n'avait pas le choix. Il le savait. Il s'était promis de ne pas recommencer."
+     "s": "Kerr les lui avait rendues. Une seconde. Le temps que Bastien lève la main devant son visage, la regarde, la tourne, éclate en sanglots. Puis il les avait reprises. Il n'avait pas le choix. Il le savait. Il s'était promis de ne pas recommencer."
     },
     {
      "t": "p",
@@ -31006,7 +31006,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait compris enfin une chose qu'il ne disait à personne : l'homme de la nuit se trompait. Il l'avait vu dans un carnet, un soir, au détour d'une page. Un tour où Kerr naissait sans lui. Un tour où Sacha n'était qu'un témoin, un homme debout au bord d'une naissance. Il avait refermé le carnet. Il n'avait rien dit. Il savait que si Sacha l'apprenait, il ne supporterait pas de n'avoir servi à rien."
+     "s": "Ruben avait compris enfin une chose qu'il ne disait à personne : l'homme de la nuit se trompait. Il l'avait vu dans un carnet, un soir, au détour d'une page. Un tour où Kerr naissait sans lui. Un tour où Sacha n'était qu'un témoin, un homme debout au bord d'une naissance. Il avait refermé le carnet. Il n'avait rien dit. Il savait que si Sacha l'apprenait, il ne supporterait pas de n'avoir servi à rien."
     },
     {
      "t": "p",
@@ -32222,7 +32222,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il regarda Iris. Elle lui rendit son regard. Elle ne dit rien. Elle le laissa entrer."
+     "s": "Walther regarda Iris. Elle lui rendit son regard. Elle ne dit rien. Elle le laissa entrer."
     },
     {
      "t": "p",
@@ -32379,7 +32379,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait posé sur le bureau une feuille imprimée. Une ligne surlignée en jaune. Il la lui désigna d'un geste poli."
+     "s": "Kerr avait posé sur le bureau une feuille imprimée. Une ligne surlignée en jaune. Il la lui désigna d'un geste poli."
     },
     {
      "t": "p",
@@ -33065,7 +33065,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il l'éleva."
+     "s": "Kerr l'éleva."
     },
     {
      "t": "p",
@@ -33186,7 +33186,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il ne se pardonna jamais ce soir-là. Il le fit pourtant, cent fois, pendant un an."
+     "s": "Kerr ne se pardonna jamais ce soir-là. Il le fit pourtant, cent fois, pendant un an."
     },
     {
      "t": "p",
@@ -38148,7 +38148,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait sous les yeux un autre lac : une plage, à Annecy, en août 2022, et un petit corps sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Cet homme-là, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. *Je lui dois trois minutes.*"
+     "s": "Il avait sous les yeux un autre lac : une plage, à Annecy, en août 2022, et un petit corps sous la surface, les yeux ouverts, qu'un homme n'avait pas vu. Et il y avait cet homme-là, qui était maintenant son père, ou qui avait été son hôte, ou qui l'avait aimé par erreur. *Je lui dois trois minutes.*"
     },
     {
      "t": "p",
@@ -38203,7 +38203,7 @@ window.BOOK = {
      "s": "Il le savait déjà : c'était un chiffre qu'on ne prononce que pour quelqu'un qu'on aime."
     }
    ],
-   "words": 1057,
+   "words": 1061,
    "tome": 3
   },
   {
@@ -41022,7 +41022,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle s'était endormie au fond de Mathis, le 14 novembre, à l'aube, dans une chambre de 2026 où un enfant n'avait plus peur du noir. Onze jours plus tard, sur le lit de camp de la réserve, elle avait rouvert les yeux dans son propre corps, avec la peur du noir d'un autre dans les mains et un automne entier qui ne lui appartenait plus. Walther, qui n'avait pas quitté la pièce d'à côté, l'avait trouvée assise, le front encore rouge. Elle lui avait fait promettre. Personne ne devait savoir, et Kerr moins que personne : elle lui avait déjà dit au revoir, et l'on ne dit pas au revoir deux fois à un enfant de huit ans. Elle était partie avant l'aube, par la porte des citernes."
+     "s": "Iris s'était endormie au fond de Mathis, le 14 novembre, à l'aube, dans une chambre de 2026 où un enfant n'avait plus peur du noir. Onze jours plus tard, sur le lit de camp de la réserve, elle avait rouvert les yeux dans son propre corps, avec la peur du noir d'un autre dans les mains et un automne entier qui ne lui appartenait plus. Walther, qui n'avait pas quitté la pièce d'à côté, l'avait trouvée assise, le front encore rouge. Elle lui avait fait promettre. Personne ne devait savoir, et Kerr moins que personne : elle lui avait déjà dit au revoir, et l'on ne dit pas au revoir deux fois à un enfant de huit ans. Elle était partie avant l'aube, par la porte des citernes."
     },
     {
      "t": "p",
@@ -43593,7 +43593,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il parlait vite, d'une voix égale, à la façon dont on récite. Il sentait son cœur battre aux tempes. Il ajouta :"
+     "s": "Kerr parlait vite, d'une voix égale, à la façon dont on récite. Il sentait son cœur battre aux tempes. Il ajouta :"
     },
     {
      "t": "p",
@@ -45028,7 +45028,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Le manuel enseigne qu'on n'habite l'hôte que lorsqu'il dort. Je sais, comme quelques-uns ici, que c'est faux, et pourquoi on l'a écrit. Celui qui a rédigé le manuel (je sais qui, et je ne le nommerai pas) a voulu que les voyageurs n'osent pas prendre le jour. Elle protège encore les hôtes : un enfant qui croit qu'on ne peut habiter que les dormeurs n'ira pas voler une vie entière, il se contentera des nuits et rendra le corps au matin. Le refuge ne l'entretient pas par mensonge : il ne sait pas qu'elle est fausse, et ceux qui le savent se taisent pour la même raison que son auteur. Je ne la corrigerai pas dans les copies qu'on fait apprendre aux enfants. C'est la seule fausseté que je laisse passer dans ce cahier, et je la signale pour qu'on sache que je l'ai vue."
+     "s": "Le manuel enseigne qu'on n'habite l'hôte que lorsqu'il dort. Je sais, comme quelques-uns ici, que c'est faux, et pourquoi on l'a écrit. Celui qui a rédigé le manuel (je sais qui, et je ne le nommerai pas) a voulu que les voyageurs n'osent pas prendre le jour. Cette fausse règle protège encore les hôtes : un enfant qui croit qu'on ne peut habiter que les dormeurs n'ira pas voler une vie entière, il se contentera des nuits et rendra le corps au matin. Le refuge ne l'entretient pas par mensonge : il ne sait pas qu'elle est fausse, et ceux qui le savent se taisent pour la même raison que son auteur. Je ne la corrigerai pas dans les copies qu'on fait apprendre aux enfants. C'est la seule fausseté que je laisse passer dans ce cahier, et je la signale pour qu'on sache que je l'ai vue."
     },
     {
      "t": "p",
@@ -45167,7 +45167,7 @@ window.BOOK = {
      "s": "*Elle est revenue ce soir. Elle a lu le cahier pendant que je cherchais une couverture. Elle a écrit au bas de la dernière page, au crayon : « Tu as oublié le pain. » Je ne sais pas ce qu'elle veut dire. Je crois qu'elle a raison.*"
     }
    ],
-   "words": 3756,
+   "words": 3758,
    "tome": 3
   },
   {
