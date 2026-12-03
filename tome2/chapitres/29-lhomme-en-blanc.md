@@ -106,7 +106,7 @@ Elle ne dit rien.
 
 — Vous allez bien, madame ? dit-il.
 
-Il avait fait un pas vers elle, très lentement, avec la prudence qu'on a pour approcher une bête blessée. Il avait sorti de sa poche une petite lampe, un cylindre de métal gris, de la taille d'un doigt. Il l'alluma. Un cône de lumière blanche tomba sur le sol, sur la terre mouillée.
+Il avait fait un pas vers elle, très lentement, avec la prudence qu'on a pour approcher une bête blessée. Il avait sorti de sa poche une petite lampe de chantier, un cylindre de métal gris, de la taille d'un doigt, où l'on avait gravé deux initiales. Il l'alluma. Un cône de lumière blanche tomba sur le sol, sur la terre mouillée.
 
 — Il fait noir, dit-il. Rentrez chez vous. Prenez ça.
 

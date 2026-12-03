@@ -51,7 +51,7 @@ Chaque ligne = un fait déjà écrit, et le chapitre du tome 2 ou 3 qui doit en 
 | Rose se coupe les cheveux : « Comme ça, je me reconnais » (`32`) | T2 : image transmise par la naissance de 2027 |
 | La berceuse « s'arrêtait toujours avant la fin » (`25`) | T2 : Iris ne connaît que deux couplets, Élise n'a pas chanté le troisième à Iris du présent (`03`) |
 | Rose compte jusqu'à 59 (`32`) | T2 : Iris compte comme Élise |
-| La lampe sur le paillasson, pile inusable (`32`) | T2/T3 : Sacha la pose à l'aube du 14 nov. 1958 |
+| La lampe sur le paillasson, pile inusable (`32`) | T2 `29` : K. (dans Walther) la donne à Rose-Iris ; T2 `31` : Jean la pose sur le paillasson ; T3 `10`/`41a` : elle revient à K. en 2026 par Anselme (V3.115) |
 | « Ce n'est pas encore l'heure. Ce n'est pas encore vous. » (`32`) | T2 : Sacha parle à Iris sans la reconnaître |
 | « Comme ça, je me reconnais » (`32`) | T2 ch. 5b : la description d'Élise par Iris du présent |
 | Rose s'arrête toujours avant la fin de la chanson (`25`) ; Sophia connaît « toutes les paroles » (`43`) | T3 ch. 26b : le troisième couplet, chanté par les deux Iris |

@@ -27048,7 +27048,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il avait fait un pas vers elle, très lentement, avec la prudence qu'on a pour approcher une bête blessée. Il avait sorti de sa poche une petite lampe, un cylindre de métal gris, de la taille d'un doigt. Il l'alluma. Un cône de lumière blanche tomba sur le sol, sur la terre mouillée."
+     "s": "Il avait fait un pas vers elle, très lentement, avec la prudence qu'on a pour approcher une bête blessée. Il avait sorti de sa poche une petite lampe de chantier, un cylindre de métal gris, de la taille d'un doigt, où l'on avait gravé deux initiales. Il l'alluma. Un cône de lumière blanche tomba sur le sol, sur la terre mouillée."
     },
     {
      "t": "p",
@@ -27087,7 +27087,7 @@ window.BOOK = {
      "s": "C'était la plus grande chose qu'elle eût jamais faite pour lui. C'était aussi la plus lâche."
     }
    ],
-   "words": 1433,
+   "words": 1441,
    "tome": 2
   },
   {
@@ -28261,7 +28261,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Elle la garda quarante et un ans, dans un tiroir de bois, entre les cuillères et les couteaux, sans jamais la changer, sans jamais en voir faiblir le faisceau. On l'a retrouvée à sa mort. Elle marchait encore."
+     "s": "Elle la garda quarante et un ans, dans un tiroir de bois, entre les cuillères et les couteaux, sans jamais la changer, sans jamais en voir faiblir le faisceau. On l'a retrouvée à sa mort. Elle marchait encore. Son fils la rangea dans son propre tiroir, sans savoir pourquoi il ne pouvait pas la jeter."
     },
     {
      "t": "hr"
@@ -28424,7 +28424,7 @@ window.BOOK = {
      "s": "Ils y sont encore."
     }
    ],
-   "words": 1384,
+   "words": 1401,
    "tome": 2
   },
   {
@@ -30816,7 +30816,7 @@ window.BOOK = {
     },
     {
      "t": "p",
-     "s": "Il descendit avant elle. Il avait la clé de Bastien et, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le bureau le deuxième jour. Il ne savait pas à qui elle avait appartenu. Il la gardait à la façon dont on garde un caillou ramassé sans raison."
+     "s": "Il descendit avant elle. Il avait la clé de Bastien et, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le tiroir du bureau le deuxième jour. Deux lettres y étaient gravées, à demi effacées : *W. K.* Il ne savait pas à qui elle avait appartenu ; il n'avait retenu que le *K.*, comme une plaisanterie du hasard. Il la gardait à la façon dont on garde un caillou ramassé sans raison."
     },
     {
      "t": "p",
@@ -30948,7 +30948,7 @@ window.BOOK = {
      "s": "La paroi ne répondit pas. Mais le bourdonnement, très doucement, s'éteignit."
     }
    ],
-   "words": 1102,
+   "words": 1127,
    "tome": 3
   },
   {
@@ -43312,6 +43312,10 @@ window.BOOK = {
     },
     {
      "t": "p",
+     "s": "Il avait gardé, depuis la mort de Rose, la lampe qu'on avait trouvée dans son tiroir : un cylindre gris, de la taille d'un doigt, marqué de deux lettres qui ne disaient rien à personne. Elle n'était plus dans sa cuisine depuis la mi-septembre. Il savait, de cette façon trouble dont il savait les choses de ses nuits, qu'il l'avait portée lui-même, une nuit, jusqu'au bureau du directeur, et rangée dans le tiroir du haut. Il ne l'avait pas cherchée. Il avait senti que c'était bien ainsi."
+    },
+    {
+     "t": "p",
      "s": "Il s'était levé et avait marché. Il s'était arrêté, par pudeur, quand il avait aperçu quelqu'un devant la tombe, et l'avait regardé écrire, d'un regard calme, attentif, sans curiosité. Il avait vu les larmes et avait vu la craie. Il avait lu les deux mots, de loin."
     },
     {
@@ -43347,7 +43351,7 @@ window.BOOK = {
      "s": "Mais le soir, les deux mots étaient dans la pierre."
     }
    ],
-   "words": 1031,
+   "words": 1118,
    "tome": 3
   },
   {

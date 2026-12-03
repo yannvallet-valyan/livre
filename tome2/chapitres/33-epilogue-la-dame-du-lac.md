@@ -12,7 +12,7 @@ Elle redescendit à la nuit. En arrivant à l'appartement au-dessus de la boulan
 
 Elle la garda.
 
-Elle la garda quarante et un ans, dans un tiroir de bois, entre les cuillères et les couteaux, sans jamais la changer, sans jamais en voir faiblir le faisceau. On l'a retrouvée à sa mort. Elle marchait encore.
+Elle la garda quarante et un ans, dans un tiroir de bois, entre les cuillères et les couteaux, sans jamais la changer, sans jamais en voir faiblir le faisceau. On l'a retrouvée à sa mort. Elle marchait encore. Son fils la rangea dans son propre tiroir, sans savoir pourquoi il ne pouvait pas la jeter.
 
 ---
 

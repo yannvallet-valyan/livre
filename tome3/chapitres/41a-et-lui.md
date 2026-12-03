@@ -66,6 +66,8 @@ Il ne vit pas l'homme.
 
 Il se tenait à quelques mètres, derrière un if, depuis une demi-heure. Il avait soixante-dix ans, des cheveux blancs, un visage large, doux, un peu absent. Un vieux blouson de gardien, un clou à la main. Il avait passé la nuit, pour la première fois depuis quarante-six ans, à dormir. Et il avait rêvé : dans ce rêve, une voix de femme, très faible, lui disait : « Va voir ta mère. »
 
+Il avait gardé, depuis la mort de Rose, la lampe qu'on avait trouvée dans son tiroir : un cylindre gris, de la taille d'un doigt, marqué de deux lettres qui ne disaient rien à personne. Elle n'était plus dans sa cuisine depuis la mi-septembre. Il savait, de cette façon trouble dont il savait les choses de ses nuits, qu'il l'avait portée lui-même, une nuit, jusqu'au bureau du directeur, et rangée dans le tiroir du haut. Il ne l'avait pas cherchée. Il avait senti que c'était bien ainsi.
+
 Il s'était levé et avait marché. Il s'était arrêté, par pudeur, quand il avait aperçu quelqu'un devant la tombe, et l'avait regardé écrire, d'un regard calme, attentif, sans curiosité. Il avait vu les larmes et avait vu la craie. Il avait lu les deux mots, de loin.
 
 Il resta immobile jusqu'à ce que l'inconnu eût disparu. Alors il sortit de l'ombre.

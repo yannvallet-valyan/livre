@@ -10,7 +10,7 @@ Le lundi 19 octobre 2026, à deux heures sept du matin, une femme de trente-sept
 
 Il ne l'avait pas comprise à six ans. Il ne la comprenait pas mieux à vingt-quatre.
 
-Il descendit avant elle. Il avait la clé de Bastien et, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le bureau le deuxième jour. Il ne savait pas à qui elle avait appartenu. Il la gardait à la façon dont on garde un caillou ramassé sans raison.
+Il descendit avant elle. Il avait la clé de Bastien et, dans la poche de son manteau, une petite lampe à pile, un cylindre de métal gris qu'il avait retrouvé dans le tiroir du bureau le deuxième jour. Deux lettres y étaient gravées, à demi effacées : *W. K.* Il ne savait pas à qui elle avait appartenu ; il n'avait retenu que le *K.*, comme une plaisanterie du hasard. Il la gardait à la façon dont on garde un caillou ramassé sans raison.
 
 La galerie était longue, étroite, blanche de salpêtre. Elle sentait la vase et le fer. À mi-chemin, une ouverture avait été percée dans le mur, une niche carrée, qui donnait sur la paroi : une masse de glaise grise, luisante, couverte de filaments rouges qui couraient comme des veines. Il y avait de la chaleur. Un très faible bourdonnement montait, qu'on ne percevait qu'au bout de quelques minutes, comme on perçoit le bruit de sa propre circulation.
 
