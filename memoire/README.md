@@ -31,6 +31,7 @@ Ne lire `roman/bible/chronologie.md` (long, partiellement daté) qu'en cas de do
 | `fils-ouverts.md` | Incohérences connues, fils non noués, chantiers des tomes 2 et 3. |
 | `predestination.md` | La chaîne causale de la trilogie, les dettes du tome 1, la charte du ton sombre. |
 | `histoires-annexes.md` | Sept histoires possibles hors trilogie (Oriane, Iris B, Rose, Ruben, Hélène, Mathis, Martine). |
+| `audit-originalite.md` | Audit d'originalité (V3.116) : comparaison avec *Dark*, *La Jetée*, *Your Name*, *Travelers*, *Les Revenants*, etc. ; grille, risques, recommandations. |
 | `journal.md` | Historique court des versions. |
 
 ## Règles de maintenance (obligatoires)
